@@ -235,3 +235,18 @@ GitHub仓库创建、私有状态、当前App安装范围、读写权限和本�
 ### 10.4 总体结论
 
 Project Sources部署与两个新聊天的来源读取测试均通过。账号Custom Instructions和总控Project Instructions均通过保存/回读。唯一尚未完全核验的是AIVP Project Instructions追加是否已持久化。不得将该项标为通过。
+
+
+## 11. AIVP项目指令追加的最终复核与阻塞｜2026-11-07
+
+- 只读复核确认AIVP Project Instructions完整文本可见。
+- 原始内容首行：`# AIVP｜AI电影导演与跨平台提示词智能体`。
+- 原始内容末行：`模型与平台资料需随官方版本更新。`。
+- 未发现本次要求追加的标记 `【Task接入补充｜AIVP-AGENT-001】`，因此先前“已提交输入”不能作为已保存证据。
+- 随后尝试使用键盘方式在原文末尾追加，浏览器运行因页面出现“ChatGPT hit a snag”并耗尽本次运行预算而中止；Save按钮未点击，最终回读未完成。
+- 本次未确认原始AIVP项目指令被修改；当前可验证状态仍为原V1.0文本存在，追加内容未保存。
+- AIVP Project Instructions追加状态：**BLOCKED / NOT SAVED**。
+- 账号Custom Instructions：此前独立运行已确认V2及第八节保留，账号级治理补充已追加并重新打开核验。
+- 总控Project Instructions：此前独立运行确认跨项目统一原则和CHATGPT-GLOBAL-001治理要求已保存并回读。
+- 两个Project Sources均已添加，且两个全新项目聊天分别完成基于Sources的检索验收，结果PASS。
+- 整体状态：**Project Sources部署及新聊天检索通过；总控指令与账号指令通过；AIVP专属项目指令追加仍阻塞。**
