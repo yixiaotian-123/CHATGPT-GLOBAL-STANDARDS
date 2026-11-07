@@ -197,3 +197,41 @@ GitHub仓库创建、私有状态、当前App安装范围、读写权限和本�
 | AIVP项目新聊天检索验收 | NOT RUN |
 
 不得把 `SUBMITTED / UNVERIFIED` 或 `NOT RUN` 项目标记为通过。
+
+
+## 10. 最终 Sources 与新聊天检索验收｜2026-11-07
+
+### 10.1 Google Docs 来源文档回读
+
+通过Google Drive连接器重新读取两个已添加的Google Docs：
+
+- 全局治理来源：`全局治理标准_项目Sources导入版（CHATGPT-GLOBAL-001）`，文档ID `1I67PsHo3l0OD7WAcWuBW360d0m8jhdxf9UaAy1Ecs6k`。读取文本约10,882字符；六个核心检查点均命中：全局治理标准、项目与任务注册表、项目指令模板、交接模板、知识更新提案、GitHub连接与验收说明。
+- AIVP来源：`AIVP九份原始专业资料_项目Sources导入版（AIVP-AGENT-001）`，文档ID `1RGur9NsKjgBEJXWGwIUAmdIwiVZVNqhX5ZFsUwcJKTM`。读取文本约51,452字符；九份专业文件标题全部命中，包括主系统指令、电影语言、动作理解、Prompt编译、多镜头连续执行、模型适配、Prompt质量检查、R02研究、去AI感与真实性。
+
+### 10.2 ChatGPT两个全新项目聊天验收
+
+通过浏览器在各自Project中新建聊天，分别提出仅基于项目Sources的检索问题；浏览器报告两个新聊天均读取相应Project Sources并给出正确答案。
+
+**总控项目 `吉他吉AI提示词智能体`：**
+- 实际回答列出七种证据标签：VERIFIED、SOURCE_REPORTED、OBSERVED_ONCE、INFERRED、PROPOSED、UNVERIFIED、BLOCKED。
+- 正确识别 Task ID：`CHATGPT-GLOBAL-001`。
+- 回答指出读取的来源文件为 `全局治理标准_项目Sources导入版（CHATGPT-GLOBAL-001）.docx`。
+- 本次检索验收：PASS。
+
+**AIVP项目 `AIVP｜AI电影导演与跨平台制作总监`：**
+- 实际回答列出九份专业来源文件名称，均与SOURCE_INDEX一致。
+- 正确说明六模块M1-M6：需求理解与任务路由、视觉资产与身份管理、故事/电影语言/镜头设计、动作理解与视频过程执行、多镜头连续性、Prompt编译与模型适配。
+- 正确说明G1生成前Prompt Quality Check和G2生成后Visual Realism & Anti-AI Check。
+- 回答指出读取的来源文件为 `AIVP九份原始专业资料_项目Sources导入版（AIVP-AGENT-001）`。
+- 本次检索验收：PASS。
+
+### 10.3 最终剩余未验证项
+
+- AIVP Project Instructions的Task接入补充已提交输入，但未重新打开设置确认持久化，状态仍为 `SUBMITTED / UNVERIFIED`。
+- 两个新聊天验收仅验证Sources检索，不验证AIVP项目指令追加是否已保存。
+- 账号Custom Instructions V2及账号级治理补充已在设置中回读确认。
+- 总控Project Instructions已保存并回读确认，包含跨项目统一原则及CHATGPT-GLOBAL-001治理要求。
+
+### 10.4 总体结论
+
+Project Sources部署与两个新聊天的来源读取测试均通过。账号Custom Instructions和总控Project Instructions均通过保存/回读。唯一尚未完全核验的是AIVP Project Instructions追加是否已持久化。不得将该项标为通过。
