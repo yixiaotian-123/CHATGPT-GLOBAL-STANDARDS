@@ -120,3 +120,25 @@
 ### 6.4 更新后的判断
 
 GitHub仓库创建、私有状态、当前App安装范围、读写权限和本会话读取能力均已核验。剩余阻塞不是GitHub权限，而是ChatGPT产品界面层的Project Sources与Custom Instructions配置权限，以及新聊天独立验收。
+
+
+## 7. 最终部署包整理｜2026-11-07 13:49（本地时区）
+
+按账号级 / 总控Project / AIVP Project 三层隔离，新增五份最终部署文件，均已写入Mac本地目录并通过目录列表、文件元数据及逐份回读核验：
+
+`/Users/jitaji/Desktop/HQ/AI画面提示词智能体/00_HQ总控/账号级治理接入包/`
+
+1. `账号级自定义指令_精简追加版.md` — 879 bytes；仅追加简短治理原则，明确不得替换现有V2。
+2. `总控项目指令_最终版.md` — 1,179 bytes；Task ID `CHATGPT-GLOBAL-001`，仅治理总控。
+3. `AIVP项目指令_最终版.md` — 1,604 bytes；Task ID `AIVP-AGENT-001`，引用AIVP九份专业Sources。
+4. `新聊天验收指令_分项目版.md` — 1,586 bytes；总控与AIVP分别进行独立验收。
+5. `最终部署与验收_一次性操作清单.md` — 2,881 bytes；集中列出ChatGPT界面操作、项目隔离及验收门槛。
+
+上述五份文件已回读，确认包含正确Task ID、项目边界、来源文件名及未验证状态规则。
+
+### 最终状态（不改变此前产品能力边界）
+
+- 已完成：GitHub私有仓库、App安装范围和当前会话读取/写入权限核验；本地来源文件完整性核验；最终账号级/项目级配置文件整理；阶段记录版本化与回读。
+- 未完成：将两份知识库文件实际添加到各自ChatGPT Project Sources；将总控与AIVP项目指令实际保存到各自Project settings；将账号补充文本实际追加至Settings > Personalization > Custom Instructions；在两个项目的新聊天分别执行验收。
+- 阻塞原因：当前工具没有Project Sources或Project instructions或Custom Instructions写入API；浏览器宿主拒绝访问ChatGPT设置页面。没有通过替代方式绕过限制。
+- 验收结论：**最终部署包已准备并核验；ChatGPT产品界面部署仍未完成。** 不得标记为整体部署完成。
