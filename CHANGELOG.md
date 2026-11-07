@@ -1,5 +1,12 @@
 # 变更记录
 
+## 1.0.2 — 2026-11-07
+
+### Updated
+- `README.md`：明确GitHub连接器按需读取，不同步到Project Sources。
+- `CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md`：根据OpenAI帮助中心更新连接器只读能力、Project Sources支持类型及验收步骤。
+- `PROJECT_INSTRUCTIONS_ADDENDUM.md`：新增可复用项目指令补充模板。
+
 ## 1.0.1 — 2026-11-07
 
 ### Updated
