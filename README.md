@@ -29,6 +29,10 @@
 - [匠心Talk](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge) — independent knowledge base; do not mix with AIVP.
 - Current project `吉他吉AI提示词智能体`: repository not yet confirmed; do not assume a repository name.
 
+## ChatGPT integration note
+
+The GitHub connector reads authorized repositories on demand; it does not sync a repository into Project Sources. The standard GitHub app is read-only. For stable project context, upload the required source files to that Project's Sources and verify the list. See [connection and acceptance](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md).
+
 ## Important capability boundary
 
 A GitHub repository is persistent, versioned external knowledge. It does not automatically become the memory or instruction set of every ChatGPT conversation or custom GPT. Each GPT/chat must have a supported GitHub connection, project source, or other explicit retrieval mechanism, and actual access must be tested. Repository updates do not train model weights.
