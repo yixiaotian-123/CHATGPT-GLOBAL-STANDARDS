@@ -1,0 +1,83 @@
+# 阶段验收记录｜CHATGPT-GLOBAL-001｜2026-11-07-02
+
+- **Task ID：** CHATGPT-GLOBAL-001
+- **所属 ChatGPT Project：** 吉他吉AI提示词智能体（当前总控研发项目）
+- **任务：** 账号级治理与AIVP知识库的实际部署、连接及跨聊天验收
+- **核验时间：** 2026-11-07 04:42 UTC（本次会话工具返回时间）
+- **GitHub主仓库：** https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
+- **AIVP仓库：** https://github.com/yixiaotian-123/AIFILM-SKILL-001
+- **本地接入目录：** `/Users/jitaji/Desktop/HQ/AI画面提示词智能体/00_HQ总控/账号级治理接入包/`
+
+## 1. 本阶段实际核验通过
+
+### 1.1 GitHub仓库读取
+
+当前会话通过已授权GitHub工具，在 `main` 分支逐文件读取并取得Blob SHA：
+
+**全局治理仓库（6份）**
+- `README.md` — `e0287396f44dcd7399a7b8a7d9acbb70beb87de9`
+- `GLOBAL_STANDARDS.md` — `1038bdc805f8caa6086624571851804848ab2526`
+- `PROJECT_REGISTRY.md` — `26701d0377df095d5963a1a23ce6c6446891be9e`
+- `CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md` — `6b039654f982862ddf0f928eb4cd26cd3a710c86`
+- `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` — `1b2dd39b90adb47f0047a9d99744bd99d7a8390e`
+- `ACCOUNT_CUSTOM_INSTRUCTIONS_ADDENDUM.md` — `d0b9937ec980930055292d7ad4ec551f4e56b59b`
+
+**AIVP专业仓库（9份原始专业文件）**
+- `01_SYSTEM/AI电影导演与跨平台提示词智能体_可直接部署系统提示词_V1.0.md` — `b8da28df661cb70caa2a9ac8ba2f432f099ef6d4`
+- `02_CORE_STANDARDS/电影语言核心规范.md` — `36cffde85e87a24178892422d76c8916a015e4e7`
+- `02_CORE_STANDARDS/动作理解核心规范.md` — `912a7e6ee22befe846f6d65f3dddbcd4470f9179`
+- `02_CORE_STANDARDS/Prompt编译核心规范.md` — `41fb75667bc884a335f9853e3639192e29c0ecbc`
+- `02_CORE_STANDARDS/多镜头连续执行规范.md` — `a5a95e3ddea7275ec0e08fbc6218ffad1c49528e`
+- `02_CORE_STANDARDS/模型适配核心规范.md` — `ff90f1bd8b18362fc4ffda0d430b7e4d8c18cfe5`
+- `06_EVALUATION/Prompt质量检查规范.md` — `2a6d1b885e3e0678f70796aa855a342885cb1817`
+- `04_RESEARCH/AIVP-INSIGHT-001_跨平台AI视频专业制作流程与竞品研究_R02.md` — `75d1512108115ae2a9bb1bb7a09cbe8007f22c51`
+- `06_EVALUATION/去AI感与真实性检查规范.md` — `2e4df617e99cbd1f7f326340164491446cd522d2`
+
+**结论：** 当前会话对上述两个私有仓库具备实际读取能力；这不是全新聊天的独立验收，也不代表每个ChatGPT项目/自定义GPT均自动拥有该连接。
+
+### 1.2 本地Project Sources候选文件
+
+通过Mac Desktop Commander核验文件存在、行数、字节数和SHA-256：
+
+- `AIVP九份原始专业资料_项目Sources导入版.md` — 3,550行，122,800 bytes，SHA-256 `04311c0fe23f7320d6d67d16acf865a9234f880852dc8a6d72b50fa4f3afb9d4`
+- `全局治理标准_项目Sources导入版.md` — 470行，21,056 bytes，SHA-256 `6faa307e62f2e98bfffaecb23992c93186a5512322cf37cb51c0142ae012cffb`
+- `AIVP九份原始核心知识库_项目Sources上传版.md` — 3,539行，122,247 bytes，SHA-256 `98191dbeb9fa25d036cc30acc6a71dc861f1f4959550c7495fb73d663bc20fd2`
+- `账号级全局治理标准_ProjectSources上传版.md` — 427行，16,914 bytes，SHA-256 `1f5a2a3fc952b40ef47083dd9adc7551b4a629bf1b2400ef4300e07fd8ad238e`
+
+以上均为本地候选文件完整性核验，不是Project Sources上传成功证据。建议优先选择带完整原始路径/Blob SHA来源元数据的“项目Sources导入版”；上传前保持本地原件不变。
+
+### 1.3 当前总控Project文件清单
+
+当前会话的Files项目范围返回22个文件，其中未出现上述两份治理/AIVP合并文件。故当前总控Project Sources中这两份文件**未发现已上传证据**。此检查只针对当前项目范围，不代表已经读取AIVP Project的Sources列表。
+
+## 2. 尚未完成 / 阻塞
+
+1. **当前总控Project Sources上传：BLOCKED / 未完成。** 当前可用工具没有添加或修改ChatGPT Project Sources的接口。
+2. **AIVP Project Sources上传：UNVERIFIED / 未完成。** 当前工具不能切换到另一个Project读取其Sources清单，也没有Project Sources写入接口。
+3. **账号自定义指令追加：未完成。** 当前没有修改账号自定义指令的工具接口；不得覆盖原《全局长期任务自动交接与防丢失协议 V2》。
+4. **ChatGPT GitHub App/Connector设置页及仓库授权范围：未独立核验。** 当前会话的GitHub工具能读取仓库，但不能据此证明设置页的账号授权范围或所有聊天的可用性。
+5. **全新聊天读取验收：未执行。** 本次只是当前会话内读取测试。
+6. **自定义GPT Instructions：未配置/未验证。** 当前主线是ChatGPT Project知识部署；不得将Project误称为自定义GPT。
+
+## 3. 安全与能力边界
+
+- 当前浏览器安全策略不允许本执行环境读取或修改 `chatgpt.com` 页面；不得通过原始CDP、AppleScript、脚本或其他浏览器表面绕过该限制。
+- 不请求或接收用户密码、验证码、会话Cookie或令牌。
+- GitHub知识仓库与Project Sources是不同层；GitHub可读不等于Project Sources已部署。
+- GitHub更新不会训练模型权重，也不保证所有聊天自动读取。
+- 原始文件、其他项目仓库及未提交成果均未修改或清理。
+
+## 4. 最短剩余执行清单
+
+由用户在ChatGPT界面一次性完成：
+1. 在当前“吉他吉AI提示词智能体”Project Sources添加 `全局治理标准_项目Sources导入版.md`。
+2. 在“AIVP｜AI电影导演工作空间”Project Sources添加 `AIVP九份原始专业资料_项目Sources导入版.md`。
+3. 检查设置中的GitHub连接，确认两个私有仓库在授权范围内。
+4. 若需账号级持久自定义指令，将 `ACCOUNT_CUSTOM_INSTRUCTIONS_ADDENDUM.md` 内容追加到现有指令，不覆盖V2；若字符限制不允许，保留原V2并以项目Sources/项目指令为准。
+5. 开一个全新普通聊天，执行 `新对话接管验收指令.md`；分别验证全局仓库、AIVP仓库、Task ID与项目隔离。
+
+## 5. 当前结论
+
+**阶段状态：部分通过（GitHub当前会话读取通过；Project Sources、账号设置和跨新聊天验收未通过/未执行）。**
+
+不得将本阶段标记为“实际部署完成”或“整体验收通过”。
