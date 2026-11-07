@@ -142,3 +142,58 @@ GitHub仓库创建、私有状态、当前App安装范围、读写权限和本�
 - 未完成：将两份知识库文件实际添加到各自ChatGPT Project Sources；将总控与AIVP项目指令实际保存到各自Project settings；将账号补充文本实际追加至Settings > Personalization > Custom Instructions；在两个项目的新聊天分别执行验收。
 - 阻塞原因：当前工具没有Project Sources或Project instructions或Custom Instructions写入API；浏览器宿主拒绝访问ChatGPT设置页面。没有通过替代方式绕过限制。
 - 验收结论：**最终部署包已准备并核验；ChatGPT产品界面部署仍未完成。** 不得标记为整体部署完成。
+
+
+## 8. ChatGPT界面实际部署补充｜2026-11-07
+
+通过用户明确授权的独立浏览器登录流程，在当前ChatGPT账号网页中执行了实际操作。
+
+### 8.1 Project Sources
+
+- 总控项目 `吉他吉AI提示词智能体`：Google Drive picker已成功添加 `全局治理标准_项目Sources导入版（CHATGPT-GLOBAL-001）`，链接为 https://docs.google.com/document/d/1I67PsHo3l0OD7WAcWuBW360d0m8jhdxf9UaAy1Ecs6k/edit 。浏览器自动化返回已添加、同步时间显示为2026-11-07 01:28。
+- AIVP项目 `AIVP｜AI电影导演与跨平台制作总监`：Google Drive picker已成功添加AIVP九份专业资料Google Doc，链接为 https://docs.google.com/document/d/1RGur9NsKjgBEJXWGwIUAmdIwiVZVNqhX5ZFsUwcJKTM/edit 。该项目原有九份独立专业来源仍保留；自动化报告在添加时称原有来源约10份，故不将最终精确数量写死，需以Sources列表为准。
+- 没有删除或重命名既有来源，没有将AIVP专业知识库添加到总控项目，也没有将全局治理知识库添加到AIVP项目。
+
+### 8.2 总控Project instructions
+
+- `吉他吉AI提示词智能体` 的Project instructions已保存。
+- 保存内容包括用户原有的《跨项目统一补充协议：独立判断、证据优先、目标不偏移》十项原则与验收方法，以及 `CHATGPT-GLOBAL-001` 专属治理约束。
+- 浏览器自动化重新打开设置并核验了开头与结尾关键文本。
+- 注意：该项目指令在首次写入时曾被替换为仅含Task治理的短文本；后续已重建完整跨项目原则并保存，当前以最近一次回读为准。
+
+### 8.3 AIVP Project instructions
+
+- 已读取原有AIVP V1.0项目指令，约4600+字符，覆盖11节及M1-M6、G1/G2等内容。
+- 已尝试向末尾提交 `AIVP-AGENT-001` 任务接入补充。
+- 浏览器自动化确认文本输入已提交，但未能确认最终保存机制，也未能重开设置核对补充文字是否持久化。
+- 状态：**SUBMITTED / UNVERIFIED**，不得标记为保存通过。
+
+### 8.4 账号Custom Instructions
+
+- Settings > Personalization > Custom Instructions 中，原有《全局长期任务自动交接与防丢失协议V2》及第八节完整保留。
+- 已在末尾追加《账号级治理补充》。
+- 点击Save后重新打开设置，核验V2标题、第八节标题和末尾补充均存在。
+- 状态：**VERIFIED**。
+
+### 8.5 跨新聊天验收
+
+- 尚未在两个项目分别创建新聊天并运行来源读取测试。
+- GitHub读取当前会话已验证；Project Sources添加通过UI确认，但尚未证明新聊天检索效果。
+- 故整体状态仍为**部分通过**，不是全部验收通过。
+
+## 9. 当前部署状态
+
+| 项目 | 状态 |
+|---|---|
+| 全局GitHub仓库 | VERIFIED |
+| AIVP GitHub知识库 | VERIFIED |
+| 当前GitHub App访问两个私有仓库 | VERIFIED |
+| 总控Project Sources添加 | VERIFIED（UI操作回报） |
+| AIVP Project Sources添加 | VERIFIED（UI操作回报；最终精确数量待Sources列表） |
+| 总控Project instructions | VERIFIED（重建跨项目原则后回读） |
+| AIVP Project instructions追加 | SUBMITTED / UNVERIFIED |
+| 账号Custom Instructions追加 | VERIFIED（V2和第八节保留） |
+| 总控项目新聊天检索验收 | NOT RUN |
+| AIVP项目新聊天检索验收 | NOT RUN |
+
+不得把 `SUBMITTED / UNVERIFIED` 或 `NOT RUN` 项目标记为通过。
