@@ -81,3 +81,42 @@
 **阶段状态：部分通过（GitHub当前会话读取通过；Project Sources、账号设置和跨新聊天验收未通过/未执行）。**
 
 不得将本阶段标记为“实际部署完成”或“整体验收通过”。
+
+
+## 6. 后续补充核验｜2026-11-07
+
+### 6.1 GitHub App安装与仓库权限（新增实测）
+
+通过当前已连接GitHub工具读取安装信息及仓库元数据：
+
+- GitHub账号：`yixiaotian-123`
+- GitHub App installation ID：`178841624`
+- 安装账号：`yixiaotian-123`
+- `repository_selection = all`（安装授权范围为该账号全部仓库）
+- 全局仓库 `CHATGPT-GLOBAL-STANDARDS`：`visibility=private`；当前连接权限 `admin/maintain/push/pull=true`；默认分支 `main`。
+- AIVP仓库 `AIFILM-SKILL-001`：`visibility=private`；当前连接权限 `admin/maintain/push/pull=true`；默认分支 `main`。
+- 本次会话已成功从两个私有仓库读取文件正文及Blob SHA。
+
+**解释边界：** 已确认当前GitHub App安装范围覆盖两个私有仓库，且当前会话连接能够读取；这不等于ChatGPT Project Sources已挂载，也不等于所有新聊天自动读取仓库。
+
+### 6.2 两份正式导入文件再次校验（Mac本地实测）
+
+目录：`/Users/jitaji/Desktop/HQ/AI画面提示词智能体/00_HQ总控/账号级治理接入包/`
+
+- `全局治理标准_项目Sources导入版.md`：470行，21,056 bytes；SHA-256 `6faa307e62f2e98bfffaecb23992c93186a5512322cf37cb51c0142ae012cffb`。
+- `AIVP九份原始专业资料_项目Sources导入版.md`：3,550行，122,800 bytes；SHA-256 `04311c0fe23f7320d6d67d16acf865a9234f880852dc8a6d72b50fa4f3afb9d4`。
+- `ACCOUNT_CUSTOM_INSTRUCTIONS_ADDENDUM.md`：SHA-256 `15fea31e9d4c9bd71baf5927d8e0f309593c72f1c962365a797936cb973d7b55`。
+- `新对话接管验收指令.md`：SHA-256 `6e588ccdce3e513c95fab631082728123e79eff565b51235cc4f253266c1d356`。
+
+以上通过Mac端 `shasum -a 256`、`wc -l -c` 和文件元数据读取核验；未改写原始AIVP九份专业文件。
+
+### 6.3 仍无法由当前工具代办的动作
+
+- 当前工具目录没有ChatGPT Project Sources添加/删除/管理接口。
+- 当前工具目录没有账号Custom Instructions读写接口；可用的用户设置工具只支持外观、强调色和个性化风格，不包含自定义指令。
+- 浏览器宿主安全策略明确拒绝本执行环境访问 `chatgpt.com` 页面。不得用Remote Desktop、CDP、脚本、其他浏览器或替代接口绕过该拒绝。
+- 因此，Project Sources上传、账号指令追加和全新聊天验收仍需在ChatGPT受支持界面完成；当前不能声称已完成。
+
+### 6.4 更新后的判断
+
+GitHub仓库创建、私有状态、当前App安装范围、读写权限和本会话读取能力均已核验。剩余阻塞不是GitHub权限，而是ChatGPT产品界面层的Project Sources与Custom Instructions配置权限，以及新聊天独立验收。
