@@ -1,61 +1,91 @@
 # ChatGPT ↔ GitHub 连接与验收操作说明
 
-**版本：** 1.0.0  
+**版本：** 1.1.0  
 **日期：** 2026-11-07
 
 ## 1. 目标
 
-让 ChatGPT 在支持的聊天环境中读取账号级治理仓库和当前项目专属仓库；让获授权的写入工具可以在需要时更新知识文件。连接器可用性、项目来源能力和写入权限必须分别验证。
+让支持GitHub连接器的ChatGPT体验按需读取授权仓库，并让项目Sources通过其实际支持的来源类型保存必要文件。连接器读取、项目文件来源、写入权限和后台自动化必须分别验证。
 
-## 2. GitHub仓库入口
+## 2. GitHub连接器的真实能力
 
-- 全局治理：`https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
-- AIVP知识库：`https://github.com/yixiaotian-123/AIFILM-SKILL-001`
-- 匠心Talk：`https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge`（保持独立）
+根据OpenAI帮助中心《Connecting GitHub to ChatGPT》（2026-11-07核对）：
 
-## 3. 用户需要完成的产品配置
+- GitHub连接后，ChatGPT可按需检索已授权仓库内容，包括代码、README和其他文档。
+- 这是实时按需读取，不会创建同步GitHub索引。
+- GitHub连接器在ChatGPT中的标准能力是只读搜索与读取；不能通过该连接器直接push或更新仓库。
+- GitHub可用性取决于套餐、工作区和具体产品界面；可能在标准聊天不可用，但在Deep Research或Agent体验可用。
+- 私有或新仓库必须在GitHub App授权范围内明确选中；新仓库可能需要约5分钟才显示。
 
-ChatGPT 的设置界面会因套餐、地区和产品版本而变化，以下是检查路径，不代表当前账号已经启用：
+官方说明：https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt
 
-1. 打开 ChatGPT 设置中的 Apps / Connectors（名称可能随版本变化）。
-2. 找到 GitHub，查看是否已连接；如未连接，按官方授权流程连接目标账号及所需仓库。
-3. 检查授权范围是否包含目标私有仓库。
-4. 在支持项目来源连接器的项目界面，尝试将对应 GitHub 仓库或文件添加为 Project Source；如果界面不提供此选项，不要假设连接器自动成为项目来源。
-5. 对自定义 GPT，在 GPT 自身 Instructions 中加入必要读取规则；不要假设账号自定义指令自动继承。
+## 3. 连接GitHub
 
-## 4. 新对话读取验收
+1. 打开ChatGPT设置中的Apps / Connectors（不同版本界面名称可能不同）。
+2. 找到GitHub并执行连接。
+3. 跳转GitHub后授权ChatGPT App。
+4. 在仓库访问选择页，确认以下私有仓库被授权：
+   - `CHATGPT-GLOBAL-STANDARDS`
+   - `AIFILM-SKILL-001`
+   - `jiangxintalk-grok-knowledge`（仅在需要时授权，保持知识隔离）
+5. 回到ChatGPT，确认GitHub在目标使用体验中可用。
 
-在一个全新普通聊天中执行：
+不要把“GitHub账号已连接”当成“所有仓库均已授权”。
+
+## 4. ChatGPT Project Sources 与 GitHub 的区别
+
+根据OpenAI帮助中心《Projects in ChatGPT》（2026-11-07核对）：
+
+- Project Sources可上传文件或添加当前界面支持的应用来源。
+- 官方文档列出的可直接添加应用链接来源包括Google Drive和Slack；不能假设GitHub仓库URL可以作为同步的Project Source。
+- GitHub连接器可在项目聊天中通过工具菜单调用（如果该项目/套餐/界面支持），但这是按需读取，不等于将仓库同步进项目Sources。
+- 若项目需要稳定、固定的知识文件上下文，应把必要文件实际上传到Project Sources，并在来源列表核对。
+
+官方说明：https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+
+## 5. 新对话读取验收
+
+在一个全新普通聊天中执行（需当前产品体验支持GitHub）：
 
 - 请求读取 `CHATGPT-GLOBAL-STANDARDS/README.md`。
-- 请求列出 `GLOBAL_STANDARDS.md` 的主要章节。
+- 请求概述 `GLOBAL_STANDARDS.md` 的主要章节。
 - 请求读取 `PROJECT_REGISTRY.md` 并指出AIVP的Task ID。
-- 要求给出实际读取到的文件内容依据，而不是仅凭本对话历史回答。
+- 要求明确指出实际读取到的文件正文依据，不得仅凭此前聊天记忆回答。
 
-通过条件：工具实际返回私有仓库文件正文，且内容与GitHub当前版本一致。
+通过条件：工具实际返回已授权私有仓库的文件内容，且与GitHub当前版本一致。
 
-## 5. 项目来源验收
+如果标准聊天中没有GitHub工具，记录为“该聊天体验不可用”，再按套餐支持情况在Deep Research或Agent体验测试。不得标记为全账号通用通过。
 
-在AIVP项目中，确认项目Sources列表确实包含所需文件或仓库来源，并抽查至少：
-- 主系统指令
-- 电影语言核心规范
-- Prompt编译核心规范
-- 来源索引
+## 6. 项目Sources验收
 
-通过条件：项目界面中存在来源，并能在该项目对话中检索到实际正文。只连接账号级GitHub App，不等于项目Sources已部署。
+对于AIVP项目：
 
-## 6. 写入与回写验收
+1. 上传关键原始专业文件到AIVP Project Sources，或使用当前界面明确支持的来源连接。
+2. 核对来源列表确实出现这些文件。
+3. 抽查主系统指令、电影语言核心规范、Prompt编译核心规范和来源索引。
+4. 只在实际可读取后，才标记为Project Sources已部署。
 
-在明确授权后，创建一个无业务风险的测试文件或测试分支，验证写入权限。回读文件，检查内容和commit。测试完成后是否删除测试文件，需遵循用户授权；不擅自清理。
+GitHub连接器按需读取不等于Project Sources已部署。
 
-## 7. 失败处理
+## 7. 写入与回写验收
+
+ChatGPT官方GitHub App是只读连接器。仓库写入需使用Codex、已授权GitHub管理工具或其他明确写入权限的集成。
+
+每次写入：
+- 明确用户授权和目标仓库/路径。
+- 写入前读取当前文件和SHA，避免覆盖并发更新。
+- 保留原始资料和历史版本。
+- 写入后回读验证内容和commit。
+- 记录Task ID、证据、版本和变更说明。
+
+## 8. 失败处理
 
 - 登录失效：提示用户通过产品授权流程重新连接，不索取密码。
-- 仓库权限不足：核对GitHub授权仓库范围。
-- 新聊天读不到：标记为未通过，不宣称全局已打通。
-- 项目Sources不支持GitHub来源：保留连接器读取方式或用户手动添加文件作为替代，但明确这不是自动同步。
-- 写入工具不可用：保留读取能力，并将更新流程标记为需人工/其他获授权工具执行。
+- 仓库不可见：核对GitHub App是否安装在正确账号、私有仓库是否已选中、组织是否需审批。
+- 新聊天读不到：标记为未通过或该体验不可用，不宣称全局已打通。
+- Project Sources不支持GitHub链接：上传必要文件作为稳定来源；GitHub连接器仍可按需读取。
+- 写入工具不可用：保留读取能力，将回写标记为阻塞，不假称自动保存。
 
-## 8. 重要限制
+## 9. 重要限制
 
-GitHub存储的是可追溯的外部知识和版本，不会改变GPT模型权重。没有配置并运行自动化服务时，不存在后台自动研究、自动总结或自动回写。
+GitHub仓库是持久化、版本化外部知识。它不会训练模型权重，不会自动同步到所有ChatGPT聊天，也不会自动成为Project Sources。没有配置并运行自动化服务时，不存在后台自动研究、自动总结或自动回写。
