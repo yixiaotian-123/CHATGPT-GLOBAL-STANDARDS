@@ -2,25 +2,33 @@
 
 **Purpose:** Account-wide governance standards for long-running ChatGPT projects, independent tasks, source libraries, handoffs, and traceable knowledge growth.
 
-This repository stores reusable governance rules. It does not replace project-specific source libraries, project instructions, ChatGPT custom instructions, or the user's explicit approval requirements.
-
 ## Start here
 
-1. Read `GLOBAL_STANDARDS.md`.
-2. Read `PROJECT_REGISTRY.md` to identify the correct independent project.
-3. For a continuing task, locate its Task ID and read its latest handoff snapshot and subsequent stage records.
-4. Verify current files and execution evidence before resuming.
-5. Keep project-specific knowledge and task records in their designated repositories.
+1. Read [GLOBAL_STANDARDS.md](GLOBAL_STANDARDS.md).
+2. Read [PROJECT_REGISTRY.md](PROJECT_REGISTRY.md) to identify the correct independent project.
+3. For a continuing task, locate its Task ID and read the latest handoff snapshot and subsequent stage records.
+4. Read [CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md) to configure and test ChatGPT access.
+5. Use [PROJECT_ONBOARDING_TEMPLATE.md](PROJECT_ONBOARDING_TEMPLATE.md) for new projects and [KNOWLEDGE_UPDATE_TEMPLATE.md](KNOWLEDGE_UPDATE_TEMPLATE.md) for controlled learning updates.
+
+## Key documents
+
+| File | Purpose |
+|---|---|
+| `GLOBAL_STANDARDS.md` | Account-wide governance and project delivery standard |
+| `PROJECT_REGISTRY.md` | Independent project and Task ID registry |
+| `HANDOFF_TEMPLATE.md` | Cross-conversation task handoff |
+| `ACCOUNT_CUSTOM_INSTRUCTIONS_ADDENDUM.md` | Compact addition to existing account custom instructions |
+| `CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md` | GitHub connection, Project Sources and new-chat acceptance |
+| `PROJECT_ONBOARDING_TEMPLATE.md` | Standard project setup checklist |
+| `KNOWLEDGE_UPDATE_TEMPLATE.md` | Evidence-based knowledge update proposal |
+| `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` | Current deployment handoff |
+
+## Connected project repositories
+
+- [AIVP](https://github.com/yixiaotian-123/AIFILM-SKILL-001) — project-specific AI film production knowledge.
+- [匠心Talk](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge) — independent knowledge base; do not mix with AIVP.
+- Current project `吉他吉AI提示词智能体`: repository not yet confirmed; do not assume a repository name.
 
 ## Important capability boundary
 
 A GitHub repository is persistent, versioned external knowledge. It does not automatically become the memory or instruction set of every ChatGPT conversation or custom GPT. Each GPT/chat must have a supported GitHub connection, project source, or other explicit retrieval mechanism, and actual access must be tested. Repository updates do not train model weights.
-
-## Repository principles
-
-- Separate account-wide governance from project-specific professional knowledge.
-- Give each independent task a stable Task ID.
-- Preserve original sources and historical records.
-- Distinguish verified facts, source-reported claims, observations, inference, proposals, and unknowns.
-- Never claim a file was saved, deployed, read, or validated without evidence.
-- Use additive, reviewed, versioned updates rather than silent overwrites.
