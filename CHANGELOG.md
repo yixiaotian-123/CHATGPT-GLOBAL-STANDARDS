@@ -1,3 +1,16 @@
+## 1.0.3 — 2026-11-11
+
+### Added
+- 新增独立任务 `GLOBAL-HANDOFF-OPS-001`，所属ChatGPT Project为“全领域专家”，用于全局交接中枢运行能力审计与闭环完善。
+- 新增 `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11.md`，记录本Task的目标、边界、核验结果、阻塞与接管指令。
+- `PROJECT_REGISTRY.md` 更新至1.0.2，登记新Task并保留原 `CHATGPT-GLOBAL-001` 的所属Project和任务身份。
+
+### Verification
+- 新Task快照已通过GitHub新增文件操作创建，并已回读确认Task ID及接管指令。
+- 当前GitHub连接的Push权限已由仓库元数据确认；本轮快照创建成功。
+- Mac Remote设备 `MacBook-Pro.local` 当前离线；本地目录和Git工作区核验仍为BLOCKED / UNVERIFIED。
+- 跨新聊天接管测试尚未执行。
+
 # 变更记录
 
 ## 1.0.2 — 2026-11-07
