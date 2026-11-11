@@ -1,3 +1,18 @@
+## 1.0.7 — 2026-11-11
+
+### Added
+- 新增阶段记录03与R04快照，完成V1.0正式验收及带限制冻结。
+
+### Updated
+- PROJECT_REGISTRY更新至1.0.6，记录R04、阶段记录03及本地镜像状态。
+- README增加R04和阶段记录03入口。
+
+### Verification
+- R01/R02/R03及阶段记录01/02：Mac本地与GitHub正文逐字一致，VERIFIED。
+- R04及阶段记录03：GitHub写入后回读VERIFIED；Mac本地写入和回读VERIFIED；新增两份本地内容与GitHub逐字比较尚未完成，标记UNVERIFIED。
+- 新聊天核心接管：既有测试SOURCE_REPORTED PASS；新聊天读取R04/阶段记录03未实测。
+- Remote剩余额度低；未执行Mac全盘扫描，未更改allowedDirectories配置。
+
 ## 1.0.6 — 2026-11-11
 
 ### Added
