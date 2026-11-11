@@ -21,7 +21,10 @@
 | `CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md` | GitHub connection, Project Sources and new-chat acceptance |
 | `PROJECT_ONBOARDING_TEMPLATE.md` | Standard project setup checklist |
 | `KNOWLEDGE_UPDATE_TEMPLATE.md` | Evidence-based knowledge update proposal |
-| `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` | Current deployment handoff |
+| `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` | Original CHATGPT-GLOBAL-001 deployment handoff |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md` | Latest GLOBAL-HANDOFF-OPS-001 handoff snapshot |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md` | Mac local audit stage record |
+| `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md` | Fresh-chat acceptance test for the 全领域专家 Project |
 
 ## Connected project repositories
 
