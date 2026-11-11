@@ -1,3 +1,16 @@
+## 1.0.8 — 2026-11-11
+
+### Added
+- V1.5事件接收试点：n8n独立目录、GLOBAL_HANDOFF_EVENTS_V01 Data Table、未发布事件接收工作流。
+- 新增阶段记录04及R05交接快照。
+
+### Verification
+- Execution 111/116：有效事件首次登记成功。
+- Execution 114：无效事件修复后未写入。
+- Execution 115：重复event_id单线程测试未重复插入。
+- OAuth2真实HTTP认证、并发原子幂等、人工审批、GitHub/Mac自动归档均未验证或未实现。
+- 工作流保持active=false；未修改其他Task资源。
+
 ## 1.0.7 — 2026-11-11
 
 ### Added
