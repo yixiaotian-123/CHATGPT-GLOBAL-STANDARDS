@@ -1,3 +1,19 @@
+## 1.0.6 — 2026-11-11
+
+### Added
+- 新增 `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md`，记录V1.0正式验收、冻结范围、Mac/GitHub镜像核验及已知限制。
+- 新增 `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R04.md`，作为V1.0冻结后的最新任务快照。
+
+### Updated
+- `PROJECT_REGISTRY.md` 更新至1.0.5：V1.0标记为FROZEN WITH LIMITATIONS；新聊天读取R04/阶段记录03仍未实测。
+- README增加R04与阶段记录03入口。
+
+### Verification
+- R01、R02、R03及阶段记录01、02五份本地镜像与GitHub main正文逐字一致。
+- Mac本地目录与Task档案结构已实际列出；Remote当前剩余使用量低，本阶段仅执行定向核验。
+- 新聊天核心接管报告仍标记SOURCE_REPORTED PASS；本阶段最新R04/阶段记录03的新聊天独立读取尚未测试。
+- 未执行全盘扫描、未更改Remote全局权限、未修改原CHATGPT-GLOBAL-001资料。
+
 ## 1.0.5 — 2026-11-11
 
 ### Added
