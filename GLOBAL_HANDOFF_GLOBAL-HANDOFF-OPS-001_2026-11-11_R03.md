@@ -8,7 +8,7 @@
 - 分支：main
 - 前序快照：GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md（保留）
 - 阶段记录01：STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md（保留）
-- 阶段记录02：STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md（本次新增，写后回读待完成）
+- 阶段记录02：STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md（本次新增，已写后回读验证）
 
 ## 1. 背景、目标与当前主线
 
@@ -28,7 +28,7 @@
 | 新聊天实际执行五次GitHub工具调用 | SOURCE_REPORTED | 来自用户回传的新聊天报告；当前聊天无法直接读取另一聊天的工具轨迹 |
 | 新聊天八项验收判定 | SOURCE_REPORTED PASS | 回传报告为八项PASS、虚构或超证据陈述NO |
 | Mac本地核查 | SOURCE_REPORTED；历史阶段记录存在 | 阶段记录01；本阶段未重复操作Mac Remote |
-| 阶段记录02写入 | VERIFIED（写入响应） | GitHub create_file返回commit 06e1b115350597ea7717d30a8cf85869f8c5d45d；写后回读待复核 |
+| 阶段记录02写入与回读 | VERIFIED | create_file返回commit 06e1b115350597ea7717d30a8cf85869f8c5d45d；回读Blob SHA为3d0a41a63413ad2a40d625a7b164f8947b0575e0 |
 | Mac全盘中枢位置 | UNVERIFIED | 未穷举全盘 |
 | 后台自动同步 | UNVERIFIED / NOT CONFIGURED | 已验证按需读取、显式写入，不代表自动保存 |
 
@@ -66,9 +66,9 @@
 
 ## 5. 尚未完成事项
 
-1. 对新增阶段记录02执行写后回读，并核验Task ID、八项结果及证据边界。
-2. 更新PROJECT_REGISTRY、CHANGELOG、README，标注接管验收SOURCE_REPORTED PASS、SHA交叉复核VERIFIED。
-3. 完成本R03快照写入与回读。
+1. 阶段记录02已写入并回读；Task ID、八项结果、SOURCE_REPORTED证据边界及五份SHA均已核验。
+2. PROJECT_REGISTRY、CHANGELOG、README已更新并回读。
+3. R03快照已写入并回读。
 4. 后续按需评估本Task本地专属归档位置；不得使用CHATGPT-GLOBAL-001目录。
 5. 如研究后台自动化，先定义触发条件、权限、目标位置、失败处理与回读验收；当前不创建自动化。
 6. Mac全盘中枢位置与其他路径Git状态继续标记UNVERIFIED，除非未来定向核验。
