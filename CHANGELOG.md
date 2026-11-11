@@ -1,3 +1,19 @@
+## 1.0.5 — 2026-11-11
+
+### Added
+- 新增 `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md`，记录用户回传的新聊天接管验收报告、八项结果及证据边界。
+- 新增 `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R03.md`，将新聊天验收状态纳入最新独立快照。
+
+### Updated
+- `PROJECT_REGISTRY.md` 更新至1.0.4：跨新聊天验收报告登记为SOURCE_REPORTED PASS；五份核心文件Blob SHA由当前聊天复核为VERIFIED。
+- README增加R03与阶段记录02入口。
+
+### Verification
+- 新聊天报告的五个Blob SHA与当前main分支逐文件读取结果一致。
+- 新聊天的实际工具调用过程和八项判定依据仍标记SOURCE_REPORTED；不将其描述为当前聊天直接观察。
+- 阶段记录02已收到GitHub创建成功响应；写后回读将在本次阶段收尾时执行。
+- Mac Remote本阶段未重复调用；本地文件未修改。
+
 ## 1.0.4 — 2026-11-11
 
 ### Updated
