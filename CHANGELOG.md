@@ -1,3 +1,19 @@
+## 1.0.4 — 2026-11-11
+
+### Updated
+- `PROJECT_REGISTRY.md` 更新至1.0.3：将 `GLOBAL-HANDOFF-OPS-001` 状态校准为R02快照、Mac本地核查阶段记录已写入并回读；跨新聊天验收仍待执行。
+
+### Added
+- 新增 `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md`，更新Mac Remote恢复后的现场核验状态，保留R01历史快照。
+- 新增 `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md`，用于在“全领域专家”Project内的新聊天执行独立接管测试。
+- 新增 `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md`，记录Mac本地目录、原治理包归属、Git状态和限制。
+
+### Verification
+- Mac Remote本轮成功读取既有治理部署资料；确认其Task ID为 `CHATGPT-GLOBAL-001`，未将其与新Task混合。
+- 对 `HQ`、`AI画面提示词智能体`、`AI开发资源总库` 三个指定路径执行只读Git检测，均不是Git仓库。
+- R02快照、Mac阶段记录已通过GitHub回读；新聊天验收指令已创建，待回读核验。
+- 本阶段没有修改、移动或删除Mac本地文件，没有执行本地Git写操作。
+
 ## 1.0.3 — 2026-11-11
 
 ### Added
