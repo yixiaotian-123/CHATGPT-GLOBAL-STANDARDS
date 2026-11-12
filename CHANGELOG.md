@@ -158,3 +158,10 @@
 - 未修改其他项目仓库。
 - 尚未把本仓库自动部署到所有 ChatGPT 自定义 GPT 或 Project Sources；需要分别配置并验证。
 - 本仓库提供可追溯知识管理规范，不训练模型权重，也不自动运行后台任务。
+
+## 1.1.0 — 2026-11-12
+
+- OAuth2 Webhook明确设置为Bearer-only客户端模式。
+- 核验实例OAuth授权服务器元数据支持Authorization Code、Refresh Token、PKCE S256及动态客户端注册。
+- 新增阶段记录06和R07交接快照。
+- 真实外部HTTP认证、用户consent、token管理、锁故障恢复、审批和双端自动归档仍未完成；工作流保持未发布。
