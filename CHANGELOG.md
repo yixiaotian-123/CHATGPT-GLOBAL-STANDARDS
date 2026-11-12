@@ -1,3 +1,21 @@
+## 1.1.0 — 2026-11-12
+
+### Added
+- 新增GLOBAL-HANDOFF-OPS-001阶段记录06：基于R06的全新聊天接管验收。
+- 新增R07交接快照，记录当前真实进度、证据边界和后续优先级。
+
+### Updated
+- PROJECT_REGISTRY更新至1.0.9，最新快照指向R07，最新阶段记录指向06。
+- README增加R07与阶段记录06入口。
+- 新聊天验收指令改为先读取注册表，再动态读取最新快照和阶段记录，不再硬编码R02/阶段记录01。
+
+### Verification
+- 阶段记录06与R07已新增并执行写后回读，正文完全一致。
+- 本聊天实际读取R06、阶段记录05、R05、阶段记录04、历史阶段记录02、README、GLOBAL_STANDARDS、PROJECT_REGISTRY及CHANGELOG。
+- n8n Execution 117/118、119/120的运行证据来自阶段记录05，标记SOURCE_REPORTED；本阶段未重新执行n8n测试。
+- Mac历史核查来自阶段记录01，标记SOURCE_REPORTED；本阶段未调用Mac Remote。
+- 本阶段未发布工作流，未修改其他Task资源或Mac本地文件。
+
 ## 1.0.9 — 2026-11-12
 
 ### Added
