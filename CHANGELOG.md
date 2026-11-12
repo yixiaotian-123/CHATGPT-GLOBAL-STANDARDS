@@ -1,3 +1,13 @@
+## 1.1.1 — 2026-11-12
+
+### Added
+- 新增独立任务 `RSM-FOUNDER-IP-001`：汝山明｜李可明创始人IP与商业增长交接快照。
+- PROJECT_REGISTRY新增该任务记录，标明ChatGPT Project与Project Sources仍待用户在界面创建/部署；资料包已存入Library专属目录。
+
+### Verification
+- 交接快照已从Library回读后写入GitHub，并将在下一步执行写后回读。
+- 本轮未声称ChatGPT Project已创建或Project Sources已部署；未将当前个人成长对话移入新项目。
+
 ## 1.1.0 — 2026-11-12
 
 ### Added
