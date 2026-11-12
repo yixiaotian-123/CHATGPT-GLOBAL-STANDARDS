@@ -5,7 +5,7 @@
 - PROJECT_REGISTRY新增该任务记录，标明ChatGPT Project与Project Sources仍待用户在界面创建/部署；资料包已存入Library专属目录。
 
 ### Verification
-- 交接快照已从Library回读后写入GitHub，并将在下一步执行写后回读。
+- 交接快照已从Library回读后写入GitHub；随后重新读取交接文件、PROJECT_REGISTRY和CHANGELOG，确认Task ID、路径与内容均存在（VERIFIED）。
 - 本轮未声称ChatGPT Project已创建或Project Sources已部署；未将当前个人成长对话移入新项目。
 
 ## 1.1.0 — 2026-11-12
