@@ -31,7 +31,8 @@
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md` | Fresh-chat handoff acceptance results and evidence boundaries |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance and freeze scope |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_04_V15_EVENT_INTAKE.md` | V1.5 event intake prototype, tests and limitations |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_05_V15_AUTH_CAS_LOCK.md` | V1.5 authentication review and CAS concurrency-lock verification |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_05_V15_AUTH_CAS_LOCK.md` | CAS concurrency-lock verification |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_06_V15_BEARER_AUTH_MODE.md` | OAuth2 Bearer-only configuration and external-auth limitations |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_06_FRESH_CHAT_ACCEPTANCE_R06.md` | Latest fresh-chat acceptance against R06 |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance, freeze scope, local/GitHub mirror audit and limitations |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md` | Mac local audit stage record |
