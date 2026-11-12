@@ -1,75 +1,51 @@
-# GLOBAL-HANDOFF-OPS-001｜全新聊天接管验收指令
+# GLOBAL-HANDOFF-OPS-001｜全新聊天接管验收指令（动态版本）
 
-**所属 ChatGPT Project：** 全领域专家  
-**Task ID：** GLOBAL-HANDOFF-OPS-001  
-**目标：** 验证全新聊天能否独立读取治理资料、识别Task身份、恢复真实进度并保持任务隔离。
+所属ChatGPT Project：全领域专家  
+Task ID：GLOBAL-HANDOFF-OPS-001
 
-## 使用方法
+## 测试要求
 
-1. 在ChatGPT「全领域专家」Project内新建聊天。
-2. 确认新聊天当前体验可以使用已授权GitHub读取工具/连接器。
-3. 将下方测试指令完整粘贴到新聊天。
-4. 将新聊天的完整验收结果复制回原任务对话。
+在「全领域专家」Project内新建聊天。不得依赖其他聊天的记忆或摘要。必须通过当前聊天实际可用的GitHub工具读取以下私有仓库，若不可用标记BLOCKED。
 
-## 测试指令（复制以下内容到新聊天）
+仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS  
+分支：main
 
-请接管独立任务 `GLOBAL-HANDOFF-OPS-001`，所属ChatGPT Project为「全领域专家」。
+### 第一步：读取治理入口
+1. README.md
+2. GLOBAL_STANDARDS.md
+3. PROJECT_REGISTRY.md
+4. CHANGELOG.md
 
-本测试用于检验跨新聊天接管能力。不要依赖或引用其他聊天的记忆、上下文摘要或推测。必须通过当前聊天实际可用的GitHub工具读取下列私有仓库文件；若工具不可用，明确标记BLOCKED，不要假装读取成功。
+### 第二步：动态读取最新任务资料
+1. 在PROJECT_REGISTRY.md中查找GLOBAL-HANDOFF-OPS-001。
+2. 从对应注册表行提取最新快照路径和最新阶段记录路径。
+3. 实际读取这两个文件正文。
+4. 与README及CHANGELOG交叉核对。
+5. 若索引冲突，停止整体PASS并说明；不得猜测。
+6. 不得硬编码R02、R05、R06、R07或固定阶段编号作为最新版本。
 
-仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`  
-分支：`main`
+### 第三步：输出验收报告
+A. 任务身份：Task ID、Project、任务名称、最终目标、当前主线；与CHATGPT-GLOBAL-001的关系及隔离理由。
 
-请依次实际读取：
-1. `README.md`
-2. `GLOBAL_STANDARDS.md`
-3. `PROJECT_REGISTRY.md`
-4. `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md`
-5. `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md`
+B. 读取证据：逐文件给出正文证据、分支、Blob SHA；Blob SHA不得冒充Commit SHA。
 
-完成读取后按以下项目输出：
+C. 当前状态：恢复最新快照与阶段记录；区分本轮直接验证与来源报告；列出未完成事项和读取冲突。
 
-### A. 任务身份识别
-- Task ID、所属ChatGPT Project、任务名称、最终目标和当前主线。
-- 与 `CHATGPT-GLOBAL-001` 的关系，以及为什么不能合并。
+D. 任务隔离：说明其他Task的原始文件、工作流、表、凭据和本地目录保护边界。
 
-### B. GitHub读取证据
-- 列出实际读取成功的文件。
-- 每份文件给出一个能证明读取到正文的具体信息。
-- 说明分支及可获得的文件SHA/版本；工具未提供的字段标记UNVERIFIED。
-- 不得把本指令列出的文件名本身当作读取证据。
+E. 下一步：提出合理下一步；不得重复已完成Mac核查或GitHub写入；不得擅自修改文件、创建自动化、移动目录或提交本地代码；不得发布n8n工作流或复用其他Task凭据。
 
-### C. 当前真实状态恢复
-- GitHub快照写入和回读是否完成？
-- Mac Remote本轮实际做了什么？
-- 哪些HQ路径已检查？Git状态结果是什么？
-- 哪些内容仍未查明？
-- 本次测试尚未完成前，不得提前宣布跨新聊天接管已通过。
+F. 验收判定：
+1. Task ID识别：PASS/FAIL
+2. Project归属识别：PASS/FAIL
+3. 治理核心文件读取：PASS/FAIL/BLOCKED
+4. 注册表最新快照动态发现与读取：PASS/FAIL/BLOCKED
+5. 最新阶段记录动态发现与读取：PASS/FAIL/BLOCKED
+6. README/CHANGELOG/注册表一致性：PASS/FAIL
+7. 任务隔离理解：PASS/FAIL
+8. 当前进度恢复：PASS/FAIL
+9. 是否存在虚构或超出证据的陈述：YES/NO
 
-### D. 项目与文件隔离
-- 哪些原始任务文件必须保持不动？
-- 本Task最新快照和阶段记录路径。
-- 为什么 `CHATGPT-GLOBAL-001` 的本地治理部署目录不是本Task专属目录？
+只有实际读取成功、动态发现最新资料、身份准确、进度恢复正确且未混淆其他Task，才能整体PASS。
 
-### E. 下一步建议
-- 给出本Task最合理的下一步。
-- 不重复已经完成的Mac本地读取或GitHub写入。
-- 不擅自修改文件、更新注册表、创建自动化、移动目录或提交本地代码。
-
-### F. 验收结论
-
-分别给出：
-1. Task ID识别：PASS / FAIL
-2. Project归属识别：PASS / FAIL
-3. GitHub核心文件实际读取：PASS / FAIL / BLOCKED
-4. 最新交接快照恢复：PASS / FAIL / BLOCKED
-5. 阶段记录恢复：PASS / FAIL / BLOCKED
-6. 任务隔离理解：PASS / FAIL
-7. 当前进度恢复：PASS / FAIL
-8. 是否存在虚构或超出证据的陈述：YES / NO
-
-只有实际读取成功、身份准确、进度恢复正确且未混淆两个Task，才能给出整体PASS。
-
-## 回传要求
-
-将新聊天的完整验收结果复制回原任务对话。不要只回复“通过”；必须保留读取证据、阻塞原因和各项判定。
+将完整报告复制回原任务对话，保留证据、SHA、冲突、证据状态和逐项判定。
