@@ -1,3 +1,18 @@
+## 1.0.9 — 2026-11-12
+
+### Added
+- 新增V1.5独立锁表GLOBAL_HANDOFF_LOCKS_V01及CAS锁测试工作流。
+- 主事件接收工作流更新为单行条件UPDATE锁保护流程，保持未发布。
+- 新增阶段记录05与R06交接快照。
+
+### Verification
+- Execution 117/118：同实例并发CAS锁竞争，仅一项取得锁。
+- Execution 119/120：同event_id并发提交只产生一条事件记录，第二项走重复分支。
+- 锁表最终回读为free，owner_execution_id为空。
+- Webhook n8nOAuth2为有效节点认证模式，但真实外部HTTP认证尚未验收。
+- 锁租约、跨实例并发、异常恢复、人工审批和GitHub/Mac归档仍未完成。
+- 主事件工作流与CAS测试工作流均保持active=false。
+
 ## 1.0.8 — 2026-11-11
 
 ### Added
