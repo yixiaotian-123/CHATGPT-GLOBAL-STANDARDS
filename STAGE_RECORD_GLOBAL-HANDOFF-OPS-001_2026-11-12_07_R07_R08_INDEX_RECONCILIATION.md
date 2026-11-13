@@ -52,8 +52,9 @@ CAS测试工作流hVnKqzWLXNQKlBLQ：
 
 - 新快照：GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md
 - R08 GitHub创建Commit：63660b734b79cda8c2f531cbae1674024c779955
-- R08正文明确纠正R07差异判断，并记录最新工作流版本、索引错位、未完成OAuth测试和下一阶段。
-- R08创建后应回读获取Blob SHA，再写入本阶段记录和索引。
+- R08 GitHub Blob SHA：6b6836cffbd8f7b6b41f580f4233ea78943e4451
+- R08正文已回读，长度4560字符；创建后已取得Blob SHA。
+- R08正文纠正R07差异判断，并记录最新工作流版本、索引错位、未完成OAuth测试和下一阶段。
 
 ## 5. 待完成及证据状态
 
