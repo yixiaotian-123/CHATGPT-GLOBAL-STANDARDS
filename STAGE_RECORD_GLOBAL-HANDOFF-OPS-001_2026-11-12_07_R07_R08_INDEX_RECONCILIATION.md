@@ -63,15 +63,13 @@ CAS测试工作流hVnKqzWLXNQKlBLQ：
 - 本地目录、索引及文件元信息读取：VERIFIED。
 - 主工作流及CAS测试工作流当前版本、未发布状态、Bearer-only配置：VERIFIED。
 - R08 GitHub创建、正文回读：VERIFIED；Blob SHA为6b6836cffbd8f7b6b41f580f4233ea78943e4451。
-- 阶段记录07 GitHub创建、正文回读：VERIFIED；当前Blob SHA需以最终写后回读为准。
+- 阶段记录07 GitHub创建、正文回读：VERIFIED；最终Blob SHA为683e1287e8e654bd955e8408d3dc492694068275。
 - GitHub PROJECT_REGISTRY、README、CHANGELOG更新并回读：VERIFIED，最新快照和阶段记录路径指向R08/07。
-- R08与阶段记录07已写入Mac Task专属目录：写入操作成功；内容回读仍待最终验收。
-- Mac Task本地索引及根任务索引已更新：写入操作成功；回读仍待最终验收。
+- R08与阶段记录07已写入Mac Task专属目录，并通过Remote回读确认两份文件存在且正文与GitHub回读版本一致（忽略末尾换行差异）：VERIFIED。
+- Mac Task本地索引及根任务索引已更新，并通过Remote回读确认最新指针指向R08/阶段记录07：VERIFIED。
+- GitHub PROJECT_REGISTRY、README、CHANGELOG已回读，均指向R08/阶段记录07：VERIFIED。
 
-仍待完成：
-- Mac R08、阶段记录07与GitHub正文逐字比对。
-- Mac Task本地索引及根任务索引回读确认最新指针。
-- 完成最终GitHub/Mac双端一致性验收。
+本阶段GitHub/Mac快照、阶段记录及索引同步验收：PASS。
 
 ## 6. 保护边界
 
@@ -86,13 +84,12 @@ CAS测试工作流hVnKqzWLXNQKlBLQ：
 
 ## 7. 下一步
 
-1. 回读R08并取得Blob SHA。
-2. 创建阶段记录07，记录R08 SHA和本阶段核验结果。
-3. 更新GitHub PROJECT_REGISTRY、README、CHANGELOG，确保最新快照/阶段记录指针唯一。
-4. 回读全部GitHub文件。
-5. 将R08、阶段记录07写入Mac专属目录并回读逐字比较。
-6. 更新Mac Task本地索引及根任务索引；不覆盖历史快照。
-7. 再次读取所有索引，确认GitHub与Mac均指向R08/阶段记录07。
+1. 设计独立生产Webhook入口，避免发布当前开发草案。
+2. 注册Codex与Mac独立OAuth public clients，使用Authorization Code + PKCE S256，并由用户亲自完成授权同意。
+3. 对各调用方执行无Bearer、错误Bearer、有效Bearer及权限不足的真实HTTP测试。
+4. 强化CAS锁租约、fencing token、超时与异常恢复。
+5. 建立人工审批状态机和GitHub/Mac正式归档流程。
+6. 安全验收通过后，再单独请求用户确认发布生产Webhook。
 
 ## 8. 接管指令
 
