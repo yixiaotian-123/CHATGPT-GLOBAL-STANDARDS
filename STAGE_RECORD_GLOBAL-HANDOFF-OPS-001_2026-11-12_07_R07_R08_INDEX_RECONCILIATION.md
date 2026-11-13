@@ -1,0 +1,97 @@
+# GLOBAL-HANDOFF-OPS-001｜阶段记录07：R07/R08及双端索引一致性修复
+
+- Task ID：GLOBAL-HANDOFF-OPS-001
+- 所属Project：全领域专家
+- 日期：2026-11-12
+- 阶段：R07/R08 Reconciliation
+- 仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（main）
+
+## 1. 核验结论
+
+此前对R07“本地与GitHub内容不一致”的初步判断需要更正：
+- R07 Mac本地与GitHub正文一致，仅GitHub版本末尾多一个换行符。
+- 阶段记录06 Bearer-only Mac本地与GitHub正文一致，仅末尾换行符不同。
+- R07是基于R06新聊天接管验收生成的历史快照，其内容指向阶段记录06_FRESH_CHAT_ACCEPTANCE_R06；它并非Bearer-only阶段后的最新状态。
+- 真正问题是GitHub和Mac多个索引未统一指向最新阶段，且Mac任务档案索引、根任务索引滞后于GitHub。
+
+## 2. 本轮直接验证
+
+### GitHub
+- R07 Blob SHA：dcc799145b7cc593cdf468e2292125916c7dcc22
+- 阶段记录06 Blob SHA：872822b53e6a9b48d08da0b4bdd2a224c169e3b9
+- R07和阶段记录06均从main分支读取。
+
+### Mac
+- 本地根目录：/Users/jitaji/Desktop/HQ/00_全局交接中枢
+- 读取README_运行说明.md、任务索引_本地镜像.md、Task本地索引.md。
+- 列出Task专属目录，确认快照R01–R07及阶段记录01–06实际存在。
+- 读取R07和阶段记录06全文，并逐字符比较，除末尾换行符外正文一致。
+- R07文件信息：6462 bytes、103 lines。
+- 阶段记录06文件信息：5207 bytes、103 lines。
+- Mac任务档案本地索引仍指向R06/阶段记录05；Mac根任务索引仍指向R04。
+
+## 3. n8n当前状态现场回读
+
+主事件工作流ZpjCnYQYggXOwTAb：
+- versionId=436513a9-33e6-4ab2-8f26-c38f7f5b4fe1
+- active=false，activeVersionId=null
+- Webhook POST，path=global-handoff-ops-001-event-intake
+- authentication=n8nOAuth2
+- requireExecuteAccess=true
+- trustedSource=n8n-internal
+- options.oauthClient=bearer
+- responseMode=responseNode
+
+CAS测试工作流hVnKqzWLXNQKlBLQ：
+- versionId=c00a5be3-846e-4fc4-bdba-c9b3e9d13a2b
+- active=false，activeVersionId=null
+
+本阶段只读获取工作流详情，没有执行、激活或修改任何工作流、凭据及其他Task资源。
+
+## 4. 新增归档
+
+- 新快照：GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md
+- R08 GitHub创建Commit：63660b734b79cda8c2f531cbae1674024c779955
+- R08正文明确纠正R07差异判断，并记录最新工作流版本、索引错位、未完成OAuth测试和下一阶段。
+- R08创建后应回读获取Blob SHA，再写入本阶段记录和索引。
+
+## 5. 待完成及证据状态
+
+本阶段已完成：
+- R07与阶段记录06的GitHub/Mac正文比对：VERIFIED。
+- 本地目录、索引及文件元信息读取：VERIFIED。
+- 主工作流及CAS测试工作流当前版本、未发布状态、Bearer-only配置：VERIFIED。
+- R08已在GitHub创建：VERIFIED（创建操作返回Commit SHA）。
+
+本阶段尚未完成：
+- R08 GitHub正文回读：待执行。
+- 阶段记录07 GitHub创建及回读：待执行。
+- PROJECT_REGISTRY、README、CHANGELOG的GitHub索引更新及回读：待执行。
+- R08/阶段记录07 Mac镜像写入及回读：待执行。
+- Mac任务档案索引、根任务索引更新及回读：待执行。
+- 最终GitHub/Mac全部指针统一：待验收。
+
+## 6. 保护边界
+
+- 保留R07和阶段记录01–06，不覆盖历史。
+- 不发布主工作流或CAS测试工作流。
+- 不复用其他Task凭据。
+- 不修改V1.0冻结基线。
+- 不修改其他Task资源。
+- 不修改Remote全局allowedDirectories。
+- 不移动或覆盖CHATGPT-GLOBAL-001原始资料。
+- 不清理工作区，不做本地Git提交。
+
+## 7. 下一步
+
+1. 回读R08并取得Blob SHA。
+2. 创建阶段记录07，记录R08 SHA和本阶段核验结果。
+3. 更新GitHub PROJECT_REGISTRY、README、CHANGELOG，确保最新快照/阶段记录指针唯一。
+4. 回读全部GitHub文件。
+5. 将R08、阶段记录07写入Mac专属目录并回读逐字比较。
+6. 更新Mac Task本地索引及根任务索引；不覆盖历史快照。
+7. 再次读取所有索引，确认GitHub与Mac均指向R08/阶段记录07。
+
+## 8. 接管指令
+
+继续GLOBAL-HANDOFF-OPS-001（全领域专家）。先读取R08及阶段记录07，再核对PROJECT_REGISTRY、README、CHANGELOG及Mac本地索引。确认所有最新指针指向R08/阶段记录07后，才进入Codex/Mac独立OAuth客户端注册与用户授权流程。主工作流ZpjCnYQYggXOwTAb版本436513a9-33e6-4ab2-8f26-c38f7f5b4fe1保持active=false；CAS工作流hVnKqzWLXNQKlBLQ版本c00a5be3-846e-4fc4-bdba-c9b3e9d13a2b保持active=false。不得发布，不复用其他Task凭据。
