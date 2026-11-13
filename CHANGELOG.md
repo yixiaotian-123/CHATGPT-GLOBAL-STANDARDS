@@ -1,3 +1,18 @@
+## 1.1.2 — 2026-11-13
+
+### Added
+- 新增GLOBAL-HANDOFF-OPS-001 R08交接快照及阶段记录07，记录R07/阶段记录06双端核验和索引错位修复。
+
+### Updated
+- PROJECT_REGISTRY更新至1.1.1，最新快照指向R08，最新阶段记录指向07。
+- README新增R08与阶段记录07入口，保留R07及阶段记录06历史记录。
+
+### Verification
+- R07与阶段记录06 Mac本地/GitHub正文一致，仅末尾换行符不同。
+- n8n主Webhook Bearer-only配置及主/CAS工作流未发布状态已现场回读。
+- GitHub索引已更新；Mac镜像和索引更新需后续回读确认。
+- OAuth真实外部HTTP认证仍UNVERIFIED。
+
 ## 1.1.1 — 2026-11-12
 
 ### Added
