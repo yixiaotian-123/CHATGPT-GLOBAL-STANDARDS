@@ -56,21 +56,22 @@ CAS测试工作流hVnKqzWLXNQKlBLQ：
 - R08正文已回读，长度4560字符；创建后已取得Blob SHA。
 - R08正文纠正R07差异判断，并记录最新工作流版本、索引错位、未完成OAuth测试和下一阶段。
 
-## 5. 待完成及证据状态
+## 5. 已完成及剩余验收
 
 本阶段已完成：
-- R07与阶段记录06的GitHub/Mac正文比对：VERIFIED。
+- R07与阶段记录06的GitHub/Mac正文比对：VERIFIED，正文一致，仅末尾换行符不同。
 - 本地目录、索引及文件元信息读取：VERIFIED。
 - 主工作流及CAS测试工作流当前版本、未发布状态、Bearer-only配置：VERIFIED。
-- R08已在GitHub创建：VERIFIED（创建操作返回Commit SHA）。
+- R08 GitHub创建、正文回读：VERIFIED；Blob SHA为6b6836cffbd8f7b6b41f580f4233ea78943e4451。
+- 阶段记录07 GitHub创建、正文回读：VERIFIED；当前Blob SHA需以最终写后回读为准。
+- GitHub PROJECT_REGISTRY、README、CHANGELOG更新并回读：VERIFIED，最新快照和阶段记录路径指向R08/07。
+- R08与阶段记录07已写入Mac Task专属目录：写入操作成功；内容回读仍待最终验收。
+- Mac Task本地索引及根任务索引已更新：写入操作成功；回读仍待最终验收。
 
-本阶段尚未完成：
-- R08 GitHub正文回读：待执行。
-- 阶段记录07 GitHub创建及回读：待执行。
-- PROJECT_REGISTRY、README、CHANGELOG的GitHub索引更新及回读：待执行。
-- R08/阶段记录07 Mac镜像写入及回读：待执行。
-- Mac任务档案索引、根任务索引更新及回读：待执行。
-- 最终GitHub/Mac全部指针统一：待验收。
+仍待完成：
+- Mac R08、阶段记录07与GitHub正文逐字比对。
+- Mac Task本地索引及根任务索引回读确认最新指针。
+- 完成最终GitHub/Mac双端一致性验收。
 
 ## 6. 保护边界
 
