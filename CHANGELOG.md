@@ -1,3 +1,20 @@
+## 1.2.0 — 2026-11-14
+
+### Added
+- 新增GLOBAL-HANDOFF-OPS-001 R09交接快照和阶段记录08。
+- 新建n8n Codex Desktop OAuth MCP只读探针：Mw6cEY362TkIzylH，保持未发布。
+
+### Updated
+- Codex Desktop接入路线校准为原生Settings → MCP servers → Streamable HTTP，不将portable plugin作为单一MCP连接的前置条件。
+- 明确区分n8n Instance-level MCP与单工作流MCP Server Trigger。
+- OAuth/MCP端到端兼容性、MCP URL和实际授权仍标记UNVERIFIED；未激活任何工作流。
+
+### Verification
+- 探针节点Schema validation与Workflow SDK validation通过。
+- 探针工作流详情及版本历史回读通过，active=false。
+- 主事件Webhook与CAS测试工作流继续保持停用。
+- 未获取或写入OAuth Token/Secret，未进行外部连接测试。
+
 ## 1.1.2 — 2026-11-13
 
 ### Added
