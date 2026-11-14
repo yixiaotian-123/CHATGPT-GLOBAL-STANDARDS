@@ -55,9 +55,9 @@ n8n MCP Server Trigger可通过URL向MCP客户端提供工具；支持SSE及Stre
 
 ### Codex Desktop接入形态
 
-OpenAI官方插件文档支持Codex桌面端通过portable plugin package加载MCP servers；包内可提供mcp.json，远程HTTP MCP使用Streamable HTTP。插件MCP认证配置支持OAuth及DCR，manifest中可声明client.mode=dcr；连接密钥不应写入包内。
+OpenAI官方Codex Desktop文档确认可通过原生Settings → MCP servers → Add server添加Streamable HTTP MCP服务器，并支持OAuth/DCR/CIMD。Codex Desktop、CLI及IDE扩展共享Codex主机MCP配置。首选Codex Desktop原生设置，不为单个远程MCP连接先开发portable plugin package。若后续需要分发MCP+Skill组合，再单独评估插件包。
 
-Codex CLI文档说明CLI/IDE共享MCP配置，但不能据此推断Codex Desktop原生Settings一定支持与CLI完全相同的直接MCP设置。首选Codex Desktop portable plugin路径，待插件包构建后在实际桌面应用验证。
+OAuth回调地址必须按Codex桌面端实际显示值配置；不得猜测固定端口或将client secret放入插件包、GitHub或交接文件。
 
 ### OAuth兼容性未完成
 
@@ -79,10 +79,10 @@ VERIFIED：
 - 探针未连接生产事件接收流程。
 
 UNVERIFIED：
-- MCP URL最终生产地址（需从n8n节点面板实际读取）。
-- OAuth protected resource discovery。
-- DCR真实注册。
-- Codex Desktop插件安装、浏览器授权、工具列表与调用。
+- MCP Trigger节点面板显示的Test/Production URL。
+- OAuth protected-resource discovery、WWW-Authenticate、resource/audience与issuer兼容性。
+- DCR/CIMD真实协商与Codex Desktop OAuth授权。
+- Codex Desktop工具发现与只读调用。
 - 无token/错误token/有效token/无执行权限四组真实HTTP测试。
 - Mac独立客户端OAuth接入。
 
