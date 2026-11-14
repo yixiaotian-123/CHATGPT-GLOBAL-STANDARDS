@@ -101,11 +101,11 @@ BLOCKED：
 
 ## 7. 下一阶段优先级
 
-1. 构建Codex Desktop portable plugin包，仅含Task专属MCP server配置与说明；DCR模式，不写client secret。
-2. 通过Remote只读读取探针节点面板的Test URL/Production URL，记录精确endpoint；不猜测路径。
-3. 通过官方元数据端点与MCP认证规范逐项核验n8n OAuth compatibility，包括resource/audience、PKCE S256、DCR、issuer和protected-resource metadata。
-4. 用户确认后短时激活仅此只读探针，完成Codex Desktop插件安装与OAuth授权测试。
-5. 测试无token、错误token、有效token、权限不足和工具调用。
+1. 通过n8n Remote/UI只读读取探针节点面板的Test URL/Production URL，记录精确endpoint，不猜测路径。
+2. 逐项核验n8n OAuth/MCP兼容性：protected-resource metadata、WWW-Authenticate、resource/audience、PKCE S256、DCR/CIMD、issuer及callback。
+3. 优先使用Codex Desktop原生Settings → MCP servers → Add server → Streamable HTTP；不为单一远程MCP连接先开发portable plugin。
+4. 用户确认后短时激活仅此只读探针，完成Codex Desktop OAuth授权、工具发现和只读调用测试。
+5. 测试无token、错误token、有效token、权限不足。
 6. 通过后停用探针，形成验收记录。
 7. 再设计提交事件工具；写入能力须人工确认、Task ID allowlist、幂等与审批。
 8. Mac调用方另行创建独立客户端身份，不复用Codex客户端。
