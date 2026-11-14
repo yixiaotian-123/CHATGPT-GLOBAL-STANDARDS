@@ -28,14 +28,16 @@
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R05.md` | Previous handoff snapshot (preserved) |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R06.md` | Previous snapshot; V1.5 CAS lock and authentication review |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R07.md` | Previous snapshot; preserved |
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md` | Latest snapshot; R07/R08 and dual-index reconciliation |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md` | Previous snapshot; dual-index reconciliation |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R09.md` | Latest snapshot; Codex Desktop OAuth MCP probe |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md` | Fresh-chat handoff acceptance results and evidence boundaries |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance and freeze scope |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_04_V15_EVENT_INTAKE.md` | V1.5 event intake prototype, tests and limitations |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_05_V15_AUTH_CAS_LOCK.md` | CAS concurrency-lock verification |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_06_V15_BEARER_AUTH_MODE.md` | OAuth2 Bearer-only configuration and external-auth limitations |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_06_FRESH_CHAT_ACCEPTANCE_R06.md` | Previous fresh-chat acceptance record |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_07_R07_R08_INDEX_RECONCILIATION.md` | Latest R07/R08 and dual-index reconciliation record |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_07_R07_R08_INDEX_RECONCILIATION.md` | Previous R07/R08 and dual-index reconciliation record |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_08_CODEX_DESKTOP_MCP_PROBE.md` | Latest Codex Desktop OAuth MCP probe stage record |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance, freeze scope, local/GitHub mirror audit and limitations |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md` | Mac local audit stage record |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md` | Dynamic fresh-chat acceptance instructions for the 全领域专家 Project |
