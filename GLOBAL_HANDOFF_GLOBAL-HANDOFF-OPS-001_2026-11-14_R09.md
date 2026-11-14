@@ -122,4 +122,4 @@ BLOCKED：
 
 ## 9. 新聊天接管指令
 
-继续GLOBAL-HANDOFF-OPS-001（全领域专家）。先读取GLOBAL_STANDARDS.md、PROJECT_REGISTRY.md、README.md、CHANGELOG.md，再读取R09和阶段记录08。n8n Codex Desktop探针Workflow ID Mw6cEY362TkIzylH，versionId 770a4576-eaec-4140-9e3f-eca0323e4f74，active=false；主事件Webhook ZpjCnYQYggXOwTAb和CAS工作流hVnKqzWLXNQKlBLQ均保持停用。继续构建Codex Desktop portable plugin的MCP DCR配置，并读取准确MCP URL与OAuth metadata。先验证protected-resource、resource/audience、DCR、PKCE及issuer兼容性。未获得用户批准不得激活探针；不复用其他Task凭据，不暴露全局MCP工作流，不连接生产写入工具。
+继续GLOBAL-HANDOFF-OPS-001（全领域专家）。先读取GLOBAL_STANDARDS.md、PROJECT_REGISTRY.md、README.md、CHANGELOG.md，再读取R09和阶段记录08。n8n Codex Desktop探针Workflow ID Mw6cEY362TkIzylH，versionId 770a4576-eaec-4140-9e3f-eca0323e4f74，active=false；主事件Webhook ZpjCnYQYggXOwTAb和CAS工作流hVnKqzWLXNQKlBLQ均保持停用。优先使用Codex Desktop原生Settings → MCP servers → Add server → Streamable HTTP。先只读读取准确MCP URL与OAuth metadata，验证protected-resource、resource/audience、DCR、PKCE及issuer兼容性。未获得用户批准不得激活探针；不复用其他Task凭据，不暴露全局MCP工作流，不连接生产写入工具。
