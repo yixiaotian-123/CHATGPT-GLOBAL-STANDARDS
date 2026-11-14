@@ -1,3 +1,17 @@
+## 1.3.0 — 2026-11-14
+
+### Added
+- R10 snapshot and stage record 09 for OAuth metadata validation.
+
+### Security finding
+- Workflow-path protected-resource metadata returned 404 Unknown protected resource.
+- Root protected-resource metadata points to instance-level /mcp-server/http and broad instance scopes.
+- DCR registration and OAuth authorization are paused pending resource/audience and Task-level least-privilege validation.
+
+### Verification
+- Unauthenticated MCP initialize returned HTTP 401 Bearer challenge.
+- Workflow remains inactive; no token, client registration, OAuth authorization, or production publish was performed.
+
 ## 1.2.0 — 2026-11-14
 
 ### Added
