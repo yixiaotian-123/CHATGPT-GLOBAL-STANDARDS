@@ -29,7 +29,7 @@
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R06.md` | Previous snapshot; V1.5 CAS lock and authentication review |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R07.md` | Previous snapshot; preserved |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md` | Previous snapshot; dual-index reconciliation |
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R09.md` | Latest snapshot; Codex Desktop OAuth MCP probe |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R09.md` | Previous snapshot; Codex Desktop OAuth MCP probe |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md` | Fresh-chat handoff acceptance results and evidence boundaries |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance and freeze scope |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_04_V15_EVENT_INTAKE.md` | V1.5 event intake prototype, tests and limitations |
@@ -55,3 +55,6 @@ The GitHub connector reads authorized repositories on demand; it does not sync a
 ## Important capability boundary
 
 A GitHub repository is persistent, versioned external knowledge. It does not automatically become the memory or instruction set of every ChatGPT conversation or custom GPT. Each GPT/chat must have a supported GitHub connection, project source, or other explicit retrieval mechanism, and actual access must be tested. Repository updates do not train model weights.
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R10.md` | Latest snapshot; OAuth metadata test and security boundary finding |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_09_MCP_OAUTH_METADATA_TEST.md` | Latest stage record; workflow-level resource metadata returned 404 |
