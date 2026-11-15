@@ -1,3 +1,18 @@
+## 1.4.0 — 2026-11-15
+
+### Added
+- R12 handoff snapshot and stage record 11 for production MCP protected-resource metadata verification.
+
+### Verification
+- Temporary publish of the isolated read-only probe was explicitly authorized and succeeded.
+- Production MCP endpoint returned HTTP 401 Bearer challenge.
+- Workflow-specific protected-resource metadata returned HTTP 200; resource exactly matched the production MCP endpoint.
+- Probe was immediately unpublished and read back as active=false, activeVersionId=null.
+- No OAuth client registration, login, token exchange, or Codex Desktop connection occurred.
+
+### Remaining
+- OAuth resource/audience propagation, token audience validation, DCR/CIMD compatibility, and Task-level authorization remain unverified.
+
 ## 1.3.0 — 2026-11-14
 
 ### Added
