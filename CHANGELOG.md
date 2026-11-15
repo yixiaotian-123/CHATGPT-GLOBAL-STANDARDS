@@ -1,3 +1,18 @@
+## 1.5.0 — 2026-11-15
+
+### Added
+- R13 handoff snapshot and stage record 12 for OAuth client compatibility review.
+
+### Findings
+- OpenAI MCP OAuth contract for Codex and ChatGPT requires resource propagation through authorization and token requests and audience binding/validation.
+- n8n authorization metadata advertises DCR, Authorization Code, Refresh Token and PKCE S256; CIMD support is not declared.
+- n8n scope vocabulary is broad; actual granted scopes and Task-level access remain unverified.
+- Recommended next gate: verify a dedicated non-admin n8n identity and project/workflow least privilege before any OAuth registration.
+
+### Safety
+- Probe remains unpublished after the authorized production metadata check.
+- No DCR registration, OAuth login, token exchange, or Codex Desktop connection was performed.
+
 ## 1.4.0 — 2026-11-15
 
 ### Added
