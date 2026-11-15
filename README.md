@@ -61,3 +61,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R12.md` | Latest snapshot; production resource metadata verified, probe unpublished |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_11_PRODUCTION_RESOURCE_METADATA_VERIFICATION.md` | Stage record 11; production endpoint challenge and resource metadata verification |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R13.md` | Latest snapshot; OAuth DCR/PKCE/resource audience compatibility review |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_12_OAUTH_CLIENT_COMPATIBILITY_REVIEW.md` | Stage record 12; official OAuth requirements and n8n metadata comparison |
