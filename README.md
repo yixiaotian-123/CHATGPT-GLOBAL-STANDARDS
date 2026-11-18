@@ -73,3 +73,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R16.md` | Architecture decision; dedicated n8n instance selected |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_15_ARCHITECTURE_DECISION.md` | Stage record 15; current n8n vs dedicated instance vs OAuth proxy |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R17.md` | Dedicated n8n Cloud account/instance precheck |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_16_N8N_CLOUD_INSTANCE_PRECHECK.md` | Stage record 16; Cloud instance creation and pricing precheck |
