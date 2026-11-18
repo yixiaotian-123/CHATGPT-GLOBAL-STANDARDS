@@ -1,3 +1,18 @@
+## 1.7.0 — 2026-11-18
+
+### Added
+- R15 handoff snapshot and stage record 14 for billing/plan read-only check.
+
+### Findings
+- Direct /settings/billing returned 404; exact current subscription tier remains unverified.
+- /settings/personal is accessible but does not provide enough evidence to identify the exact Cloud plan.
+- Existing user/role/project evidence remains: one personal project, zero Team Projects, Custom Roles marked Enterprise-only.
+- OAuth/DCR remains paused because Task-level least-privilege identity is not yet proven.
+
+### Safety
+- No account, role, project, plan, workflow or OAuth changes.
+- No DCR registration, OAuth login, token exchange or probe publication.
+
 ## 1.6.0 — 2026-11-15
 
 ### Added
