@@ -67,3 +67,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R14.md` | Latest snapshot; n8n user, role, project and plan capability audit |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_13_N8N_ROLE_AND_PLAN_CAPABILITY_AUDIT.md` | Stage record 13; read-only least-privilege capability review |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R15.md` | Latest snapshot; billing/plan check and architecture decision gate |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_14_BILLING_AND_PLAN_READONLY_CHECK.md` | Stage record 14; billing/plan read-only verification |
