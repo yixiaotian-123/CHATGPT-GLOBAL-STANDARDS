@@ -1,3 +1,19 @@
+## 1.9.0 — 2026-11-18
+
+### Added
+- R17 handoff snapshot and stage record 16 for dedicated n8n Cloud instance precheck.
+
+### Finding
+- Official n8n guidance says a new Cloud instance is created via Get Started with a different email address from the current instance.
+- Current personal Cloud workspace does not expose a normal second-instance creation entry in the observed dashboard.
+- Starter and Pro trials do not require a credit card; current annual-display prices are €20/month and €50/month respectively.
+- Architecture wording is refined to “independent n8n Cloud account/instance”.
+
+### Safety
+- No new instance created.
+- No payment, upgrade, DCR, OAuth login or token exchange.
+- Existing personal n8n remains unchanged.
+
 ## 1.8.0 — 2026-11-18
 
 ### Added
