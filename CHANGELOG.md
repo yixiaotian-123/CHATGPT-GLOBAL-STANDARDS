@@ -1,3 +1,18 @@
+## 1.8.0 — 2026-11-18
+
+### Added
+- R16 handoff snapshot and stage record 15 for OAuth hosting architecture decision.
+
+### Decision
+- Selected a dedicated n8n instance for GLOBAL-HANDOFF-OPS-001 as the preferred long-term Resource Server boundary.
+- Current personal n8n instance is not used as Codex's long-term production security boundary.
+- A custom OAuth proxy is deferred because it adds a new security-critical component without enough benefit at the current task scale.
+- Enterprise upgrade of the current instance is deferred; ordinary workflow sharing grants Editor users Update + Run, which is insufficient for strict execution-only isolation.
+
+### Safety
+- No instance created, no plan upgrade, no payment, no DCR registration, no OAuth login, no token exchange.
+- Existing personal n8n and all existing Task resources remain unchanged.
+
 ## 1.7.0 — 2026-11-18
 
 ### Added
