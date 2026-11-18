@@ -1,3 +1,19 @@
+## 1.6.0 — 2026-11-15
+
+### Added
+- R14 handoff snapshot and stage record 13 for read-only n8n users, roles, project and plan-capability audit.
+
+### Findings
+- n8n UI Users page lists the current owner and indicates an upgrade is needed for additional admin users; invitation was not submitted.
+- Roles page states custom roles require Enterprise.
+- n8n project listing currently returns one personal project and zero Team Projects, while teamProjectsEnabled=true.
+- Exact current subscription tier, ordinary non-admin invitation capability and project-level least privilege remain unverified.
+- OAuth/DCR remains paused until a dedicated non-admin Task-scoped identity can be proven.
+
+### Safety
+- No user invitation, project creation, role change, plan change, DCR registration, OAuth login or token exchange.
+- Codex Desktop MCP probe remains unpublished.
+
 ## 1.5.0 — 2026-11-15
 
 ### Added
