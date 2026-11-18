@@ -76,3 +76,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R17.md` | Dedicated n8n Cloud account/instance precheck |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_16_N8N_CLOUD_INSTANCE_PRECHECK.md` | Stage record 16; Cloud instance creation and pricing precheck |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R18.md` | Second-email validation; proposed email already belongs to current instance |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_17_SECOND_EMAIL_VALIDATION.md` | Stage record 17; live dashboard validation of email/account boundary |
