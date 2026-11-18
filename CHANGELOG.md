@@ -1,3 +1,17 @@
+## 1.10.0 — 2026-11-18
+
+### Added
+- R18 handoff snapshot and stage record 17 for second-email validation.
+
+### Finding
+- Live n8n Cloud Dashboard confirms the proposed second email is already the login email of the existing personal instance.
+- The proposed email therefore cannot provide the required independent Cloud account boundary.
+- Current personal instance remains unchanged; no new instance or payment was created.
+
+### Safety
+- No DCR, OAuth login, token exchange, migration, upgrade, or payment.
+- Codex probe remains inactive.
+
 ## 1.9.0 — 2026-11-18
 
 ### Added
