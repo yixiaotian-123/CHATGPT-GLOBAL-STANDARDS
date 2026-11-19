@@ -1,3 +1,21 @@
+## 1.12.0 — 2026-11-19
+
+### Added
+- Independent task handoff snapshot and stage record for JT-GUEST-ZCY-001 (张超元／张校).
+- Registered the first guest task separately from the 匠心Talk Bot/n8n team-building workstream.
+- Added README navigation entries for the guest-task handoff files.
+
+### Verification
+- GitHub handoff snapshot and stage record created; read-back verification pending final check.
+- Mac local task-specific handoff snapshot written and read back.
+- A 27-file downloadable handoff bundle was generated and ZIP integrity verified.
+- Four standalone single-slide editable PPTX files are included; each was verified as one slide with logo and editable objects.
+
+### Boundaries
+- Project instruction V0.2 remains SOURCE_REPORTED, not directly inspected in the Project settings UI in this stage.
+- Post-2026-11-08 team-meeting decisions, interview scheduling, actual filming status, and the original four staff-send messages remain UNVERIFIED.
+- No changes were made to the frozen V1.0-R2 interview outline or Bot configurations.
+
 ## 1.11.0 — 2026-11-19
 
 ### Added
