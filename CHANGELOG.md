@@ -1,3 +1,18 @@
+## 1.11.0 — 2026-11-19
+
+### Added
+- Stage record 18: Codex Desktop GitHub MCP read-only acceptance.
+- R19 handoff snapshot for GLOBAL-HANDOFF-OPS-001.
+
+### Verification
+- User-reported Codex Desktop MCP calls returned repository metadata and complete contents for README.md, GLOBAL_STANDARDS.md and PROJECT_REGISTRY.md on main; all five calls had isError=false and returned actual data.
+- The MCP did not expose raw HTTP status codes; do not claim HTTP 200.
+- This ChatGPT session independently read the private repository metadata and core governance files through a separate GitHub connector.
+- Codex Desktop MCP write permission and PAT Contents write permission remain unverified.
+
+### Safety
+- No write test, PAT change, secret disclosure, n8n workflow change, OAuth/DCR operation, payment, or migration was performed.
+
 ## 1.10.0 — 2026-11-18
 
 ### Added
