@@ -30,6 +30,7 @@
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R07.md` | Previous snapshot; preserved |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md` | Previous snapshot; dual-index reconciliation |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R09.md` | Previous snapshot; Codex Desktop OAuth MCP probe |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-19_R19.md` | Latest handoff snapshot; Codex Desktop GitHub MCP read-only acceptance |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md` | Fresh-chat handoff acceptance results and evidence boundaries |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance and freeze scope |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_04_V15_EVENT_INTAKE.md` | V1.5 event intake prototype, tests and limitations |
@@ -37,9 +38,8 @@
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_06_V15_BEARER_AUTH_MODE.md` | OAuth2 Bearer-only configuration and external-auth limitations |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_06_FRESH_CHAT_ACCEPTANCE_R06.md` | Previous fresh-chat acceptance record |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_07_R07_R08_INDEX_RECONCILIATION.md` | Previous R07/R08 and dual-index reconciliation record |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_08_CODEX_DESKTOP_MCP_PROBE.md` | Latest Codex Desktop OAuth MCP probe stage record |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance, freeze scope, local/GitHub mirror audit and limitations |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_01_MAC_LOCAL_AUDIT.md` | Mac local audit stage record |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_08_CODEX_DESKTOP_MCP_PROBE.md` | Codex Desktop OAuth MCP probe |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-19_18_CODEX_GITHUB_MCP_READONLY_ACCEPTANCE.md` | Stage 18; Codex Desktop GitHub MCP read-only acceptance and evidence boundaries |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md` | Dynamic fresh-chat acceptance instructions for the 全领域专家 Project |
 
 ## Connected project repositories
@@ -56,26 +56,25 @@ The GitHub connector reads authorized repositories on demand; it does not sync a
 
 A GitHub repository is persistent, versioned external knowledge. It does not automatically become the memory or instruction set of every ChatGPT conversation or custom GPT. Each GPT/chat must have a supported GitHub connection, project source, or other explicit retrieval mechanism, and actual access must be tested. Repository updates do not train model weights.
 
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R10.md` | Latest snapshot; OAuth metadata test and security boundary finding |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_09_MCP_OAUTH_METADATA_TEST.md` | Latest stage record; workflow-level resource metadata returned 404 |
+## GLOBAL-HANDOFF-OPS-001 history
 
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R12.md` | Latest snapshot; production resource metadata verified, probe unpublished |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_11_PRODUCTION_RESOURCE_METADATA_VERIFICATION.md` | Stage record 11; production endpoint challenge and resource metadata verification |
-
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R13.md` | Latest snapshot; OAuth DCR/PKCE/resource audience compatibility review |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_12_OAUTH_CLIENT_COMPATIBILITY_REVIEW.md` | Stage record 12; official OAuth requirements and n8n metadata comparison |
-
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R14.md` | Latest snapshot; n8n user, role, project and plan capability audit |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_13_N8N_ROLE_AND_PLAN_CAPABILITY_AUDIT.md` | Stage record 13; read-only least-privilege capability review |
-
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R15.md` | Latest snapshot; billing/plan check and architecture decision gate |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_14_BILLING_AND_PLAN_READONLY_CHECK.md` | Stage record 14; billing/plan read-only verification |
-
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R16.md` | Architecture decision; dedicated n8n instance selected |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_15_ARCHITECTURE_DECISION.md` | Stage record 15; current n8n vs dedicated instance vs OAuth proxy |
-
+| Snapshot / stage | Purpose |
+|---|---|
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R10.md` | OAuth metadata test and security boundary finding |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_09_MCP_OAUTH_METADATA_TEST.md` | Workflow-level resource metadata returned 404 |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R12.md` | Production resource metadata verified, probe unpublished |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_11_PRODUCTION_RESOURCE_METADATA_VERIFICATION.md` | Production endpoint challenge and resource metadata verification |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R13.md` | OAuth DCR/PKCE/resource audience compatibility review |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_12_OAUTH_CLIENT_COMPATIBILITY_REVIEW.md` | Official OAuth requirements and n8n metadata comparison |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-15_R14.md` | n8n user, role, project and plan capability audit |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-15_13_N8N_ROLE_AND_PLAN_CAPABILITY_AUDIT.md` | Read-only least-privilege capability review |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R15.md` | Billing/plan check and architecture decision gate |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_14_BILLING_AND_PLAN_READONLY_CHECK.md` | Billing/plan read-only verification |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R16.md` | Dedicated n8n instance selected |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_15_ARCHITECTURE_DECISION.md` | Current n8n vs dedicated instance vs OAuth proxy |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R17.md` | Dedicated n8n Cloud account/instance precheck |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_16_N8N_CLOUD_INSTANCE_PRECHECK.md` | Stage record 16; Cloud instance creation and pricing precheck |
-
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_16_N8N_CLOUD_INSTANCE_PRECHECK.md` | Cloud instance creation and pricing precheck |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-18_R18.md` | Second-email validation; proposed email already belongs to current instance |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_17_SECOND_EMAIL_VALIDATION.md` | Stage record 17; live dashboard validation of email/account boundary |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_17_SECOND_EMAIL_VALIDATION.md` | Live dashboard validation of email/account boundary |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-19_R19.md` | Latest handoff snapshot |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-19_18_CODEX_GITHUB_MCP_READONLY_ACCEPTANCE.md` | Codex Desktop GitHub MCP read-only acceptance |
