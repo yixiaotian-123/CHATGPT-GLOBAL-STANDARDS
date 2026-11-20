@@ -40,6 +40,7 @@
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-12_07_R07_R08_INDEX_RECONCILIATION.md` | Previous R07/R08 and dual-index reconciliation record |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-14_08_CODEX_DESKTOP_MCP_PROBE.md` | Codex Desktop OAuth MCP probe |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-19_18_CODEX_GITHUB_MCP_READONLY_ACCEPTANCE.md` | Stage 18; Codex Desktop GitHub MCP read-only acceptance and evidence boundaries |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-20_19_GITHUB_CONNECTOR_WRITE_AND_CODEX_MCP_BLOCKER.md` | Stage 19; ChatGPT GitHub connector write/read-back verified; Codex Desktop MCP remains unverified |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md` | Dynamic fresh-chat acceptance instructions for the 全领域专家 Project |
 | `GLOBAL_HANDOFF_JT-GUEST-ZCY-001_2026-11-19_R01.md` | First guest task handoff: 张超元（张校）; separate from Bot-team work |
 | `STAGE_RECORD_JT-GUEST-ZCY-001_2026-11-19_01_HANDOFF_R01.md` | Stage record for the first guest task cross-chat handoff |
