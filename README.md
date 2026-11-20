@@ -30,7 +30,7 @@
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R07.md` | Previous snapshot; preserved |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-12_R08.md` | Previous snapshot; dual-index reconciliation |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-14_R09.md` | Previous snapshot; Codex Desktop OAuth MCP probe |
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-19_R19.md` | Latest handoff snapshot; Codex Desktop GitHub MCP read-only acceptance |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-19_R19.md` | Previous handoff snapshot; preserved |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_02_FRESH_CHAT_ACCEPTANCE.md` | Fresh-chat handoff acceptance results and evidence boundaries |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_03_V1_FINAL_ACCEPTANCE.md` | V1.0 final acceptance and freeze scope |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-11_04_V15_EVENT_INTAKE.md` | V1.5 event intake prototype, tests and limitations |
@@ -81,3 +81,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-18_17_SECOND_EMAIL_VALIDATION.md` | Live dashboard validation of email/account boundary |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-19_R19.md` | Latest handoff snapshot |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-19_18_CODEX_GITHUB_MCP_READONLY_ACCEPTANCE.md` | Codex Desktop GitHub MCP read-only acceptance |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-20_R20.md` | Latest handoff snapshot; final gap audit and go-live gates |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-20_21_FINAL_GAP_AUDIT_AND_GO_LIVE_GATE.md` | Stage 21; final capability gap audit and go-live blockers |
