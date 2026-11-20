@@ -1,3 +1,21 @@
+## 1.13.0 — 2026-11-20
+
+### Added
+- Stage record 19 for GitHub connector write acceptance and Codex Desktop MCP runtime blocker.
+
+### Verification
+- ChatGPT GitHub connector created an isolated test branch and a new test file, then read it back; content matched exactly.
+- Branch: `test/global-handoff-ops-001-github-connector-write-acceptance-2026-11-20`.
+- Test commit: `ee65cd85a9580198e593ecd188a56d0505fd4b96`; test file blob: `28477c36db8ab15e81fb5a693d868eff5e823ca6`.
+- Mac confirms Codex CLI 0.167.0 and GitHub MCP configuration are present. LaunchAgent has the referenced environment variable, but Remote Shell does not; Codex Desktop process inheritance and actual MCP write remain UNVERIFIED.
+- Stage 19 was created on main and read back with exact content.
+
+### Boundaries
+- The test branch is retained and must not be merged without separate review.
+- ChatGPT GitHub connector success does not prove Codex Desktop MCP write access.
+- No n8n workflow or other Task resources were changed.
+- No credential values are stored in this repository.
+
 ## 1.12.0 — 2026-11-19
 
 ### Added
