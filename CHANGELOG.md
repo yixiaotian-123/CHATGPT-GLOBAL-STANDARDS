@@ -1,3 +1,27 @@
+## 1.14.0 — 2026-11-20
+
+### Added
+- R20 handoff snapshot and stage record 21 for final capability gap audit and go-live gates.
+
+### Verification
+- Mac local governance instructions, task index, R19 snapshot and stage records 18–20 were inspected.
+- Codex CLI 0.167.0; GitHub MCP server is enabled and configured for Streamable HTTP with GITHUB_PAT_TOKEN as the credential variable name.
+- Codex-related processes were observed to contain the variable name; the secret value was not read. This does not prove token validity or MCP request success.
+- Codex CLI independent MCP read probe did not produce a final tool result. Codex MCP read/write remains unverified in this session.
+- ChatGPT GitHub connector write/read-back on a dedicated test branch remains verified by stage 19; do not conflate connectors.
+- Mac stage 20 and task index were written and read back.
+
+### Remaining gates
+- Independent n8n Cloud account/instance is blocked by the requirement for a genuinely different registration email.
+- OAuth/DCR/PKCE/resource/audience, task-scoped MCP, approval, idempotency, audit, recovery and automatic archival are not implemented/accepted.
+- Fresh-chat dynamic handoff and Project Sources deployment remain unverified.
+- No background listener for all ChatGPT chats is available; only explicit event-triggered archiving can be promised.
+
+### Safety
+- No token values stored or displayed.
+- No existing personal n8n workflows or other Task resources changed.
+- GitHub test branch retained, not merged.
+
 ## 1.13.0 — 2026-11-20
 
 ### Added
