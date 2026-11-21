@@ -1,3 +1,25 @@
+## 1.17.0 — 2026-11-21
+
+### Added
+- Stage 25, handoff snapshot R24, and complete new-chat handoff package R24.
+
+### Verification
+- Restored Desktop Commander account authentication and one online Mac device; Remote file read succeeded in the current chat.
+- Re-read local indexes and found Task PROJECT_REGISTRY, root PROJECT_REGISTRY, and root task index still pointing to R22/Stage23, while Task local index points to R23/Stage24. A prior user-reported report differed on root PROJECT_REGISTRY; latest direct local read is the current observation.
+- Codex CLI 0.167.0; GitHub MCP config enabled with GITHUB_PAT_TOKEN variable reference. No secret value was read. Runtime MCP read/write remains UNVERIFIED.
+- Codex work directory remains an initialized empty Git repository on master, no commits/remotes/project files.
+- Stage18 Codex MCP read success remains SOURCE_REPORTED; Stage19 ChatGPT GitHub connector test remains VERIFIED and is not Codex MCP evidence.
+
+### Remaining second-stage work
+- P0: reconcile stale local indexes and read back.
+- P1: fresh-chat dynamic takeover of R24/Stage25/package; prior user-returned acceptance was CONDITIONAL PASS.
+- P2: actual Codex GitHub MCP interactive read.
+- P3: Codex GitHub MCP isolated branch write/read-back and permission verification.
+
+### Safety
+- Existing GitHub connector test branch, historical handoffs, other Tasks, and personal n8n assets remain protected.
+- No credentials stored or printed; no production workflows or other Task resources changed.
+
 ## 1.16.0 — 2026-11-21
 
 ### Added
