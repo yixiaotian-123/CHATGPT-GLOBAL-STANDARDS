@@ -5,6 +5,26 @@
 
 ### Added
 - Stage 22 and handoff snapshot R21 for the direct architecture decision.
+- Explicit archive runbook and new-chat quickstart; both were written and read back exactly.
+- Stage 23 and handoff snapshot R22 for the MVP runbook and acceptance state.
+
+### Verification boundaries
+- GitHub connector read/write and Mac Remote file read/write are verified for the specific tested paths.
+- Codex MCP read-only was reported by the user in stage 18 (SOURCE_REPORTED); independent replay in this chat is unverified; MCP write is unverified.
+- Fresh-chat dynamic takeover remains unverified until executed in a genuinely new chat.
+- This is an explicit user-triggered archive workflow, not a background listener for all ChatGPT chats.
+
+### Safety
+- Existing n8n assets, historical handoffs and GitHub test branches are preserved.
+- No credentials are stored in the repository.
+
+## 1.15.0 — 2026-11-21
+
+### Changed
+- Adjusted GLOBAL-HANDOFF-OPS-001 from dedicated n8n dependency to direct ChatGPT GitHub tools + Mac Remote explicit archive workflow. n8n is paused as a deployment dependency; existing personal instance and assets remain untouched.
+
+### Added
+- Stage 22 and handoff snapshot R21 for the direct architecture decision.
 - `GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md` (Blob `1d4eb8bc3dd1b13b36d517752397f0a21831543c`) and `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md` (Blob `e563e03c43faa286d114c38dd76dcbd90d4599f1`). Both were written and read back exactly.
 - Stage 23 and handoff snapshot R22 for the MVP runbook and acceptance state.
 
