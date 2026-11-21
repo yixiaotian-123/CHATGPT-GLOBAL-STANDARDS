@@ -91,3 +91,10 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_23_MVP_RUNBOOK_AND_LOCAL_MIRROR_ACCEPTANCE.md` | Stage 23; MVP runbook and local mirror acceptance |
 | `GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md` | Operational instructions for explicit GitHub and Mac dual archive |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md` | Quick-start instruction for dynamic task takeover in a new chat |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R21.md` | Previous snapshot; direct architecture decision |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_22_DIRECT_ARCHITECTURE_AND_USABLE_WORKFLOW.md` | Stage 22; direct GitHub + Mac explicit archive architecture |
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R22.md` | Current snapshot; explicit archive MVP and remaining acceptance gaps |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_23_MVP_RUNBOOK_AND_LOCAL_MIRROR_ACCEPTANCE.md` | Stage 23; MVP runbook and local mirror acceptance |
+| `GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md` | Operational instructions for explicit GitHub and Mac dual archive |
+| `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md` | Quick-start instruction for dynamic task takeover in a new chat |
