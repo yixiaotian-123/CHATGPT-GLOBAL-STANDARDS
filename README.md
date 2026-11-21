@@ -105,3 +105,7 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R24.md` | Current handoff snapshot; full dialogue review and restored Remote access |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_25_FULL_DIALOG_REVIEW_AND_NEW_CHAT_HANDOFF.md` | Stage 25; full task review and new-chat handoff |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R24.md` | Complete new-chat handoff package R24; task history, current evidence, constraints and next actions |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R25.md` | Current snapshot; P0 local index reconciliation completed |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_26_P0_LOCAL_INDEX_RECONCILIATION_AND_HANDOFF.md` | Stage 26; P0 local index reconciliation and handoff |
+| `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R25.md` | Current complete new-chat handoff package R25 |
