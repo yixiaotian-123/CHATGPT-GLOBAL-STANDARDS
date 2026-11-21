@@ -1,3 +1,19 @@
+## 1.18.0 — 2026-11-21
+
+### Added
+- Stage 26, handoff snapshot R25, and complete new-chat handoff package R25.
+
+### Verification
+- P0 local index reconciliation completed: root and Task PROJECT_REGISTRY, README, CHANGELOG, root task index, and Task local index synchronized to R24/Stage25 at the time of reconciliation.
+- Nine local mirrored files were checked with `git hash-object`; their Git blob hashes matched the corresponding GitHub blobs exactly.
+- Current Mac Remote account authenticated, one device online, and file/terminal operations succeeded.
+- Codex GitHub MCP runtime read/write remains UNVERIFIED; Codex CLI config is enabled but not proof of a successful MCP call.
+- P1 fresh-chat acceptance for R25/Stage26 remains pending; P2/P3 remain pending.
+
+### Safety
+- Existing GitHub connector test branch retained; no merge or deletion.
+- Other Tasks, personal n8n assets, production data and credentials untouched.
+
 ## 1.17.0 — 2026-11-21
 
 ### Added
