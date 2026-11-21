@@ -1,3 +1,17 @@
+## 1.16.0 — 2026-11-21
+
+### Added
+- Stage 24 and handoff snapshot R23 documenting Codex GitHub MCP runtime probe results and the current go-live boundary.
+
+### Verification
+- Codex CLI 0.167.0 and enabled GitHub MCP configuration were observed. A read-only non-interactive probe started but produced no GitHub tool result or repository content; runtime access remains UNVERIFIED.
+- The explicit ChatGPT GitHub + Mac Remote archive MVP remains usable independently of Codex MCP and n8n.
+- A genuinely fresh-chat dynamic takeover test remains pending; it must be run in a new chat and must not be claimed as passed here.
+
+### Safety
+- No credentials were read or changed. Only the two read-only test processes started in this stage were stopped.
+- Existing n8n assets, historical handoffs and GitHub test branches remain preserved.
+
 ## 1.15.0 — 2026-11-21
 
 ### Changed
