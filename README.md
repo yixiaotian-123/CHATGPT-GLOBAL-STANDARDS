@@ -98,3 +98,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_23_MVP_RUNBOOK_AND_LOCAL_MIRROR_ACCEPTANCE.md` | Stage 23; MVP runbook and local mirror acceptance |
 | `GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md` | Operational instructions for explicit GitHub and Mac dual archive |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md` | Quick-start instruction for dynamic task takeover in a new chat |
+
+| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R23.md` | Current snapshot; Codex MCP runtime probe and go-live status |
+| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_24_CODEX_MCP_RUNTIME_PROBE_AND_GO_LIVE_STATUS.md` | Stage 24; Codex MCP runtime probe and explicit archive MVP status |
