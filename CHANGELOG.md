@@ -1,3 +1,22 @@
+## 1.22.0 — 2026-11-23
+
+### Added
+- Stage30 Project migration and Project Sources version-audit record.
+- R29 handoff snapshot and R29 complete new-chat package.
+- Updated the current Task ownership pointer to the new Project while preserving R28/Stage29 historical ownership.
+
+### Verification
+- Current Project context and project-specific instructions are active; 13 Project-backed source files were listed and read.
+- Project Sources SHA audit: 3 of 12 GitHub-backed files match current main; 9 are stale/mismatched. The Project-only `01_Project_Instructions.md` has no GitHub counterpart.
+- Private GitHub repository metadata and main governance files were read through the current ChatGPT GitHub authorization.
+- Mac Remote is online; the R28 snapshot, Stage29 record and R28 package local Blob SHAs match GitHub main. Local Registry/README were stale before sync; local CHANGELOG matched.
+- Project Sources refresh and isolated new-chat acceptance remain outstanding; migration is CONDITIONAL.
+
+### Safety
+- R01–R28 and Stage01–Stage29 remain preserved; no test branch was merged or deleted.
+- GLOBAL_STANDARDS.md, other Tasks, production data, personal n8n assets and Codex global approval/sandbox settings were not modified.
+- Codex MCP P2/P3 were not retested.
+
 ## 1.21.0 — 2026-11-23
 
 ### Added
