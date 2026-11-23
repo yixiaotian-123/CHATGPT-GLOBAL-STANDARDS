@@ -109,3 +109,13 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R25.md` | Current snapshot; P0 local index reconciliation completed |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_26_P0_LOCAL_INDEX_RECONCILIATION_AND_HANDOFF.md` | Stage 26; P0 local index reconciliation and handoff |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R25.md` | Current complete new-chat handoff package R25 |
+
+
+## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — 2026-11-23
+
+The current task status is defined by `PROJECT_REGISTRY.md` and the following latest records (do not rely on older duplicated `current/latest` labels above):
+
+- Snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R26.md`
+- Stage record: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_27_SECOND_STAGE_ACCEPTANCE_AND_ARCHIVE.md`
+- Complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R26.md`
+- Stage27 conclusion: CONDITIONAL / NOT FULL PASS. P0 VERIFIED (inherited Stage26 evidence); P1 CONDITIONAL PASS; P2 independent Codex `github` MCP read VERIFIED; P3 Codex MCP write BLOCKED/UNVERIFIED due approval policy failure. See Stage27 for evidence boundaries and next priorities.
