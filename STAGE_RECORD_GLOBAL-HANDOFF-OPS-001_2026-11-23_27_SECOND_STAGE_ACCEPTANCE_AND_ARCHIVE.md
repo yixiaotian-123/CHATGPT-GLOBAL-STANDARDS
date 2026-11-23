@@ -174,3 +174,24 @@ README存在重复/歧义；CHANGELOG重复出现1.15.0；README_运行说明.md
 ## 9. 新聊天接管指令
 
 请在「全领域专家」Project继续Task ID GLOBAL-HANDOFF-OPS-001。先读取GLOBAL_STANDARDS.md、PROJECT_REGISTRY.md、README.md、CHANGELOG.md；从注册表动态发现并读取最新R26、Stage27和R26完整交接包。核对Mac HQ根索引、Task索引和Task目录。不得重复已完成的P0、P2读取测试；P3仍为BLOCKED/UNVERIFIED，必须先解决Codex MCP approval policy问题，不能用ChatGPT GitHub connector代替。随后按优先级执行Stage28历史镜像修复和Stage29端到端验收。保护所有历史文件、其他Task、n8n资产、main和既有测试分支。
+
+
+## 10. 归档执行补充与回读核验（2026-11-23，初稿之后完成）
+
+Stage27初稿创建后，已按操作卡完成GitHub main写入、逐文件回读及Mac双端镜像。以下结果更新并取代本记录第1节中“Mac本地当前索引和正式归档目录：OBSERVED_ONCE；本阶段未进行写入或哈希回读”的初稿状态：
+
+- GitHub Stage27、R26快照、R26完整交接包均已创建并回读。
+- PROJECT_REGISTRY、README、CHANGELOG已更新并回读。
+- Mac根目录和Task目录的Stage27、R26、R26包、PROJECT_REGISTRY、README、CHANGELOG均已写入并回读。
+- 根任务索引与Task本地索引已更新并回读。
+- Mac对上述九份与GitHub对应的文件重新计算Git Blob SHA；九份全部与GitHub Blob SHA完全一致：
+  - Stage27：6559d55a24c9792fcccbe667d5721973cf06b62f
+  - R26：40731b64987d6877deca880a0b4b27e90fc5bd75
+  - R26包：10937ce4eb05684ae3164ea0f6728693b5e3791d
+  - 根/Task PROJECT_REGISTRY：25f1e8e0d1309f25838be41f61fc654e74ba3253
+  - 根/Task README：1412447eac7acc947b46706b9b0b6407aea62a8c
+  - 根/Task CHANGELOG：b774be24fdbd199affe8a50e004d8701a041d112
+- 根任务索引与Task本地索引为本地导航文件，不对应GitHub Blob；两份文件已分别写入并通过read_multiple_files回读。
+- 本地与GitHub对应内容的哈希匹配为VERIFIED。此前九份历史缺失文件和Stage19/20差异仍未在本阶段修复，保留为Stage28工作。
+
+GitHub main归档最后一个提交：08146c9aaf2c427e4a6cf3ac442f382a48cf5abe（CHANGELOG更新提交）。
