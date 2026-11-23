@@ -1,3 +1,19 @@
+## 1.21.0 — 2026-11-23
+
+### Added
+- Stage29, R28 snapshot and R28 complete new-chat package.
+- Corrected Codex GitHub MCP P2/P3 status after direct audit of the later 16:18 local Codex session.
+- Removed the second duplicated R21/R22/Stage22/Stage23 block from README and marked R26 as historical.
+
+### Verification
+- Codex session evidence shows successful list_branches, create_branch, create_or_update_file and get_file_contents calls.
+- The isolated test file was read back; exactContentEquality=true for 296 characters.
+- Commit: eca19a3dcc3ad40453a556b0ad4be8e334bb4b72; Blob: e112bdd85b9c5af4d6e55f7e58a1e136968947bb.
+- Project Sources and isolated fresh-chat acceptance remain UNVERIFIED; full-chat background monitoring remains NOT IMPLEMENTED.
+
+### Safety
+- No approval policy or sandbox changes; no credentials exposed; no test branch merged or deleted; no other Task, n8n asset, production data or frozen governance standard modified.
+
 ## 1.20.0 — 2026-11-23
 
 ### Added
