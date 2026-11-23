@@ -1,3 +1,24 @@
+## 1.20.0 — 2026-11-23
+
+### Added
+- Stage28 historical archive recovery record, R27 snapshot and R27 new-chat package.
+- Restored nine missing historical files to the Mac Task archive from GitHub main.
+- Preserved Stage19/20 local originals and added separately named GitHub-main canonical copies.
+
+### Verification
+- Nine restored files: 9/9 local Git Blob SHA values exactly match GitHub main.
+- Stage19/20 canonical copies match GitHub main Blob SHA; local originals remain unchanged.
+- Codex CLI 0.167.0 and GitHub MCP configuration are present. LaunchAgent credential variable presence observed without reading its value; Remote Shell does not inherit it.
+- Codex CLI read probe from Remote Shell did not return an MCP tool result; Codex MCP read remains UNVERIFIED and write remains BLOCKED/UNVERIFIED.
+- Explicit ChatGPT GitHub + Mac Remote archive MVP remains usable.
+
+### Outstanding
+- Project Sources deployment and true isolated new-chat acceptance remain unverified.
+- Full-chat background monitoring is not implemented.
+
+### Safety
+- No approval policy changes, no dangerous approval bypass, no credential values exposed, no other Task/n8n/production resources modified, and no history/test branch deleted or merged.
+
 ## 1.19.0 — 2026-11-23
 
 ### Added
