@@ -1,3 +1,23 @@
+## 1.19.0 — 2026-11-23
+
+### Added
+- Stage27 second-stage acceptance record, R26 handoff snapshot, and complete R26 new-chat package.
+- Current authoritative task pointer appended to README and PROJECT_REGISTRY updated to R26/Stage27.
+
+### Verification
+- GitHub governance files, R25/Stage26/R25 package, Mac indexes/runbook, and Codex session evidence were re-read.
+- P1 dynamic takeover: CONDITIONAL PASS; README legacy duplicate/current labels remain and a fully isolated new-chat acceptance is still pending.
+- P2 independent Codex `github` MCP reads: VERIFIED from Codex session event records.
+- P3 Codex MCP write: BLOCKED/UNVERIFIED. Codex's create_branch call failed with "MCP tool call requires approval, but approval policy is never"; the subsequent branch/file artifact exists, but its original write-channel provenance is unverified.
+- Mac archive directory contains R25/Stage26/R25 package; nine historical records are missing from the inspected Task directory, and Stage19/20 local copies differ from GitHub.
+- Project Sources deployment and full-chat background listener remain unverified/not implemented.
+
+### Safety
+- No credentials read or written.
+- No other Task, n8n asset, production data, or existing test branch modified.
+- GLOBAL_STANDARDS.md left unchanged.
+- Existing test branches retained; no merge or deletion.
+
 ## 1.18.0 — 2026-11-21
 
 ### Added
