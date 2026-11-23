@@ -25,13 +25,13 @@
 - P1：CONDITIONAL PASS。本聊天读取了治理入口、注册表、R25、Stage26、R25交接包和操作卡；README存在重复/歧义，且未在完全隔离新聊天中完成独立验收。
 - P2：VERIFIED。本机Codex会话日志证明独立MCP server github发生实际只读工具调用。
 - P3：BLOCKED/UNVERIFIED。原始Codex会话调用mcp__github__create_branch失败，错误为“MCP tool call requires approval, but approval policy is never”，随后停止，未调用文件写入工具。后来出现的分支/提交/文件存在，但不能证明是Codex MCP写入。
-- Mac本地索引/归档：OBSERVED_ONCE，本阶段只读检查成功，未新写入/哈希核验。
+- Mac本地索引/归档：OBSERVED_ONCE后已完成本轮双端归档写入和回读；Stage27、R26、R26包、注册表、README、CHANGELOG的九份GitHub对应文件均已核对Git Blob SHA完全一致；根/Task导航索引已回读。
 - Project Sources：UNVERIFIED。
 - 后台全聊天监听：NOT IMPLEMENTED。
 
 ## 4. 关键GitHub证据
 - main读取时HEAD：e016de57d658d5fa6b186e96f7f69924c34ffe7b。
-- Stage27：STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_27_SECOND_STAGE_ACCEPTANCE_AND_ARCHIVE.md，Blob 67b7d224bd25b4e27c790c49a0e7ac6f6139230f。
+- Stage27：STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_27_SECOND_STAGE_ACCEPTANCE_AND_ARCHIVE.md，Blob 752a7889ae1b7e67a703b6208a51a695c0baa460。
 - 候选Codex写入分支：test/global-handoff-ops-001-codex-mcp-write-acceptance-2026-11-23。
 - 候选分支HEAD/Commit：eca19a3dcc3ad40453a556b0ad4be8e334bb4b72。
 - 候选文件：mcp-tests/codex-mcp-write-acceptance-2026-11-23.md；Blob e112bdd85b9c5af4d6e55f7e58a1e136968947bb。
