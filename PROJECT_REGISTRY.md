@@ -1,13 +1,13 @@
 # 项目与任务注册表
 
-**版本：** 1.2.7  
+**版本：** 1.2.8  
 **更新日期：** 2026-11-23
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全领域专家 | ChatGPT Project；本任务使用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | STAGE29_CODEX_MCP_P2_P3_VERIFIED（2026-11-23）：Codex本机16:18 session直接记录GitHub MCP list_branches、create_branch、create_or_update_file、get_file_contents成功；测试正文296字符精确回读一致；Commit eca19a3dcc3ad40453a556b0ad4be8e334bb4b72，Blob e112bdd85b9c5af4d6e55f7e58a1e136968947bb。Stage28九份历史文件恢复9/9 SHA；Stage19/20原件及canonical副本均保留。显式GitHub+Mac归档MVP可用。Project Sources与真正隔离新聊天验收UNVERIFIED；后台全聊天监听未实现。n8n暂停作为上线依赖，既有资产保留。最新快照：`GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R28.md`；最新阶段记录：`STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_29_CODEX_MCP_FULL_WRITE_ACCEPTANCE_AND_INDEX_RECONCILIATION.md`；完整新聊天包：`GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R28.md` |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | STAGE30_PROJECT_MIGRATION_CONDITIONAL（2026-11-23）：当前 Project 已迁入「全局任务交接中枢｜GLOBAL-HANDOFF-OPS」；R28/Stage29 历史归属「全领域专家」保留。Project Sources 13份可读，12份GitHub对应资料仅3份SHA一致、9份不一致，刷新待Project管理界面；独立新聊天验收UNVERIFIED。GitHub+Mac显式归档MVP可用；Codex MCP P2/P3沿用Stage29 VERIFIED（本轮未复测）；n8n暂停上线依赖，既有资产保留。最新快照：`GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R29.md`；最新阶段记录：`STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_30_NEW_PROJECT_MIGRATION_AND_SOURCES_AUDIT.md`；完整新聊天包：`GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R29.md` |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
 | 匠心Talk｜张超元（张校）第一位嘉宾采访与人物内容制作 | ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级 | `JT-GUEST-ZCY-001` | 第一位嘉宾独立任务；人物研究、正式采访、拍摄执行、拍后素材与成片策划 | HANDOFF_R01_CREATED：2026-11-19；采访大纲V1.0-R2于2026-11-08正式冻结（以冻结文件为准）；执行准备包V0.1状态PREPARING；四份嘉宾沟通文件及四份独立单页PPT已制作，发送话术与实际采访排期需新对话核实。最新快照：`GLOBAL_HANDOFF_JT-GUEST-ZCY-001_2026-11-19_R01.md`。 |
