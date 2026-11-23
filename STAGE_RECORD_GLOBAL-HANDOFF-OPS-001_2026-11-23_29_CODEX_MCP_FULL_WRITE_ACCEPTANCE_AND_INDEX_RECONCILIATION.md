@@ -123,3 +123,20 @@ Mac根目录 `README_运行说明.md` 原V1.0第8节保留为2026-11-11历史验
 ## 10. 新聊天接管指令
 
 在「全领域专家」Project继续Task ID GLOBAL-HANDOFF-OPS-001。读取GLOBAL_STANDARDS.md、PROJECT_REGISTRY.md、README.md、CHANGELOG.md，再读取R28、Stage29及R28新聊天包。Codex MCP P2/P3已通过本机16:18真实session工具事件验证：list_branches、create_branch、create_or_update_file、get_file_contents，正文296字符精确一致，Commit eca19a3dcc3ad40453a556b0ad4be8e334bb4b72、Blob e112bdd85b9c5af4d6e55f7e58a1e136968947bb。Stage28错误标记已纠正。Project Sources与真正隔离新聊天仍未验证；不得将其夸大为已部署。保留所有测试分支和历史文件，不修改冻结规范或Codex全局安全策略。
+
+
+## 11. 最终回读与双端核验补充（2026-11-23）
+
+README最小清理已执行并回读确认：R21索引行由2处降为1处；R26权威指针已标记历史；R28/Stage29为唯一当前权威指针。CHANGELOG 1.21.0、PROJECT_REGISTRY R28/Stage29均已更新并回读。
+
+Mac双端镜像已写入：R28、Stage29、R28新聊天包、根/Task PROJECT_REGISTRY、根/Task README、根/Task CHANGELOG；Task操作卡新增当前状态附录；根README_运行说明新增V1.1状态附录，保留原V1.0历史第8节不改写。
+
+GitHub权威Blob SHA：
+- R28：1f332e016547e01caaf5918462539302912c2d8f
+- Stage29（本补充更新前）：dc63f6f945135eda6f6fd5a62a4185fe84ef5747
+- R28新聊天包：b11e4b80cd78ec9fe27714218b25794b1b721918
+- PROJECT_REGISTRY：e43389978e0a704b37bda3b02453d686723dca58
+- README：dce4581b00ab9b2d8a479b81464ec01b5d0a774b
+- CHANGELOG：2c91df8a154be3254e2e2b108a91a0e849240a41
+
+本次写入后仍须按更新后的Stage29 Blob重新核验；本地根README_运行说明与两个本地索引为本地文件，不对应GitHub Blob，需通过回读和内容检查验证。
