@@ -132,3 +132,11 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Codex MCP P2 read and P3 write/read-back: VERIFIED from actual local Codex session events. The isolated test branch/file/commit and exact 296-character read-back are recorded in Stage29.
 - Stage28 recovered nine historical files (9/9 SHA) and preserved Stage19/20 originals plus GitHub canonical copies.
 - Project Sources deployment and isolated fresh-chat acceptance remain UNVERIFIED; full-chat background listener is NOT IMPLEMENTED.
+
+
+## JT-GUEST-LX-001 — Third guest task (2026-11-23)
+
+- Guest: 雷旭, third 《匠心Talk》 guest.
+- Snapshot: `GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-23_R01.md`
+- Stage record: `STAGE_RECORD_JT-GUEST-LX-001_2026-11-23_01_TASK_INITIALIZATION.md`
+- Current stage: 01 Guest identified; personal source materials and earlier wardrobe/scene discussion remain to be recovered.
