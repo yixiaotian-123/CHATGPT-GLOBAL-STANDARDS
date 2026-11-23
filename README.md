@@ -119,3 +119,13 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage record: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_27_SECOND_STAGE_ACCEPTANCE_AND_ARCHIVE.md`
 - Complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R26.md`
 - Stage27 conclusion: CONDITIONAL / NOT FULL PASS. P0 VERIFIED (inherited Stage26 evidence); P1 CONDITIONAL PASS; P2 independent Codex `github` MCP read VERIFIED; P3 Codex MCP write BLOCKED/UNVERIFIED due approval policy failure. See Stage27 for evidence boundaries and next priorities.
+
+
+## GLOBAL-HANDOFF-OPS-001 authoritative pointer — R27 / Stage28 (2026-11-23)
+
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R27.md`
+- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_28_HISTORICAL_ARCHIVE_RECOVERY_AND_RUNTIME_GATE.md`
+- Latest new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R27.md`
+- Stage28: nine missing historical Mac archive files restored from GitHub main and verified 9/9 by Git Blob SHA; Stage19/20 local originals preserved and canonical GitHub copies saved separately.
+- Runtime gate: Codex GitHub MCP config exists; actual read remains UNVERIFIED and write remains BLOCKED/UNVERIFIED. Explicit ChatGPT GitHub + Mac Remote archive MVP remains usable. Project Sources and isolated new-chat acceptance remain outstanding.
+
