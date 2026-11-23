@@ -140,3 +140,15 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Snapshot: `GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-23_R01.md`
 - Stage record: `STAGE_RECORD_JT-GUEST-LX-001_2026-11-23_01_TASK_INITIALIZATION.md`
 - Current stage: 01 Guest identified; personal source materials and earlier wardrobe/scene discussion remain to be recovered.
+
+## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R29 / Stage30 (2026-11-23)
+
+- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`.
+- Historical Project ownership in R28/Stage29 remains `全领域专家`; the original records are preserved.
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R29.md`.
+- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_30_NEW_PROJECT_MIGRATION_AND_SOURCES_AUDIT.md`.
+- Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R29.md`.
+- Stage30 records the Project migration and the actual Project Sources audit: 13 Project-backed files are readable; among 12 files with GitHub main counterparts, 3 Blob SHAs match and 9 do not.
+- Project Sources refresh remains blocked pending the Project Sources management UI; isolated fresh-chat acceptance remains UNVERIFIED until run in a separate chat in the new Project.
+- Codex GitHub MCP P2/P3 remain VERIFIED as recorded in Stage29; not repeated. Full-chat background monitoring remains NOT IMPLEMENTED.
+- Migration status: CONDITIONAL, not final FULL PASS.
