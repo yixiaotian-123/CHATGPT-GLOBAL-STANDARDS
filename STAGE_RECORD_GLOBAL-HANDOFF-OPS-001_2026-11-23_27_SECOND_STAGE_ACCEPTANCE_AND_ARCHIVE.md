@@ -185,7 +185,7 @@ Stage27初稿创建后，已按操作卡完成GitHub main写入、逐文件回�
 - Mac根目录和Task目录的Stage27、R26、R26包、PROJECT_REGISTRY、README、CHANGELOG均已写入并回读。
 - 根任务索引与Task本地索引已更新并回读。
 - Mac对上述九份与GitHub对应的文件重新计算Git Blob SHA；九份全部与GitHub Blob SHA完全一致：
-  - Stage27：6559d55a24c9792fcccbe667d5721973cf06b62f
+  - Stage27初稿Blob SHA（更新前）：6559d55a24c9792fcccbe667d5721973cf06b62f
   - R26：40731b64987d6877deca880a0b4b27e90fc5bd75
   - R26包：10937ce4eb05684ae3164ea0f6728693b5e3791d
   - 根/Task PROJECT_REGISTRY：25f1e8e0d1309f25838be41f61fc654e74ba3253
