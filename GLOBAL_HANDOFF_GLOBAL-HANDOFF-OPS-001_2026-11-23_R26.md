@@ -31,8 +31,7 @@
 
 ## 当前版本与证据
 - GitHub main读取时HEAD：e016de57d658d5fa6b186e96f7f69924c34ffe7b。
-- Stage27 Blob SHA：6559d55a24c9792fcccbe667d5721973cf06b62f。
-- Codex MCP候选测试分支：test/global-handoff-ops-001-codex-mcp-write-acceptance-2026-11-23。
+- Stage27 Blob SHA：67b7d224bd25b4e27c790c49a0e7ac6f6139230fndoff-ops-001-codex-mcp-write-acceptance-2026-11-23。
 - 候选分支HEAD/提交：eca19a3dcc3ad40453a556b0ad4be8e334bb4b72。
 - 候选文件：mcp-tests/codex-mcp-write-acceptance-2026-11-23.md。
 - 候选文件Blob：e112bdd85b9c5af4d6e55f7e58a1e136968947bb。
