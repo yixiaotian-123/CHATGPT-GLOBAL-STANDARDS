@@ -92,13 +92,6 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md` | Operational instructions for explicit GitHub and Mac dual archive |
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md` | Quick-start instruction for dynamic task takeover in a new chat |
 
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R21.md` | Previous snapshot; direct architecture decision |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_22_DIRECT_ARCHITECTURE_AND_USABLE_WORKFLOW.md` | Stage 22; direct GitHub + Mac explicit archive architecture |
-| `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R22.md` | Current snapshot; explicit archive MVP and remaining acceptance gaps |
-| `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_23_MVP_RUNBOOK_AND_LOCAL_MIRROR_ACCEPTANCE.md` | Stage 23; MVP runbook and local mirror acceptance |
-| `GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md` | Operational instructions for explicit GitHub and Mac dual archive |
-| `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md` | Quick-start instruction for dynamic task takeover in a new chat |
-
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-21_R23.md` | Current snapshot; Codex MCP runtime probe and go-live status |
 | `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-21_24_CODEX_MCP_RUNTIME_PROBE_AND_GO_LIVE_STATUS.md` | Stage 24; Codex MCP runtime probe and explicit archive MVP status |
 
@@ -111,14 +104,14 @@ A GitHub repository is persistent, versioned external knowledge. It does not aut
 | `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R25.md` | Current complete new-chat handoff package R25 |
 
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — 2026-11-23
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R26 / Stage27 (superseded by R28)
 
 The current task status is defined by `PROJECT_REGISTRY.md` and the following latest records (do not rely on older duplicated `current/latest` labels above):
 
 - Snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R26.md`
 - Stage record: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_27_SECOND_STAGE_ACCEPTANCE_AND_ARCHIVE.md`
 - Complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R26.md`
-- Stage27 conclusion: CONDITIONAL / NOT FULL PASS. P0 VERIFIED (inherited Stage26 evidence); P1 CONDITIONAL PASS; P2 independent Codex `github` MCP read VERIFIED; P3 Codex MCP write BLOCKED/UNVERIFIED due approval policy failure. See Stage27 for evidence boundaries and next priorities.
+- Historical Stage27 conclusion: CONDITIONAL / NOT FULL PASS. This was superseded after Stage29 audited a later 16:18 Codex session and verified P2/P3. See Stage29 for the corrected evidence.
 
 
 ## GLOBAL-HANDOFF-OPS-001 authoritative pointer — R27 / Stage28 (2026-11-23)
@@ -129,3 +122,13 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage28: nine missing historical Mac archive files restored from GitHub main and verified 9/9 by Git Blob SHA; Stage19/20 local originals preserved and canonical GitHub copies saved separately.
 - Runtime gate: Codex GitHub MCP config exists; actual read remains UNVERIFIED and write remains BLOCKED/UNVERIFIED. Explicit ChatGPT GitHub + Mac Remote archive MVP remains usable. Project Sources and isolated new-chat acceptance remain outstanding.
 
+
+
+## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R28 / Stage29 (2026-11-23)
+
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R28.md`
+- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_29_CODEX_MCP_FULL_WRITE_ACCEPTANCE_AND_INDEX_RECONCILIATION.md`
+- Latest new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R28.md`
+- Codex MCP P2 read and P3 write/read-back: VERIFIED from actual local Codex session events. The isolated test branch/file/commit and exact 296-character read-back are recorded in Stage29.
+- Stage28 recovered nine historical files (9/9 SHA) and preserved Stage19/20 originals plus GitHub canonical copies.
+- Project Sources deployment and isolated fresh-chat acceptance remain UNVERIFIED; full-chat background listener is NOT IMPLEMENTED.
