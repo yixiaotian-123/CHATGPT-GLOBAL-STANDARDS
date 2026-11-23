@@ -107,7 +107,7 @@ Mac根目录 `README_运行说明.md` 原V1.0第8节保留为2026-11-11历史验
 | Stage19/20差异保护 | VERIFIED | 本地原件与canonical副本分别保留 |
 | Codex MCP只读P2 | VERIFIED | Codex 16:18 session工具事件 |
 | Codex MCP写入P3 | VERIFIED | 创建分支、创建文件、回读、exactContentEquality=true |
-| README索引去重 | 本阶段执行后待回读 | GitHub及Mac回读 |
+| README索引去重 | VERIFIED | GitHub回读确认R21重复索引从2处减为1处；Mac README Blob SHA匹配 |
 | Project Sources部署 | UNVERIFIED | 当前工具不能检查Project Sources列表 |
 | 真正隔离新聊天 | UNVERIFIED | 需要Project内新聊天 |
 | 全聊天后台自动监听 | NOT IMPLEMENTED | 当前架构没有全局聊天事件钩子 |
