@@ -162,5 +162,5 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R30.md`.
 - Stage31 records the user-reported independent new-chat acceptance as SOURCE_REPORTED PASS; this chat independently verified GitHub main, the latest Registry 1.3.0 baseline, R29/Stage30/R29 package, and Mac pre-sync Registry/index state.
 - User-reported Project Sources audit: 15 files, 14/15 SHA matches; PROJECT_REGISTRY was stale. Stage30's 13-file / 3-of-12 result is historical only.
-- Current migration remains CONDITIONAL until Project Sources are refreshed in the Project management UI and Mac root/Task mirrors plus local indexes are synchronized and read back.
+- Mac root and Task directory Registry/README/CHANGELOG, R30, Stage31, R30 package and local indexes have now been written and SHA-verified against GitHub main (VERIFIED). Current migration remains CONDITIONAL only pending Project Sources management-UI refresh, addition of R30/Stage31/R30 package, and final Sources read-back.
 - Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. Full-chat background monitoring remains NOT IMPLEMENTED.
