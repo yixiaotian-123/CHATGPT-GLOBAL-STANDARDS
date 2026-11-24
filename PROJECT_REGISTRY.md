@@ -11,7 +11,7 @@
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
 | 匠心Talk｜张超元（张校）第一位嘉宾采访与人物内容制作 | ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级 | `JT-GUEST-ZCY-001` | 第一位嘉宾独立任务；人物研究、正式采访、拍摄执行、拍后素材与成片策划 | HANDOFF_R01_CREATED：2026-11-19；采访大纲V1.0-R2于2026-11-08正式冻结（以冻结文件为准）；执行准备包V0.1状态PREPARING；四份嘉宾沟通文件及四份独立单页PPT已制作，发送话术与实际采访排期需新对话核实。最新快照：`GLOBAL_HANDOFF_JT-GUEST-ZCY-001_2026-11-19_R01.md`。 |
-| 匠心Talk｜雷旭第三位嘉宾采访与人物内容制作 | ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级 | `JT-GUEST-LX-001` | 第三位嘉宾独立任务；人物研究、事实核验、故事发现与采访策划 | TARGETED_INTERVIEW_EXECUTION_PACKAGE_READY：2026-11-24；定向深访执行包V0.1及记录模板V0.1已写入GitHub/Mac并回读；实际联系嘉宾、安排访谈、开展深访尚未执行。最新快照：`GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R04.md`；阶段记录：`STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_04_INTERVIEW_EXECUTION_PACKAGE.md`；执行包：`雷旭定向深访执行包_V0.1.md`；记录模板：`雷旭定向深访记录模板_V0.1.md`。 |
+| 匠心Talk｜雷旭第三位嘉宾采访与人物内容制作 | ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级 | `JT-GUEST-LX-001` | 第三位嘉宾独立任务；人物研究、事实核验、正式采访与拍摄筹备 | SHOOT_PREP_V0_1_DRAFT_READY：2026-11-24；正式采访大纲V1.1及拍摄筹备方案V0.1、嘉宾拍摄前准备V0.1已写入GitHub/Mac并回读。拍摄日期、地点、人员、设备、训练项目和第三方授权均待确认，尚未拍摄。最新快照：`GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R07.md`；阶段记录：`STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`。 |
 | 汝山明｜李可明创始人IP与商业增长 | ChatGPT Project：当前可读取Project-backed Sources（本轮已读取02/03/04/05核心文件；完整Sources清单未审计）；Library：`/汝山明｜李可明创始人IP与商业增长`；暂无独立项目仓库 | `RSM-FOUNDER-IP-001` | 李可明真实人物价值、汝山明品牌、客户信任与多业务商业转化研究 | 第二阶段北京市场与「汝醉」案例研究V0.1-R1已完成；创始人深度访谈提纲V0.1-R1已创建并回读，实际访谈尚未进行；当前客户购买路径与经营数据待验证。最新交接：Library `RSM-FOUNDER-IP-001_交接快照_2026-11-15_R1.md`；最新阶段报告：Library `RSM-FOUNDER-IP-001_第二阶段_北京市场与汝醉商业案例研究_V0.1-R1(1).md`；访谈提纲：Library `RSM-FOUNDER-IP-001_李可明创始人深度访谈提纲_V0.1-R1.md` |
 
 ## 注册规则
