@@ -10,7 +10,8 @@
 - 当前阶段：Stage32
 - 当前新聊天包：R31
 - 权威仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（main）
-- 本阶段最终 GitHub main HEAD：待本阶段全部写入后回读记录
+- 本阶段导航文件（Registry/README/CHANGELOG）及R31三份核心交接文件首次写入后，GitHub main HEAD：`b365fd9cd44895739b39c15edec3ccf4e2619ce4`。
+- 本阶段记录本身写入后，须以其最终 Blob SHA 和对应提交回读为准；后续任何共享仓库提交均可能推进 main HEAD。
 
 ## 1. 阶段目标
 
