@@ -1,3 +1,12 @@
+## 1.25.0 — 2026-11-24
+
+### Corrected
+- PROJECT_REGISTRY updated to 1.3.4, removing a stale main HEAD reference from GLOBAL-HANDOFF-OPS-001 and distinguishing the user-reported historical Sources audit from the current pending Sources refresh.
+- README records the correction and preserves the CONDITIONAL migration state.
+
+### Protection
+- Other Task records, including the latest JT-GUEST-LX-001 update, were preserved. No historical snapshot, Stage record, test branch, n8n asset, production data or Codex global policy was changed.
+
 ## 1.24.0 — 2026-11-24
 
 ### Updated
