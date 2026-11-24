@@ -117,3 +117,20 @@
 - Sources 15份、14/15 SHA匹配：SOURCE_REPORTED。
 - GitHub/Mac/Sources 三端完全同步：未完成。
 - 整体迁移：CONDITIONAL，不是 FULL PASS。
+
+
+## 10. 写入后回读与 Mac 镜像结果（本阶段后续补记）
+
+- R30、Stage31、R30 新聊天包均已从 GitHub main 实际回读，内容长度分别为4600、4555、2994字符；Blob SHA 分别为：
+  - R30：`d9c1d633df10734f0c6c3fe541119e8648b68a15`
+  - Stage31：`f1088bc34dad2bd1c709e9d10d186028115e15e4`
+  - R30 新聊天包：`1bd556d0dd140033f3c1f24cd8c26adc48bdd610`
+- PROJECT_REGISTRY、README、CHANGELOG 已更新并从 main 回读：
+  - PROJECT_REGISTRY 版本1.3.1，Blob SHA `927e060dba97dc8a45fa60d81511ff5f646d9542`
+  - README Blob SHA `9687c93405806ed4e888070422a43af8613b0851`
+  - CHANGELOG 增加1.23.0，Blob SHA `c2db52f43dfe64dd57e61f1770f59e93130327d9`
+- 更新 Registry 时以1.3.0当前版本为基础做单行增量替换，保留 JT-GUEST-LX-001 第二轮研究更新；没有覆盖其他 Task。
+- 上述六份文件已写入 Mac 根目录与 Task 目录；R30、Stage31、R30 包写入 Task 专属快照/阶段记录/包路径；根目录与 Task 目录两个索引已更新。
+- 写后使用 Mac `git hash-object` 实际回读，9个关键镜像文件均与 GitHub main Blob SHA 一致：根/Task Registry、README、CHANGELOG，以及 Task R30、Stage31、R30 包。
+- Project Sources 仍实际列出15份旧清单；本阶段没有 Project Sources 上传/替换工具，Sources 管理界面刷新与新增R30/Stage31/R30包仍 BLOCKED / 待用户界面操作。
+- 因此 Mac 与 GitHub 的已同步文件镜像为 VERIFIED；Project Sources 与 GitHub 的完整三端同步仍未完成，整体迁移保持 CONDITIONAL。
