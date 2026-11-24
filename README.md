@@ -152,3 +152,15 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Project Sources refresh remains blocked pending the Project Sources management UI; isolated fresh-chat acceptance remains UNVERIFIED until run in a separate chat in the new Project.
 - Codex GitHub MCP P2/P3 remain VERIFIED as recorded in Stage29; not repeated. Full-chat background monitoring remains NOT IMPLEMENTED.
 - Migration status: CONDITIONAL, not final FULL PASS.
+
+## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R30 / Stage31 (2026-11-24)
+
+- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`.
+- Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-24_R30.md`.
+- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_31_FINAL_NEW_PROJECT_HANDOFF_ACCEPTANCE.md`.
+- Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R30.md`.
+- Stage31 records the user-reported independent new-chat acceptance as SOURCE_REPORTED PASS; this chat independently verified GitHub main, the latest Registry 1.3.0 baseline, R29/Stage30/R29 package, and Mac pre-sync Registry/index state.
+- User-reported Project Sources audit: 15 files, 14/15 SHA matches; PROJECT_REGISTRY was stale. Stage30's 13-file / 3-of-12 result is historical only.
+- Current migration remains CONDITIONAL until Project Sources are refreshed in the Project management UI and Mac root/Task mirrors plus local indexes are synchronized and read back.
+- Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. Full-chat background monitoring remains NOT IMPLEMENTED.
