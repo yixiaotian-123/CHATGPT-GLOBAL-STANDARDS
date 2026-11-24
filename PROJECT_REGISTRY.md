@@ -1,13 +1,13 @@
 # 项目与任务注册表
 
-**版本：** 1.3.3  
+**版本：** 1.3.4  
 **更新日期：** 2026-11-24
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | STAGE31_HANDOFF_ACCEPTANCE_CONDITIONAL（2026-11-24）：当前 Project 已迁入「全局任务交接中枢｜GLOBAL-HANDOFF-OPS」，R28/Stage29 历史归属「全领域专家」保留。用户回传独立新聊天动态接管验收 PASS（SOURCE_REPORTED）；用户报告 Project Sources 15份、14/15 SHA匹配，唯一旧版为 PROJECT_REGISTRY；本聊天已重新核验 GitHub main HEAD 8877459b04e8152395027acfcc3780413c2c2d7e、Registry 1.3.0基线及 Mac 本地 Registry 1.2.8/索引滞后。R30、Stage31、R30新聊天包已新增并回读。Mac根目录与Task目录Registry/README/CHANGELOG、R30、Stage31、R30包及本地索引已写入并回读SHA匹配（VERIFIED）；Project Sources管理界面更新与新增R30/Stage31/R30包待完成；整体迁移仍 CONDITIONAL。GitHub+Mac显式归档MVP可用；Codex MCP P2/P3沿用Stage29历史证据（本阶段未复测）；n8n暂停上线依赖，既有资产保留。最新快照：`GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-24_R30.md`；最新阶段记录：`STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_31_FINAL_NEW_PROJECT_HANDOFF_ACCEPTANCE.md`；完整新聊天包：`GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R30.md` |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | STAGE31_HANDOFF_ACCEPTANCE_CONDITIONAL（2026-11-24）：当前 Project 为「全局任务交接中枢｜GLOBAL-HANDOFF-OPS」；R28/Stage29 历史归属「全领域专家」保留。用户回传独立新聊天动态接管验收 PASS（SOURCE_REPORTED）。用户报告审计时 Project Sources 共15份、14/15 SHA匹配，唯一旧版为 PROJECT_REGISTRY；该结果为报告时状态，不能替代本轮 Sources 更新后的回读验收。当前 GitHub main Registry 1.3.3 已动态读取，本次以该版本为基础增量更新本 Task 记录；R30、Stage31、R30新聊天包均已建立并回读。Mac 根目录与 Task 目录 Registry/README/CHANGELOG、R30、Stage31、R30包及本地索引已同步并回读 SHA 匹配（VERIFIED）。Project Sources 管理界面尚未刷新 Registry/README/CHANGELOG，且尚未添加 R30/Stage31/R30包；整体迁移仍 CONDITIONAL。GitHub+Mac 显式归档 MVP 可用；Codex MCP P2/P3 沿用 Stage29 历史证据（本阶段未复测）；n8n 暂停上线依赖，既有资产保留。最新快照：`GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-24_R30.md`；最新阶段记录：`STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_31_FINAL_NEW_PROJECT_HANDOFF_ACCEPTANCE.md`；完整新聊天包：`GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R30.md` |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
 | 匠心Talk｜张超元（张校）第一位嘉宾采访与人物内容制作 | ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级 | `JT-GUEST-ZCY-001` | 第一位嘉宾独立任务；人物研究、正式采访、拍摄执行、拍后素材与成片策划 | HANDOFF_R01_CREATED：2026-11-19；采访大纲V1.0-R2于2026-11-08正式冻结（以冻结文件为准）；执行准备包V0.1状态PREPARING；四份嘉宾沟通文件及四份独立单页PPT已制作，发送话术与实际采访排期需新对话核实。最新快照：`GLOBAL_HANDOFF_JT-GUEST-ZCY-001_2026-11-19_R01.md`。 |
