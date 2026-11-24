@@ -1,3 +1,19 @@
+## 1.26.0 — 2026-11-24
+
+### Added
+- Stage32 final Project Sources and Mac mirror audit record.
+- R31 handoff snapshot and R31 complete new-chat package.
+- Updated current task navigation to R31 / Stage32 while preserving historical R30 / Stage31.
+
+### Verification
+- After the user removed the obsolete Project Sources Registry 1.2.8, the Project Sources list contained 18 files; all 18 Blob SHAs matched the GitHub main recursive tree at the audit point.
+- Mac root and Task mirror checks for Registry, README, CHANGELOG, R30, Stage31 and R30 package passed.
+- The latest Registry/README/CHANGELOG and new Stage32/R31 artifacts require a subsequent Project Sources refresh and full re-read; the 18/18 result is a verified historical audit point, not a claim that the newly written files are already deployed.
+- Independent new-chat dynamic acceptance remains SOURCE_REPORTED PASS; this chat did not repeat the test in a separate chat. Overall migration remains CONDITIONAL.
+
+### Protection
+- No other Task, frozen GLOBAL_STANDARDS.md, historical snapshot, test branch, production data, n8n asset or Codex global policy was modified.
+
 ## 1.25.0 — 2026-11-24
 
 ### Corrected
