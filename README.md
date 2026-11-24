@@ -179,6 +179,6 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_32_PROJECT_SOURCES_AND_MAC_FINAL_AUDIT.md`.
 - Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R31.md`.
 - Stage32 verified the post-cleanup Project Sources list at 18/18 Git Blob SHA matches against the GitHub main tree at that audit point; the obsolete Registry 1.2.8 source is no longer listed.
-- Mac root and Task mirror checks for Registry, README, CHANGELOG, R30, Stage31 and R30 package passed. New Stage32/R31 artifacts and the latest navigation files require their own post-write Mac and Sources synchronization.
+- Mac root and Task mirrors now contain the latest Registry, README and CHANGELOG; the Task mirror also contains R31, Stage32 and the R31 new-chat package. All six latest GitHub files were copied and their local git hash-object values matched the corresponding GitHub main Blob SHAs (VERIFIED); both local indexes were updated and read back. Project Sources still require replacement of the three navigation files and addition of the three R31/Stage32 artifacts.
 - Independent new-chat acceptance remains SOURCE_REPORTED PASS, not directly re-executed in this chat. Overall migration remains CONDITIONAL until that independent test is repeated and latest Project Sources are refreshed/read back.
 - Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29; not retested. Full-chat background monitoring remains NOT IMPLEMENTED.
