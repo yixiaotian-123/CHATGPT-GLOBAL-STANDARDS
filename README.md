@@ -169,3 +169,16 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 
 - The GLOBAL-HANDOFF-OPS-001 row in PROJECT_REGISTRY was corrected to remove an obsolete main HEAD reference and distinguish the user-reported 15-source / 14-of-15 audit from the current, still-pending Project Sources refresh.
 - No other Task records were modified. The current handoff remains R30 / Stage31 / R30 package; GitHub and Mac mirror synchronization is VERIFIED, while Project Sources deployment remains CONDITIONAL.
+
+
+## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R31 / Stage32 (2026-11-24)
+
+- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; Task ID remains `GLOBAL-HANDOFF-OPS-001`.
+- Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-24_R31.md`.
+- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_32_PROJECT_SOURCES_AND_MAC_FINAL_AUDIT.md`.
+- Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R31.md`.
+- Stage32 verified the post-cleanup Project Sources list at 18/18 Git Blob SHA matches against the GitHub main tree at that audit point; the obsolete Registry 1.2.8 source is no longer listed.
+- Mac root and Task mirror checks for Registry, README, CHANGELOG, R30, Stage31 and R30 package passed. New Stage32/R31 artifacts and the latest navigation files require their own post-write Mac and Sources synchronization.
+- Independent new-chat acceptance remains SOURCE_REPORTED PASS, not directly re-executed in this chat. Overall migration remains CONDITIONAL until that independent test is repeated and latest Project Sources are refreshed/read back.
+- Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29; not retested. Full-chat background monitoring remains NOT IMPLEMENTED.
