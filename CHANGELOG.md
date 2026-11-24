@@ -1,3 +1,24 @@
+## 1.23.0 — 2026-11-24
+
+### Added
+- Stage31 independent new-Project handoff acceptance record.
+- R30 handoff snapshot and R30 complete new-chat package.
+- Updated GLOBAL-HANDOFF-OPS-001 registry and README pointers while preserving the JT-GUEST-LX-001 update already present in Registry 1.3.0.
+
+### Verification
+- User-reported independent new-chat dynamic takeover: PASS (SOURCE_REPORTED; not repeated in this chat).
+- Current GitHub main HEAD before Stage31 writes: 820b1f931784110e8591d9b6c882afbd997eb257; Registry 1.3.0 Blob SHA: a5053454231112cd8f5211ed0772e514b0c2dd76.
+- R30, Stage31 and R30 new-chat package were created and fetched back from main; their Blob SHAs are recorded in Stage31 handoff context.
+- Mac pre-sync Registry 1.2.8 and stale local indexes were directly observed. README/CHANGELOG pre-sync SHAs matched the then-current main.
+- Project Sources 15-file / 14-of-15 match result is SOURCE_REPORTED; Project Sources management UI refresh remains outstanding.
+
+### Boundaries
+- R29 and Stage30 were preserved unchanged; GLOBAL_STANDARDS.md was not modified.
+- No other Task, test branch, production data, n8n asset or Codex global policy was changed.
+- Codex MCP P2/P3 were not retested.
+- Full-account background chat monitoring and automatic archive remain NOT IMPLEMENTED.
+- Migration remains CONDITIONAL pending Project Sources and Mac mirror synchronization.
+
 ## 1.22.0 — 2026-11-23
 
 ### Added
