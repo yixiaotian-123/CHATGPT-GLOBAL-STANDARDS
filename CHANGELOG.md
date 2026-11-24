@@ -1,3 +1,13 @@
+## 1.24.0 — 2026-11-24
+
+### Updated
+- PROJECT_REGISTRY 1.3.2 and README now record that Mac root/Task mirrors and local indexes were synchronized and SHA-verified against GitHub main.
+
+### Verification
+- Mac root and Task Registry/README/CHANGELOG, R30, Stage31 and R30 package Blob SHAs match GitHub main; local task and root indexes were rewritten and read back.
+- Project Sources still list the 15-file pre-refresh set; no Project Sources management action was available in this execution. Sources refresh/addition/read-back remains the only major migration gate.
+- Overall migration remains CONDITIONAL, not FULL PASS.
+
 ## 1.23.0 — 2026-11-24
 
 ### Added
