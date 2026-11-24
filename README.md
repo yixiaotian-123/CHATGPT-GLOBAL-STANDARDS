@@ -182,3 +182,12 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Mac root and Task mirrors now contain the latest Registry, README and CHANGELOG; the Task mirror also contains R31, Stage32 and the R31 new-chat package. All six latest GitHub files were copied and their local git hash-object values matched the corresponding GitHub main Blob SHAs (VERIFIED); both local indexes were updated and read back. Project Sources still require replacement of the three navigation files and addition of the three R31/Stage32 artifacts.
 - Independent new-chat acceptance remains SOURCE_REPORTED PASS, not directly re-executed in this chat. Overall migration remains CONDITIONAL until that independent test is repeated and latest Project Sources are refreshed/read back.
 - Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29; not retested. Full-chat background monitoring remains NOT IMPLEMENTED.
+
+
+## AI-AUTO-EDIT-V2-001 — AI自动剪辑专业 Skill 与真实商业影片实战（PROVISIONAL）
+
+- Task ID：`AI-AUTO-EDIT-V2-001`（沿用本地历史候选编号，待用户正式确认）
+- Snapshot R01：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`
+- Stage 01：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`
+- 当前主线：复用成熟专业剪辑 Skill 与工具，以完整真实商业影片验证导演、叙事、镜头、音乐、声音、调色、NLE 工程及成片质量。
+- 当前阻塞：匠仓十周年盛典本地素材仅完成只读目录清点；全量分析与独立工作副本尚未获用户授权。详见 R01。
