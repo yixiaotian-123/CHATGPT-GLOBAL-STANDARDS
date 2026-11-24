@@ -1,3 +1,20 @@
+## 1.28.0 — 2026-11-24
+
+### Added
+- Registered provisional task `AI-AUTO-EDIT-V2-001` for AI auto-edit professional Skill integration and full commercial-film validation.
+- Added handoff snapshot R01 and Stage 01 record documenting the current mainline, verified local asset inventory, permissions boundary and next authorization gate.
+- Added README navigation to the independent task records.
+
+### Verification
+- GitHub main snapshot and stage record were created and read back; their Blob SHAs match the Mac task-specific mirror.
+- Task Registry row explicitly marks the historical Task ID as PROVISIONAL pending user confirmation.
+- The local commercial benchmark candidate was inventoried read-only; no footage was copied, uploaded, imported or edited.
+- Professional Skill V1.0 exists as documentation; full end-to-end commercial edit remains NOT DONE.
+
+### Protection
+- Existing project source files, untracked worktree, old handoff R0.1, M2 experiments, ChatCut test project, and original commercial media remain preserved.
+- No business-project Git commit, cleanup, reset, code modification, NLE edit or cloud upload.
+
 ## 1.27.0 — 2026-11-24
 
 ### Updated
