@@ -1,3 +1,18 @@
+## 1.27.0 — 2026-11-24
+
+### Updated
+- PROJECT_REGISTRY advanced to 1.3.7 with the current GLOBAL-HANDOFF-OPS-001 R31 / Stage32 pointers and the final Mac mirror evidence.
+- README now records the completed latest Mac mirror synchronization while keeping Project Sources refresh and independent new-chat acceptance as outstanding gates.
+
+### Verification
+- Latest Registry, README, CHANGELOG, R31 snapshot, Stage32 record and R31 new-chat package were written to the Mac root/Task mirror locations as applicable; local Git Blob hashes were checked against GitHub main and matched.
+- Root and Task local indexes were updated and read back.
+- The Project Sources 18/18 SHA audit remains a verified pre-refresh audit point; it does not cover the later 1.3.7 Registry, updated README/CHANGELOG or the three new R31/Stage32 files.
+- Project Sources replacement/addition and a fresh independent-chat dynamic takeover test remain outstanding. Overall status remains CONDITIONAL.
+
+### Protection
+- Other Task updates, historical records, frozen GLOBAL_STANDARDS.md, test branches, production data, n8n assets and Codex global policy were preserved.
+
 ## 1.26.0 — 2026-11-24
 
 ### Added
