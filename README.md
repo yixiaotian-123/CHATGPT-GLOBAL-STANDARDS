@@ -164,3 +164,8 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - User-reported Project Sources audit: 15 files, 14/15 SHA matches; PROJECT_REGISTRY was stale. Stage30's 13-file / 3-of-12 result is historical only.
 - Mac root and Task directory Registry/README/CHANGELOG, R30, Stage31, R30 package and local indexes have now been written and SHA-verified against GitHub main (VERIFIED). Current migration remains CONDITIONAL only pending Project Sources management-UI refresh, addition of R30/Stage31/R30 package, and final Sources read-back.
 - Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. Full-chat background monitoring remains NOT IMPLEMENTED.
+
+## Registry correction — 1.3.4 (2026-11-24)
+
+- The GLOBAL-HANDOFF-OPS-001 row in PROJECT_REGISTRY was corrected to remove an obsolete main HEAD reference and distinguish the user-reported 15-source / 14-of-15 audit from the current, still-pending Project Sources refresh.
+- No other Task records were modified. The current handoff remains R30 / Stage31 / R30 package; GitHub and Mac mirror synchronization is VERIFIED, while Project Sources deployment remains CONDITIONAL.
