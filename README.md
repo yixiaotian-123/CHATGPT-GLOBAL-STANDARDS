@@ -64,7 +64,7 @@ ChatGPT GitHub create/update/commit/read-back passed on an isolated branch. Mac 
 
 ## ChatGPT integration note
 
-The GitHub connector reads authorized repositories on demand; it does not sync a repository into Project Sources. The standard GitHub app is read-only. For stable project context, upload the required source files to that Project's Sources and verify the list. See [connection and acceptance](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md).
+The GitHub connector reads authorized repositories on demand; it does not sync a repository into Project Sources. The standard GitHub app is read-only. The currently authorized ChatGPT GitHub connector has separately passed create/update/commit/read-back testing on an isolated branch; this does not imply that every ChatGPT Project or Codex MCP has write access. For stable project context, upload the required source files to that Project's Sources and verify the list. See [connection and acceptance](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md).
 
 ## Important capability boundary
 
@@ -152,7 +152,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage record: `STAGE_RECORD_JT-GUEST-LX-001_2026-11-23_01_TASK_INITIALIZATION.md`
 - Current stage: 01 Guest identified; personal source materials and earlier wardrobe/scene discussion remain to be recovered.
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R29 / Stage30 (2026-11-23)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R29 / Stage30 (2026-11-23)
 
 - Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`.
 - Historical Project ownership in R28/Stage29 remains `全领域专家`; the original records are preserved.
@@ -164,7 +164,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Codex GitHub MCP P2/P3 remain VERIFIED as recorded in Stage29; not repeated. Full-chat background monitoring remains NOT IMPLEMENTED.
 - Migration status: CONDITIONAL, not final FULL PASS.
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R30 / Stage31 (2026-11-24)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R30 / Stage31 (2026-11-24)
 
 - Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`.
 - Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
@@ -182,7 +182,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - No other Task records were modified. The current handoff remains R30 / Stage31 / R30 package; GitHub and Mac mirror synchronization is VERIFIED, while Project Sources deployment remains CONDITIONAL.
 
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R31 / Stage32 (2026-11-24)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R31 / Stage32 (2026-11-24)
 
 - Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; Task ID remains `GLOBAL-HANDOFF-OPS-001`.
 - Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
@@ -202,3 +202,12 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage 01：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`
 - 当前主线：复用成熟专业剪辑 Skill 与工具，以完整真实商业影片验证导演、叙事、镜头、音乐、声音、调色、NLE 工程及成片质量。
 - 当前阻塞：匠仓十周年盛典本地素材仅完成只读目录清点；全量分析与独立工作副本尚未获用户授权。详见 R01。
+
+
+## GLOBAL-HANDOFF-OPS-001 current pointer — R34 / Stage35 (2026-11-25)
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md`
+- Mac launchd 900-second schedule and dirty-worktree guard are VERIFIED. Non-fast-forward divergence refusal is now VERIFIED in a disposable repository simulation (exit 19; local HEAD preserved). A new production main commit's scheduled pickup remains UNVERIFIED pending reviewed merge.
+- The feature branch remains unmerged. `PROJECT_REGISTRY.md` is canonical during registry transition; `registry.json` remains shadow-only. Full ChatGPT UI background capture is NOT IMPLEMENTED.
