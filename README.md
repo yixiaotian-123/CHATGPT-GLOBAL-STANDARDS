@@ -1,9 +1,10 @@
 ## AI-Task-Hub current status — 2026-11-25
 
-PR #1, PR #2 and PR #3 have been merged to main. The latest independently verified production baseline for Stage42 is `9bf90a3153db02a8bebea936229b000df9ea1c07` (Tree `03d2dc35e961ee8e4ffd9004021132c6730b1019`).
-`PROJECT_REGISTRY.md` remains the canonical human-readable registry; `registry.json` and `PROJECTS.md` remain shadow navigation aids. The latest accepted Task handoff is R39 / Stage42 / R39 new-chat package. Its navigation update is being reviewed on branch `feat/global-handoff-ops-001-stage42-sources-acceptance-2026-11-25`; until merge, the R39 pointers are branch candidates, not main authority.
-Project Sources is now VERIFIED at 25/25 readable files. 22/22 files with current GitHub counterparts match exact Git Blob SHA against the Stage42 baseline main; three legacy historical sources are preserved without current GitHub counterparts. This is an accepted snapshot. **Do not ask the user to replace or re-upload Project Sources again.**
-Mac AUTO-MIRROR was directly checked at the Stage42 baseline: local HEAD equals origin/main and the worktree is clean after a manual fast-forward. Natural 900-second pickup remains UNVERIFIED. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
+PR #1 through PR #4 have been merged to main. Current verified main baseline for Stage43 preparation is `6507dee1d13333948719e2096d5fe4a3d3f109ec`.
+`PROJECT_REGISTRY.md` remains canonical; `registry.json` and `PROJECTS.md` remain shadow navigation aids. Current Task handoff candidate is R40 / Stage43 on branch `feat/global-handoff-ops-001-stage43-natural-sync-audit-2026-11-25`; check its PR before treating these pointers as merged into main.
+Project Sources remains an accepted snapshot: 25/25 files readable; 22/22 files with GitHub counterparts matched exact Blob SHA at Stage42 baseline; three legacy historical sources retained. **Do not ask the user to replace or re-upload Project Sources.**
+Mac AUTO-MIRROR has a 900-second LaunchAgent. Natural runs include successes and intermittent Git fetch timeouts (exit 18). A manual fetch at 19:12 succeeded and local HEAD = origin/main = `6507dee1d13333948719e2096d5fe4a3d3f109ec`, worktree clean; this does not prove natural pickup of PR #4. A one-time follow-up check is scheduled for 19:24:24 Asia/Singapore; result pending.
+Independent new-chat acceptance remains UNVERIFIED. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 
@@ -269,3 +270,15 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Do not ask the user to replace or re-upload Project Sources. The 25-file set is an accepted snapshot.
 - R39 / Stage42 navigation update is on branch `feat/global-handoff-ops-001-stage42-sources-acceptance-2026-11-25`; check live PR and main before treating it as merged.
 - Mac AUTO-MIRROR equals Stage42 baseline main and is clean after manual fast-forward; natural 900-second pickup remains UNVERIFIED.
+
+
+## GLOBAL-HANDOFF-OPS-001 latest handoff — R40 / Stage43
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R40.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_43_NATURAL_SYNC_AUDIT_AND_FRESH_CHAT_GATE.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R40.md`
+- Stage43 finding: natural LaunchAgent runs have both successes and intermittent Git fetch timeouts; PR #4 post-merge natural pickup remains pending.
+- Manual fetch at 19:12 succeeded; do not mislabel it as natural-cycle evidence.
+- One-time follow-up audit scheduled for 19:24:24 Asia/Singapore; check actual result.
+- Project Sources remains accepted at 25 files; do not request re-upload.
+- Independent new-chat acceptance remains UNVERIFIED.

@@ -1,12 +1,12 @@
 # 项目与任务注册表
-**版本：** 1.4.8  
+**版本：** 1.4.9  
 **更新日期：** 2026-11-25
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / R39_STAGE42_SOURCES_ACCEPTED_NAVIGATION_UPDATE_PENDING_MERGE（2026-11-25）。PR #1、#2、#3均已普通Merge至main；当前Stage42基线main HEAD为 `9bf90a3153db02a8bebea936229b000df9ea1c07`。Project Sources已实际读取25/25；其中22/22与基线main对应文件Git Blob SHA完全匹配，另3份为保留历史来源、当前仓库无同名对应文件（VERIFIED）。不再要求用户重复替换或上传Sources。R39快照：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R39.md`；Stage42：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_42_PLUS_SOURCES_UPLOAD_AND_BLOB_SHA_ACCEPTANCE.md`；新聊天包：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R39.md`。R39/Stage42导航更新当前位于分支 `feat/global-handoff-ops-001-stage42-sources-acceptance-2026-11-25`，待PR审查与合并。Mac AUTO-MIRROR在Stage42基线与origin/main一致、工作区干净（人工快进VERIFIED；自然900秒周期仍UNVERIFIED）。registry.json仍为shadow；全账号ChatGPT UI后台聊天捕获NOT IMPLEMENTED；n8n暂停上线依赖。 |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / R40_STAGE43_NATURAL_SYNC_INTERMITTENT_TIMEOUT_AND_FRESH_CHAT_GATE（2026-11-25）。PR #4已普通Merge至main，当前Stage43基线为6507dee1d13333948719e2096d5fe4a3d3f109ec。Project Sources 25/25可读取，22/22与Stage42基线main的Git Blob SHA匹配，3份历史来源保留；不再重新上传。R40快照：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R40.md`；Stage43：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_43_NATURAL_SYNC_AUDIT_AND_FRESH_CHAT_GATE.md`；新聊天包：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R40.md`。Mac AUTO-MIRROR配置900秒，历史自然同步有成功也有Git fetch timeout；19:12人工fetch成功，不能代替PR #4后的自然拾取验收。一次性复核任务预定19:24:24（Asia/Singapore），结果待回读。Mac当前HEAD=origin/main=6507dee，工作区clean。独立新聊天验收仍UNVERIFIED；全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停上线依赖。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
