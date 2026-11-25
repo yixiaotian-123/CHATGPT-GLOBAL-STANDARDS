@@ -57,3 +57,14 @@
 - R33新聊天包 Blob：`41570396df814d24768f81759e17f36d834bd1ca`。
 - 上述六份文件均已通过GitHub main重新fetch读取正文；Blob SHA与创建/更新回执一致（VERIFIED）。
 - Mac HQ与TaskHubMirror最终同步、Project Sources最终26/26仍待本补记之后执行，不提前标记通过。
+
+
+## 8. Mac HQ双目录与TaskHubMirror写后核验补记（VERIFIED）
+
+- TaskHubMirror已通过fetch + fast-forward同步至main HEAD `630995342b8e2c41e2ca97dcf1252919413dc0d2`；origin/main相同，工作区干净。
+- HQ根目录与Task目录的PROJECT_REGISTRY、README、CHANGELOG共6份文件均与TaskHubMirror main对应Blob SHA一致（6/6 MATCH）。
+- R33快照、Stage34阶段记录、R33新聊天包三份文件均已复制到Task专属归档目录，并与TaskHubMirror main对应Blob SHA一致（3/3 MATCH）。
+- 两份本地索引已更新并回读；旧Task索引已另存历史版本。
+- 最终Project Sources增量更新目录：`项目Sources更新包/GLOBAL-HANDOFF-OPS-001_ProjectSources_26Files_R33/`，实际文件数26；ZIP已重新创建并通过完整性测试。
+- 更新包包含旧23份来源中的历史文件与三份新导航文件，新增R33、Stage34、R33新聊天包；其中三份导航文件以最新main为准。
+- Project Sources界面尚需用户替换3份导航文件并新增3份归档文件。最终26/26 Sources原始字节SHA核验未执行，整体仍CONDITIONAL。
