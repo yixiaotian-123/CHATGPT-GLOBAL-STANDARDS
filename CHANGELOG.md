@@ -1,3 +1,25 @@
+## 1.31.0 — 2026-11-25 (feature branch; not merged)
+
+### Corrected
+- Removed a duplicated registry-transition instruction from CHATGPT_HANDOFF_POLICY.md.
+- Strengthened nested Task Event Schema objects to reject undeclared fields and validate evidence SHA-1 formats.
+- Clarified that Project-level instructions cannot weaken account-wide Task isolation, evidence, read-back, history-protection or privacy rules.
+- Advanced Task Hub navigation to the R34 / Stage35 baseline without overwriting historical snapshots.
+- Clarified that ChatGPT connector write capability was tested independently from the standard read-only GitHub app and Codex MCP.
+
+### Verification
+- registry.json and task-event.schema.json parse successfully.
+- Task IDs are unique; latest snapshot/stage/package paths resolve.
+- Secret-pattern scan across governance, index and task handoff files found no GitHub PAT, OpenAI key, AWS access key, private-key header or long Bearer token pattern.
+- Mac launchd dirty-worktree guard: VERIFIED (exit 16).
+- Mac mirror non-fast-forward divergence guard: VERIFIED in a disposable bare-repository simulation (exit 19); local HEAD and local-only commit preserved; remote-only commit not applied.
+- Production main automatic pickup of a new commit remains UNVERIFIED until the reviewed feature branch is merged.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No changes to other Tasks, historical snapshots, n8n assets, production data, Codex global approval policy or the original curated HQ archive.
+- No merge to main and no branch deletion.
+
 ## 1.30.0 — 2026-11-25 (feature branch; not merged)
 
 ### Updated
