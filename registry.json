@@ -16,8 +16,8 @@
       "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md",
       "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md",
       "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md",
-      "mac_mirror_status": "LAUNCHD_DEPLOYED_900S_INTERVAL_OBSERVED_DIRTY_GUARD_VERIFIED",
-      "notes": "GitHub CLI authenticated; dedicated main mirror and 15-minute launchd pull deployed. New main commit pickup and divergence test remain pending; registry.json remains shadow."
+      "mac_mirror_status": "LAUNCHD_900S_DIRTY_GUARD_AND_DIVERGENCE_GUARD_VERIFIED",
+      "notes": "Mac launchd 900-second mirror deployed; dirty-worktree guard exit16 and disposable non-fast-forward divergence guard exit19 VERIFIED. Production new-main-commit scheduled pickup pending reviewed merge. registry.json remains shadow."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
