@@ -41,3 +41,16 @@
 
 ## 5. 保护
 不修改main；不force-push/reset/clean/删除分支；不删除覆盖R01-R36和Stage01-Stage37；不修改其他Task、生产数据、n8n个人资产或Codex审批策略；不保存凭据。
+
+
+## 6. 后续验证与运行环境修复（VERIFIED）
+
+- 本地协调分支合并提交：63f81d0af9146cb1b67e0dc51cf66a8265c559d6；已通过普通fast-forward推送至原feature分支，远端fetch回读SHA完全一致。
+- PR #1实时回读：OPEN / DRAFT / NOT MERGED；head 63f81d0af9146cb1b67e0dc51cf66a8265c559d6；base d66471d634ad867814d6ad14239099cc98ffd93f；33 changed files、79 commits；merge state CLEAN / MERGEABLE；0 CI checks、0 reviews。零检查不是CI通过；不得自行合并。
+- JSON Schema Draft 2020-12实测：有效事件通过；unknown evidence property、unknown privacy property、invalid blob SHA、full_transcript_included=true、secrets_checked=false五类无效事件全部拒绝。
+- registry.json解析通过；Task ID唯一；本Task的snapshot/stage/package指针均存在；git diff --check通过。
+- 原TaskHubMirror clone中发现未跟踪文件：tasks/COMMERCIAL-FILM-CONTENT-001/sources/original_media/stodownload.mp4。该文件属于其他Task的原始媒体，未读取内容、未修改、未移动、未删除。
+- 为保护该未跟踪原始媒体并恢复自动同步，创建独立干净clone：~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS-AUTO-MIRROR。HEAD与origin/main均为d66471d634ad867814d6ad14239099cc98ffd93f，工作区干净。
+- LaunchAgent同步脚本已改为使用AUTO-MIRROR路径；原脚本按原字节备份为github-authoritative-mirror-sync.sh.pre-clean-mirror-20261125（SHA256 27442a00d7a6ffa1a1b44bca8fb1b7faf4a9378743a3a75c3a8bde0b57564525）。新脚本SHA256 6309192decb3ee0e25b117f8615a37f92805f54ac27bc00982383061625c5fa4。
+- 新clone配置git http.version=HTTP/1.1；LaunchAgent kickstart后last exit code 0，脚本日志SUCCESS，AUTO-MIRROR与origin/main一致且干净。
+- 15分钟周期内自动拉取一个新main commit仍UNVERIFIED，因为PR尚未合并；全账号ChatGPT UI后台聊天捕获仍NOT IMPLEMENTED。
