@@ -1,24 +1,24 @@
 # PROJECTS.md — Project and Task Navigation
 
-**Purpose:** Human-readable entry point to independent ChatGPT Projects and Tasks.
+**Transition:** shadow registry; not canonical.
 
-## Source of truth
-- `registry.json` is the machine-readable Task registry for this Task Hub.
-- The existing `PROJECT_REGISTRY.md` remains the legacy/shared governance registry during transition and must not be overwritten or silently replaced.
-- A mismatch between the two registries is a reconciliation task, not permission to guess. Prefer the most recent directly verified record and preserve the discrepancy.
+- `PROJECT_REGISTRY.md` remains authoritative until separately reviewed migration.
+- `registry.json` is the proposed machine-readable shadow registry.
+- Do not silently merge, rename, or delete entries.
 
-## Registered Tasks at bootstrap
-| Task ID | Project / Task | Current evidence |
+| Task ID | Project / Task | State |
 |---|---|---|
-| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | Existing handoff R31 / Stage32; current registry pointers must be revalidated before continuation |
-| `CHATGPT-GLOBAL-001` | Original account-wide governance deployment | Historical handoff exists; current active state requires review |
-| `AIVP-AGENT-001` | AI电影导演与跨平台视觉制作总监 | Existing repository: `yixiaotian-123/AIFILM-SKILL-001` |
-| `JT-GUEST-ZCY-001` | 匠心Talk｜张超元嘉宾任务 | Existing task-specific handoff |
-| `JT-GUEST-LX-001` | 匠心Talk｜雷旭嘉宾任务 | Existing task-specific handoff; current registry is authoritative |
-| `RSM-FOUNDER-IP-001` | 汝山明｜李可明创始人IP与商业增长 | Existing task-specific handoff |
-| `AI-AUTO-EDIT-V2-001` | AI自动剪辑专业 Skill 与真实商业影片实战 | PROVISIONAL; do not treat as confirmed until user confirms |
+| GLOBAL-HANDOFF-OPS-001 | 全局任务交接中枢 | ACTIVE |
+| CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
+| AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
+| AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
+| JT-GUEST-ZCY-001 | 张超元嘉宾任务 | REGISTERED / STATUS_RECHECK |
+| JT-GUEST-LX-001 | 雷旭嘉宾任务 | REGISTERED |
+| RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
+| AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
-See `registry.json` for structured metadata and `PROJECT_REGISTRY.md` for the pre-existing shared registry.
+Unregistered candidates: DOUYIN-AUTO-001 and GPT-CODEX-WORKBENCH-001 (PROVISIONAL_CONTEXT_ONLY).
 
-## Operating rule
-A Project may contain multiple independent Tasks. Each Task gets its own directory under `tasks/<TASK-ID>/`. Do not merge Tasks because they share a Project, customer, repository, or conversation.
+Unassigned project row: 匠心Talk｜Bot与n8n团队建设与能力升级 appears in PROJECT_REGISTRY without Task ID.
+
+Identity conflict: AIVP-AGENT-001 is current Task ID mapped to repo AIFILM-SKILL-001; prior context also used AIFILM-SKILL-001 as a Task ID. Do not split/rename until confirmed.
