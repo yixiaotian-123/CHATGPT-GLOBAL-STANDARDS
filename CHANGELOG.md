@@ -1,3 +1,26 @@
+## 1.33.0 — 2026-11-25 (feature branch; not merged)
+
+### Corrected
+- Clarified that Task-specific folders govern newly created records; historical/canonical records remain at their existing paths until a separate reviewed migration.
+- Reconciled SYNC_ARCHITECTURE.md with Stage35–Stage37 evidence: dirty guard exit16, disposable bare-repository divergence simulation exit19, and explicit remaining end-to-end tests.
+- Normalized PROJECT_INHERITANCE_INSTRUCTION.md trailing newline.
+
+### Added
+- Stage37 PR review and governance reconciliation record.
+- R36 handoff snapshot and R36 new-chat package.
+- Updated repository and Task navigation pointers to R36 / Stage37.
+
+### Verification
+- Four governance/architecture files read back with exact content equality.
+- JSON Schema Draft 2020-12 smoke tests passed: valid payload accepted; nested unknown evidence/privacy fields, invalid Blob SHA, full-transcript flag and unchecked-secrets flag rejected.
+- PR #1 review baseline: 56 commits, 25 changed files, zero reported CI checks, zero reviews and zero inline review threads. Zero checks is not a passing CI result.
+- PR remains DRAFT / OPEN / NOT MERGED; live head/checks must be read before subsequent action.
+- No merge, main update or post-merge scheduled pickup was performed.
+
+### Protection
+- No other Task, historical snapshot, n8n asset, production data, Codex global approval policy or curated HQ archive modified.
+- No destructive Git operations or branch deletion.
+
 ## 1.32.0 — 2026-11-25 (feature branch; not merged)
 
 ### Added
