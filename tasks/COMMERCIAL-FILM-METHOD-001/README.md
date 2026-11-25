@@ -32,6 +32,8 @@
 
 - 2026-11-25 Stage05：只读复核AIFILM S08/S09与contracts.py/continuity.py，发现S04 R0.1的16/16 performance与lighting仅保留摘要字段，16/16资产版本绑定为空；S04仅覆盖36镜头中的16镜，其余20镜无上游S08/S09计划。已在本Task目录建立R0.2整合接口设计、36镜头连续性/资产审查、上游字段消费审计，均已回读；三份文件归档于本分支artifacts目录并逐份回读。未修改AIFILM工作区、Skill、Schema、Registry或Git状态。Stage05快照：`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_05_S04_R0.2_INTEGRATION_DESIGN_R0.1.md`。
 
+- Stage06候选合同归档：原始JSON本地467,437 bytes；GitHub采用gzip+base64四段归档（part01–part04）及manifest，逐段回读一致。原先一次性写入的截断文件已删除。原始JSON SHA-256：`4473533db839f88f0a7b874ff70ab86619f963f41549fb02c0ed9343cdb4409f`；gzip SHA-256：`20c2cee68be0a485124a6203358e4fab0d67fe76cb57a0b9fcf54ccaee57fd92`。
+
 ## Next
 1. 构建16镜S08/S09→S04字段精确映射与snapshot adapter（仅在本Task目录），并做原始字段保真测试。
 2. 重看源帧，核验S14/S26-S29镜面几何、左右手、摄影机轴线和屏幕投影。
