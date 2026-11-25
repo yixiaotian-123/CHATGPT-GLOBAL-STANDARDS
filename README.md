@@ -1,3 +1,10 @@
+## AI-Task-Hub transition — 2026-11-25
+
+Task Hub bootstrap and sync feasibility audit are under review on branch `feat/ai-task-hub-bootstrap-2026-11-25`; not merged to main.
+Read `AGENTS.md`, `CHATGPT_HANDOFF_POLICY.md`, `PROJECTS.md`, `registry.json`, and `SYNC_ARCHITECTURE.md`.
+During transition `PROJECT_REGISTRY.md` remains authoritative; `registry.json` is a shadow index.
+ChatGPT GitHub create/update/commit/read-back passed on an isolated branch. Full ChatGPT UI conversation background capture is not implemented. Mac mirror automation awaits GitHub CLI login and a separate clone.
+
 # CHATGPT-GLOBAL-STANDARDS
 
 **Purpose:** Account-wide governance standards for long-running ChatGPT projects, independent tasks, source libraries, handoffs, and traceable knowledge growth.
