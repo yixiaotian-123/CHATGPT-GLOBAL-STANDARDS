@@ -41,11 +41,18 @@
 - 新聊天应使用GitHub Connector/相关读取工具实际读取R03、Stage03、PROJECT_REGISTRY和R02；仅知道链接或文件名不等于已读取。
 - 新聊天如仍无法访问GitHub文件，需报告BLOCKED并使用用户提供的R03内容或授权连接，不得假装已经读取。
 
-## 5. 交付和核验记录
+## 5. 交付和核验记录（实际结果）
 
-待写入后填入实际：
 - R03路径：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-25_R03.md`
+- R03 Blob SHA：`edc1f751a90684d078098d4fac12e63109589ac4`
+- R03 Commit SHA：`98e076ec5a6eed9257fca5d06d06e3e380283ffe`
 - Stage03路径：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-25_03_FULL_CONTEXT_HANDOFF_AND_NEW_CHAT_PREPARATION.md`
+- Stage03 Blob SHA（本次更新前版本）：`c6adfefdbba4743bafb472a7ff4d14f0478aef9b`
+- R03写入Commit SHA：`98e076ec5a6eed9257fca5d06d06e3e380283ffe`
+- Stage03初次写入Commit SHA：`1937e6e4c6d3dcee75eb8cce0b26c691d9d4cc7c`
 - Registry：`PROJECT_REGISTRY.md`
+- Registry更新Commit SHA：`7652c10056f117b575237b965474a0fb2ff3b7dc`
+- Registry新Blob SHA：`e85d45462961001be1aeee24cc9bf03838386ffc`
 - Branch：`feat/ai-task-hub-bootstrap-2026-11-25`
-- 写入后逐个fetch_file回读，核对文件内容、Blob SHA；并fetch_commit核验Commit SHA。
+- R03、Stage03和Registry均已fetch回读；R03/Stage03的Task ID匹配，Registry新指针匹配R03/Stage03。随后Stage03自身再补录本段GitHub证据，最终Blob/Commit以最后回读为准。
+- 原始PDF二进制未上传；PDF 16页内容已完整读取并结构化摘要写入R03。
