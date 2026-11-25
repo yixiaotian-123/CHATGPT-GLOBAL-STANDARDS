@@ -3,7 +3,7 @@
 - 日期：2026-11-25
 - Task ID：COMMERCIAL-FILM-CONTENT-001（PROPOSED；本轮读取Mac HQ PROJECT_REGISTRY.md V1.4.0未见登记）
 - 所属Project：商业短片创作方法研究与实战
-- 执行状态：IMPLEMENTED_IN_CANDIDATE / GITHUB_WRITTEN / READBACK_PENDING / NOT_FROZEN
+- 执行状态：IMPLEMENTED_IN_CANDIDATE / GITHUB_READBACK_VERIFIED / MAC_MIRROR_READBACK_VERIFIED / NOT_FROZEN
 
 ## 1. 用户授权
 
@@ -11,9 +11,9 @@
 
 ## 2. 实施文件
 
-- R0.2.1方法基线：\`notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md\`
-- R0.2.1内容—导演交接标准：\`artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md\`
-- 七项修订对照：\`notes/R0.2至R0.2.1七项修订对照_2026-11-25.md\`
+- R0.2.1方法基线：`notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md`
+- R0.2.1内容—导演交接标准：`artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md`
+- 七项修订对照：`notes/R0.2至R0.2.1七项修订对照_2026-11-25.md`
 
 ## 3. P01—P07实施记录
 
@@ -31,21 +31,22 @@ P04原提案表格中有个别行将历史读取与“本轮重新读取”写�
 
 ## 5. GitHub保护与版本来源
 
-建设分支：\`feat/commercial-film-method-handoff-2026-11-25\`。
+建设分支：`feat/commercial-film-method-handoff-2026-11-25`。
 
 写前读取并校验：
-- R0.2基线 Blob SHA：\`180e32848cbf2a961d5f3b40c60219d581f5d3cc\`；
-- R0.2交接标准 Blob SHA：\`7dc5291fa9839903bdee27ea17b7ee533ba8032e\`。
+- R0.2基线 Blob SHA：`180e32848cbf2a961d5f3b40c60219d581f5d3cc`；
+- R0.2交接标准 Blob SHA：`7dc5291fa9839903bdee27ea17b7ee533ba8032e`。
 
 新增候选文件的初始提交：
-- R0.2.1基线创建提交：\`39fcd7fad75407462cb3c676615d8a4819d4d290\`；之后只修订本R0.2.1文件的修订来源说明，最终Blob SHA以写后回读为准。
-- R0.2.1交接标准创建提交：\`eb93ce03848edc039750cbe7720afb67521f2e33\`。
-- 七项修订对照创建提交：\`00016fbec791313e2aec93933084911b0f63733c\`。
+- R0.2.1基线创建提交：`39fcd7fad75407462cb3c676615d8a4819d4d290`；之后只修订本R0.2.1文件的修订来源说明，最终Blob SHA以写后回读为准。
+- R0.2.1交接标准创建提交：`eb93ce03848edc039750cbe7720afb67521f2e33`。
+- 七项修订对照创建提交：`00016fbec791313e2aec93933084911b0f63733c`。
 - 本阶段记录与R08快照待创建并回读核验。
 
 ## 6. 未完成/未声称
 
-- 尚未完成最终GitHub逐文件回读及Mac本地镜像写后核验。
+- GitHub新版本文件逐一回读；P01—P07核验7/7通过，R0.2历史Blob SHA不变。
+- Mac专属Task目录6份新增/更新文件已写入，并通过read_multiple_files实际回读；各文件均存在且内容可读取。
 - 未修改GitHub main。
 - 未修改R0.2/R0.1、前五轮研究、审计报告或导演Task/AIFILM任何Skill、Schema、代码和生产资产。
 - 未修改全局PROJECT_REGISTRY；Mac HQ V1.4.0中未见本Task登记，Task仍PROPOSED。
@@ -64,13 +65,13 @@ P04原提案表格中有个别行将历史读取与“本轮重新读取”写�
 ## 8. GitHub写后回读核验（2026-11-25）
 
 逐文件重新读取建设分支，确认内容存在且关键修订通过检查：
-- R0.2.1方法基线 Blob SHA：\`0074d1a50e20144dfc6cc60104a94c2fc33aaee9\`。
-- R0.2.1内容—导演交接标准 Blob SHA：\`086109526f8c84617ce86ce976975c379e8c6a1d\`。
-- 七项修订对照 Blob SHA：\`de416422260958638935151e1ae58bd75badbaad\`。
-- 本阶段记录 Blob SHA（本次更新前）：\`5690fbc0d6ab8b54773807dc5105f985062487d7\`。
-- R08快照 Blob SHA：\`b5ef50e92f9d68094aa45bd461b9e1a2a12d9fb4\`。
-- Task README Blob SHA：\`c428c6617710587bf80b801da68c1b90f8d2c730\`。
+- R0.2.1方法基线 Blob SHA：`0074d1a50e20144dfc6cc60104a94c2fc33aaee9`。
+- R0.2.1内容—导演交接标准 Blob SHA：`086109526f8c84617ce86ce976975c379e8c6a1d`。
+- 七项修订对照 Blob SHA：`de416422260958638935151e1ae58bd75badbaad`。
+- 本阶段记录 Blob SHA（本次更新前）：`5690fbc0d6ab8b54773807dc5105f985062487d7`。
+- R08快照 Blob SHA：`b5ef50e92f9d68094aa45bd461b9e1a2a12d9fb4`。
+- Task README Blob SHA：`c428c6617710587bf80b801da68c1b90f8d2c730`。
 
 P01—P07关键字/规则核验：7/7 PASS；修订对照P01—P07完整性PASS；R0.2方法基线与R0.2交接标准历史Blob SHA保持不变。建设分支未合并main。
 
-**Mac本地Task镜像：** 尚待本阶段后续写入与逐文件回读，当前状态PENDING，不得宣称双端同步完成。
+**Mac本地Task镜像：** 6/6文件写入并回读可读取（VERIFIED）。本轮回读未计算本地文件Blob SHA，因此只确认文件存在与内容可读取，不声称Mac端SHA与GitHub Blob SHA已逐字节匹配。
