@@ -5,6 +5,9 @@
 - Preserved main R33 / Stage34 as historical baseline and R36 / Stage37 as current Task Hub working-branch handoff.
 - Reconciled PROJECT_REGISTRY and README pointers; PROJECT_REGISTRY remains canonical and registry.json remains shadow-only.
 - Preserved all main-branch archives and feature-branch Task Hub / AI auto-edit records.
+- Repaired LaunchAgent mirror isolation: preserved the previous clone and its untracked other-Task original media; created a separate clean AUTO-MIRROR clone and redirected the sync script. The prior script is preserved byte-for-byte as a backup.
+- Configured HTTP/1.1 for the clean mirror after intermittent HTTP/2/network failures; the updated LaunchAgent kickstart completed with exit code 0.
+- PR #1 reconciled head: cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; zero CI checks and zero reviews remain.
 
 ### Verification
 - Original PR base: 6a25c2393b7ee864549689cb77b653c6a91061b8.

@@ -23,19 +23,19 @@
 ## 3. Mac mirror — DEPLOYED / PARTIALLY VERIFIED
 
 - GitHub CLI authenticated as yixiaotian-123; HTTPS Git protocol configured.
-- Dedicated clone: ~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS.
-- The original curated HQ archive at ~/Desktop/HQ/00_全局交接中枢 was not initialized, reset or modified.
+- Dedicated clean LaunchAgent mirror: ~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS-AUTO-MIRROR.
+- The curated HQ archive remains separate. The previous TaskHubMirror clone, which contains an untracked original media file for another Task, is preserved untouched and is no longer used by LaunchAgent.
 - LaunchAgent: com.jitaji.github-authoritative-mirror.
 - Plist: ~/Library/LaunchAgents/com.jitaji.github-authoritative-mirror.plist.
 - Script: ~/bin/github-authoritative-mirror-sync.sh.
 - Schedule: StartInterval=900 (15 minutes) and RunAtLoad=true.
 - The LaunchAgent is loaded. A successful RunAtLoad/manual kickstart run and a later approximately 15-minute scheduled run were observed in the log.
-- Last directly checked pre-merge state: local main HEAD and origin/main both equalled 6a25c2393b7ee864549689cb77b653c6a91061b8; worktree clean.
+- Latest direct check: AUTO-MIRROR main HEAD and origin/main both equal d66471d634ad867814d6ad14239099cc98ffd93f; worktree clean.
 - Dirty-worktree guard was tested with a temporary untracked file: script exited 16, logged refusal, made no changes, and the probe was removed.
 - Non-fast-forward divergence guard was tested in a disposable bare-repository simulation: script exited 19; local HEAD and local-only commit were preserved; remote-only commit was not applied. This verifies the guard logic in the simulation, not an end-to-end scheduled LaunchAgent run against a divergent disposable clone.
 - Script requires expected origin and main branch, a clean worktree, and uses git fetch plus git merge --ff-only. It never resets, cleans or force-pushes.
 - LaunchAgent uses a sanitized environment; the inherited GITHUB_PAT_TOKEN environment variable was removed from the service context.
-- Script SHA256: 27442a00d7a6ffa1a1b44bca8fb1b7faf4a9378743a3a75c3a8bde0b57564525.
+- Original script SHA256 before mirror-path repair: 27442a00d7a6ffa1a1b44bca8fb1b7faf4a9378743a3a75c3a8bde0b57564525. Updated script SHA256: 6309192decb3ee0e25b117f8615a37f92805f54ac27bc00982383061625c5fa4. Original script backup: ~/bin/github-authoritative-mirror-sync.sh.pre-clean-mirror-20261125.
 - Plist SHA256: 9cdfbae48c40070ea1ebec42ecaedfdd016202d21fc52089c1246364ddb46436.
 
 ### Remaining Mac acceptance gates
@@ -57,7 +57,7 @@
 - PROJECT_REGISTRY.md remains the authoritative human-readable registry during transition.
 - registry.json and PROJECTS.md are shadow navigation aids and are not canonical.
 - Unresolved identity conflicts, provisional Task IDs, local-only Tasks and unassigned project rows must be reconciled before registry cutover.
-- Task Hub bootstrap is on feat/ai-task-hub-bootstrap-2026-11-25; draft PR #1 targets main and is not merged. Always read its live state and head SHA before acting.
+- Task Hub bootstrap is on feat/ai-task-hub-bootstrap-2026-11-25; PR #1 remains OPEN/DRAFT/NOT MERGED. Current head was reconciled with main and is CLEAN/MERGEABLE; read live PR state before acting. Zero CI checks is not a pass. Explicit user approval is required before merge.
 - Stage37 records the latest review baseline; the PR head will move when subsequent branch commits are added.
 
 ## 6. Future full-capture architecture
@@ -69,3 +69,11 @@ If the user wants true event-driven capture, use a documented ChatGPT conversati
 - No secrets in GitHub, notes, scripts or plist.
 - No modifications to other Tasks, production data, n8n personal assets or Codex global approval policy.
 - Keep ChatGPT GitHub Connector, Codex GitHub MCP, Mac Remote and Project Sources as independent evidence channels.
+
+
+## 8. Stage38 current runtime update
+
+- The LaunchAgent script now targets the separate clean AUTO-MIRROR clone and sets its repository transport to HTTP/1.1; the original clone and its other-Task untracked media remain untouched.
+- A manual LaunchAgent kickstart completed with exit code 0 and logged SUCCESS against the clean clone.
+- The periodic 900-second production-main pickup test remains UNVERIFIED until PR #1 is approved and merged and a new main commit is observed through the scheduled interval.
+- PR #1 current reconciled head: cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; zero CI checks and zero reviews.

@@ -28,3 +28,5 @@ Do not initialize/reset the curated HQ archive. Preserve all other Tasks, histor
 - Latest review: Stage37. PR #1 remains draft/open/unmerged; zero reported CI checks are not a pass. Do not mark ready or merge without explicit approval.
 
 - Main baseline R33 / Stage34 is preserved as historical; Task Hub current working branch remains R36 / Stage37 pending Stage38 review and PR #1 approval.
+
+- Stage38: PR #1 current head cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; 0 CI checks and 0 reviews. LaunchAgent now uses a separate clean AUTO-MIRROR clone; manual kickstart exit 0. Periodic production-main pickup remains unverified until merge approval.
