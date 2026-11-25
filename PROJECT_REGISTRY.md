@@ -1,13 +1,13 @@
 # 项目与任务注册表
 
-**版本：** 1.3.9  
-**更新日期：** 2026-11-24
+**版本：** 1.4.0  
+**更新日期：** 2026-11-25
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | STAGE32_SOURCES_AND_MAC_MIRROR_VERIFIED_CONDITIONAL（2026-11-24）：当前 Project 为「全局任务交接中枢｜GLOBAL-HANDOFF-OPS」；R28/Stage29 历史归属「全领域专家」保留。独立新聊天动态接管验收由用户回传 PASS（SOURCE_REPORTED），本阶段未在当前聊天重复执行。当前 Project Sources清理旧版后列出18份文件，逐项与 GitHub main 递归 Tree Blob SHA 比对为18/18匹配（VERIFIED；该审计点早于R31/Stage32及本轮导航文件更新）；旧版 Registry 1.2.8 Blob SHA `5681df88ea83d422013deda9370124c8bc03b66f` 已不在当前 Sources 清单及 main Tree 中。Mac 根目录与 Task 目录 Registry/README/CHANGELOG、R30、Stage31、R30新聊天包Registry/README/CHANGELOG及R31、Stage32、R31新聊天包共6份最新文件已在Mac根目录与Task目录对应位置完成镜像，逐项git hash-object回读与GitHub main Blob SHA一致（VERIFIED）；两份本地索引已更新并回读；根目录与 Task 本地索引已按当前 main 与最新 Stage32 更新并回读。整体状态保持 CONDITIONAL，仅因独立新聊天验收证据为 SOURCE_REPORTED，尚未在本轮直接复测。GitHub+Mac 显式归档 MVP 可用；Codex MCP P2/P3 沿用 Stage29 历史 VERIFIED（本阶段未复测）；n8n 暂停上线依赖，既有资产保留。最新快照：`GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-24_R31.md`；最新阶段记录：`STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_32_PROJECT_SOURCES_AND_MAC_FINAL_AUDIT.md`；完整新聊天包：`GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R31.md` |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | STAGE33_NEW_CHAT_ACCEPTANCE_VERIFIED_GITHUB_ARCHIVE_VERIFIED_MAC_SYNC_PENDING_PROJECT_SOURCES_REFRESH_PENDING（2026-11-25）：当前Project为「全局任务交接中枢｜GLOBAL-HANDOFF-OPS」；R28/Stage29历史归属「全领域专家」保留。新聊天本轮直接读取四份治理入口、动态发现并读取R31/Stage32/R31包，Mac索引与现场读取成功（VERIFIED）。Project Sources写前实际20份，原始字节Git Blob SHA与main递归Tree 20/20匹配（VERIFIED）；归档写入后需替换Registry/README/CHANGELOG三份导航文件并新增Stage33/R32/R32包三份，Sources UI更新尚待执行。Mac写前根目录与Task目录Registry/README/CHANGELOG、R31/Stage32/R31包SHA匹配；TaskHubMirror写前HEAD与origin/main一致且工作区干净（VERIFIED）；本阶段归档写后Mac镜像待完成。Codex MCP P2/P3沿用Stage29历史VERIFIED，本阶段未复测；n8n暂停上线依赖，既有资产保留；全账号后台聊天监听与自动保存NOT IMPLEMENTED。最新快照：`GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R32.md`；最新阶段记录：`STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_33_NEW_CHAT_ACCEPTANCE_AND_R32_ARCHIVE.md`；完整新聊天包：`GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R32.md` |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
