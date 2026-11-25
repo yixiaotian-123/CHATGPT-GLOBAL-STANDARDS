@@ -14,10 +14,10 @@
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
       "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_37_PR_REVIEW_AND_GOVERNANCE_RECONCILIATION.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_38_MAIN_BRANCH_RECONCILIATION_AND_LIVE_ACCEPTANCE.md",
       "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R36.md",
       "mac_mirror_status": "LAUNCHD_900S_DIRTY_GUARD_AND_DIVERGENCE_GUARD_VERIFIED",
-      "notes": "Stage37 corrected Task path preservation and stale sync architecture claims. Schema smoke tests passed. PR #1 remains draft/open/unmerged; zero reported CI checks is not a pass. registry.json remains shadow."
+      "notes": "R36/Stage37 branch baseline reconciled with main R33/Stage34 without rewriting history. PR #1 remains open/draft/unmerged; live checks and explicit approval required. registry.json remains shadow; PROJECT_REGISTRY.md is canonical."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",

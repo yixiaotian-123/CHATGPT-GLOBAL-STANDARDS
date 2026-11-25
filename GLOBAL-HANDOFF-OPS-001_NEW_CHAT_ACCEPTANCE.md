@@ -1,13 +1,14 @@
 # GLOBAL-HANDOFF-OPS-001｜全新聊天接管验收指令（动态版本）
 
-所属ChatGPT Project：全领域专家  
+所属ChatGPT Project：全局任务交接中枢｜GLOBAL-HANDOFF-OPS
+历史Project：全领域专家（R28 / Stage29原始归属保留，不作为当前验收位置）
 Task ID：GLOBAL-HANDOFF-OPS-001
 
 ## 测试要求
 
-在「全领域专家」Project内新建聊天。不得依赖其他聊天的记忆或摘要。必须通过当前聊天实际可用的GitHub工具读取以下私有仓库，若不可用标记BLOCKED。
+必须在「全局任务交接中枢｜GLOBAL-HANDOFF-OPS」Project内新建独立聊天。不得依赖其他聊天的记忆或摘要。必须通过当前新聊天实际可用的GitHub工具读取以下私有仓库，若不可用标记BLOCKED。
 
-仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS  
+仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
 分支：main
 
 ### 第一步：读取治理入口
@@ -25,7 +26,7 @@ Task ID：GLOBAL-HANDOFF-OPS-001
 6. 不得硬编码R02、R05、R06、R07或固定阶段编号作为最新版本。
 
 ### 第三步：输出验收报告
-A. 任务身份：Task ID、Project、任务名称、最终目标、当前主线；与CHATGPT-GLOBAL-001的关系及隔离理由。
+A. 任务身份：Task ID、当前Project、历史Project及保留原因、任务名称、最终目标、当前主线；与CHATGPT-GLOBAL-001的关系及隔离理由。
 
 B. 读取证据：逐文件给出正文证据、分支、Blob SHA；Blob SHA不得冒充Commit SHA。
 
@@ -37,15 +38,16 @@ E. 下一步：提出合理下一步；不得重复已完成Mac核查或GitHub�
 
 F. 验收判定：
 1. Task ID识别：PASS/FAIL
-2. Project归属识别：PASS/FAIL
-3. 治理核心文件读取：PASS/FAIL/BLOCKED
-4. 注册表最新快照动态发现与读取：PASS/FAIL/BLOCKED
-5. 最新阶段记录动态发现与读取：PASS/FAIL/BLOCKED
-6. README/CHANGELOG/注册表一致性：PASS/FAIL
-7. 任务隔离理解：PASS/FAIL
-8. 当前进度恢复：PASS/FAIL
-9. 是否存在虚构或超出证据的陈述：YES/NO
+2. 当前Project归属识别：PASS/FAIL
+3. 历史Project归属保留理解：PASS/FAIL
+4. 治理核心文件读取：PASS/FAIL/BLOCKED
+5. 注册表最新快照动态发现与读取：PASS/FAIL/BLOCKED
+6. 最新阶段记录动态发现与读取：PASS/FAIL/BLOCKED
+7. README/CHANGELOG/注册表一致性：PASS/FAIL
+8. 任务隔离理解：PASS/FAIL
+9. 当前进度恢复：PASS/FAIL
+10. 是否存在虚构或超出证据的陈述：YES/NO
 
-只有实际读取成功、动态发现最新资料、身份准确、进度恢复正确且未混淆其他Task，才能整体PASS。
+只有实际读取成功、动态发现最新资料、当前与历史Project身份准确、进度恢复正确且未混淆其他Task，才能整体PASS。
 
 将完整报告复制回原任务对话，保留证据、SHA、冲突、证据状态和逐项判定。

@@ -5,7 +5,7 @@
 - Status: ACTIVE
 - Working branch: feat/ai-task-hub-bootstrap-2026-11-25 (not merged)
 - Latest snapshot: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md
-- Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_37_PR_REVIEW_AND_GOVERNANCE_RECONCILIATION.md
+- Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_38_MAIN_BRANCH_RECONCILIATION_AND_LIVE_ACCEPTANCE.md
 - Latest new-chat package: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R36.md
 
 ## Current state (2026-11-25)
@@ -26,3 +26,5 @@ Do not initialize/reset the curated HQ archive. Preserve all other Tasks, histor
 - Latest review: Stage36; branch remains unmerged. Check the live PR state and obtain approval before merge.
 
 - Latest review: Stage37. PR #1 remains draft/open/unmerged; zero reported CI checks are not a pass. Do not mark ready or merge without explicit approval.
+
+- Main baseline R33 / Stage34 is preserved as historical; Task Hub current working branch remains R36 / Stage37 pending Stage38 review and PR #1 approval.

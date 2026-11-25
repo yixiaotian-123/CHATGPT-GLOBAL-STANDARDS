@@ -223,6 +223,13 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - `PROJECT_REGISTRY.md` remains authoritative; `registry.json` remains shadow-only. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
 
 
+## GLOBAL-HANDOFF-OPS-001 historical main archive — R33 / Stage34 (2026-11-25)
+
+- Snapshot: GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R33.md
+- Stage: STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_34_FINAL_CONSISTENCY_AND_SOURCES_REFRESH.md
+- New-chat package: GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R33.md
+- This is the historical main-branch baseline. R36 / Stage37 remains the current Task Hub working-branch handoff until PR #1 is reviewed and merged.
+
 ## GLOBAL-HANDOFF-OPS-001 current pointer — R36 / Stage37 (2026-11-25)
 
 - Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md`

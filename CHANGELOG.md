@@ -1,3 +1,20 @@
+## 1.34.0 — 2026-11-25 (feature branch; main baseline reconciled)
+
+### Reconciled
+- Merged current main into the Task Hub review branch without rewriting branch history.
+- Preserved main R33 / Stage34 as historical baseline and R36 / Stage37 as current Task Hub working-branch handoff.
+- Reconciled PROJECT_REGISTRY and README pointers; PROJECT_REGISTRY remains canonical and registry.json remains shadow-only.
+- Preserved all main-branch archives and feature-branch Task Hub / AI auto-edit records.
+
+### Verification
+- Original PR base: 6a25c2393b7ee864549689cb77b653c6a91061b8.
+- Exactly three content conflicts: CHANGELOG.md, PROJECT_REGISTRY.md and README.md; resolved by preserving feature current pointers and main historical baseline.
+- PR #1 remains unmerged; live checks, mergeability and explicit approval remain required.
+
+### Protection
+- No force-push, reset, clean, branch deletion or main-branch write.
+- No changes to n8n assets, production data or Codex global approval policy.
+
 ## 1.33.0 — 2026-11-25 (feature branch; not merged)
 
 ### Corrected
