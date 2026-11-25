@@ -1,3 +1,13 @@
+## 1.29.0 — 2026-11-25 (feature branch; not merged)
+
+- Added proactive in-chat archive rules, Task Hub navigation, sync architecture, Project inheritance instruction, Stage33, R32 and R32 new-chat package.
+- Audited Mac mirror: gh installed but not authenticated; curated HQ archive is not a Git repository.
+- Identified local-only AIVP-FILM-TEAWARE-001 and Stage02/Stage03 pointer discrepancy.
+- ChatGPT GitHub create/update/commit/read-back test VERIFIED.
+- Full account-wide ChatGPT conversation background capture NOT IMPLEMENTED.
+- PROJECT_REGISTRY remains authoritative; registry.json remains shadow.
+- No other Task, n8n asset, production data or Codex global policy changed.
+
 ## 1.28.0 — 2026-11-24
 
 ### Added
