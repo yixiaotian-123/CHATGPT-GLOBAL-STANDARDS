@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "registry_name": "AI-Task-Hub",
+  "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+  "default_branch": "main",
+  "updated_at": "2026-11-25",
+  "source_of_truth_note": "Bootstrap registry. Existing PROJECT_REGISTRY.md is preserved as the legacy/shared governance index. Reconcile before migration; do not infer missing metadata.",
+  "tasks": [
+    {
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "project": "全局任务交接中枢｜GLOBAL-HANDOFF-OPS",
+      "task_name": "全局任务交接中枢运行能力审计与闭环完善",
+      "status": "ACTIVE",
+      "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
+      "latest_snapshot": "GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-24_R31.md",
+      "latest_stage": "STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-24_32_PROJECT_SOURCES_AND_MAC_FINAL_AUDIT.md",
+      "latest_new_chat_package": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R31.md",
+      "evidence": "SOURCE_REPORTED",
+      "notes": "Pointers are bootstrap references from provided handoff context; re-read PROJECT_REGISTRY.md before operational continuation."
+    },
+    {
+      "task_id": "CHATGPT-GLOBAL-001",
+      "project": "全领域专家（历史归属，待核对当前归属）",
+      "task_name": "账号级治理部署",
+      "status": "HISTORICAL_REVIEW_REQUIRED",
+      "directory": "tasks/CHATGPT-GLOBAL-001/",
+      "latest_snapshot": "GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md",
+      "evidence": "SOURCE_REPORTED"
+    },
+    {
+      "task_id": "AIVP-AGENT-001",
+      "project": "AIVP｜AI电影导演与跨平台视觉制作总监",
+      "task_name": "AI电影导演与跨平台视觉制作",
+      "status": "ACTIVE",
+      "repository": "yixiaotian-123/AIFILM-SKILL-001",
+      "directory": "tasks/AIVP-AGENT-001/",
+      "evidence": "SOURCE_REPORTED"
+    },
+    {
+      "task_id": "JT-GUEST-ZCY-001",
+      "project": "匠心Talk｜张超元嘉宾任务",
+      "task_name": "张超元采访与人物内容制作",
+      "status": "ACTIVE_OR_STATUS_RECHECK",
+      "directory": "tasks/JT-GUEST-ZCY-001/",
+      "latest_snapshot": "GLOBAL_HANDOFF_JT-GUEST-ZCY-001_2026-11-19_R01.md",
+      "evidence": "SOURCE_REPORTED"
+    },
+    {
+      "task_id": "JT-GUEST-LX-001",
+      "project": "匠心Talk｜雷旭嘉宾任务",
+      "task_name": "雷旭采访与人物内容制作",
+      "status": "ACTIVE",
+      "directory": "tasks/JT-GUEST-LX-001/",
+      "latest_snapshot": "GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md",
+      "evidence": "SOURCE_REPORTED"
+    },
+    {
+      "task_id": "RSM-FOUNDER-IP-001",
+      "project": "汝山明｜李可明创始人IP与商业增长",
+      "task_name": "创始人IP与商业增长",
+      "status": "ACTIVE",
+      "directory": "tasks/RSM-FOUNDER-IP-001/",
+      "latest_snapshot": "GLOBAL_HANDOFF_RSM-FOUNDER-IP-001_2026-11-24_R01.md",
+      "evidence": "SOURCE_REPORTED"
+    },
+    {
+      "task_id": "AI-AUTO-EDIT-V2-001",
+      "project": "AI自动剪辑项目",
+      "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战",
+      "status": "PROVISIONAL",
+      "directory": "tasks/AI-AUTO-EDIT-V2-001/",
+      "latest_snapshot": "GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md",
+      "evidence": "SOURCE_REPORTED",
+      "notes": "Task ID explicitly provisional pending user confirmation."
+    }
+  ]
+}
