@@ -6,9 +6,10 @@
 - Status: R0.2.1_CANDIDATE_IMPLEMENTED / USER_APPROVED_REVISION_SET / NOT_FROZEN
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R12.md
-- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_17_PUBLIC_LISTING_CONFLICT_AUDIT.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R13.md
+- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_18_PHYSICAL_LABEL_AUDIT.md
 - Latest public listing audit: artifacts/紫梅山甜型纯发酵青梅酒_公开商品资料补充核验_R0.3.md
+- Latest physical label audit: artifacts/紫梅山甜型纯发酵青梅酒_实物标签核验补充_R0.4.md
 - Latest product audit: artifacts/紫梅山甜型纯发酵青梅酒_产品事实与传播主张核验台账_R0.2.md
 - Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R10.md
 - Previous product audit: artifacts/紫梅山纯发酵青梅酒_产品事实与传播主张核验台账_R0.1.md
@@ -24,10 +25,10 @@
 不负责逐镜头灯光/摄影参数、AI图像/视频Prompt、模型适配和最终视觉连续性合同；这些由COMMERCIAL-FILM-METHOD-001及独立AIFILM专业能力接口承接。不得将两个Task合并。
 
 ## Current
-R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage16完成甜型资料核验，Stage17恢复历史商品页并发现公开规格/酒精度冲突；当前正背标仍未恢复，具体包装、配料、批次检测、证书范围及电商准入仍待核。跨品类内容策划和真实成片质量尚未验证。
+R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage17恢复历史商品页并发现公开规格/酒精度冲突；Stage18读取用户实物标签，确认本次样瓶为甜型750ml、12.5%vol。当前批次检验、企业标准全文、官方许可详情、证书范围及原料追溯仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-请用户提供本次推广甜型SKU正背标高清照片并确认具体包装规格；公开商品页存在冲突，不可替代实物标签。随后核验当前配料、酒精度、净含量、执行标准、批次检测、绿色食品证书和原料追溯。完成SKU Claim/Proof后开展实物品鉴、受众/场景研究，再定内容策略与AV Script。
+用户实物标签已确认样瓶为750ml、12.5%vol。下一步取得本次样瓶对应批次检验报告、Q/ZZMS 0001S标准全文、官方SC许可详情/许可品种、绿色食品证书和本批次原料追溯；再做规范品鉴、受众/场景研究及创意。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
@@ -40,3 +41,10 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。�
 - Original reference video, V1.1 RTF and two source PDFs: `sources/original_media/` (original binaries pushed; SHA-256 recorded in manifest).
 - Original V1.0 XLSX, 36-shot contact sheet PNG and DSC00002.JPG: bytes available in ChatGPT execution container, not yet transferred to GitHub; see manifest.
 - Independent 36 shot images and 61 keyframes: not recovered as individual binary assets in this pass.
+
+
+## Physical Label Evidence
+
+- User-uploaded images: `DSC00002(1).JPG` (SHA-256 `96bc342af51c436314ba025796f4b7b75fbe039c30c4f484d9e093197b4d64a2`) and `IMG_0140.jpg` (SHA-256 `6b3dda430ba1a5a217846652c7bedbaadb4cd645d34c24b38ad2b2cf693c4d0a`).
+- Observed sample label: sweet-type fermented plum wine, 750ml, 12.5%vol; production date marking 2025/05/26; best drinking period 5 years.
+- Original photo bytes remain in the conversation attachments; GitHub stores metadata/hash only, not image binaries. See R0.4 and R13.
