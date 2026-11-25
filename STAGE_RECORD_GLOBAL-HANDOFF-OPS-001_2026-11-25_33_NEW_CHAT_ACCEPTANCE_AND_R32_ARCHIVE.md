@@ -136,3 +136,61 @@ HQ 根目录与 Task 目录不是 Git worktree；不报告它们的 Git 分支�
 - Project Sources 写后部署：BLOCKED / 待用户通过 Project 管理界面替换3份导航文件、添加3份新归档文件并回读；整体正式状态保持 CONDITIONAL，不能标记 FULL PASS。
 
 下一阶段优先完成 Project Sources 更新包的实际部署和23份来源最终核验；不再重复 Stage29 MCP 测试或本轮已通过的基础读取测试。
+
+## 10. GitHub 与 Mac 写后归档核验补记（VERIFIED）
+
+本节为Stage33后续实际执行结果补记；保留前文写前状态及证据边界。
+
+### GitHub main 写后回读
+
+- 最新 main HEAD：`74ed9c07bc9e59ed9caac648d5787f37baeac28f`
+- 最新 Tree SHA：`155b98e6e1c2d2c09c432736388f0e226419b038`
+- 最后提交：`74ed9c07bc9e59ed9caac648d5787f37baeac28f`（Record GLOBAL-HANDOFF-OPS-001 Stage33 R32 archive）
+- R32 Blob：`ef6fba1b7657695dfdcde6b3f589ec3aae98f7a0`
+- Stage33 Blob（本补记写入前版本）：`d1c725b319566996414bf44b1ba7200aae84371f`
+- R32新聊天包 Blob：`d9b69152be3422efa763020b9fc97ff43157e314`
+- PROJECT_REGISTRY 1.4.0 Blob：`4c5f4f231a3fda4f2870db23e500495b065896c7`
+- README Blob：`c96d10f0b55bbe28de7ee9ac03e96daeadc9d0a0`
+- CHANGELOG 1.29.0 Blob：`fd2f559680b6476c1fcc8a9178052a6385b36401`
+
+六份文件均已从main重新fetch；各文件Blob SHA与main递归Tree条目一致。
+
+### Mac HQ 根目录与Task目录写后核验
+
+以下9个文件均使用Mac `git hash-object`回读，并与同步后的TaskHubMirror main文件逐字节cmp；9/9 MATCH：
+
+| 文件 | Blob SHA |
+|---|---|
+| 根目录 PROJECT_REGISTRY.md | `4c5f4f231a3fda4f2870db23e500495b065896c7` |
+| Task PROJECT_REGISTRY.md | `4c5f4f231a3fda4f2870db23e500495b065896c7` |
+| 根目录 README.md | `c96d10f0b55bbe28de7ee9ac03e96daeadc9d0a0` |
+| Task README.md | `c96d10f0b55bbe28de7ee9ac03e96daeadc9d0a0` |
+| 根目录 CHANGELOG.md | `fd2f559680b6476c1fcc8a9178052a6385b36401` |
+| Task CHANGELOG.md | `fd2f559680b6476c1fcc8a9178052a6385b36401` |
+| Task R32快照 | `ef6fba1b7657695dfdcde6b3f589ec3aae98f7a0` |
+| Task Stage33（补记前） | `d1c725b319566996414bf44b1ba7200aae84371f` |
+| Task R32新聊天包 | `d9b69152be3422efa763020b9fc97ff43157e314` |
+
+根任务索引与Task本地索引已更新并回读；旧索引在 `历史版本保留/2026-11-25_before-R32-index/` 独立保留。HQ根目录和Task目录不是Git worktree。
+
+### TaskHubMirror
+
+- 已通过fetch + fast-forward更新独立克隆。
+- HEAD 与 origin/main 均为 `74ed9c07bc9e59ed9caac648d5787f37baeac28f`。
+- 工作区干净。
+- 此克隆不自动写入HQ归档或Project Sources。
+
+### Project Sources更新包
+
+- 已从当前同步后的GitHub main镜像生成23文件目录：`项目Sources更新包/GLOBAL-HANDOFF-OPS-001_ProjectSources_23Files_R32/`。
+- 文件数实际核验为23。
+- ZIP已创建并通过 `unzip -t`完整性检查。
+- 该更新包是待用户在Project Sources管理界面部署的材料，不等于已部署；部署和最终23份Sources SHA复核仍PENDING/BLOCKED。
+
+### 更新后的状态
+
+- GitHub写入及回读：VERIFIED。
+- Mac HQ双目录写后镜像：9/9 VERIFIED。
+- TaskHubMirror main同步：VERIFIED。
+- 本地索引：已更新并回读。
+- Project Sources部署：待用户界面操作；整体状态仍CONDITIONAL。
