@@ -13,11 +13,11 @@
       "status": "ACTIVE",
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
-      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R41.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_44_FINAL_NAVIGATION_AND_SYNC_AUDIT.md",
-      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R41.md",
-      "mac_mirror_status": "CURRENT_MAIN_EQUALITY_VERIFIED_NATURAL_PR5_PICKUP_UNVERIFIED",
-      "notes": "R41 / Stage44 / R41 package and six navigation files were merged through PR #6 at 33374c621e440c616749e6d07ffb88d909bc71f2 and read back from main. Current accepted Project Sources snapshot: 25/25 readable; 22/22 GitHub-backed exact Blob SHA matches at Stage42 baseline; three legacy sources retained; do not re-upload. At 2026-11-25 19:42 +0800 Mac AUTO-MIRROR HEAD = origin/main = live remote main 8ae7d42655467c186ac66ebe277846a95c43a317, clean worktree. LaunchAgent StartInterval=900. Fetch failures at 18:17:39, 18:34:31, 19:05:56 and 19:37:28 (exit 18). Reflog fast-forward 19:19:43 cannot be attributed; 19:20:58 success already at target and does not prove natural PR #5 pickup. Independent new-chat acceptance UNVERIFIED. PROJECT_REGISTRY.md remains canonical; registry.json is shadow-only. Full-account ChatGPT UI background capture NOT IMPLEMENTED; n8n paused as online dependency. Stage44 merge natural LaunchAgent pickup and independent new-chat acceptance remain UNVERIFIED."
+      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R42.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_45_NATURAL_SYNC_AND_FINAL_CHAT_GATE.md",
+      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R42.md",
+      "mac_mirror_status": "STAGE44_NATURAL_SYNC_VERIFIED_STAGE45_PICKUP_PENDING",
+      "notes": "Stage44/PR #6 natural 900-second pickup VERIFIED: natural run 19:53:43 failed exit 18; next natural LaunchAgent run 20:08:45 SUCCESS 15m02s later, before=8ae7d42 after=5c0fd99; reflog confirms fast-forward. At 20:12:38 live remote main, local HEAD and origin/main all equal 5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33; worktree clean; LaunchAgent runs=42 last exit code=0; StartInterval=900, RunAtLoad=true. Stage45/R42 records are on a Task-scoped branch; merge and later natural pickup pending. Project Sources accepted 25/25 readable; Stage42 22/22 GitHub-backed exact Blob SHA matches, three legacy sources retained; do not re-upload. Independent new-chat acceptance UNVERIFIED. Full-account ChatGPT UI background capture NOT IMPLEMENTED. n8n paused as online dependency."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
