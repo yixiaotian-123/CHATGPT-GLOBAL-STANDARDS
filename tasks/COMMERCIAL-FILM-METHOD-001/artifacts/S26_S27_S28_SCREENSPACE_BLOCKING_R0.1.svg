@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+<rect width="1800" height="1120" fill="#f5f2ec"/>
+<text x="70" y="65" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="34" font-weight="bold" fill="#222">S26–S28 镜面空间 Blocking 示意｜屏幕空间，不按比例</text>
+<text x="70" y="105" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="19" fill="#555">依据：原片 62.5–70.7s + V1.2-R1；只画可见/有依据的关系。镜面法线、摄影机三维坐标、S26丈夫握镜手法均未求解。</text>
+<rect x="55" y="145" width="540" height="810" rx="18" fill="#fff" stroke="#b8b2a7" stroke-width="2"/>
+<rect x="630" y="145" width="540" height="810" rx="18" fill="#fff" stroke="#b8b2a7" stroke-width="2"/>
+<rect x="1205" y="145" width="540" height="810" rx="18" fill="#fff" stroke="#b8b2a7" stroke-width="2"/>
+<text x="85" y="195" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="28" font-weight="bold" fill="#222">S26｜62.7–65.5s</text>
+<text x="660" y="195" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="28" font-weight="bold" fill="#222">S27｜65.5–66.7s</text>
+<text x="1235" y="195" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="28" font-weight="bold" fill="#222">S28｜66.7–70.7s</text>
+<text x="85" y="232" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="17" fill="#666">前向近景：女主本体 + 右前景镜具</text>
+<text x="660" y="232" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="17" fill="#666">丈夫入画：双手持镜，镜中见女主</text>
+<text x="1235" y="232" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="17" fill="#666">镜面观察：女主面部检查与微表情</text>
+<!-- S26 panel -->
+<rect x="255" y="320" width="150" height="280" rx="72" fill="#d7e1e8" stroke="#4c6574" stroke-width="3"/>
+<circle cx="330" cy="390" r="44" fill="#f0d2bd" stroke="#7d6254" stroke-width="2"/>
+<path d="M285 372 Q330 310 375 372 L365 346 Q330 315 295 346Z" fill="#403b3a"/>
+<path d="M270 600 L270 510 Q330 460 390 510 L390 600" fill="#213f58" stroke="#142b3d" stroke-width="3"/>
+<text x="330" y="635" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="21" fill="#222">女主本体</text>
+<path d="M375 440 Q430 435 470 480" fill="none" stroke="#bd5b45" stroke-width="9" stroke-linecap="round"/>
+<circle cx="475" cy="482" r="13" fill="#bd5b45"/>
+<text x="455" y="520" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="17" fill="#8a3f32">右食指点涂</text>
+<rect x="405" y="650" width="46" height="130" rx="12" fill="#c49a42" stroke="#87682d" stroke-width="3" transform="rotate(18 428 715)"/>
+<text x="470" y="710" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="17" fill="#765a27">左手持开口软管</text>
+<rect x="470" y="340" width="82" height="250" rx="8" fill="#d7d5d1" stroke="#555" stroke-width="5"/>
+<text x="510" y="615" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="17" fill="#333">方形镜</text>
+<path d="M540 470 L580 470" stroke="#8a8a8a" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="530" y="305" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" fill="#777">丈夫画外持镜</text>
+<text x="85" y="840" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">可确认：右食指带膏；左手持开口软管；</text>
+<text x="85" y="870" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">镜具在右前景，丈夫在画外持镜。</text>
+<text x="85" y="910" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" fill="#a24b3d">未知：丈夫在本镜具体单手/双手握持方式。</text>
+<!-- S27 panel -->
+<rect x="705" y="370" width="130" height="300" rx="62" fill="#33383b" stroke="#202426" stroke-width="3"/>
+<circle cx="770" cy="425" r="42" fill="#dcbda8" stroke="#795f50" stroke-width="2"/>
+<path d="M730 410 Q770 350 810 410 L800 390 Q770 365 740 390Z" fill="#242323"/>
+<text x="770" y="710" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="19" fill="#222">丈夫本体</text>
+<path d="M820 570 L900 530" stroke="#33383b" stroke-width="16" stroke-linecap="round"/>
+<path d="M820 600 L900 640" stroke="#33383b" stroke-width="16" stroke-linecap="round"/>
+<rect x="885" y="335" width="205" height="310" rx="12" fill="#d6d2ca" stroke="#555" stroke-width="10"/>
+<rect x="905" y="355" width="165" height="270" rx="4" fill="#e8eef0" stroke="#8b969a" stroke-width="2"/>
+<ellipse cx="988" cy="475" rx="55" ry="76" fill="#f0d2bd" stroke="#806456" stroke-width="2"/>
+<path d="M936 445 Q988 375 1040 445 L1025 410 Q988 385 951 410Z" fill="#3c3735"/>
+<path d="M950 535 Q988 500 1026 535" fill="none" stroke="#bd5b45" stroke-width="8" stroke-linecap="round"/>
+<text x="988" y="680" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="20" fill="#222">镜中女主</text>
+<text x="660" y="840" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">丈夫屏幕左，双手稳定持方形镜；</text>
+<text x="660" y="870" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">镜中出现女主脸与点涂收尾动作。</text>
+<text x="660" y="910" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" fill="#a24b3d">未知：镜面法线、相机与两人真实距离。</text>
+<!-- S28 panel -->
+<rect x="1325" y="320" width="250" height="390" rx="12" fill="#d7d5d1" stroke="#555" stroke-width="10"/>
+<rect x="1345" y="340" width="210" height="350" rx="5" fill="#e8eef0" stroke="#8b969a" stroke-width="2"/>
+<ellipse cx="1450" cy="490" rx="72" ry="108" fill="#f0d2bd" stroke="#806456" stroke-width="2"/>
+<path d="M1380 460 Q1450 350 1520 460 L1500 410 Q1450 370 1400 410Z" fill="#403b3a"/>
+<path d="M1410 520 Q1450 510 1490 520" fill="none" stroke="#654d42" stroke-width="4"/>
+<path d="M1420 575 Q1450 595 1480 575" fill="none" stroke="#995f58" stroke-width="4"/>
+<text x="1450" y="750" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="21" fill="#222">镜中面部观察</text>
+<text x="1235" y="840" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">眼神由上颊接触点转向整体面部，</text>
+<text x="1235" y="870" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">随后逐渐放松，嘴角出现轻微笑意。</text>
+<text x="1235" y="910" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" fill="#a24b3d">镜面反射光学关系仍须实物/3D预演。</text>
+<line x1="70" y1="990" x2="1730" y2="990" stroke="#b8b2a7" stroke-width="2"/>
+<text x="70" y="1030" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="18" fill="#333">图例：蓝灰=女主/场景；深灰=丈夫；金色=产品；红色=点涂手/动作提示；虚线=画外或未求解关系。</text>
+<text x="70" y="1070" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="16" fill="#777">注意：这是屏幕空间导演示意，不是测量图、平面图或最终机位图。所有比例、镜面角度和精确坐标均未冻结。</text>
+</svg>
