@@ -5,7 +5,7 @@ Applies to all ChatGPT Projects, independent conversations, and long-running Tas
 
 ## 2. Start-of-task protocol
 1. Identify the current ChatGPT Project and stable Task ID.
-2. Read `AGENTS.md`, this policy, `PROJECTS.md`, and `registry.json`.
+2. Read `AGENTS.md`, this policy, `PROJECTS.md`, and `registry.json`. While registry migration is in transition, also read `PROJECT_REGISTRY.md`, which remains the authoritative human-readable index.
 3. Locate the Task entry and read its README plus latest snapshot, stage record, and new-chat package.
 4. Check the live GitHub branch and file state before relying on historical summaries.
 5. If no matching Task exists, check for duplicates and assign a stable ID only after confirming the work is genuinely independent.
