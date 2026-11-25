@@ -2,9 +2,9 @@
 
 - Task ID: COMMERCIAL-FILM-METHOD-001
 - Task name: 商业短片参考视频逆向拆解、跨品类方法提炼与导演制作实战验证
-- Current ChatGPT Project: 全领域专家（本次执行可确认的当前Project；目标Project尚未创建）
-- Target ChatGPT Project: 商业短片创作方法研究与实战（用户已提出；待实际创建/迁移验收）
-- Status: ACTIVE / PROJECT_MIGRATION_PENDING
+- Current ChatGPT Project: 商业短片创作方法研究与实战（用户报告已创建并迁入；本轮未独立核验UI/Sources）
+- Target ChatGPT Project: 商业短片创作方法研究与实战（用户报告已设置并运行双对话；证据状态SOURCE_REPORTED）
+- Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
 - Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R01.md
 - Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_01_PROJECT_BOOTSTRAP_AND_HANDOFF.md
