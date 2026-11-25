@@ -1,6 +1,7 @@
 ## 1.33.0 — 2026-11-25 (feature branch; not merged)
 
 ### Corrected
+- Relabeled older R28, R34 and R35 README sections as historical pointers so only R36 / Stage37 is presented as current.
 - Clarified that Task-specific folders govern newly created records; historical/canonical records remain at their existing paths until a separate reviewed migration.
 - Reconciled SYNC_ARCHITECTURE.md with Stage35–Stage37 evidence: dirty guard exit16, disposable bare-repository divergence simulation exit19, and explicit remaining end-to-end tests.
 - Normalized PROJECT_INHERITANCE_INSTRUCTION.md trailing newline.
