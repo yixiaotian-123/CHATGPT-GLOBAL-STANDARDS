@@ -6,7 +6,8 @@
 - Status: R0.2.1_CANDIDATE_IMPLEMENTED / USER_APPROVED_REVISION_SET / NOT_FROZEN
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R13.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R15.md
+- Previous handoff: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R14.md (new-chat package; preserve)
 - Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_18_PHYSICAL_LABEL_AUDIT.md
 - Latest public listing audit: artifacts/紫梅山甜型纯发酵青梅酒_公开商品资料补充核验_R0.3.md
 - Latest physical label audit: artifacts/紫梅山甜型纯发酵青梅酒_实物标签核验补充_R0.4.md
@@ -25,10 +26,10 @@
 不负责逐镜头灯光/摄影参数、AI图像/视频Prompt、模型适配和最终视觉连续性合同；这些由COMMERCIAL-FILM-METHOD-001及独立AIFILM专业能力接口承接。不得将两个Task合并。
 
 ## Current
-R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage17恢复历史商品页并发现公开规格/酒精度冲突；Stage18读取用户实物标签，确认本次样瓶为甜型750ml、12.5%vol。当前批次检验、企业标准全文、官方许可详情、证书范围及原料追溯仍待核。跨品类内容策划和真实成片质量尚未验证。
+R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2026-11-25 R15已记录旧聊天42页PDF读取、当前Project Sources八份文件清单、当前会话附件与R14 ZIP状态；R15 Blob SHA及Commit以GitHub回读为准。当前已否决的工艺讲解旁白不得沿用。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage17恢复历史商品页并发现公开规格/酒精度冲突；Stage18读取用户实物标签，确认本次样瓶为甜型750ml、12.5%vol。当前批次检验、企业标准全文、官方许可详情、证书范围及原料追溯仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-用户实物标签已确认样瓶为750ml、12.5%vol。下一步取得本次样瓶对应批次检验报告、Q/ZZMS 0001S标准全文、官方SC许可详情/许可品种、绿色食品证书和本批次原料追溯；再做规范品鉴、受众/场景研究及创意。
+按R15直接进入紫梅山甜型青梅酒内容实战：Brief、受众/场景、产品价值与Claim/Proof、内容引擎选择、创意推荐。后台证明材料仅在具体传播主张依赖时针对性核验，不得让不需要出现在成片中的证明文件无故阻塞创意。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
