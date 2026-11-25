@@ -135,7 +135,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 
 
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R28 / Stage29 (2026-11-23)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R28 / Stage29 (2026-11-23)
 
 - Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R28.md`
 - Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_29_CODEX_MCP_FULL_WRITE_ACCEPTANCE_AND_INDEX_RECONCILIATION.md`
@@ -204,7 +204,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - 当前阻塞：匠仓十周年盛典本地素材仅完成只读目录清点；全量分析与独立工作副本尚未获用户授权。详见 R01。
 
 
-## GLOBAL-HANDOFF-OPS-001 current pointer — R34 / Stage35 (2026-11-25)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R34 / Stage35 (2026-11-25)
 
 - Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md`
 - Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md`
@@ -213,7 +213,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - The feature branch remains unmerged. `PROJECT_REGISTRY.md` is canonical during registry transition; `registry.json` remains shadow-only. Full ChatGPT UI background capture is NOT IMPLEMENTED.
 
 
-## GLOBAL-HANDOFF-OPS-001 current pointer — R35 / Stage36 (2026-11-25)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R35 / Stage36 (2026-11-25)
 
 - Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md`
 - Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_36_BRANCH_REVIEW_AND_PR.md`
