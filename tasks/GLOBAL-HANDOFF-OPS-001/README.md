@@ -4,9 +4,9 @@
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Status: ACTIVE
 - Working branch: feat/ai-task-hub-bootstrap-2026-11-25 (not merged)
-- Latest snapshot: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md
-- Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md
-- Latest new-chat package: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md
+- Latest snapshot: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md
+- Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_36_BRANCH_REVIEW_AND_PR.md
+- Latest new-chat package: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R35.md
 
 ## Current state (2026-11-25)
 - ChatGPT GitHub Connector write/read-back: VERIFIED on an isolated test branch; do not conflate with Codex MCP.
@@ -21,3 +21,5 @@
 
 ## Protection
 Do not initialize/reset the curated HQ archive. Preserve all other Tasks, historical snapshots, n8n assets, production data and Codex global security policy.
+
+- Latest review: Stage36; branch remains unmerged. Check the live PR state and obtain approval before merge.
