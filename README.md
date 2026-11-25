@@ -204,3 +204,15 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - After the new archive commits, Project Sources must replace PROJECT_REGISTRY.md, README.md and CHANGELOG.md, and add Stage33, R32 and the R32 new-chat package. Until the Project Sources management UI update and final read-back, overall status remains CONDITIONAL.
 - Mac root/Task mirrors for Registry/README/CHANGELOG, R32, Stage33 and R32 package passed 9/9 Blob SHA write-after-read-back checks (VERIFIED). The 23-file Project Sources update package is prepared and ZIP integrity checked; actual Sources UI deployment and final read-back remain pending. TaskHubMirror is a separate Git clone and does not automatically update HQ archives or Project Sources.
 - Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. n8n remains paused as a go-live dependency. Full-account background chat monitoring/automatic saving remains NOT IMPLEMENTED.
+
+
+## GLOBAL-HANDOFF-OPS-001 authoritative pointer — R33 / Stage34 (2026-11-25)
+
+- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; historical R28 / Stage29 ownership remains `全领域专家` and is preserved.
+- Task ID: `GLOBAL-HANDOFF-OPS-001`.
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R33.md`.
+- Latest stage record: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_34_FINAL_CONSISTENCY_AND_SOURCES_REFRESH.md`.
+- Latest new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R33.md`.
+- Main workflow: ChatGPT GitHub tools plus Mac Remote explicit dual archive; Codex handles engineering; GitHub MCP is optional; n8n is paused as a go-live dependency.
+- Project Sources: previous 23 sources were verified against the pre-update main tree. This archive changes three navigation files and adds three handoff files; replace/add those six files in Project Sources, then verify all 26 source Blob SHAs before declaring FULL PASS.
+- Full-account background chat listening and automatic saving remain NOT IMPLEMENTED.
