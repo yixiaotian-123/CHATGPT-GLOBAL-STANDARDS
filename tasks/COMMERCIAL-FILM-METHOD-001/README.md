@@ -6,8 +6,8 @@
 - Target ChatGPT Project: 商业短片创作方法研究与实战（用户报告已设置并运行双对话；证据状态SOURCE_REPORTED）
 - Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
-- Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R02.md
-- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_07_S08_MAP_MIRROR_AUDIT_ASSET_INVENTORY.md
+- Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R04.md
+- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_08B_SCREENSPACE_BLOCKING_DIAGRAM.md
 - New-chat package: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL-HANDOFF-COMMERCIAL-FILM-METHOD-001_NEW_CHAT_PACKAGE_2026-11-25_R01.md
 
 ## Objective
@@ -37,12 +37,11 @@
 - 2026-11-25 Stage07：S08 16镜Markdown灯光行结构化映射并保留源行；原片29帧抽取及SHA校验；S14/S26-S30镜面审查；20项候选资产身份登记（无批准AssetVersion）；生成S04 R0.2.1候选合同，16/16 Shot/Continuity及两组Sequence结构验证通过。无实际媒体生成。Stage07报告与镜面审计已归档；R02交接快照已归档。候选合同及S08/资产/源帧Manifest使用gzip+base64分段归档，并提供SHA清单。
 
 ## Next
-1. 复核S26相邻帧，确定解剖学左右手及镜子/软管持有关系。
-2. 绘制S14/S26-S30摄影机/演员/镜面Blocking图，以实物或简易3D预演验证反射。
-3. 取得真实产品正反面高清图及明确授权范围，再建立产品AssetVersion。
-4. 建立最小人物/服装/镜面/场景视觉资产。
-5. 为剩余20镜分批补齐S09/S08，再扩展完整36镜S04。
-6. 资产批准后，用明确模型/版本测试高风险镜面镜头。
+1. 扩展S14、S29/S30镜面与空间审查。
+2. 取得真实产品正反面高清图和明确授权范围，之后才建立产品AssetVersion。
+3. 建立最小必要人物/服装/镜面/场景视觉资产。
+4. 为剩余20镜分批补齐S09/S08，扩展完整36镜S04。
+5. 资产批准后，以明确模型/版本测试高风险镜面镜头。
 
 - 2026-11-25 Stage08：复核原片与V1.2-R1，纠正S26右食指点涂/左手持管/丈夫画外持镜；S26→S27持镜人未变化；S28保留镜中面部检查语义。S04内部版本0.2.2候选，16/16 Shot/Continuity通过。报告、纠错审计及Stage08快照已归档。
 - 2026-11-25 Stage08B：完成S26/S27/S28屏幕空间Blocking SVG（XML parse通过；非比例、非3D测量图）。SVG、Stage08B记录、R04交接快照已归档；S04纠错候选6段压缩归档和manifest已刷新并回读。
