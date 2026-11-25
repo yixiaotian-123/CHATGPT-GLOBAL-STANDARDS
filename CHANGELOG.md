@@ -1,3 +1,19 @@
+## 1.42.0 — 2026-11-25 (Stage46; R42 natural pickup and navigation closure)
+
+### Verified
+- Stage45 / R42 merge commit: `103974d0363907317fbf04d8744a8d1ccd05288e`.
+- Mac LaunchAgent naturally picked up Stage45 at 22:22:15: before=`5c0fd997...`, after=`103974d...`.
+- At 22:33:12 Mac HEAD and origin/main both equaled `103974d...`, worktree clean; LaunchAgent runs=44, last exit=0.
+- Stage44 natural pickup remains VERIFIED at 20:08:45.
+- Project Sources 25/25 readable; Stage42 raw-byte audit 22/22 exact GitHub-backed Blob SHA matches; three historical sources retained. No re-upload.
+
+### Remaining
+- Independent new-chat acceptance remains UNVERIFIED.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- Preserve all historical handoffs, other Tasks, Project Sources, HQ archives, personal n8n assets, production data and Codex security policy.
+
 ## 1.41.0 — 2026-11-25 (Stage45; natural sync verification and R42 handoff)
 
 ### Added
