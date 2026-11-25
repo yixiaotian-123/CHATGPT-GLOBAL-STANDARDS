@@ -1,9 +1,8 @@
 ## AI-Task-Hub transition — 2026-11-25
 
 Task Hub bootstrap and sync feasibility audit are under review on branch `feat/ai-task-hub-bootstrap-2026-11-25`; not merged to main.
-Read `AGENTS.md`, `CHATGPT_HANDOFF_POLICY.md`, `PROJECTS.md`, `registry.json`, and `SYNC_ARCHITECTURE.md`.
-During transition `PROJECT_REGISTRY.md` remains authoritative; `registry.json` is a shadow index.
-ChatGPT GitHub create/update/commit/read-back passed on an isolated branch. Full ChatGPT UI conversation background capture is not implemented. Mac mirror automation awaits GitHub CLI login and a separate clone.
+Read `AGENTS.md`, `CHATGPT_HANDOFF_POLICY.md`, `PROJECTS.md`, `registry.json`, and `SYNC_ARCHITECTURE.md`. During transition, also read `PROJECT_REGISTRY.md`, which remains authoritative; `registry.json` is a shadow index.
+ChatGPT GitHub create/update/commit/read-back passed on an isolated branch. Mac GitHub CLI authentication and a dedicated launchd mirror are deployed; the 15-minute schedule and dirty-worktree guard have been observed/tested. Automatic pickup of a new main commit is still pending review/merge. Full ChatGPT UI conversation background capture is not implemented.
 
 # CHATGPT-GLOBAL-STANDARDS
 
@@ -28,6 +27,11 @@ ChatGPT GitHub create/update/commit/read-back passed on an isolated branch. Full
 | `CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md` | GitHub connection, Project Sources and new-chat acceptance |
 | `PROJECT_ONBOARDING_TEMPLATE.md` | Standard project setup checklist |
 | `KNOWLEDGE_UPDATE_TEMPLATE.md` | Evidence-based knowledge update proposal |
+| `AGENTS.md` | Account-wide Task Hub agent rules (feature branch under review) |
+| `CHATGPT_HANDOFF_POLICY.md` | Proactive sync and cross-chat handoff policy |
+| `PROJECTS.md` / `registry.json` | Shadow Task navigation and machine-readable registry |
+| `SYNC_ARCHITECTURE.md` | Verified sync capabilities, deployment state and limitations |
+| `PROJECT_INHERITANCE_INSTRUCTION.md` | Short instruction to inherit Task Hub rules in each Project |
 | `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` | Original CHATGPT-GLOBAL-001 deployment handoff |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md` | Previous GLOBAL-HANDOFF-OPS-001 handoff snapshot (preserved) |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R03.md` | Previous GLOBAL-HANDOFF-OPS-001 handoff snapshot (preserved) |
