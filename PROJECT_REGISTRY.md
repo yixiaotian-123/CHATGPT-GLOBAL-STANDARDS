@@ -1,13 +1,13 @@
 # 项目与任务注册表
 
-**版本：** 1.4.2  
+**版本：** 1.4.3  
 **更新日期：** 2026-11-25
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | ACTIVE / FEATURE_BRANCH_REVIEW（2026-11-25）。R28/Stage29历史Project归属「全领域专家」保留；当前Project迁移记录见Stage32。ChatGPT GitHub Connector独立分支写入/回读VERIFIED；Mac launchd 900秒任务、dirty-worktree保护（退出16）及隔离仓库non-fast-forward保护（退出19）VERIFIED。生产main新Commit自动拉取待审查合并后验证。全账号ChatGPT UI后台聊天捕获NOT IMPLEMENTED。`PROJECT_REGISTRY.md`仍为迁移期权威人工索引，`registry.json`为shadow。当前交接指针：R35 / Stage36 / R35新聊天包，详见`tasks/GLOBAL-HANDOFF-OPS-001/README.md`。PR审查状态须动态读取；未获批准不得合并。 |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | `GLOBAL-HANDOFF-OPS-001` | 全局交接中枢运行能力审计与闭环完善；与 `CHATGPT-GLOBAL-001` 关联但独立 | ACTIVE / FEATURE_BRANCH_REVIEW（2026-11-25）。R28/Stage29历史Project归属「全领域专家」保留；当前Project迁移记录见Stage32。ChatGPT GitHub Connector独立分支写入/回读VERIFIED；Mac launchd 900秒任务、dirty-worktree保护（退出16）及隔离仓库non-fast-forward保护（退出19）VERIFIED。生产main新Commit自动拉取待审查合并后验证。全账号ChatGPT UI后台聊天捕获NOT IMPLEMENTED。`PROJECT_REGISTRY.md`仍为迁移期权威人工索引，`registry.json`为shadow。当前交接指针：R36 / Stage37 / R36新聊天包，详见`tasks/GLOBAL-HANDOFF-OPS-001/README.md`。PR #1仍为DRAFT/OPEN/NOT MERGED；CI检查需动态核验，零检查不等于通过；未获批准不得转Ready或合并。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
