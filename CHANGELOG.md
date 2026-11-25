@@ -1,3 +1,22 @@
+## 1.30.0 — 2026-11-25 (feature branch; not merged)
+
+### Updated
+- Corrected Task Hub operational documentation after Mac GitHub CLI login and LaunchAgent deployment.
+- Advanced GLOBAL-HANDOFF-OPS-001 pointers to R34 / Stage35 in the Task README, machine-readable shadow registry and human-readable PROJECT_REGISTRY.
+- Clarified that PROJECT_REGISTRY remains authoritative while registry.json is shadow-only.
+- Updated start-of-task rules to read PROJECT_REGISTRY during the transition.
+
+### Verification
+- Mac LaunchAgent `com.jitaji.github-authoritative-mirror` is loaded with RunAtLoad and a 900-second interval.
+- A later approximately 15-minute scheduled run was observed; local main HEAD matched remote main.
+- Dirty-worktree guard test exited 16 and refused to modify the mirror; test probe was removed and the worktree returned clean.
+- New remote main-commit pickup remains pending because the Task Hub feature branch has not been merged.
+- Full account-wide ChatGPT UI conversation background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No changes to GLOBAL_STANDARDS.md, other Task content, historical records, n8n assets, production data or Codex global approval settings.
+- No merge to main or deletion of branches.
+
 ## 1.29.0 — 2026-11-25 (feature branch; not merged)
 
 - Added proactive in-chat archive rules, Task Hub navigation, sync architecture, Project inheritance instruction, Stage33, R32 and R32 new-chat package.
