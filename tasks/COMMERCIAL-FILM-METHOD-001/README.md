@@ -7,7 +7,7 @@
 - Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
 - Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R01.md
-- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_02_S04_DIRECTOR_INTEGRATION_R0.1.md
+- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_03_TERMINAL_STANDARD_AND_SKILL_AUDIT_R0.1.md
 - New-chat package: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL-HANDOFF-COMMERCIAL-FILM-METHOD-001_NEW_CHAT_PACKAGE_2026-11-25_R01.md
 
 ## Objective
@@ -25,9 +25,12 @@
 - S04导演整合R0.1已完成：16/16 ShotContract、16/16 ContinuityContract通过现有validator；A/B两组sequence均0 findings；S04 SkillResult结构验证通过。实际Codex独立Runtime及图像/视频生成尚未执行，不能视为真实视觉质量通过。阶段记录：`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_02_S04_DIRECTOR_INTEGRATION_R0.1.md`。
 - AIFILM工作区有大量未提交修改和未跟踪文件，必须保护。
 
+
+- 2026-11-25 Stage03：已建立终局质量标准、现有Skill能力审计及终局能力-Skill映射矩阵R0.1；本地文件已回读，GitHub归档分支已写入并回读。63份指定范围Skill清单；S04未充分消费S08/S09的真实字段缺口已确认。该标准为PROPOSED，未冻结。
+
 ## Next
-1. 独立核验目标Project Sources中的原视频、V1.2-R1工作簿及关键来源文件实际可读。
-2. 审阅S04 R0.1导演交付包；必要修订另存新版本，不覆盖R0.1。
-3. 核验真实产品参考图及具体生成路径的使用授权，确定可用模型/版本后生成代表静帧。
-4. 静帧验收通过后再进行视频动作测试，并完成生成后表演、灯光、镜面和连续性验收。
-5. 与独立内容策划Task协作，选择一个非护肤品品类实战后做跨品类验证。
+1. 完成参考样片知识→制作能力全映射：六层结构、情绪字典/弧线、人物资产、逐镜执行要求。
+2. 以新版本修正S04，使每镜真实消费S08/S09完整专业方案，并补齐正式资产版本绑定规则。
+3. 核对36镜头完整覆盖与音轨/说话人证据；不把局部16镜等同完整复做。
+4. 与COMMERCIAL-FILM-CONTENT-001协作，把已确认的原创商业故事送入终局导演制作链。
+5. 完整成片制作与终局验收；不以低复杂度样片替代。
