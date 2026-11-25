@@ -13,11 +13,11 @@
       "status": "ACTIVE",
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
-      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R42.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_45_NATURAL_SYNC_AND_FINAL_CHAT_GATE.md",
-      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R42.md",
-      "mac_mirror_status": "STAGE44_NATURAL_SYNC_VERIFIED_STAGE45_PICKUP_PENDING",
-      "notes": "Stage44/PR #6 natural 900-second pickup VERIFIED: natural run 19:53:43 failed exit 18; next natural LaunchAgent run 20:08:45 SUCCESS 15m02s later, before=8ae7d42 after=5c0fd99; reflog confirms fast-forward. At 20:12:38 live remote main, local HEAD and origin/main all equal 5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33; worktree clean; LaunchAgent runs=42 last exit code=0; StartInterval=900, RunAtLoad=true. Stage45/R42 records are on a Task-scoped branch; merge and later natural pickup pending. Project Sources accepted 25/25 readable; Stage42 22/22 GitHub-backed exact Blob SHA matches, three legacy sources retained; do not re-upload. Independent new-chat acceptance UNVERIFIED. Full-account ChatGPT UI background capture NOT IMPLEMENTED. n8n paused as online dependency."
+      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R43.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_46_R42_NATURAL_PICKUP_AND_NAVIGATION_CLOSURE.md",
+      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R43.md",
+      "mac_mirror_status": "STAGE44_AND_STAGE45_NATURAL_PICKUPS_VERIFIED_MAIN_103974D",
+      "notes": "Stage44 natural LaunchAgent pickup VERIFIED 20:08:45 (8ae7d42 -> 5c0fd99). Stage45/R42 natural pickup VERIFIED 22:22:15 (5c0fd99 -> 103974d0363907317fbf04d8744a8d1ccd05288e). At 22:33:12 Mac HEAD = origin/main = Stage45 merge commit, clean worktree; LaunchAgent runs=44, last exit=0. Project Sources 25/25 readable; Stage42 raw Blob SHA audit 22/22 GitHub-backed matches; three legacy sources retained; do not re-upload. Independent new-chat acceptance UNVERIFIED. Full-account ChatGPT UI background capture NOT IMPLEMENTED. n8n paused as online dependency."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
