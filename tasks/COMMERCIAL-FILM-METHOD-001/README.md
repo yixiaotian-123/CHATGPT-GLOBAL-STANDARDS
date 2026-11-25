@@ -35,8 +35,8 @@
 - Stage06候选合同归档：原始JSON本地467,437 bytes；GitHub采用gzip+base64四段归档（part01–part04）及manifest，逐段回读一致。原先一次性写入的截断文件已删除。原始JSON SHA-256：`4473533db839f88f0a7b874ff70ab86619f963f41549fb02c0ed9343cdb4409f`；gzip SHA-256：`20c2cee68be0a485124a6203358e4fab0d67fe76cb57a0b9fcf54ccaee57fd92`。
 
 ## Next
-1. 构建16镜S08/S09→S04字段精确映射与snapshot adapter（仅在本Task目录），并做原始字段保真测试。
-2. 重看源帧，核验S14/S26-S29镜面几何、左右手、摄影机轴线和屏幕投影。
-3. 基于真实素材建立候选AssetManifest；无真实资产时标pending，不伪造版本。
-4. 为缺少上游方案的20镜分批完成S09/S08，再生成完整36镜S04合同。
-5. 使用AIFILM当前validator只读验证；真实生成质量单独验收。
+1. 将S08五个原始列映射为显式、可追溯LightingPlan字段，同时保留source_snapshot。
+2. 重看源帧，完成S14、S26-S29镜面几何、左右手、摄影机轴线和屏幕投影专项审查。
+3. 基于真实素材建立候选AssetManifest；未批准或未核权资产保持pending。
+4. 为剩余20镜分批补齐S09/S08，再扩展完整36镜S04合同。
+5. 继续只读运行现有validator；真实生成质量独立验收。
