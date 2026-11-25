@@ -1,4 +1,35 @@
-## 1.36.0 — 2026-11-25 (proposed; Task Hub Stage40 navigation reconciliation)
+## 1.37.0 — 2026-11-25 (Stage41; R38 handoff and Plus-compatible Project Sources plan)
+
+### Added
+- R38 append-only Task handoff snapshot and R38 new-chat package.
+- Stage41 post-PR #2 merge reconciliation record.
+- Combined R38 handoff source for Project Sources, containing the full R38 snapshot and full R38 new-chat package.
+
+### Corrected
+- Updated canonical PROJECT_REGISTRY to version 1.4.7 and current Task pointers to R38 / Stage41 / R38 package.
+- Reconciled root README, Task README, SYNC_ARCHITECTURE and shadow registry.json with the actual PR #2 merge state.
+- Replaced the earlier 26-file Project Sources proposal with a 25-file Plus-compatible plan: retain 20 existing non-navigation sources, replace three navigation files, and add two current handoff sources.
+
+### Verification
+- Stage41 base main HEAD: `1a49c57615eea0e2d64c7584a7fb722b31fdf332`; Tree: `279c4859443993036c3374b3ce20d8d4befc8d2f`; this is PR #2's ordinary merge commit.
+- PR #2 is CLOSED / MERGED. Mac AUTO-MIRROR local HEAD and origin/main both equal `1a49c57615eea0e2d64c7584a7fb722b31fdf332`; worktree clean. The update was manually fast-forwarded.
+- Project Sources inventory was re-read and contains 23 project-backed files.
+- Current plan has exactly 25 files. The three navigation files and two new handoff files are sourced from this Stage41 change set. The 20 retained legacy files are copied unchanged from the previous 26-file candidate package and will be checked byte-for-byte in the Mac bundle.
+- No Project Sources UI write or full 25-file source read-back has occurred; deployment is not claimed.
+
+### Remaining
+- Review and merge the Stage41 branch before treating R38 / Stage41 pointers as main.
+- User must replace three navigation files and add two handoff files in Project Sources while retaining the other 20.
+- Re-read all 25 Project Sources and compare Git Blob SHAs against the exact merged main Tree wherever a GitHub counterpart exists.
+- Observe the natural 900-second LaunchAgent pickup of the PR #2 merge separately; manual fast-forward is not natural-cycle evidence.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- GLOBAL_STANDARDS.md remains frozen and unchanged.
+- R01–R37 and Stage01–Stage40 remain immutable history; all other Task records and preservation branches remain untouched.
+- No Mac HQ historical package, n8n asset, production data, Codex global approval policy or credential was deleted or modified.
+
+## 1.36.0 — 2026-11-25 (main; Stage40 merged)
 
 ### Added
 - Stage40: independent fresh-chat dynamic takeover, post-merge Mac AUTO-MIRROR baseline check, and Project Sources stale-version audit.
@@ -17,8 +48,8 @@
 - No Project Sources management UI write was available; no upload or deployment is claimed.
 
 ### Remaining
-- Review and merge this Stage40 correction branch before treating R37 pointers as main.
-- Replace the three Project Sources navigation files, add R37 / Stage40 / R37 package, then read back and verify all 26 source files against the exact merged main Tree.
+- Stage40 PR #2 was merged to main at `1a49c57615eea0e2d64c7584a7fb722b31fdf332`; R37 / Stage40 pointers are now part of main history.
+- The planned 26-file refresh was superseded by the Plus-compatible 25-file plan in Stage41; do not upload the old 26-file ZIP.
 - Observe a natural 900-second LaunchAgent pickup of a post-merge main commit.
 - Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
 
