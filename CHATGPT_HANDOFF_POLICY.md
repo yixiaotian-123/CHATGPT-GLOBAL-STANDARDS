@@ -47,12 +47,12 @@ Never invent unknown values. Mark them `UNVERIFIED` or `NOT PROVIDED`.
 A failed or unverified write must be reported as NOT SYNCED. Never fabricate a link, commit, or successful result.
 
 ## 6. Task layout
-Each registered Task uses:
-- `tasks/<TASK-ID>/README.md`: identity, goal, status, and authoritative pointers.
-- `tasks/<TASK-ID>/notes/`: durable decisions and incremental notes.
-- `tasks/<TASK-ID>/snapshots/`: immutable handoff snapshots, stage records, and new-chat packages.
+Newly created Task-scoped records should use:
+- tasks/<TASK-ID>/README.md: identity, goal, status, and authoritative pointers.
+- tasks/<TASK-ID>/notes/: durable decisions and incremental notes.
+- tasks/<TASK-ID>/snapshots/: immutable handoff snapshots, stage records, and new-chat packages.
 
-Existing authoritative files outside this structure must be preserved. Migration may use links or navigation pointers first; do not bulk-move or duplicate historical records without a separate migration plan.
+Preserve existing historical or canonical files outside this structure at their current paths. Use navigation links or pointers first; do not move, rename, or duplicate legacy records without a separate reviewed migration plan.
 
 ## 7. Security and approval
 Never archive secrets or sensitive personal data. Do not upload confidential commercial material unless the user has authorized that specific material and destination. Ask for explicit approval before destructive changes, permission changes, production-data changes, payments, publishing, or irreversible external actions.
