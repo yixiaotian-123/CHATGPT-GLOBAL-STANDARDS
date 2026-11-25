@@ -1,9 +1,23 @@
 # GLOBAL-HANDOFF-OPS-001
+
 - Project: 全局任务交接中枢｜GLOBAL-HANDOFF-OPS
+- Task ID: GLOBAL-HANDOFF-OPS-001
 - Status: ACTIVE
 - Working branch: feat/ai-task-hub-bootstrap-2026-11-25 (not merged)
 - Latest snapshot: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md
 - Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md
 - Latest new-chat package: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md
 
-Active-chat proactive GitHub archive is the supported immediate path. Full-account background capture is not implemented. Mac mirror automation is deployed via launchd every 15 minutes; a new main-commit pickup remains pending. Do not initialize or reset the curated HQ archive.
+## Current state (2026-11-25)
+- ChatGPT GitHub Connector write/read-back: VERIFIED on an isolated test branch; do not conflate with Codex MCP.
+- Mac GitHub CLI authenticated; dedicated main clone at `~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS`.
+- launchd `com.jitaji.github-authoritative-mirror`: loaded, RunAtLoad, 900-second interval.
+- Dirty-worktree guard: VERIFIED (exit 16; refuses to modify dirty mirror).
+- Non-fast-forward divergence guard: VERIFIED in disposable bare-repository simulation (exit 19; local HEAD and local-only commit preserved; remote-only commit not applied).
+- Scheduled pickup of a new commit on production main: UNVERIFIED; awaiting reviewed PR merge.
+- Full-account ChatGPT UI background capture: NOT IMPLEMENTED.
+- `PROJECT_REGISTRY.md` remains authoritative; `registry.json` remains shadow-only.
+- Feature branch has not been merged to main.
+
+## Protection
+Do not initialize/reset the curated HQ archive. Preserve all other Tasks, historical snapshots, n8n assets, production data and Codex global security policy.
