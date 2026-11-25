@@ -2,7 +2,7 @@
 
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Audit date: 2026-11-25
-- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in a disposable bare-repository simulation (exit 19); production-main scheduled pickup of a new commit UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
+- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in a disposable bare-repository simulation (exit 19); Stage39 post-merge manual kickstart pickup VERIFIED; AUTO-MIRROR matched origin/main at Stage40 baseline d3a28bf6641e9ab0cbff5a414413e8785a4df74e with clean worktree; natural 900-second pickup of the post-merge main commit UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
 
 ## 1. Current operating architecture
 
@@ -30,7 +30,7 @@
 - Script: ~/bin/github-authoritative-mirror-sync.sh.
 - Schedule: StartInterval=900 (15 minutes) and RunAtLoad=true.
 - The LaunchAgent is loaded. A successful RunAtLoad/manual kickstart run and a later approximately 15-minute scheduled run were observed in the log.
-- Latest direct check: AUTO-MIRROR main HEAD and origin/main both equal d66471d634ad867814d6ad14239099cc98ffd93f; worktree clean.
+- Stage40 direct check (2026-11-25): AUTO-MIRROR main HEAD and origin/main both equal d3a28bf6641e9ab0cbff5a414413e8785a4df74e; worktree clean.
 - Dirty-worktree guard was tested with a temporary untracked file: script exited 16, logged refusal, made no changes, and the probe was removed.
 - Non-fast-forward divergence guard was tested in a disposable bare-repository simulation: script exited 19; local HEAD and local-only commit were preserved; remote-only commit was not applied. This verifies the guard logic in the simulation, not an end-to-end scheduled LaunchAgent run against a divergent disposable clone.
 - Script requires expected origin and main branch, a clean worktree, and uses git fetch plus git merge --ff-only. It never resets, cleans or force-pushes.
@@ -40,9 +40,9 @@
 
 ### Remaining Mac acceptance gates
 
-- UNVERIFIED: a new remote commit on production main has not yet been observed arriving through the 15-minute LaunchAgent interval. The feature branch is intentionally not pulled into the main-only mirror.
+- UNVERIFIED: the post-Stage39 merge commit has not yet been observed arriving through a natural 15-minute LaunchAgent interval. Stage39's manual kickstart pickup succeeded; that is not evidence of natural-cycle pickup.
 - UNVERIFIED: end-to-end LaunchAgent behavior against a divergent disposable clone has not been exercised; the guard logic itself passed the bare-repository simulation above.
-- The scheduled mirror is GitHub-to-Mac only; it does not capture ChatGPT conversations or pull an unmerged feature branch.
+- The scheduled mirror is GitHub-to-Mac only; it does not capture ChatGPT conversations or pull an unmerged feature branch into main.
 
 ## 4. Automation and background-capture boundary
 
@@ -57,8 +57,8 @@
 - PROJECT_REGISTRY.md remains the authoritative human-readable registry during transition.
 - registry.json and PROJECTS.md are shadow navigation aids and are not canonical.
 - Unresolved identity conflicts, provisional Task IDs, local-only Tasks and unassigned project rows must be reconciled before registry cutover.
-- Task Hub bootstrap is on feat/ai-task-hub-bootstrap-2026-11-25; PR #1 remains OPEN/DRAFT/NOT MERGED. Current head was reconciled with main and is CLEAN/MERGEABLE; read live PR state before acting. Zero CI checks is not a pass. Explicit user approval is required before merge.
-- Stage37 records the latest review baseline; the PR head will move when subsequent branch commits are added.
+- Task Hub bootstrap PR #1 was merged to main with ordinary merge commit 31aabd9f684ed21fecdf5fedf29017141d8dd2f5. The pre-merge report had zero CI checks/workflow runs; do not describe CI as passing.
+- Stage40 navigation reconciliation is proposed on branch `fix/global-handoff-ops-001-stage40-navigation-2026-11-25`; inspect the live PR state before treating R37 / Stage40 as merged into main. PROJECT_REGISTRY.md remains canonical; registry.json and PROJECTS.md remain shadow navigation aids.
 
 ## 6. Future full-capture architecture
 
@@ -70,10 +70,18 @@ If the user wants true event-driven capture, use a documented ChatGPT conversati
 - No modifications to other Tasks, production data, n8n personal assets or Codex global approval policy.
 - Keep ChatGPT GitHub Connector, Codex GitHub MCP, Mac Remote and Project Sources as independent evidence channels.
 
-
-## 8. Stage38 current runtime update
+## 8. Historical runtime note — Stage38 (2026-11-25)
 
 - The LaunchAgent script now targets the separate clean AUTO-MIRROR clone and sets its repository transport to HTTP/1.1; the original clone and its other-Task untracked media remain untouched.
 - A manual LaunchAgent kickstart completed with exit code 0 and logged SUCCESS against the clean clone.
-- The periodic 900-second production-main pickup test remains UNVERIFIED until PR #1 is approved and merged and a new main commit is observed through the scheduled interval.
-- PR #1 current reconciled head: cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; zero CI checks and zero reviews.
+- At Stage38, periodic 900-second production-main pickup remained UNVERIFIED because PR #1 had not yet been approved and merged.
+- PR #1 Stage38 reconciled head: cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; zero CI checks and zero reviews.
+
+## 9. Stage39 / Stage40 post-merge evidence (2026-11-25)
+
+- Stage39 records PR #1 merged to main at 31aabd9f684ed21fecdf5fedf29017141d8dd2f5; the PR was CLOSED / MERGED on live read-back.
+- The LaunchAgent manual kickstart fetched the merged main commit; local AUTO-MIRROR HEAD equaled origin/main, worktree clean, and the run exited 0. This is an on-demand trigger, not proof of a natural 900-second pickup.
+- Stage40 directly checked the AUTO-MIRROR at main HEAD d3a28bf6641e9ab0cbff5a414413e8785a4df74e; local HEAD and origin/main matched and the worktree was clean.
+- Stage40's independent new-chat dynamic takeover read the four main governance entry files, dynamically discovered and read R36 / Stage39 / R36 package, and restored the correct Task identity.
+- Project Sources contained 23 files. The Sources Registry was 1.4.0 versus main 1.4.5; Sources README and CHANGELOG also differed. The latest R36 / Stage39 / R36 package were absent. A full 23-file Blob-SHA audit was not performed in Stage40.
+- Project Sources UI refresh and complete source read-back remain pending. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
