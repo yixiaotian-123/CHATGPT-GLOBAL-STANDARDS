@@ -2,7 +2,7 @@
 
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Audit date: 2026-11-25
-- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in a disposable bare-repository simulation (exit 19); Stage39 manual kickstart pickup VERIFIED; Stage41 direct check after PR #2 merge found AUTO-MIRROR HEAD = origin/main = 1a49c57615eea0e2d64c7584a7fb722b31fdf332 with clean worktree (manual fast-forward); natural 900-second pickup of the PR #2 merge remains UNVERIFIED; Project Sources 23-file inventory VERIFIED and 25-file Plus-compatible refresh prepared but UI deployment BLOCKED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
+- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in disposable bare-repository simulation (exit 19); current AUTO-MIRROR local HEAD = origin/main = live remote main = 8ae7d42655467c186ac66ebe277846a95c43a317 with clean worktree at 19:42; StartInterval=900; natural PR #5 pickup UNVERIFIED due un-attributed 19:19 reflog fast-forward and intermittent fetch failures (exit 18); Project Sources 25/25 readable and Stage42 22/22 Blob SHA audit retained; independent new-chat acceptance UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
 
 ## 1. Current operating architecture
 
@@ -96,3 +96,17 @@ If the user wants true event-driven capture, use a documented ChatGPT conversati
 - The new handoff additions are the Stage41 record and a combined R38 source containing the complete R38 snapshot and complete R38 new-chat package. GitHub continues to store R38 snapshot and R38 package as separate immutable files.
 - Project Sources UI upload has not been performed; deployment remains BLOCKED until the user applies the five-file delta. Full 25-file read-back / Blob-SHA verification remains UNVERIFIED.
 - Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+
+## 11. Stage44 / R41 final navigation and sync audit (2026-11-25)
+
+- Stage44 base main: `8ae7d42655467c186ac66ebe277846a95c43a317`; PR #5 had merged R40 / Stage43.
+- R41 / Stage44 / R41 new-chat package are append-only Task records; do not overwrite R40 / Stage43 history.
+- Current Project Sources remains a 25-file accepted snapshot: 25/25 readable; Stage42 raw-byte audit 22/22 GitHub-backed exact Blob matches; three historical sources retained. No re-upload.
+- At 19:42, AUTO-MIRROR local HEAD, origin/main and live remote refs/heads/main all matched 8ae7d42655467c186ac66ebe277846a95c43a317; worktree clean.
+- LaunchAgent StartInterval=900 and RunAtLoad=true. The script enforces main, expected origin, clean worktree and fast-forward-only; it does not reset or clean.
+- Natural fetch failures: 18:17:39, 18:34:31, 19:05:56 and 19:37:28 (exit 18). Latest error: Empty reply from server.
+- Reflog fast-forward at 19:19:43 has no proven process attribution. The 19:20:58 SUCCESS already started at 8ae7d42 and is not evidence that the run picked up PR #5. Natural PR #5 pickup remains UNVERIFIED.
+- Do not change the 900-second interval or safety guards merely to force a pass. After Stage44 merge, verify a later unassisted natural run; if it fails, preserve the error and leave the gate UNVERIFIED.
+- Independent new-chat acceptance remains UNVERIFIED until a genuinely separate conversation executes the R41 package and returns evidence.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED; Project Sources do not auto-sync from GitHub; Codex GitHub MCP and ChatGPT GitHub Connector remain separate evidence channels.
