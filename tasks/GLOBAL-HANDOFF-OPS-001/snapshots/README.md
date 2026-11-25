@@ -2,4 +2,4 @@
 
 Store immutable, timestamped handoff snapshots, stage records, and new-chat packages for this Task here. Never overwrite a prior snapshot. Every archive must be read back from GitHub and include its commit and Blob SHA in the task index.
 
-Existing R01–R34 and Stage01–Stage35 records remain at their current canonical paths during the bootstrap. Migration or duplication requires a separate reviewed plan.
+Existing R01–R35 and Stage01–Stage36 records remain at their current canonical paths during the bootstrap. Migration or duplication requires a separate reviewed plan.
