@@ -45,3 +45,6 @@
 
 - 2026-11-25 Stage08：复核原片与V1.2-R1，纠正S26右食指点涂/左手持管/丈夫画外持镜；S26→S27持镜人未变化；S28保留镜中面部检查语义。S04内部版本0.2.2候选，16/16 Shot/Continuity通过。报告、纠错审计及Stage08快照已归档。
 - 2026-11-25 Stage08B：完成S26/S27/S28屏幕空间Blocking SVG（XML parse通过；非比例、非3D测量图）。SVG、Stage08B记录、R04交接快照已归档；S04纠错候选6段压缩归档和manifest已刷新并回读。
+
+- 2026-11-25 Stage08B：S26/S27/S28屏幕空间Blocking SVG完成，XML parse PASS；非比例示意，未做3D/物理验证。
+- 2026-11-25 Stage08C：重审S14/S29/S30。S14独立圆角矩形镜，holder/mount unknown；S29镜中妻子局部在右，握镜手不在画面；S30丈夫左、妻子右，丈夫一手举镜，解剖学左右未知。S04内部版本0.2.3候选，16/16 Shot/Continuity及两组Sequence均PASS；候选6段归档及manifest已刷新并回读。
