@@ -1,10 +1,10 @@
 ## AI-Task-Hub current status — 2026-11-25
 
 PR #1 through PR #5 have been merged to main. Current verified main HEAD is `8ae7d42655467c186ac66ebe277846a95c43a317` (Tree `147949dc979cbd47e15a94a9ffd8a71390c1605d`).
-`PROJECT_REGISTRY.md` is the canonical human-readable registry. `registry.json` and `PROJECTS.md` remain shadow navigation aids; the GLOBAL-HANDOFF task's shadow pointer is being reconciled to R41 / Stage44.
+`PROJECT_REGISTRY.md` is the canonical human-readable registry. `registry.json` and `PROJECTS.md` remain shadow navigation aids; the GLOBAL-HANDOFF task's R41 / Stage44 pointers have been reconciled.
 Project Sources is an accepted static snapshot: 25/25 files readable; 22/22 GitHub-backed sources matched exact Blob SHA at the Stage42 baseline; three historical sources retained. **Do not ask the user to re-upload, replace, or re-deploy Project Sources.**
 Mac AUTO-MIRROR was directly observed at local HEAD = origin/main = live remote main = `8ae7d42655467c186ac66ebe277846a95c43a317`, with a clean worktree. LaunchAgent remains configured for 900 seconds. Natural fetch failures occurred at 18:17:39, 18:34:31, 19:05:56 and 19:37:28 (exit 18). The 19:19:43 reflog fast-forward cannot be attributed to the LaunchAgent; the 19:20:58 SUCCESS was already at the target commit. Natural pickup of PR #5 is therefore UNVERIFIED.
-R41 / Stage44 navigation reconciliation is proposed on branch `feat/global-handoff-ops-001-stage44-final-acceptance-2026-11-25`; check the live PR and main read-back before treating the navigation updates as production state. Independent new-chat acceptance remains UNVERIFIED. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
+R41 / Stage44 navigation reconciliation merged through PR #6 at `33374c621e440c616749e6d07ffb88d909bc71f2`; all nine changed files were fetched back from main. Independent new-chat acceptance remains UNVERIFIED. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 
@@ -277,7 +277,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R41.md`
 - Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_44_FINAL_NAVIGATION_AND_SYNC_AUDIT.md`
 - New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R41.md`
-- Stage44 base main: `8ae7d42655467c186ac66ebe277846a95c43a317`; navigation PR is pending review/merge.
+- Stage44 navigation PR #6 merged to main at `33374c621e440c616749e6d07ffb88d909bc71f2`.
 - Project Sources remains accepted at 25 files; do not request re-upload.
 - Mac mirror equals current main and is clean; PR #5 natural 900-second pickup remains UNVERIFIED because the reflog fast-forward cannot be attributed to LaunchAgent.
 - Independent new-chat acceptance remains UNVERIFIED.
