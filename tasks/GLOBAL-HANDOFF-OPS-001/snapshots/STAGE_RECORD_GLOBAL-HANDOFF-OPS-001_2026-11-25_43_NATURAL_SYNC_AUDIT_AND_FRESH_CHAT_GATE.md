@@ -1,64 +1,64 @@
-# GLOBAL-HANDOFF-OPS-001｜Stage43：自然同步审计与独立新聊天接管门槛
+# GLOBAL-HANDOFF-OPS-001｜Stage43：自然同步审计与独立新聊天验收门槛
 
 - Task ID：GLOBAL-HANDOFF-OPS-001
 - Project：全局任务交接中枢｜GLOBAL-HANDOFF-OPS
 - Date：2026-11-25
 - Previous handoff：R39 / Stage42
-- Previous main HEAD：`6507dee1d13333948719e2096d5fe4a3d3f109ec`
-- New stage：Stage43
-- New handoff：R40
+- Current handoff：R40
+- Production branch：main
+- Stage43 preparation branch：`feat/global-handoff-ops-001-stage43-natural-sync-audit-2026-11-25`
+- Stage43 base main HEAD：`6507dee1d13333948719e2096d5fe4a3d3f109ec`
 
-## GitHub main — VERIFIED
+## 1. 本阶段目标
+审计Mac LaunchAgent真实自然运行证据，修复PR #4合并后的导航陈旧问题，保护并更新Mac HQ本地索引，明确独立新聊天验收门槛。不得把人工操作冒充自然调度成功，也不得把当前聊天冒充独立新聊天。
 
-- PR #4 CLOSED / MERGED，merge commit：`6507dee1d13333948719e2096d5fe4a3d3f109ec`；Tree `092983c50474f23c9c0a34e8b328fc8b6da8a515`。
-- 动态读取并核对13份权威文件：GLOBAL_STANDARDS、AGENTS、CHATGPT_HANDOFF_POLICY、PROJECTS、PROJECT_REGISTRY、README、CHANGELOG、SYNC_ARCHITECTURE、registry.json、Task README、R39快照、Stage42、R39新聊天包。
-- R39/Stage42已合并，但合并后的README、PROJECT_REGISTRY及Task README仍残留待合并状态。本Stage43将纠正。
-- GLOBAL_STANDARDS冻结文件保持不变，Blob SHA：`1038bdc805f8caa6086624571851804848ab2526`。
+## 2. GitHub权威状态 — VERIFIED
+- PR #4 CLOSED / MERGED，merge commit：`6507dee1d13333948719e2096d5fe4a3d3f109ec`；Tree：`092983c50474f23c9c0a34e8b328fc8b6da8a515`。
+- 动态读取main的治理入口、Task README、R39快照、Stage42记录及R39新聊天包。
+- main中PROJECT_REGISTRY、README、Task README仍指向合并前R39候选状态，需要Stage43修复。
+- `GLOBAL_STANDARDS.md` Blob保持 `1038bdc805f8caa6086624571851804848ab2526`，冻结规范未修改。
 
-## Mac AUTO-MIRROR — MIXED EVIDENCE
+## 3. Project Sources — VERIFIED，作为已验收快照保留
+- 25/25来源实际读取。
+- 22/22有GitHub对应文件的来源，在Stage42基线main `9bf90a3153db02a8bebea936229b000df9ea1c07` 上精确匹配Git Blob SHA。
+- 三份历史来源 `R28快照.md`、`R28新聊天完整接管包.md`、`Stage29阶段记录.md` 无当前仓库同名对应文件，保留为历史来源。
+- 不再要求用户重新上传、替换或重复部署Sources。后续GitHub导航更新不触发Sources再次上传。
 
-### VERIFIED
-- 人工快进后本地HEAD = origin/main = `6507dee1d13333948719e2096d5fe4a3d3f109ec`，工作区干净。
-- 19:12人工Git fetch重试成功（exit 0），HTTPS访问github.com返回200；HEAD与origin/main一致，merge显示Already up to date。该操作是人工重试，不属于自然周期。
+## 4. Mac AUTO-MIRROR — 当前一致性VERIFIED；自然周期存在间歇失败
+- LaunchAgent：`com.jitaji.github-authoritative-mirror`；StartInterval：900秒。
+- 脚本：`~/bin/github-authoritative-mirror-sync.sh`；日志：`~/Library/Logs/TaskHubMirror/sync.log`。
+- 脚本保护：仅main分支、固定origin、工作区必须clean、只fetch及fast-forward；失败时不reset、不clean、不覆盖本地修改。
+- 自然运行成功：16:29:29、16:31:07、16:46:09、17:01:11、17:16:12、17:31:14、17:46:16、18:01:17。17:31:14自然拾取PR #2 merge。
+- 自然运行失败：18:17:39、18:34:31、19:05:56，均为Git fetch网络超时，脚本退出码18。
+- 18:49:33自然运行成功，但在PR #4合并前，拾取的是9bf90a3，不证明PR #4自然拾取。
+- 19:12人工fetch成功（exit 0），HTTPS HEAD返回200；人工操作不是自然调度证据。
+- 人工快进后Mac镜像HEAD与origin/main均为 `6507dee1d13333948719e2096d5fe4a3d3f109ec`，工作区clean。
+- 19:07 LaunchAgent显示not running / last exit code 18，plist仍配置900秒周期。
+- 判断：自动同步机制已部署且历史自然成功已验证，但近期网络fetch存在间歇超时，不能验收为稳定无故障。
+- 已安排一次性后续检查，预定19:24:24 Asia/Singapore，automation ID `6b06c2989518819199f38680f004d976`。任务尚未运行；必须读取其实际结果及Mac日志后才能判断PR #4是否自然拾取。
 
-### OBSERVED_ONCE / NATURAL SCHEDULE
-- LaunchAgent：`com.jitaji.github-authoritative-mirror`；StartInterval=900秒。
-- sync.log记录自然周期成功：16:29:29、16:31:07、16:46:09、17:01:11、17:16:12、17:31:14、17:46:16、18:01:17；其中PR #2合并后的1a49c57于17:31:14自然快进成功。
-- 自然周期18:17:39、18:34:31、19:05:56出现Git fetch超时并退出18。
-- 自然周期18:49:33成功，但当时远端仍为9bf90a3，早于PR #4，不能证明PR #4拾取。
-- 因此PR #4合并后最近一次自然周期未通过，日志记录19:05:56网络Recv failure / Operation timed out。
-- DNS解析成功；19:12 HTTPS HEAD返回200；人工git fetch随后成功。这支持间歇性网络超时判断，但不能证明长期稳定。
-- 最近检查LaunchAgent state为not running、last exit code 18；StartInterval仍为900秒。
-- 已创建一次性复核任务，计划于2026-11-25 19:24:24（Asia/Singapore）检查自然周期日志、退出码、HEAD及工作区。计划创建不等于运行成功，结果待回报。
+## 5. Mac HQ本地归档 — VERIFIED
+- 更新前备份根任务索引、Task本地索引、Task README。
+- 备份目录：`~/Desktop/HQ/00_全局交接中枢/历史版本保留/2026-11-25_before-R39-Stage42-index-6507dee`；三份备份SHA-256已记录。
+- R39快照、R39新聊天包、Stage42阶段记录已复制进Task档案。
+- 根任务索引及Task本地索引已更新；Task README已更新并回读，修正合并后陈旧状态。
+- Mac AUTO-MIRROR HEAD与origin/main一致，工作区clean。
 
-## Curated Mac HQ — VERIFIED
-- 写前备份：`~/Desktop/HQ/00_全局交接中枢/历史版本保留/2026-11-25_before-R39-Stage42-index-6507dee`。
-- 根任务索引、Task本地索引及Task README已备份，备份SHA-256已读取。
-- 根任务索引、Task本地索引及Task README已更新至R39 / Stage42；R39快照、Stage42记录和R39新聊天包已复制至本地档案。
-- 写后SHA-256已读取；Task README再次修正为PR #4已合并状态。
-- 本Stage43的R40及Stage43文件待合并后再追加到Mac HQ，不覆盖R39 / Stage42历史。
+## 6. 独立新聊天验收 — UNVERIFIED
+当前会话创建R40，因此不能自我声明独立新聊天验收通过。真正独立的新聊天必须动态读取main治理入口、canonical PROJECT_REGISTRY指针、R40快照、Stage43阶段记录、R40新聊天包；核实Task ID及Project身份；报告Sources 25文件已验收且不得要求重传；独立检查Mac镜像HEAD、origin/main、工作区及自然运行日志；区分自然周期与人工fetch。必须由该独立会话实际返回结果后才能记录PASS。
 
-## Project Sources — VERIFIED, NO REUPLOAD
-- Stage42已验收25/25可读、22/22精确Git Blob SHA匹配，另3份历史来源保留。
-- 25文件集视为已验收快照；GitHub后续导航变化不构成再次上传理由。
-- Stage43不操作Project Sources，不要求用户再次上传或替换。
+## 7. 后续工作
+1. 读取19:24:24一次性复核自动化的实际运行结果及Mac sync.log。若未执行或不能读取Mac，保留UNVERIFIED。
+2. 若PR #4之后的自然周期成功，确认日志时间、exit 0、local HEAD = origin/main = `6507dee1d13333948719e2096d5fe4a3d3f109ec`、工作区clean；否则保留失败证据并继续诊断网络，不修改审批策略。
+3. 将Stage43、R40及导航修正合并main并回读。
+4. 在真正独立的新聊天中完成接管验收；收到结果后追加独立验收阶段记录。
+5. 全账号ChatGPT UI后台聊天捕获仍NOT IMPLEMENTED。
 
-## Independent new-chat acceptance — BLOCKED BY SESSION BOUNDARY
-- 当前执行仍在原聊天，不能标记为独立新聊天。
-- 本轮重新动态读取main及Task交接内容，仅证明当前聊天可以按GitHub恢复状态，不等于独立会话验收。
-- 独立验收必须在真正的新聊天中读取main及R40包，并报告Task ID、Project归属、main HEAD、R40/Stage43路径、Sources状态、Mac同步状态和未完成事项。
-- 状态：BLOCKED，等待真正独立会话证据。
+## 8. 证据与保护
+- VERIFIED：PR #4合并及main文件读取；Project Sources既有25/25读取、22/22 SHA验收；Mac人工快进后HEAD/clean；HQ写前备份与本地更新回读。
+- OBSERVED_ONCE：19:07 LaunchAgent not running / exit 18；网络超时日志；19:12人工fetch成功。
+- SOURCE_REPORTED：Stage29 Codex GitHub MCP P2/P3历史通过。
+- UNVERIFIED：PR #4之后自然900秒拾取；真正独立新聊天验收；19:24:24未来自动化结果。
+- NOT IMPLEMENTED：全账号ChatGPT UI后台聊天捕获。
 
-## Conclusion and protection
-- GitHub R39 / Stage42已正式合并；本轮发现并纠正其导航陈旧状态。
-- Mac人工镜像同步成功；自然周期曾成功，但PR #4之后最近一次自然周期网络超时，新的自然周期成功尚未验证。
-- Project Sources无需重新上传。
-- 独立新聊天验收尚未执行。
-- 不更改GLOBAL_STANDARDS冻结文件，不修改Codex审批策略，不清理或删除历史分支、Task、n8n资产或生产数据。
-
-## Evidence labels
-- VERIFIED：PR #4 merge；13份权威文件动态读取；Mac人工fetch成功及HEAD/工作区状态；HQ备份与写后SHA；Stage42 Project Sources验收事实。
-- OBSERVED_ONCE：LaunchAgent历史自然成功/失败日志及900秒配置。
-- INFERRED：本轮fetch失败主要与间歇性网络超时相关。
-- UNVERIFIED：PR #4之后自然周期成功；一次性复核任务结果；独立新聊天验收。
-- BLOCKED：独立新聊天验收，等待真正的新会话。
+GLOBAL_STANDARDS保持冻结。保留R01–R39、Stage01–Stage42、所有其他Task、历史包、历史分支、HQ档案、原始媒体、n8n个人资产、生产数据及Codex全局审批策略。不得force-push、reset、clean、删除分支、保存凭据或修改其他Task。
