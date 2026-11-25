@@ -7,7 +7,7 @@
 - Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
 - Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R01.md
-- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_01_PROJECT_BOOTSTRAP_AND_HANDOFF.md
+- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_02_S04_DIRECTOR_INTEGRATION_R0.1.md
 - New-chat package: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL-HANDOFF-COMMERCIAL-FILM-METHOD-001_NEW_CHAT_PACKAGE_2026-11-25_R01.md
 
 ## Objective
@@ -20,7 +20,7 @@
 
 ## Actual status
 - Project迁移包R0.1已生成并通过ZIP完整性测试。
-- Project创建、Project Instructions部署、Project Sources上传/回读、当前聊天移动均待用户在ChatGPT界面执行。
+- 用户报告目标Project、Project Instructions、Sources及双对话分工均已设置；本轮未独立复核ChatGPT UI和Sources回读，状态SOURCE_REPORTED。
 - AIFILM S08/S09文件存在，2026-11-25重跑项目validator均返回True。
 - S04导演整合R0.1已完成：16/16 ShotContract、16/16 ContinuityContract通过现有validator；A/B两组sequence均0 findings；S04 SkillResult结构验证通过。实际Codex独立Runtime及图像/视频生成尚未执行，不能视为真实视觉质量通过。阶段记录：`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_02_S04_DIRECTOR_INTEGRATION_R0.1.md`。
 - AIFILM工作区有大量未提交修改和未跟踪文件，必须保护。
