@@ -1,3 +1,20 @@
+# CHANGELOG
+
+## 1.30.0 — 2026-11-25
+
+### Added
+- Added GLOBAL-HANDOFF-OPS-001 R33 snapshot, Stage34 final consistency record, and R33 new-chat package.
+
+### Updated
+- PROJECT_REGISTRY updated to 1.4.1 and now points dynamically to R33 / Stage34 / R33 package.
+- README records the current authoritative R33 / Stage34 pointers and the explicit Project Sources refresh gate.
+- Recorded that the previous 23 Project Sources matched the pre-update main tree; the final post-archive source set is 26 files after replacing three navigation files and adding three new handoff files.
+
+### Verification
+- New-chat GitHub dynamic read and Mac local-index read: VERIFIED.
+- Previous Project Sources baseline: 23/23 Blob SHA matches against pre-update main HEAD d802424de7f2636545968b0308dd6453e586bc49 (VERIFIED).
+- GitHub/Mac final archive and Project Sources 26/26 verification remain gated on actual post-write read-back and user completion of the six Project Sources replacements/additions.
+
 ## 1.29.0 — 2026-11-25
 
 ### Added
