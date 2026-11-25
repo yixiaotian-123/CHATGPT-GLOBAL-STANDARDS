@@ -6,8 +6,8 @@
 - Target ChatGPT Project: 商业短片创作方法研究与实战（用户报告已设置并运行双对话；证据状态SOURCE_REPORTED）
 - Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
-- Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R01.md
-- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_05_S04_R0.2_INTEGRATION_DESIGN_R0.1.md
+- Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R02.md
+- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_07_S08_MAP_MIRROR_AUDIT_ASSET_INVENTORY.md
 - New-chat package: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL-HANDOFF-COMMERCIAL-FILM-METHOD-001_NEW_CHAT_PACKAGE_2026-11-25_R01.md
 
 ## Objective
@@ -33,6 +33,8 @@
 - 2026-11-25 Stage05：只读复核AIFILM S08/S09与contracts.py/continuity.py，发现S04 R0.1的16/16 performance与lighting仅保留摘要字段，16/16资产版本绑定为空；S04仅覆盖36镜头中的16镜，其余20镜无上游S08/S09计划。已在本Task目录建立R0.2整合接口设计、36镜头连续性/资产审查、上游字段消费审计，均已回读；三份文件归档于本分支artifacts目录并逐份回读。未修改AIFILM工作区、Skill、Schema、Registry或Git状态。Stage05快照：`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_05_S04_R0.2_INTEGRATION_DESIGN_R0.1.md`。
 
 - Stage06候选合同归档：原始JSON本地467,437 bytes；GitHub采用gzip+base64四段归档（part01–part04）及manifest，逐段回读一致。原先一次性写入的截断文件已删除。原始JSON SHA-256：`4473533db839f88f0a7b874ff70ab86619f963f41549fb02c0ed9343cdb4409f`；gzip SHA-256：`20c2cee68be0a485124a6203358e4fab0d67fe76cb57a0b9fcf54ccaee57fd92`。
+
+- 2026-11-25 Stage07：S08 16镜Markdown灯光行结构化映射并保留源行；原片29帧抽取及SHA校验；S14/S26-S30镜面审查；20项候选资产身份登记（无批准AssetVersion）；生成S04 R0.2.1候选合同，16/16 Shot/Continuity及两组Sequence结构验证通过。无实际媒体生成。Stage07报告与镜面审计已归档；R02交接快照已归档。候选合同及S08/资产/源帧Manifest使用gzip+base64分段归档，并提供SHA清单。
 
 ## Next
 1. 将S08五个原始列映射为显式、可追溯LightingPlan字段，同时保留source_snapshot。
