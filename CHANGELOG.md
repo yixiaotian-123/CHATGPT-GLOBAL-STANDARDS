@@ -1,3 +1,25 @@
+## 1.39.0 — 2026-11-25 (Stage43; natural sync audit and R40 handoff)
+
+### Added
+- R40 append-only handoff snapshot, R40 new-chat package and Stage43 natural-sync / fresh-chat acceptance gate.
+- Stage43 audit of actual 900-second LaunchAgent logs and the post-PR #4 synchronization state.
+
+### Verified
+- PR #4 merged to main at `6507dee1d13333948719e2096d5fe4a3d3f109ec`.
+- Mac mirror after manual fast-forward equals origin/main and worktree is clean.
+- Historical natural LaunchAgent successes include PR #2 pickup; intermittent fetch timeouts also occurred (exit 18).
+- Manual fetch at 19:12 succeeded, but is not natural-schedule evidence.
+- Curated HQ indexes were backed up before edits and updated; R39 / Stage42 records copied locally.
+
+### Pending
+- One-time follow-up natural-cycle check scheduled for 19:24:24 Asia/Singapore; outcome pending.
+- Independent new-chat acceptance remains UNVERIFIED and must occur in a genuinely separate chat.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- Project Sources 25-file accepted snapshot remains unchanged; no re-upload requested.
+- GLOBAL_STANDARDS remains frozen; all prior snapshots, other Tasks, personal n8n assets, production data and Codex security policy remain protected.
+
 ## 1.38.0 — 2026-11-25 (Stage42; 25-source acceptance and R39 handoff)
 
 ### Added
