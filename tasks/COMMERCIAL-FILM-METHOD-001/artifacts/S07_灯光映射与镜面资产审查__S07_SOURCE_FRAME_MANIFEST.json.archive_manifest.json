@@ -1,0 +1,9 @@
+{
+  "file": "S07_SOURCE_FRAME_MANIFEST.json",
+  "raw_bytes": 7842,
+  "raw_sha256": "42ec5ba8775d22d5c4618cd94f1efcd25205adfcd6222afee970b7277ae86eb4",
+  "gzip_bytes": 2325,
+  "gzip_sha256": "0f0d67bd0fcad94062c2e1eb8d1d8696607fc2a302620a8447a659d73f2d0793",
+  "base64_chars": 3100,
+  "parts": 1
+}
