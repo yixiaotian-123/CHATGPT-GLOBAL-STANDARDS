@@ -3,32 +3,32 @@
 - Task ID：COMMERCIAL-FILM-CONTENT-001（PROPOSED；2026-11-25 Mac HQ PROJECT_REGISTRY V1.4.0未见登记）
 - 所属Project：商业短片创作方法研究与实战
 - 日期：2026-11-25
-- 状态：R0.2.1_CANDIDATE_IMPLEMENTED / NOT_FROZEN / CROSS_CATEGORY_VALIDATION_PENDING
-- GitHub仓库：\`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS\`
-- 建设分支：\`feat/commercial-film-method-handoff-2026-11-25\`（未合并main）
+- 状态：R0.2.1_CANDIDATE_IMPLEMENTED / GITHUB_READBACK_VERIFIED / MAC_MIRROR_READBACK_VERIFIED / NOT_FROZEN / CROSS_CATEGORY_VALIDATION_PENDING
+- GitHub仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
+- 建设分支：`feat/commercial-film-method-handoff-2026-11-25`（未合并main）
 
 ## 1. 任务主线
 
 本Task负责商业目标、受众洞察、产品价值/证据、创意、故事/论证/体验结构、文案、旁白、对白、字幕、产品进入、品牌与商业收束，并向独立导演Task交付CONTENT_PACKAGE和AV Script。
 
 协作边界：
-- \`COMMERCIAL-FILM-METHOD-001\`负责参考片逆向、导演/视听制作、镜头、灯光、表演、道具、连续性、生成/拍摄与成片验收。
-- \`AIFILM-SKILL-001\`为独立专业能力项目。
+- `COMMERCIAL-FILM-METHOD-001`负责参考片逆向、导演/视听制作、镜头、灯光、表演、道具、连续性、生成/拍摄与成片验收。
+- `AIFILM-SKILL-001`为独立专业能力项目。
 - 两者仅通过经确认的制作需求和专业接口协作；本Task不得覆盖其Skill、Schema、代码、Registry或生产资产。
 
 ## 2. 当前版本状态
 
 - R0.1：历史版本保留。
-- R0.2：直接上一版本，历史原件不变；Blob SHA \`180e32848cbf2a961d5f3b40c60219d581f5d3cc\`。
-- R0.2内容—导演交接标准：历史原件不变；Blob SHA \`7dc5291fa9839903bdee27ea17b7ee533ba8032e\`。
+- R0.2：直接上一版本，历史原件不变；Blob SHA `180e32848cbf2a961d5f3b40c60219d581f5d3cc`。
+- R0.2内容—导演交接标准：历史原件不变；Blob SHA `7dc5291fa9839903bdee27ea17b7ee533ba8032e`。
 - R0.2.1：用户已批准P01—P07并已实施为候选版本；尚未冻结，待用户审阅完整合并版。
 
 ## 3. R0.2.1文件
 
-1. \`notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md\`
-2. \`artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md\`
-3. \`notes/R0.2至R0.2.1七项修订对照_2026-11-25.md\`
-4. \`阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_13_R02_1_IMPLEMENTATION.md\`
+1. `notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md`
+2. `artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md`
+3. `notes/R0.2至R0.2.1七项修订对照_2026-11-25.md`
+4. `阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_13_R02_1_IMPLEMENTATION.md`
 
 ## 4. 已实施修订
 
@@ -50,7 +50,7 @@ R0.2.1文档层修订已实施，但跨品类创作、导演交接完整跑通�
 
 ## 6. 下一步
 
-1. 完成GitHub新文件回读和Mac镜像同步/回读。
+1. R0.2.1新文件已完成GitHub回读；Mac专属Task目录6/6文件已写入并回读可读取（本轮未计算本地Blob SHA）。
 2. 用户审阅R0.2.1完整候选基线与交接标准；在用户确认前不冻结。
 3. 候选版本确认后，选择一个与原参考片不同的非护肤品类，执行真实商业目标→受众/产品证据→创意/故事→AV Script→导演交接→真实拍摄/生成→成片验收。
 4. 不预先启动紫梅山或其他具体产品测试，待用户确认品类与业务资料后再开展。
