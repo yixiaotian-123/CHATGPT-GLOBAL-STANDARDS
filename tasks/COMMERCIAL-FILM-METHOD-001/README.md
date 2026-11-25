@@ -22,12 +22,13 @@
 - Project迁移包R0.1已生成并通过ZIP完整性测试。
 - Project创建、Project Instructions部署、Project Sources上传/回读、当前聊天移动均待用户在ChatGPT界面执行。
 - AIFILM S08/S09文件存在，2026-11-25重跑项目validator均返回True。
-- S04整合文件未见，仍未完成。
+- S04导演整合R0.1已完成：16/16 ShotContract、16/16 ContinuityContract通过现有validator；A/B两组sequence均0 findings；S04 SkillResult结构验证通过。实际Codex独立Runtime及图像/视频生成尚未执行，不能视为真实视觉质量通过。阶段记录：`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_02_S04_DIRECTOR_INTEGRATION_R0.1.md`。
 - AIFILM工作区有大量未提交修改和未跟踪文件，必须保护。
 
 ## Next
 1. 用户创建目标Project、部署指令和Sources并移动当前对话。
 2. 验证原视频及Project Sources实际可读。
-3. 核对AIFILM工作区现场，只续做S04，不重复S08/S09。
-4. 真实AI图像/视频生成与质量验收。
-5. 经独立内容任务完成一个非护肤品品类内容实战后，做跨品类验证。
+3. 审阅S04 R0.1导演交付包；必要修订另存新版本，不覆盖R0.1。
+4. 核验真实产品参考图及具体生成路径的使用授权，确定可用模型/版本后生成代表静帧。
+5. 静帧验收通过后再进行视频动作测试，并完成生成后表演、灯光、镜面和连续性验收。
+6. 经独立内容任务完成一个非护肤品品类实战后，做跨品类验证。
