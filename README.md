@@ -1,3 +1,9 @@
+## AI-Task-Hub transition — 2026-11-25
+
+Task Hub bootstrap and sync feasibility audit are under review on branch `feat/ai-task-hub-bootstrap-2026-11-25`; not merged to main.
+Read `AGENTS.md`, `CHATGPT_HANDOFF_POLICY.md`, `PROJECTS.md`, `registry.json`, and `SYNC_ARCHITECTURE.md`. During transition, also read `PROJECT_REGISTRY.md`, which remains authoritative; `registry.json` is a shadow index.
+ChatGPT GitHub create/update/commit/read-back passed on an isolated branch. Mac GitHub CLI authentication and a dedicated launchd mirror are deployed; the 15-minute schedule and dirty-worktree guard have been observed/tested. Automatic pickup of a new main commit is still pending review/merge. Full ChatGPT UI conversation background capture is not implemented.
+
 # CHATGPT-GLOBAL-STANDARDS
 
 **Purpose:** Account-wide governance standards for long-running ChatGPT projects, independent tasks, source libraries, handoffs, and traceable knowledge growth.
@@ -21,6 +27,11 @@
 | `CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md` | GitHub connection, Project Sources and new-chat acceptance |
 | `PROJECT_ONBOARDING_TEMPLATE.md` | Standard project setup checklist |
 | `KNOWLEDGE_UPDATE_TEMPLATE.md` | Evidence-based knowledge update proposal |
+| `AGENTS.md` | Account-wide Task Hub agent rules (feature branch under review) |
+| `CHATGPT_HANDOFF_POLICY.md` | Proactive sync and cross-chat handoff policy |
+| `PROJECTS.md` / `registry.json` | Shadow Task navigation and machine-readable registry |
+| `SYNC_ARCHITECTURE.md` | Verified sync capabilities, deployment state and limitations |
+| `PROJECT_INHERITANCE_INSTRUCTION.md` | Short instruction to inherit Task Hub rules in each Project |
 | `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` | Original CHATGPT-GLOBAL-001 deployment handoff |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md` | Previous GLOBAL-HANDOFF-OPS-001 handoff snapshot (preserved) |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R03.md` | Previous GLOBAL-HANDOFF-OPS-001 handoff snapshot (preserved) |
@@ -53,7 +64,7 @@
 
 ## ChatGPT integration note
 
-The GitHub connector reads authorized repositories on demand; it does not sync a repository into Project Sources. The standard GitHub app is read-only. For stable project context, upload the required source files to that Project's Sources and verify the list. See [connection and acceptance](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md).
+The GitHub connector reads authorized repositories on demand; it does not sync a repository into Project Sources. The standard GitHub app is read-only. The currently authorized ChatGPT GitHub connector has separately passed create/update/commit/read-back testing on an isolated branch; this does not imply that every ChatGPT Project or Codex MCP has write access. For stable project context, upload the required source files to that Project's Sources and verify the list. See [connection and acceptance](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md).
 
 ## Important capability boundary
 
@@ -124,7 +135,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 
 
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R28 / Stage29 (2026-11-23)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R28 / Stage29 (2026-11-23)
 
 - Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-23_R28.md`
 - Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-23_29_CODEX_MCP_FULL_WRITE_ACCEPTANCE_AND_INDEX_RECONCILIATION.md`
@@ -141,7 +152,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage record: `STAGE_RECORD_JT-GUEST-LX-001_2026-11-23_01_TASK_INITIALIZATION.md`
 - Current stage: 01 Guest identified; personal source materials and earlier wardrobe/scene discussion remain to be recovered.
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R29 / Stage30 (2026-11-23)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R29 / Stage30 (2026-11-23)
 
 - Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`.
 - Historical Project ownership in R28/Stage29 remains `全领域专家`; the original records are preserved.
@@ -153,7 +164,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Codex GitHub MCP P2/P3 remain VERIFIED as recorded in Stage29; not repeated. Full-chat background monitoring remains NOT IMPLEMENTED.
 - Migration status: CONDITIONAL, not final FULL PASS.
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R30 / Stage31 (2026-11-24)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R30 / Stage31 (2026-11-24)
 
 - Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`.
 - Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
@@ -171,7 +182,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - No other Task records were modified. The current handoff remains R30 / Stage31 / R30 package; GitHub and Mac mirror synchronization is VERIFIED, while Project Sources deployment remains CONDITIONAL.
 
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R31 / Stage32 (2026-11-24)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R31 / Stage32 (2026-11-24)
 
 - Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; Task ID remains `GLOBAL-HANDOFF-OPS-001`.
 - Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
@@ -192,27 +203,37 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - 当前主线：复用成熟专业剪辑 Skill 与工具，以完整真实商业影片验证导演、叙事、镜头、音乐、声音、调色、NLE 工程及成片质量。
 - 当前阻塞：匠仓十周年盛典本地素材仅完成只读目录清点；全量分析与独立工作副本尚未获用户授权。详见 R01。
 
-## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R32 / Stage33 (2026-11-25)
 
-- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; Task ID remains `GLOBAL-HANDOFF-OPS-001`.
-- Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
-- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R32.md`.
-- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_33_NEW_CHAT_ACCEPTANCE_AND_R32_ARCHIVE.md`.
-- Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R32.md`.
-- Stage33 directly re-executed dynamic new-chat takeover in this Project: GitHub governance entry reads, Registry-driven R31/Stage32/R31-package discovery and full reads, plus Mac index/site checks all passed (VERIFIED).
-- Immediately before this archive, the current Project Sources list contained 20 project-backed files; all 20 original-byte Git Blob SHAs matched the GitHub main recursive tree (VERIFIED). This is a pre-archive baseline only.
-- After the new archive commits, Project Sources must replace PROJECT_REGISTRY.md, README.md and CHANGELOG.md, and add Stage33, R32 and the R32 new-chat package. Until the Project Sources management UI update and final read-back, overall status remains CONDITIONAL.
-- Mac root/Task mirrors for Registry/README/CHANGELOG, R32, Stage33 and R32 package passed 9/9 Blob SHA write-after-read-back checks (VERIFIED). The 23-file Project Sources update package is prepared and ZIP integrity checked; actual Sources UI deployment and final read-back remain pending. TaskHubMirror is a separate Git clone and does not automatically update HQ archives or Project Sources.
-- Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. n8n remains paused as a go-live dependency. Full-account background chat monitoring/automatic saving remains NOT IMPLEMENTED.
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R34 / Stage35 (2026-11-25)
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md`
+- Mac launchd 900-second schedule and dirty-worktree guard are VERIFIED. Non-fast-forward divergence refusal is now VERIFIED in a disposable repository simulation (exit 19; local HEAD preserved). A new production main commit's scheduled pickup remains UNVERIFIED pending reviewed merge.
+- The feature branch remains unmerged. `PROJECT_REGISTRY.md` is canonical during registry transition; `registry.json` remains shadow-only. Full ChatGPT UI background capture is NOT IMPLEMENTED.
 
 
-## GLOBAL-HANDOFF-OPS-001 authoritative pointer — R33 / Stage34 (2026-11-25)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R35 / Stage36 (2026-11-25)
 
-- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; historical R28 / Stage29 ownership remains `全领域专家` and is preserved.
-- Task ID: `GLOBAL-HANDOFF-OPS-001`.
-- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R33.md`.
-- Latest stage record: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_34_FINAL_CONSISTENCY_AND_SOURCES_REFRESH.md`.
-- Latest new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R33.md`.
-- Main workflow: ChatGPT GitHub tools plus Mac Remote explicit dual archive; Codex handles engineering; GitHub MCP is optional; n8n is paused as a go-live dependency.
-- Project Sources: previous 23 sources were verified against the pre-update main tree. This archive changes three navigation files and adds three handoff files; replace/add those six files in Project Sources, then verify all 26 source Blob SHAs before declaring FULL PASS.
-- Full-account background chat listening and automatic saving remain NOT IMPLEMENTED.
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_36_BRANCH_REVIEW_AND_PR.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R35.md`
+- Stage36 records governance hardening, JSON/schema and Task pointer checks, secret-pattern scan, Mac dirty-worktree protection (exit 16), and disposable divergence protection (exit 19).
+- Feature branch remains unmerged. Main-only Mac mirror is clean and equals origin/main. PR status must be checked live; production scheduled pickup of a new main commit is pending merge approval.
+- `PROJECT_REGISTRY.md` remains authoritative; `registry.json` remains shadow-only. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
+
+
+## GLOBAL-HANDOFF-OPS-001 historical main archive — R33 / Stage34 (2026-11-25)
+
+- Snapshot: GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R33.md
+- Stage: STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_34_FINAL_CONSISTENCY_AND_SOURCES_REFRESH.md
+- New-chat package: GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R33.md
+- This is the historical main-branch baseline. R36 / Stage37 remains the current Task Hub working-branch handoff until PR #1 is reviewed and merged.
+
+## GLOBAL-HANDOFF-OPS-001 current pointer — R36 / Stage37 (2026-11-25)
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_37_PR_REVIEW_AND_GOVERNANCE_RECONCILIATION.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R36.md`
+- Stage37 corrected Task record path policy and stale sync architecture claims. PR #1 remains draft/unmerged; read live checks and head before further action.
+- CI absence is not a pass. Production main scheduled pickup, end-to-end divergent LaunchAgent test, Project Sources refresh and independent-chat acceptance remain unverified/pending.

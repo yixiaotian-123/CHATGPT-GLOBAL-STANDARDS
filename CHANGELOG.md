@@ -1,37 +1,115 @@
-# CHANGELOG
+## 1.34.0 — 2026-11-25 (feature branch; main baseline reconciled)
 
-## 1.30.0 — 2026-11-25
-
-### Added
-- Added GLOBAL-HANDOFF-OPS-001 R33 snapshot, Stage34 final consistency record, and R33 new-chat package.
-
-### Updated
-- PROJECT_REGISTRY updated to 1.4.1 and now points dynamically to R33 / Stage34 / R33 package.
-- README records the current authoritative R33 / Stage34 pointers and the explicit Project Sources refresh gate.
-- Recorded that the previous 23 Project Sources matched the pre-update main tree; the final post-archive source set is 26 files after replacing three navigation files and adding three new handoff files.
-
-### Verification
-- New-chat GitHub dynamic read and Mac local-index read: VERIFIED.
-- Previous Project Sources baseline: 23/23 Blob SHA matches against pre-update main HEAD d802424de7f2636545968b0308dd6453e586bc49 (VERIFIED).
-- GitHub/Mac final archive and Project Sources 26/26 verification remain gated on actual post-write read-back and user completion of the six Project Sources replacements/additions.
-
-## 1.29.0 — 2026-11-25
-
-### Added
-- Stage33 independent new-chat dynamic takeover acceptance and full Project Sources pre-archive SHA audit.
-- R32 handoff snapshot and R32 complete new-chat package.
-- Updated GLOBAL-HANDOFF-OPS-001 current pointers to R32 / Stage33 / R32 package.
+### Reconciled
+- Merged current main into the Task Hub review branch without rewriting branch history.
+- Preserved main R33 / Stage34 as historical baseline and R36 / Stage37 as current Task Hub working-branch handoff.
+- Reconciled PROJECT_REGISTRY and README pointers; PROJECT_REGISTRY remains canonical and registry.json remains shadow-only.
+- Preserved all main-branch archives and feature-branch Task Hub / AI auto-edit records.
+- Repaired LaunchAgent mirror isolation: preserved the previous clone and its untracked other-Task original media; created a separate clean AUTO-MIRROR clone and redirected the sync script. The prior script is preserved byte-for-byte as a backup.
+- Configured HTTP/1.1 for the clean mirror after intermittent HTTP/2/network failures; the updated LaunchAgent kickstart completed with exit code 0.
+- PR #1 reconciled head: cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; zero CI checks and zero reviews remain.
 
 ### Verification
-- Current new chat directly read GitHub main governance files, dynamically discovered R31 / Stage32 / R31 package from PROJECT_REGISTRY, and read the Mac local index/site; dynamic takeover chain VERIFIED.
-- Project Sources contained 20 project-backed files before archive; all 20 original-byte Git Blob SHAs matched the GitHub main recursive tree (20/20 VERIFIED).
-- Mac HQ root/Task mirror write-after-read-back for Registry/README/CHANGELOG, R32, Stage33 and R32 package passed 9/9 Blob SHA checks (VERIFIED); indexes were updated and read back. A 23-file Project Sources update package and ZIP were prepared and integrity checked; actual Sources UI deployment and final read-back remain pending. TaskHubMirror is an independent Git clone, not the HQ archive or Project Sources.
-- After this archive, Project Sources must replace the three navigation files and add Stage33, R32 and the R32 package. Until the Project Sources UI update and final read-back, overall status remains CONDITIONAL.
+- Original PR base: 6a25c2393b7ee864549689cb77b653c6a91061b8.
+- Exactly three content conflicts: CHANGELOG.md, PROJECT_REGISTRY.md and README.md; resolved by preserving feature current pointers and main historical baseline.
+- PR #1 remains unmerged; live checks, mergeability and explicit approval remain required.
 
 ### Protection
-- R01–R31, Stage01–Stage32 and all prior new-chat packages remain preserved.
-- No other Task, frozen GLOBAL_STANDARDS.md, test branch, production data, n8n asset or Codex global policy was modified.
-- Codex MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. Full-account background chat monitoring remains NOT IMPLEMENTED.
+- No force-push, reset, clean, branch deletion or main-branch write.
+- No changes to n8n assets, production data or Codex global approval policy.
+
+## 1.33.0 — 2026-11-25 (feature branch; not merged)
+
+### Corrected
+- Relabeled older R28, R34 and R35 README sections as historical pointers so only R36 / Stage37 is presented as current.
+- Clarified that Task-specific folders govern newly created records; historical/canonical records remain at their existing paths until a separate reviewed migration.
+- Reconciled SYNC_ARCHITECTURE.md with Stage35–Stage37 evidence: dirty guard exit16, disposable bare-repository divergence simulation exit19, and explicit remaining end-to-end tests.
+- Normalized PROJECT_INHERITANCE_INSTRUCTION.md trailing newline.
+
+### Added
+- Stage37 PR review and governance reconciliation record.
+- R36 handoff snapshot and R36 new-chat package.
+- Updated repository and Task navigation pointers to R36 / Stage37.
+
+### Verification
+- Four governance/architecture files read back with exact content equality.
+- JSON Schema Draft 2020-12 smoke tests passed: valid payload accepted; nested unknown evidence/privacy fields, invalid Blob SHA, full-transcript flag and unchecked-secrets flag rejected.
+- PR #1 review baseline: 56 commits, 25 changed files, zero reported CI checks, zero reviews and zero inline review threads. Zero checks is not a passing CI result.
+- PR remains DRAFT / OPEN / NOT MERGED; live head/checks must be read before subsequent action.
+- No merge, main update or post-merge scheduled pickup was performed.
+
+### Protection
+- No other Task, historical snapshot, n8n asset, production data, Codex global approval policy or curated HQ archive modified.
+- No destructive Git operations or branch deletion.
+
+## 1.32.0 — 2026-11-25 (feature branch; not merged)
+
+### Added
+- Stage36 branch review record, R35 handoff snapshot and complete R35 new-chat package.
+- Updated Task and repository navigation to R35 / Stage36.
+
+### Verification
+- Three new archive files were created and read back with exact content equality; Blob SHAs recorded in Stage36 context.
+- Governance repair files and index updates were previously read back and verified.
+- Mac dirty-worktree guard and disposable non-fast-forward guard remain VERIFIED.
+- Feature branch remains unmerged; production main scheduled pickup of a new commit remains pending merge approval.
+- Project Sources refresh and independent fresh-chat acceptance remain pending.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No other Task, historical snapshot, n8n asset, production data, Codex global approval policy or curated HQ archive modified.
+- No merge or branch deletion.
+
+## 1.31.0 — 2026-11-25 (feature branch; not merged)
+
+### Corrected
+- Removed a duplicated registry-transition instruction from CHATGPT_HANDOFF_POLICY.md.
+- Strengthened nested Task Event Schema objects to reject undeclared fields and validate evidence SHA-1 formats.
+- Clarified that Project-level instructions cannot weaken account-wide Task isolation, evidence, read-back, history-protection or privacy rules.
+- Advanced Task Hub navigation to the R34 / Stage35 baseline without overwriting historical snapshots.
+- Clarified that ChatGPT connector write capability was tested independently from the standard read-only GitHub app and Codex MCP.
+
+### Verification
+- registry.json and task-event.schema.json parse successfully.
+- Task IDs are unique; latest snapshot/stage/package paths resolve.
+- Secret-pattern scan across governance, index and task handoff files found no GitHub PAT, OpenAI key, AWS access key, private-key header or long Bearer token pattern.
+- Mac launchd dirty-worktree guard: VERIFIED (exit 16).
+- Mac mirror non-fast-forward divergence guard: VERIFIED in a disposable bare-repository simulation (exit 19); local HEAD and local-only commit preserved; remote-only commit not applied.
+- Production main automatic pickup of a new commit remains UNVERIFIED until the reviewed feature branch is merged.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No changes to other Tasks, historical snapshots, n8n assets, production data, Codex global approval policy or the original curated HQ archive.
+- No merge to main and no branch deletion.
+
+## 1.30.0 — 2026-11-25 (feature branch; not merged)
+
+### Updated
+- Corrected Task Hub operational documentation after Mac GitHub CLI login and LaunchAgent deployment.
+- Advanced GLOBAL-HANDOFF-OPS-001 pointers to R34 / Stage35 in the Task README, machine-readable shadow registry and human-readable PROJECT_REGISTRY.
+- Clarified that PROJECT_REGISTRY remains authoritative while registry.json is shadow-only.
+- Updated start-of-task rules to read PROJECT_REGISTRY during the transition.
+
+### Verification
+- Mac LaunchAgent `com.jitaji.github-authoritative-mirror` is loaded with RunAtLoad and a 900-second interval.
+- A later approximately 15-minute scheduled run was observed; local main HEAD matched remote main.
+- Dirty-worktree guard test exited 16 and refused to modify the mirror; test probe was removed and the worktree returned clean.
+- New remote main-commit pickup remains pending because the Task Hub feature branch has not been merged.
+- Full account-wide ChatGPT UI conversation background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No changes to GLOBAL_STANDARDS.md, other Task content, historical records, n8n assets, production data or Codex global approval settings.
+- No merge to main or deletion of branches.
+
+## 1.29.0 — 2026-11-25 (feature branch; not merged)
+
+- Added proactive in-chat archive rules, Task Hub navigation, sync architecture, Project inheritance instruction, Stage33, R32 and R32 new-chat package.
+- Audited Mac mirror: gh installed but not authenticated; curated HQ archive is not a Git repository.
+- Identified local-only AIVP-FILM-TEAWARE-001 and Stage02/Stage03 pointer discrepancy.
+- ChatGPT GitHub create/update/commit/read-back test VERIFIED.
+- Full account-wide ChatGPT conversation background capture NOT IMPLEMENTED.
+- PROJECT_REGISTRY remains authoritative; registry.json remains shadow.
+- No other Task, n8n asset, production data or Codex global policy changed.
 
 ## 1.28.0 — 2026-11-24
 

@@ -1,0 +1,24 @@
+# PROJECTS.md — Project and Task Navigation
+
+**Transition:** shadow registry; not canonical.
+
+- `PROJECT_REGISTRY.md` remains authoritative until separately reviewed migration.
+- `registry.json` is the proposed machine-readable shadow registry.
+- Do not silently merge, rename, or delete entries.
+
+| Task ID | Project / Task | State |
+|---|---|---|
+| GLOBAL-HANDOFF-OPS-001 | 全局任务交接中枢 | ACTIVE |
+| CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
+| AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
+| AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
+| JT-GUEST-ZCY-001 | 张超元嘉宾任务 | REGISTERED / STATUS_RECHECK |
+| JT-GUEST-LX-001 | 雷旭嘉宾任务 | REGISTERED |
+| RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
+| AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
+
+Unregistered candidates: DOUYIN-AUTO-001 and GPT-CODEX-WORKBENCH-001 (PROVISIONAL_CONTEXT_ONLY).
+
+Unassigned project row: 匠心Talk｜Bot与n8n团队建设与能力升级 appears in PROJECT_REGISTRY without Task ID.
+
+Identity conflict: AIVP-AGENT-001 is current Task ID mapped to repo AIFILM-SKILL-001; prior context also used AIFILM-SKILL-001 as a Task ID. Do not split/rename until confirmed.
