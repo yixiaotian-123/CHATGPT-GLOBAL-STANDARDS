@@ -13,11 +13,11 @@
       "status": "ACTIVE",
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
-      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_40_NAVIGATION_RECONCILIATION_AND_FRESH_CHAT_ACCEPTANCE.md",
-      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R37.md",
-      "mac_mirror_status": "STAGE39_KICKSTART_PICKUP_VERIFIED_NATURAL_900S_CYCLE_UNVERIFIED",
-      "notes": "Stage39 PR #1 merged to main at 31aabd9f684ed21fecdf5fedf29017141d8dd2f5. Stage40 audit main baseline d3a28bf6641e9ab0cbff5a414413e8785a4df74e; current independent chat dynamically read R36/Stage39/R36 package and Mac AUTO-MIRROR matched origin/main with clean worktree. Project Sources has 23 files; Registry 1.4.0, README and CHANGELOG differ from main; latest R36/Stage39/R36 package absent. Stage40/R37 navigation correction is on branch fix/global-handoff-ops-001-stage40-navigation-2026-11-25; PROJECT_REGISTRY.md remains canonical and registry.json remains shadow-only. Sources refresh/full SHA audit and natural 900-second post-merge pickup remain pending; full-account ChatGPT UI capture NOT IMPLEMENTED."
+      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R38.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_41_PR2_POST_MERGE_AND_PLUS_SOURCES_25FILE_PLAN.md",
+      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R38.md",
+      "mac_mirror_status": "POST_PR2_MANUAL_FAST_FORWARD_VERIFIED_NATURAL_900S_CYCLE_UNVERIFIED",
+      "notes": "PR #2 merged to main at 1a49c57615eea0e2d64c7584a7fb722b31fdf332 (Stage41 baseline). Current Mac AUTO-MIRROR HEAD and origin/main both equal this SHA with clean worktree; update was manually fast-forwarded, natural 900-second pickup remains UNVERIFIED. Current Project Sources inventory is 23 files; Plus-compatible 25-file plan retains 20 non-navigation sources, replaces README/PROJECT_REGISTRY/CHANGELOG, and adds Stage41 plus combined R38 handoff. Sources UI deployment and full 25-file read-back remain pending. Stage41/R38 change set is on branch feat/global-handoff-ops-001-stage41-r38-plus-sources-2026-11-25; check live PR before treating it as main. PROJECT_REGISTRY.md remains canonical; registry.json remains shadow-only. Full-account ChatGPT UI background capture NOT IMPLEMENTED."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",

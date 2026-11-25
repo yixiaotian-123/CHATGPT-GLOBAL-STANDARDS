@@ -1,9 +1,9 @@
 ## AI-Task-Hub current status — 2026-11-25
 
-Task Hub bootstrap PR #1 was merged to main on 2026-11-25 (ordinary merge commit `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`). The post-merge main baseline at the Stage40 audit was `d3a28bf6641e9ab0cbff5a414413e8785a4df74e`.
-`PROJECT_REGISTRY.md` remains the canonical human-readable registry; `registry.json` and `PROJECTS.md` are shadow navigation aids. The latest Task Hub correction set is prepared on `fix/global-handoff-ops-001-stage40-navigation-2026-11-25`; inspect the live PR state before treating it as merged.
-The dedicated Mac LaunchAgent AUTO-MIRROR was directly checked at the Stage40 baseline: local HEAD equals origin/main (`d3a28bf6641e9ab0cbff5a414413e8785a4df74e`) and the worktree is clean. Stage39's manual kickstart pickup is VERIFIED; a natural 900-second pickup of the post-merge commit remains UNVERIFIED.
-The current Project Sources list contains 23 files. Its Registry is version 1.4.0 while main is 1.4.5; the Sources README and CHANGELOG also differ from main, and the latest R36 / Stage39 / R36 package are absent. Sources replacement/addition and full Blob-SHA re-audit remain pending. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
+Task Hub bootstrap PR #1 merged to main at `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`. Stage40 navigation PR #2 then merged to main at `1a49c57615eea0e2d64c7584a7fb722b31fdf332`; this is the Stage41 preparation baseline (Tree `279c4859443993036c3374b3ce20d8d4befc8d2f`).
+`PROJECT_REGISTRY.md` remains the canonical human-readable registry; `registry.json` and `PROJECTS.md` are shadow navigation aids. The latest Task handoff set is R38 / Stage41 / R38 package, proposed from branch `feat/global-handoff-ops-001-stage41-r38-plus-sources-2026-11-25`; check the live PR before treating these pointers as merged into main.
+The dedicated Mac LaunchAgent AUTO-MIRROR was directly checked after PR #2: local HEAD equals origin/main (`1a49c57615eea0e2d64c7584a7fb722b31fdf332`) and the worktree is clean. This was a manual fast-forward; a natural 900-second pickup of the PR #2 merge remains UNVERIFIED.
+The current Project Sources inventory contains 23 files. The Plus-compatible refresh target is 25 files: preserve the 20 non-navigation sources, replace README / PROJECT_REGISTRY / CHANGELOG, and add the Stage41 record plus one combined R38 handoff file. The previous 26-file bundle must not be uploaded to a Plus Project. Sources UI deployment and full 25-file read-back remain pending. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 
@@ -240,11 +240,21 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage39 verified the manual LaunchAgent kickstart pickup and local/origin main equality; the post-merge natural 900-second cycle remains UNVERIFIED.
 - R36 is a pre-merge handoff snapshot whose Stage37 content is superseded by Stage39. Do not rewrite R36; read Stage39 for subsequent events.
 
-## GLOBAL-HANDOFF-OPS-001 latest Task handoff candidate — R37 / Stage40 (2026-11-25)
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R37 / Stage40 (2026-11-25)
 
 - Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md`
 - Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_40_NAVIGATION_RECONCILIATION_AND_FRESH_CHAT_ACCEPTANCE.md`
 - New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R37.md`
-- These R37 / Stage40 pointers are introduced by branch `fix/global-handoff-ops-001-stage40-navigation-2026-11-25`; inspect the live PR state to confirm whether the change set has reached main.
-- Stage40 records this independent chat's direct GitHub dynamic takeover, the Stage39 post-merge Mac AUTO-MIRROR check, the stale 23-file Project Sources audit, and the remaining Sources/UI and natural-cycle gates.
-- `PROJECT_REGISTRY.md` remains canonical; `registry.json` remains shadow-only. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+- Stage40 navigation correction PR #2 was merged to main at `1a49c57615eea0e2d64c7584a7fb722b31fdf332`. R37 / Stage40 remain immutable historical records; Stage41 / R38 records the subsequent post-merge reconciliation.
+- Stage40's 23-source inventory and stale navigation audit are historical. The current Stage41 refresh target is 25 files for the user's Plus Project Sources limit.
+
+## GLOBAL-HANDOFF-OPS-001 latest Task handoff — R38 / Stage41 (2026-11-25)
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R38.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_41_PR2_POST_MERGE_AND_PLUS_SOURCES_25FILE_PLAN.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R38.md`
+- Combined Project Sources handoff: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_PROJECT_SOURCES_R38_COMBINED_HANDOFF_2026-11-25.md`
+- Stage41 baseline main HEAD: `1a49c57615eea0e2d64c7584a7fb722b31fdf332`; Tree: `279c4859443993036c3374b3ce20d8d4befc8d2f`.
+- PR #2 is CLOSED / MERGED. Mac AUTO-MIRROR local HEAD equals origin/main at the Stage41 baseline and the worktree is clean; the update was manually fast-forwarded. Natural 900-second pickup remains UNVERIFIED.
+- Project Sources inventory contains 23 files. The Plus-compatible 25-file refresh preserves 20 non-navigation sources, replaces three navigation files, and adds the Stage41 record plus the combined R38 handoff. Do not upload the previous 26-file bundle.
+- Project Sources UI deployment and full 25-file read-back / Blob-SHA verification remain pending. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.

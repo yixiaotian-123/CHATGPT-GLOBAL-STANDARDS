@@ -4,31 +4,35 @@
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Status: ACTIVE
 - Canonical registry: `PROJECT_REGISTRY.md` (registry.json remains shadow-only)
-- Post-merge baseline before Stage40: main HEAD `d3a28bf6641e9ab0cbff5a414413e8785a4df74e`; PR #1 merge commit `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`
-- Latest handoff in this change set: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md`
-- Latest stage in this change set: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_40_NAVIGATION_RECONCILIATION_AND_FRESH_CHAT_ACCEPTANCE.md`
-- Latest new-chat package in this change set: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R37.md`
-- Stage40 change branch: `fix/global-handoff-ops-001-stage40-navigation-2026-11-25` (check live PR state before assuming it is merged).
+- Latest verified main baseline at Stage41 preparation: `1a49c57615eea0e2d64c7584a7fb722b31fdf332` (Tree `279c4859443993036c3374b3ce20d8d4befc8d2f`); PR #2 merge commit.
+- Stage41 preparation branch: `feat/global-handoff-ops-001-stage41-r38-plus-sources-2026-11-25`; check live PR state before treating these pointers as main.
+- Latest handoff candidate: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R38.md`
+- Latest stage candidate: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_41_PR2_POST_MERGE_AND_PLUS_SOURCES_25FILE_PLAN.md`
+- Latest new-chat package candidate: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R38.md`
+- Combined Project Sources handoff: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_PROJECT_SOURCES_R38_COMBINED_HANDOFF_2026-11-25.md`
 
 ## Current verified state
 
-- PR #1 is CLOSED / MERGED to main at `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`.
-- Stage39 preserved AI-AUTO-EDIT-V2-001 records on its own branch and preserved the original PR head on a separate branch.
-- Mac LaunchAgent: `com.jitaji.github-authoritative-mirror`; dedicated AUTO-MIRROR path: `~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS-AUTO-MIRROR`.
-- At the Stage40 audit, AUTO-MIRROR HEAD and origin/main both equaled `d3a28bf6641e9ab0cbff5a414413e8785a4df74e`; worktree clean. Stage39 manual kickstart pickup was VERIFIED; natural 900-second pickup after the merge remains UNVERIFIED.
-- This independent chat directly read main GLOBAL_STANDARDS.md, PROJECT_REGISTRY.md, README.md and CHANGELOG.md, dynamically discovered and read R36 / Stage39 / R36 package, and restored the correct Task identity.
-- Current Project Sources list: 23 files. Sources Registry is 1.4.0 while main is 1.4.5; Sources README and CHANGELOG differ from main. Latest R36 / Stage39 / R36 package are absent. No Sources upload is claimed.
+- PR #1 and PR #2 are CLOSED / MERGED to main; PR #2 merge commit is `1a49c57615eea0e2d64c7584a7fb722b31fdf332`.
+- Mac LaunchAgent AUTO-MIRROR local HEAD and origin/main both equal `1a49c57615eea0e2d64c7584a7fb722b31fdf332`; worktree clean. The latest update was manually fast-forwarded; natural 900-second pickup remains UNVERIFIED.
+- Mac HQ root task index and Task local index still point to R37 / Stage40 at Stage41 preparation time; update them from the merged Stage41 main only after PR review and merge.
+- Current Project Sources inventory: 23 files. The Plus-compatible target is 25 files.
+- 25-file composition: retain 20 existing non-navigation files unchanged; replace README.md, PROJECT_REGISTRY.md and CHANGELOG.md; add the Stage41 record and combined R38 handoff.
+- Previous 26-file bundle must not be uploaded to the Plus Project.
+- Project Sources UI upload has not been performed; no deployment or 25/25 read-back is claimed.
 - Full-account ChatGPT UI background capture: NOT IMPLEMENTED.
 - n8n remains paused as an online dependency; existing personal assets remain protected.
 
 ## Evidence boundaries
 
-- The 23-file Project Sources inventory was observed, and three navigation-file contents were compared with main. A complete 23-file Blob-SHA audit has NOT been performed in Stage40.
-- Project Sources upload/replacement is BLOCKED in this execution because no Project Sources management UI write action is available.
-- Codex GitHub MCP P2/P3 remain historical VERIFIED evidence from Stage29; not re-tested here.
-- No CI checks before PR #1 merge were reported; absence of checks is not a pass.
-- The 900-second natural-cycle pickup remains UNVERIFIED; a manual kickstart does not prove it.
+- Current main and PR #2 merge state were directly read from GitHub.
+- Mac AUTO-MIRROR equality and clean worktree were directly checked in this execution; the update was manually fast-forwarded.
+- Project Sources count and filenames were directly listed. Full content / Blob-SHA audit of the 23 existing files has not been performed.
+- The 20 retained sources are to be preserved byte-for-byte in the new candidate bundle and compared against the prior package before delivery.
+- Project Sources upload/replacement is BLOCKED in this execution because no Sources management UI write action is available.
+- Natural 900-second pickup remains UNVERIFIED; manual fast-forward does not prove it.
+- Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29; not re-tested.
 
 ## Protection
 
-Preserve R01–R36, Stage01–Stage39, all historical new-chat packages, `preserve/pr1-original-head-2026-11-25`, `preserve/AI-AUTO-EDIT-V2-001-handoffs-2026-11-25`, all other Tasks, the curated HQ archive, original media, personal n8n assets, production data and Codex global security policy. Do not force-push, reset, clean or delete branches. `GLOBAL_STANDARDS.md` remains frozen and unchanged.
+Preserve R01–R37, Stage01–Stage40, all historical new-chat packages, `preserve/pr1-original-head-2026-11-25`, `preserve/AI-AUTO-EDIT-V2-001-handoffs-2026-11-25`, all other Tasks, curated HQ archives, original media, personal n8n assets, production data and Codex global security policy. Do not force-push, reset, clean or delete branches. `GLOBAL_STANDARDS.md` remains frozen and unchanged.
