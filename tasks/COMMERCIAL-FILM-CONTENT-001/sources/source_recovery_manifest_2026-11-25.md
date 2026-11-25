@@ -86,3 +86,13 @@ ChatGPT当前执行容器可读取以上三份二进制，但Mac Remote执行环
 1. 通过可用的文件传输通道，将ChatGPT容器内三份剩余原始附件（V1.0 XLSX、36镜头联系表PNG、DSC00002.JPG）转入GitHub写入工作区；当前Mac本地搜索未找到对应文件。
 2. 搜索/恢复36张shot图与61张关键帧图；若GPT中仅剩联系表而无独立图片字节，则如实标记缺失。
 3. 对所有原始文件完成GitHub回读及SHA-256比对后，才可将Source Archive标记为COMPLETE。
+
+
+## 8. Stage18用户新增实物标签照片（2026-11-25）
+
+| 文件 | 内容 | 尺寸 | 大小 | SHA-256 | GitHub原始二进制状态 |
+|---|---|---:|---:|---|---|
+| `DSC00002(1).JPG` | 紫梅山甜型750ml瓶身正面 | 2048×1151 | 118,755 bytes | `96bc342af51c436314ba025796f4b7b75fbe039c30c4f484d9e093197b4d64a2` | NOT SYNCED；与既有`DSC00002.JPG`记录SHA相同，是同一字节文件的重传 |
+| `IMG_0140.jpg` | 紫梅山甜型750ml瓶身背标近照 | 2048×1536 | 786,264 bytes | `6b3dda430ba1a5a217846652c7bedbaadb4cd645d34c24b38ad2b2cf693c4d0a` | NOT SYNCED；本轮新增原始附件 |
+
+两张原始照片仍由当前ChatGPT对话附件持有；本轮仅将文件元数据与SHA-256登记到本清单及Stage18核验文件。未将二进制上传GitHub，也未部署到ChatGPT Project Sources。实物标签核验见`artifacts/紫梅山甜型纯发酵青梅酒_实物标签核验补充_R0.4.md`。
