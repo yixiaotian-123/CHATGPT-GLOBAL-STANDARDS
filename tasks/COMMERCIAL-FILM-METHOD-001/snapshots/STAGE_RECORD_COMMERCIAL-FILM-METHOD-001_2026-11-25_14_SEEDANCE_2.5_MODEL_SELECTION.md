@@ -60,3 +60,7 @@
 - VERIFIED：当前对话中用户确认Seedance 2.5；本地母稿SHA；校验器11项PASS；GitHub Stage10-3记录的母稿SHA。
 - UNVERIFIED：Seedance 2.5实际账号可用性及官方参数；真实产品AssetVersion/授权；音轨人工听审；真实生成效果。
 - PROPOSED：小批高风险镜头测试与适配顺序。
+
+
+## GitHub stage metadata
+This record was verified and supplemented by handoff R08. User-selected target model: Seedance 2.5. Model-specific adaptation and actual generation remain pending.
