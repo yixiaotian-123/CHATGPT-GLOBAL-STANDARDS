@@ -1,3 +1,25 @@
+## 1.40.0 — 2026-11-25 (Stage44; R41 navigation reconciliation and final acceptance preparation)
+
+### Added
+- R41 append-only handoff snapshot, Stage44 audit record and R41 new-chat package.
+- Task-scoped navigation reconciliation for canonical registry, root README, sync architecture, shadow registry and Task README.
+
+### Verified
+- Stage44 started from main HEAD `8ae7d42655467c186ac66ebe277846a95c43a317`; PR #5 had merged.
+- Project Sources remains accepted at 25/25 readable; Stage42 historical raw-byte audit recorded 22/22 GitHub-backed Blob SHA matches and three retained legacy sources. No re-upload.
+- Mac AUTO-MIRROR local HEAD, origin/main and live remote main matched `8ae7d42655467c186ac66ebe277846a95c43a317`; worktree clean at 19:42.
+- LaunchAgent configured for 900 seconds; sync script is main-only, fixed-origin, clean-worktree guarded and fast-forward-only.
+
+### Observed / Unverified
+- Fetch failures at 18:17:39, 18:34:31, 19:05:56 and 19:37:28 (exit 18; latest Empty reply from server).
+- Reflog fast-forward at 19:19:43 cannot be attributed to LaunchAgent; 19:20:58 SUCCESS was already at the target SHA and does not prove PR #5 pickup.
+- Natural pickup of PR #5 remains UNVERIFIED.
+- Independent new-chat acceptance remains UNVERIFIED until a genuinely separate chat returns evidence.
+
+### Protection
+- Project Sources 25-file accepted snapshot remains unchanged; no re-upload.
+- GLOBAL_STANDARDS remains frozen; all prior snapshots, other Tasks, personal n8n assets, production data and Codex security policy remain protected.
+
 ## 1.39.0 — 2026-11-25 (Stage43; natural sync audit and R40 handoff)
 
 ### Added

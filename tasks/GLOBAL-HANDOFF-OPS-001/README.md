@@ -4,31 +4,31 @@
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Status: ACTIVE
 - Canonical registry: `PROJECT_REGISTRY.md` (`registry.json` remains shadow-only)
-- Stage43 base main: `6507dee1d13333948719e2096d5fe4a3d3f109ec`
-- Stage43 branch: `feat/global-handoff-ops-001-stage43-natural-sync-audit-2026-11-25`; check live PR before treating R40 pointers as main.
-- Latest snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R40.md`
-- Latest stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_43_NATURAL_SYNC_AUDIT_AND_FRESH_CHAT_GATE.md`
-- Latest new-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R40.md`
-- Previous immutable handoff: R39 / Stage42.
+- Stage44 base main: `8ae7d42655467c186ac66ebe277846a95c43a317`
+- Stage44 branch: `feat/global-handoff-ops-001-stage44-final-acceptance-2026-11-25`
+- Latest snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R41.md`
+- Latest stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_44_FINAL_NAVIGATION_AND_SYNC_AUDIT.md`
+- Latest new-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R41.md`
+- Previous immutable handoff: R40 / Stage43.
 
 ## Current state
 
-- PR #4 merged to main at `6507dee1d13333948719e2096d5fe4a3d3f109ec`.
+- Main baseline before Stage44: `8ae7d42655467c186ac66ebe277846a95c43a317`; PR #5 merged.
 - Project Sources accepted snapshot: 25/25 readable; 22/22 exact Blob SHA matches at Stage42 baseline; three historical sources retained. Do not request re-upload.
-- LaunchAgent interval 900 seconds. Historical natural sync successes exist, including PR #2 pickup, but several fetch timeouts occurred (exit 18).
-- 19:12 manual fetch succeeded; it is not natural-cycle evidence. Mac mirror local HEAD = origin/main = `6507dee1d13333948719e2096d5fe4a3d3f109ec`, worktree clean after manual fast-forward.
-- One-time follow-up audit scheduled for 19:24:24 Asia/Singapore; outcome pending.
-- Mac HQ indexes and Task README updated backup-first; R39 / Stage42 archives copied locally.
+- Mac AUTO-MIRROR at 19:42: local HEAD = origin/main = live remote main = `8ae7d42655467c186ac66ebe277846a95c43a317`; worktree clean.
+- LaunchAgent StartInterval=900 and RunAtLoad=true; script is main-only, fixed-origin, clean-worktree guarded and fast-forward-only.
+- Natural fetch failures at 18:17:39, 18:34:31, 19:05:56 and 19:37:28 (exit 18). Reflog fast-forward at 19:19:43 cannot be attributed; 19:20:58 SUCCESS was already at target and does not prove natural PR #5 pickup.
+- R41 / Stage44 / R41 package and navigation corrections are on the Stage44 branch; main merge/read-back pending.
 - Independent new-chat acceptance UNVERIFIED. Full-account background capture NOT IMPLEMENTED. Codex MCP P2/P3 remain historical Stage29 VERIFIED. n8n remains paused as online dependency.
 
 ## Evidence boundaries
 
-- VERIFIED: GitHub PR #4 and main baseline; Project Sources historical 25/25 and 22/22 audit; manual mirror equality/clean state; HQ backup and local edits.
-- OBSERVED_ONCE: natural fetch timeouts at 18:17:39, 18:34:31, 19:05:56; 19:12 manual fetch success.
-- UNVERIFIED: PR #4 post-merge natural pickup; independent new-chat acceptance; scheduled 19:24:24 check result.
-- SOURCE_REPORTED: Stage29 Codex GitHub MCP P2/P3.
+- VERIFIED: current main baseline; Task identity; Project Sources current 25/25 readability and historical Stage42 22/22 raw Blob SHA audit; Mac AUTO-MIRROR equality and clean state at 19:42; LaunchAgent configuration and script guard inspection.
+- OBSERVED_ONCE: four fetch errors; one reflog fast-forward without process attribution; one success log after the fast-forward.
+- UNVERIFIED: natural PR #5 pickup; Stage44 natural pickup until post-merge cycle; independent new-chat acceptance; Mac HQ write-back until backup and read-back complete.
+- SOURCE_REPORTED: Codex GitHub MCP P2/P3 historical Stage29 pass.
 - NOT IMPLEMENTED: full-account ChatGPT UI background capture.
 
 ## Protection
 
-Preserve R01–R40, Stage01–Stage43, all historical packages, all other Tasks, preservation branches, curated HQ archives, original media, personal n8n assets, production data and Codex global security policy. Do not force-push, reset, clean or delete branches. GLOBAL_STANDARDS.md remains frozen.
+Preserve R01–R41, Stage01–Stage44, all historical packages, all other Tasks, preservation branches, curated HQ archives, original media, personal n8n assets, production data and Codex global approval policy. Do not force-push, reset, clean or delete branches. GLOBAL_STANDARDS.md remains frozen.
