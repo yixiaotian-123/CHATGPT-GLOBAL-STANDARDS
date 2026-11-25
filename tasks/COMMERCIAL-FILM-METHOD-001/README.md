@@ -4,11 +4,12 @@
 - Task name: 商业短片参考视频逆向拆解、跨品类方法提炼与导演制作实战验证
 - Current ChatGPT Project: 商业短片创作方法研究与实战（用户报告已创建并迁入；本轮未独立核验UI/Sources）
 - Target ChatGPT Project: 商业短片创作方法研究与实战（用户报告已设置并运行双对话；证据状态SOURCE_REPORTED）
-- Status: ACTIVE / S04_R0.6_PROMPT_MASTER_CANDIDATE / 36_SHOT_COVERAGE_PASS / NOT_MODEL_ADAPTED / NO_GENERATION
+- Status: ACTIVE / S04_R0.6_PROMPT_MASTER_CANDIDATE / SEEDANCE_2.5_SELECTED_BY_USER / ADAPTATION_PENDING / NO_GENERATION
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
-- Latest local stage: `STAGE_RECORD_STAGE10_3_S04_R0.6_PROMPT_MASTER_2026-11-25.md`
-- Latest GitHub stage: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_13_S04_R0.6_PROMPT_MASTER.md`
+- Latest local stage: `STAGE_RECORD_STAGE10_4_SEEDANCE_2_5_MODEL_SELECTION_2026-11-25.md`
+- Latest GitHub stage: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_14_SEEDANCE_2.5_MODEL_SELECTION.md`
 - Latest GitHub Prompt master report: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/S04_R0.6_PROMPT_MASTER_REVIEW_REPORT_2026-11-25.md`
+- Latest model decision: Seedance 2.5 selected by user on 2026-11-25; model adaptation and generation not yet done.
 - Previous Stage09-2 record: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_09_AUDIO_AND_REMAINING20_PLANS_R0.1.md`
 - Latest global handoff snapshot: R05 remains historical; a new R06 snapshot has not yet been created.
 
