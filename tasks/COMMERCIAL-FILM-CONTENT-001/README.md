@@ -6,19 +6,15 @@
 - Status: R0.2.1_CANDIDATE_IMPLEMENTED / USER_APPROVED_REVISION_SET / NOT_FROZEN
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R08.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R11.md
+- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_16_SWEET_SKU_FACT_AUDIT.md
+- Latest product audit: artifacts/紫梅山甜型纯发酵青梅酒_产品事实与传播主张核验台账_R0.2.md
+- Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R10.md
+- Previous product audit: artifacts/紫梅山纯发酵青梅酒_产品事实与传播主张核验台账_R0.1.md
 - Approved proposal: notes/R0.2七项最小修订提案_R0.1_2026-11-25.md
 - Change log: notes/R0.2至R0.2.1七项修订对照_2026-11-25.md
-- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_13_R02_1_IMPLEMENTATION.md
-- Latest baseline: notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md（候选版；R0.2原件保留）
-- Previous baseline: notes/商业短片内容创作方法基线_R0.2_2026-11-25.md（历史原件；Blob SHA 180e32848cbf2a961d5f3b40c60219d581f5d3cc）
-- Historical baseline: notes/商业短片内容创作方法基线_R0.1_2026-11-25.md（历史保留，不覆盖）
-- Latest audit: notes/商业短片内容创作方法基线_R0.2_第九轮独立专业复审报告_2026-11-25.md
-- R0.1 audit: notes/商业短片内容创作方法基线_R0.1_第七轮专业审计报告_2026-11-25.md
-- Change log: notes/R0.1至R0.2定点修订对照_2026-11-25.md
-- Handoff standard: artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md（候选版）
-- Previous handoff standard: artifacts/商业短片内容策划—导演制作交接标准_R0.2_2026-11-25.md（历史原件保留）
-- Previous stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_11_R02_INDEPENDENT_REVIEW.md（历史保留）
+- Latest content baseline: notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md（候选版；NOT_FROZEN）
+- Handoff standard: artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md（候选版；NOT_FROZEN）
 
 ## Objective
 负责商业目标、受众洞察、产品/品牌价值、创意概念、故事/论证/体验结构、人物关系、文案、旁白、对白、字幕、产品进入与价值证明、品牌和商业收束，并向导演制作Task交付CONTENT_PACKAGE与AV Script。
@@ -27,10 +23,10 @@
 不负责逐镜头灯光/摄影参数、AI图像/视频Prompt、模型适配和最终视觉连续性合同；这些由COMMERCIAL-FILM-METHOD-001及独立AIFILM专业能力接口承接。不得将两个Task合并。
 
 ## Current
-前五轮研究完成；R0.1基线及第七轮审计完成；用户已批准P01—P07整体纳入R0.2.1。R0.2.1方法基线、内容—导演交接标准和七项修订对照已在建设分支创建；R0.2历史原件保持不变。R0.2.1仍为CANDIDATE / NOT_FROZEN。跨品类实战、完整导演交接、真实成片质量和商业效果均未验证。
+R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage16已完成品牌手册/甜型营销文案核验；具体包装、当前正背标、配料、批次检测、证书范围及电商准入仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-GitHub R0.2.1文件回读及Mac本地6/6文件写入/可读取核验已完成（未做Mac Blob SHA逐字节比对）；用户审阅完整候选版。候选版确认后选择非护肤品类开展真实实战。当前不启动紫梅山或其他具体产品测试。
+请用户提供本次推广甜型SKU正背标高清照片并确认具体包装规格；随后核验当前配料、酒精度、净含量、执行标准、批次检测、绿色食品证书和原料追溯。完成SKU Claim/Proof后开展实物品鉴、受众/场景研究，再定内容策略与AV Script。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
