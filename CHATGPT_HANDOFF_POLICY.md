@@ -65,5 +65,8 @@ Never archive secrets or sensitive personal data. Do not upload confidential com
 
 Do not infer one channel's success from another.
 
-## 9. Automation boundary
+## 9. Proactive archive triggers
+During active chats, proactively archive material milestones, confirmed decisions, real verifications and handoff points without waiting for a user sync command. This is not a guaranteed turn counter or background listener. Archive concise task state, not full transcripts by default.
+
+## 10. Automation boundary
 This policy enables proactive archive actions during an active ChatGPT conversation when tools are available. It does not create an always-on listener for every ChatGPT chat. Background monitoring, scheduled jobs, and automatic archival require a separately configured and tested automation service with appropriate event access and permissions.
