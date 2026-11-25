@@ -30,6 +30,12 @@ Never describe a proposal as deployed, a connector configuration as a successful
 - Never store passwords, PATs, OAuth tokens, API keys, cookies, private keys, or other secrets in this repository.
 - Keep ChatGPT GitHub Connector, Codex GitHub MCP, local Mac Remote, and Project Sources as separate channels. A success in one channel is not evidence of success in another.
 
+## Proactive sync
+- During an active conversation, proactively archive material milestones using the available GitHub write tool; do not wait for a manual sync phrase.
+- Fetch every written file back and verify exact content, Task ID, Commit SHA and Blob SHA.
+- If unavailable or read-back fails, report NOT SYNCED.
+- This does not create a background listener for other ChatGPT conversations.
+
 ## Working style
 - Advance useful work rather than creating documents for their own sake.
 - Use small, reviewable changes and preserve existing project-specific instructions.
