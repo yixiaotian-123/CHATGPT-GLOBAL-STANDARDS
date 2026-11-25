@@ -4,11 +4,11 @@
 - Task name: 商业短片参考视频逆向拆解、跨品类方法提炼与导演制作实战验证
 - Current ChatGPT Project: 商业短片创作方法研究与实战（用户报告已创建并迁入；本轮未独立核验UI/Sources）
 - Target ChatGPT Project: 商业短片创作方法研究与实战（用户报告已设置并运行双对话；证据状态SOURCE_REPORTED）
-- Status: ACTIVE / S04_R0.4_DIRECTOR_REVIEW_FIRST_PASS / STRUCTURAL_PASS / NOT_FROZEN / NO_GENERATION
+- Status: ACTIVE / S04_R0.5_BLOCKING_CANDIDATE / COVERAGE_VERIFIED / NOT_FROZEN / NO_GENERATION
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
-- Latest local stage: `STAGE_RECORD_STAGE10_1_S04_R0.4_DIRECTOR_REVIEW_2026-11-25.md`
-- Latest GitHub stage: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_11_S04_R0.4_DIRECTOR_REVIEW.md`
-- Latest GitHub director review report: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/S04_R0.4_DIRECTOR_REVIEW_REPORT_2026-11-25.md`
+- Latest local stage: `STAGE_RECORD_STAGE10_2_S04_R0.5_BLOCKING_2026-11-25.md`
+- Latest GitHub stage: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_12_S04_R0.5_BLOCKING.md`
+- Latest GitHub blocking report: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/S04_R0.5_BLOCKING_REVIEW_REPORT_2026-11-25.md`
 - Previous Stage09-2 record: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_09_AUDIO_AND_REMAINING20_PLANS_R0.1.md`
 - Latest global handoff snapshot: R05 remains historical; a new R06 snapshot has not yet been created.
 
@@ -37,21 +37,21 @@
 - Stage09-2B：为剩余20镜S01-S11、S17-S19、S31-S36补建S09表演与S08灯光候选；从原片抽取60张代表帧，SHA 60/60通过。候选未运行独立Skill Runtime。
 - Stage09-3 / S04 R0.3：整合全部36镜，9个Sequence；ShotContract 36/36 PASS、ContinuityContract 36/36 PASS、Sequence 9/9 PASS、0 findings；候选SHA-256：`fe5ba85ee9b8aab700bf44807e3aca832e2cad2b70508dacc25abd44d6acefb9`。
 - Stage10-1 / S04 R0.4：完成36镜导演级首轮审查，40项定向修订；纠正S34/S35 sequence_id、移除S36推近指令跨镜污染、弱化无证据心理/功效判断、明确S01局部人物身份依据、修订S28镜面焦点边界和S34镜子持有人描述。ShotContract 36/36 PASS、ContinuityContract 36/36 PASS、Sequence 9/9 PASS、0 findings；sequence IDs 36/36对齐，camera-motion跨镜污染0。R0.4 SHA-256：`ba359fd714de38a61bacf1fc4992d7283b66e4bdf9817d0cf6674bb2979a137d`。该阶段仍未冻结、未运行生成。
+- Stage10-2 / S04 R0.5 Blocking：完成21/21优先镜头独立Blocking章节，涵盖S06–S11、S14、S17–S19、S26–S36。已核验双镜资产分离、S26→S27切镜持镜者揭示、S28本体脸近景、S30屏幕左右、Wardrobe B时间跳跃、S36锁定静物、产品AssetVersion门槛及UNKNOWN标记均PASS。R0.5 SHA-256：`238f7271321fa8cd7006e88b71dd32c80c5aa69c04a78676cfb10022fe425036`。仍为候选，未冻结、未生成。
 - 正式批准AssetVersion仍为0；产品实物高清图、产品身份、授权范围未核实。音轨人工听审未完成。Prompt母稿和真实生成未完成。
 
 ## Latest stage
-`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_11_S04_R0.4_DIRECTOR_REVIEW.md`
+`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_12_S04_R0.5_BLOCKING.md`
 
-## Latest director review report
-`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/S04_R0.4_DIRECTOR_REVIEW_REPORT_2026-11-25.md`
+## Latest blocking report
+`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/S04_R0.5_BLOCKING_REVIEW_REPORT_2026-11-25.md`
 
 ## Next
-1. 制作镜头级Blocking与资产约束，优先处理S06–S11、S14、S26–S30、S17–S19、S31–S36。
-2. 在Blocking约束基础上完成36镜平台无关图片/视频Prompt母稿。
-3. 获取真实产品图及明确第三方上传授权后建立正式AssetVersion；此前不向外部模型平台上传真实产品图。
-4. 选择高风险镜头真实生成，完成质量验收、诊断、定向修复和复测。
-5. 并行完成人工音轨听审、说话人和口型核验；ASR不作为最终逐字稿。
-6. 完成完整成片及非护肤品类实战迁移验证。
+1. 基于S04 R0.5 Blocking制作36镜平台无关图片/视频Prompt母稿，逐镜引用空间/动作/道具/连续性约束并保留UNKNOWN。
+2. 获取真实产品图及明确第三方上传授权后建立正式AssetVersion；此前不向外部模型平台上传真实产品图。
+3. 选择高风险镜头真实生成，完成质量验收、诊断、定向修复和复测。
+4. 并行完成人工音轨听审、说话人和口型核验；ASR不作为最终逐字稿。
+5. 完成完整成片及非护肤品类实战迁移验证。
 
 ## Protection
 原始视频、V1.2-R1工作簿、S04 R0.1/R0.2历史版本、AIFILM工作区代码/Skill/Schema/Registry/Git及所有未提交成果保持不变。不得把候选设计或结构验证描述为真实生成通过。
