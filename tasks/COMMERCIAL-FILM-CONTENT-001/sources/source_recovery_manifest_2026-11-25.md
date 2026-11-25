@@ -44,20 +44,28 @@
 
 注意：工作簿提取副本是工作表内容的文本化呈现，不能替代Excel原件、格式、公式、图片、单元格类型或完整结构。PDF/RTF文本提取也不能替代原始二进制。
 
-## 4. 已找到但原始二进制尚未同步
+## 4. 原始二进制归档状态
 
-以下文件在GPT Library或当前对话附件中找到，或当前运行环境中存在，但本轮未能把原始二进制写入GitHub：
+### 4.1 已完成GitHub原始二进制同步
 
-| 文件 | GPT/本地证据 | SHA-256（当前挂载原件） | 状态 |
+| 文件 | GitHub路径 | SHA-256 | 状态 |
+|---|---|---|---|
+| `stodownload.mp4` | `sources/original_media/stodownload.mp4` | `f4aa837e777e80ff0a7ab25358e67c124c098999670c43f9bd595f494d430635` | VERIFIED_ORIGINAL_BINARY_SYNCED |
+| `全华文内容战略与文案创作专项总指令 V1.1｜高智能精简版.rtf` | `sources/original_media/全华文内容战略与文案创作专项总指令 V1.1｜高智能精简版.rtf` | `3e5e87aff05e08b8b49a92677c47e9c7cb6cea1f630079c07264d2da52996fa8` | VERIFIED_ORIGINAL_BINARY_SYNCED |
+| `为什么喝青梅酒？.pdf` | `sources/original_media/为什么喝青梅酒？.pdf` | `8fb1e5525d7b6539d1a822878dbc47ee7a8a4fba5ad6c76c590c4b217b5cb32e` | VERIFIED_ORIGINAL_BINARY_SYNCED |
+| `从侵泡到发酵.pdf` | `sources/original_media/从侵泡到发酵.pdf` | `a98132cb30d6617fb763e29593c96fe678daaab4b61b93863e73a87663ab8940` | VERIFIED_ORIGINAL_BINARY_SYNCED |
+
+以上三份新增原件来自Mac桌面/微信本地副本。Mac源文件SHA与ChatGPT当前挂载附件SHA完全一致；Git提交后已核验文件进入建设分支Git tree，推送成功。
+
+### 4.2 仍有原始字节，但本轮尚未同步
+
+| 文件 | 当前来源 | SHA-256 | 状态 |
 |---|---|---|---|
 | `视频逆向导演执行拆解_V1.0.xlsx` | 当前会话挂载文件 | `42e3d36bc616ae8a50963e93dba020f1e0e28e0ad50369de814133d09b28bc54` | SOURCE_BYTES_AVAILABLE_NOT_SYNCED |
 | `视频原片36镜头关键帧联系表.png` | 当前会话挂载文件 | `902fa9d57c561eb70d72997a1cee7dc7354e4be7d3ad6ed17d4d140f06bf0348` | SOURCE_BYTES_AVAILABLE_NOT_SYNCED |
 | `DSC00002.JPG` | 当前会话挂载文件/GPT Library | `96bc342af51c436314ba025796f4b7b75fbe039c30c4f484d9e093197b4d64a2` | SOURCE_BYTES_AVAILABLE_NOT_SYNCED |
-| `为什么喝青梅酒？.pdf` | 当前会话挂载文件/GPT Library | `8fb1e5525d7b6539d1a822878dbc47ee7a8a4fba5ad6c76c590c4b217b5cb32e` | SOURCE_BYTES_AVAILABLE_NOT_SYNCED |
-| `从侵泡到发酵.pdf` | 当前会话挂载文件/GPT Library | `a98132cb30d6617fb763e29593c96fe678daaab4b61b93863e73a87663ab8940` | SOURCE_BYTES_AVAILABLE_NOT_SYNCED |
-| `全华文内容战略与文案创作专项总指令 V1.1｜高智能精简版.rtf` | 当前会话挂载文件/GPT Library | `3e5e87aff05e08b8b49a92677c47e9c7cb6cea1f630079c07264d2da52996fa8` | SOURCE_BYTES_AVAILABLE_NOT_SYNCED |
 
-上述文件字节目前在ChatGPT当前执行容器的 `/mnt/data/` 中可读，但本轮没有成功将这些字节转移到GitHub写入环境。不得宣称已完成原始二进制归档。
+ChatGPT当前执行容器可读取以上三份二进制，但Mac Remote执行环境不能直接访问容器的`/mnt/data`；本轮未找到这三份文件的Mac本地原件。GitHub文本API不支持二进制上传，未采用伪装文本、损坏文件或超大Base64文本提交的方式。故明确保留为未同步。
 
 ## 5. 尚未恢复到原件的独立素材
 
@@ -75,6 +83,6 @@
 
 ## 7. 下一步
 
-1. 将当前挂载的6份原始二进制（V1.0 XLSX、联系表PNG、DSC00002.JPG、两份PDF、V1.1 RTF）安全转移至GitHub写入工作区，再原样提交并回读SHA-256。
+1. 通过可用的文件传输通道，将ChatGPT容器内三份剩余原始附件（V1.0 XLSX、36镜头联系表PNG、DSC00002.JPG）转入GitHub写入工作区；当前Mac本地搜索未找到对应文件。
 2. 搜索/恢复36张shot图与61张关键帧图；若GPT中仅剩联系表而无独立图片字节，则如实标记缺失。
 3. 对所有原始文件完成GitHub回读及SHA-256比对后，才可将Source Archive标记为COMPLETE。
