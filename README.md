@@ -211,3 +211,13 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md`
 - Mac launchd 900-second schedule and dirty-worktree guard are VERIFIED. Non-fast-forward divergence refusal is now VERIFIED in a disposable repository simulation (exit 19; local HEAD preserved). A new production main commit's scheduled pickup remains UNVERIFIED pending reviewed merge.
 - The feature branch remains unmerged. `PROJECT_REGISTRY.md` is canonical during registry transition; `registry.json` remains shadow-only. Full ChatGPT UI background capture is NOT IMPLEMENTED.
+
+
+## GLOBAL-HANDOFF-OPS-001 current pointer — R35 / Stage36 (2026-11-25)
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_36_BRANCH_REVIEW_AND_PR.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R35.md`
+- Stage36 records governance hardening, JSON/schema and Task pointer checks, secret-pattern scan, Mac dirty-worktree protection (exit 16), and disposable divergence protection (exit 19).
+- Feature branch remains unmerged. Main-only Mac mirror is clean and equals origin/main. PR status must be checked live; production scheduled pickup of a new main commit is pending merge approval.
+- `PROJECT_REGISTRY.md` remains authoritative; `registry.json` remains shadow-only. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
