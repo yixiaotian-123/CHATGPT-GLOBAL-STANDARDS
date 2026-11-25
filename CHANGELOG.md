@@ -1,3 +1,30 @@
+## 1.38.0 — 2026-11-25 (Stage42; 25-source acceptance and R39 handoff)
+
+### Added
+- Stage42 Project Sources acceptance record, R39 append-only handoff snapshot and R39 new-chat package.
+- R39 / Stage42 current navigation pointers for GLOBAL-HANDOFF-OPS-001.
+
+### Verified
+- Current Project Sources contains 25/25 readable project-backed files.
+- 22/22 sources with a corresponding GitHub main file match exact Git Blob SHA against main HEAD `9bf90a3153db02a8bebea936229b000df9ea1c07`.
+- Three preserved historical sources have no current GitHub counterpart; no mismatch was found among the 22 matched files.
+- PR #3 is CLOSED / MERGED to main at `9bf90a3153db02a8bebea936229b000df9ea1c07`.
+- Mac AUTO-MIRROR local HEAD equals origin/main at that baseline and the worktree is clean after manual fast-forward; natural 900-second pickup remains UNVERIFIED.
+
+### Corrected
+- Updated canonical PROJECT_REGISTRY, root README and Task README to reflect Project Sources acceptance and R39 / Stage42 pointers.
+- Preserved the 25 Project Sources as an accepted snapshot. The subsequent GitHub navigation update does not trigger another Project Sources upload; do not ask the user to replace or re-upload those files.
+
+### Pending
+- Review and merge the R39 / Stage42 navigation update PR.
+- Update curated Mac HQ indexes using backup-first write/read-back.
+- Verify natural 900-second LaunchAgent pickup separately.
+- Complete independent fresh-chat acceptance.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- GLOBAL_STANDARDS.md remains frozen. R01–R38, Stage01–Stage41, all other Tasks, historical branches, original media, personal n8n assets, production data and Codex global approval policy remain protected.
+
 ## 1.37.0 — 2026-11-25 (Stage41; R38 handoff and Plus-compatible Project Sources plan)
 
 ### Added
