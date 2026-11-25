@@ -5,7 +5,7 @@
 - Status: ACTIVE
 - Canonical registry: `PROJECT_REGISTRY.md` (`registry.json` remains shadow-only)
 - Stage44 base main: `8ae7d42655467c186ac66ebe277846a95c43a317`
-- Stage44 branch: `feat/global-handoff-ops-001-stage44-final-acceptance-2026-11-25`
+- Stage44 branch: `feat/global-handoff-ops-001-stage44-final-acceptance-2026-11-25` (PR #6 merged)
 - Latest snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R41.md`
 - Latest stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_44_FINAL_NAVIGATION_AND_SYNC_AUDIT.md`
 - Latest new-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R41.md`
@@ -18,14 +18,14 @@
 - Mac AUTO-MIRROR at 19:42: local HEAD = origin/main = live remote main = `8ae7d42655467c186ac66ebe277846a95c43a317`; worktree clean.
 - LaunchAgent StartInterval=900 and RunAtLoad=true; script is main-only, fixed-origin, clean-worktree guarded and fast-forward-only.
 - Natural fetch failures at 18:17:39, 18:34:31, 19:05:56 and 19:37:28 (exit 18). Reflog fast-forward at 19:19:43 cannot be attributed; 19:20:58 SUCCESS was already at target and does not prove natural PR #5 pickup.
-- R41 / Stage44 / R41 package and navigation corrections are on the Stage44 branch; main merge/read-back pending.
+- R41 / Stage44 / R41 package and navigation corrections merged via PR #6 at `33374c621e440c616749e6d07ffb88d909bc71f2`; main read-back VERIFIED.
 - Independent new-chat acceptance UNVERIFIED. Full-account background capture NOT IMPLEMENTED. Codex MCP P2/P3 remain historical Stage29 VERIFIED. n8n remains paused as online dependency.
 
 ## Evidence boundaries
 
 - VERIFIED: current main baseline; Task identity; Project Sources current 25/25 readability and historical Stage42 22/22 raw Blob SHA audit; Mac AUTO-MIRROR equality and clean state at 19:42; LaunchAgent configuration and script guard inspection.
 - OBSERVED_ONCE: four fetch errors; one reflog fast-forward without process attribution; one success log after the fast-forward.
-- UNVERIFIED: natural PR #5 pickup; Stage44 natural pickup until post-merge cycle; independent new-chat acceptance; Mac HQ write-back until backup and read-back complete.
+- UNVERIFIED: natural pickup of PR #5 / PR #6 commits; independent new-chat acceptance; Mac HQ write-back until backup and read-back complete.
 - SOURCE_REPORTED: Codex GitHub MCP P2/P3 historical Stage29 pass.
 - NOT IMPLEMENTED: full-account ChatGPT UI background capture.
 
