@@ -3,18 +3,21 @@
 - Task ID: COMMERCIAL-FILM-CONTENT-001（PROPOSED，未在Mac PROJECT_REGISTRY.md 1.3.9登记）
 - Task name: 商业短片内容框架、商业目标、故事策划与文案创作
 - Target ChatGPT Project: 商业短片创作方法研究与实战（Project Sources部署未验收）
-- Status: R0.2_REVIEWED / SEVEN_CLARIFICATIONS_PROPOSED / NOT_APPLIED
+- Status: R0.2.1_CANDIDATE_IMPLEMENTED / USER_APPROVED_REVISION_SET / NOT_FROZEN
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R07.md
-- Latest proposal: notes/R0.2七项最小修订提案_R0.1_2026-11-25.md
-- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_12_R02_1_PROPOSAL.md
-- Latest baseline: notes/商业短片内容创作方法基线_R0.2_2026-11-25.md（候选稿；Blob SHA 180e32848cbf2a961d5f3b40c60219d581f5d3cc）
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R08.md
+- Approved proposal: notes/R0.2七项最小修订提案_R0.1_2026-11-25.md
+- Change log: notes/R0.2至R0.2.1七项修订对照_2026-11-25.md
+- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_13_R02_1_IMPLEMENTATION.md
+- Latest baseline: notes/商业短片内容创作方法基线_R0.2.1_2026-11-25.md（候选版；R0.2原件保留）
+- Previous baseline: notes/商业短片内容创作方法基线_R0.2_2026-11-25.md（历史原件；Blob SHA 180e32848cbf2a961d5f3b40c60219d581f5d3cc）
 - Previous baseline: notes/商业短片内容创作方法基线_R0.1_2026-11-25.md（历史保留，不覆盖）
 - Latest audit: notes/商业短片内容创作方法基线_R0.2_第九轮独立专业复审报告_2026-11-25.md
 - R0.1 audit: notes/商业短片内容创作方法基线_R0.1_第七轮专业审计报告_2026-11-25.md
 - Change log: notes/R0.1至R0.2定点修订对照_2026-11-25.md
-- Handoff standard: artifacts/商业短片内容策划—导演制作交接标准_R0.2_2026-11-25.md
+- Handoff standard: artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md（候选版）
+- Previous handoff standard: artifacts/商业短片内容策划—导演制作交接标准_R0.2_2026-11-25.md（历史原件保留）
 - Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_11_R02_INDEPENDENT_REVIEW.md
 
 ## Objective
@@ -24,10 +27,10 @@
 不负责逐镜头灯光/摄影参数、AI图像/视频Prompt、模型适配和最终视觉连续性合同；这些由COMMERCIAL-FILM-METHOD-001及独立AIFILM专业能力接口承接。不得将两个Task合并。
 
 ## Current
-前五轮研究完成；R0.1基线及第七轮审计完成；R0.2定点修订已形成并通过第九轮独立专业复审；第十轮已形成七项最小修订提案，状态PROPOSED / NOT_APPLIED。R0.2原件未修改，R0.2.1尚未创建。跨品类实战、完整导演交接、真实成片质量和商业效果均未验证。
+前五轮研究完成；R0.1基线及第七轮审计完成；用户已批准P01—P07整体纳入R0.2.1。R0.2.1方法基线、内容—导演交接标准和七项修订对照已在建设分支创建；R0.2历史原件保持不变。R0.2.1仍为CANDIDATE / NOT_FROZEN。跨品类实战、完整导演交接、真实成片质量和商业效果均未验证。
 
 ## Next
-用户审阅七项最小修订提案。用户确认后一次性创建R0.2.1候选版并完成完整性检查；随后选择非护肤品类进行真实实战。当前不启动紫梅山或其他具体产品测试。
+完成R0.2.1新文件逐项回读及Mac本地镜像同步核验；用户审阅完整候选版。候选版确认后选择非护肤品类开展真实实战。当前不启动紫梅山或其他具体产品测试。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
