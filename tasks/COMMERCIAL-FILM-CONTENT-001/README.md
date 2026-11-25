@@ -40,6 +40,6 @@ GitHub R0.2.1文件回读及Mac本地6/6文件写入/可读取核验已完成（
 - Recovery manifest: `sources/source_recovery_manifest_2026-11-25.md`
 - Recovered Project source documents: `sources/recovered_from_gpt/`
 - Searchable text extractions: `sources/extracted_text/` (not substitutes for original binary files)
-- Original reference video: `sources/original_media/stodownload.mp4` (SHA-256 recorded in manifest; verified binary pushed)
-- Original RTF/PDF/XLSX/image binaries: some are available in the current ChatGPT execution container but have not yet been transferred to GitHub; see manifest.
+- Original reference video, V1.1 RTF and two source PDFs: `sources/original_media/` (original binaries pushed; SHA-256 recorded in manifest).
+- Original V1.0 XLSX, 36-shot contact sheet PNG and DSC00002.JPG: bytes available in ChatGPT execution container, not yet transferred to GitHub; see manifest.
 - Independent 36 shot images and 61 keyframes: not recovered as individual binary assets in this pass.
