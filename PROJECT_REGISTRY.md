@@ -1,12 +1,12 @@
 # 项目与任务注册表
-**版本：** 1.4.10  
+**版本：** 1.4.11  
 **更新日期：** 2026-11-25
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / R41_STAGE44_MERGED_NATURAL_SYNC_AND_INDEPENDENT_CHAT_GATE（2026-11-25）。PR #5及PR #6均已合并main，当前main HEAD为 `33374c621e440c616749e6d07ffb88d909bc71f2`。PR #6已普通Merge至main，merge commit为 `33374c621e440c616749e6d07ffb88d909bc71f2`；R41 / Stage44 / R41新聊天包及六份导航文件均已从main回读。Project Sources 25/25可读取；22/22 GitHub对应来源与Stage42基线main的Git Blob SHA匹配，3份历史来源保留；不再重新上传。Mac AUTO-MIRROR本地HEAD、origin/main及远端main在19:42现场均为 `8ae7d42655467c186ac66ebe277846a95c43a317`，工作区clean。LaunchAgent配置900秒；18:17、18:34、19:05、19:37出现fetch失败（exit 18）；19:19:43 reflog快进事件无法归因，19:20:58成功日志不能证明拾取PR #5。PR #5自然拾取UNVERIFIED。独立新聊天验收UNVERIFIED；全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停上线依赖。 |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / R42_STAGE45_NATURAL_SYNC_VERIFIED_FINAL_NEW_CHAT_PENDING（2026-11-25）。Stage44 / PR #6自然900秒拾取已VERIFIED：19:53:43自然fetch失败exit 18；20:08:45下一次LaunchAgent周期SUCCESS，间隔15分02秒，before=8ae7d42、after=5c0fd99；reflog记录同一时间fast-forward；20:12:38 live remote main、Mac HEAD、origin/main均为5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33，工作区clean；LaunchAgent runs=42、last exit code=0。900秒与RunAtLoad配置、main/fixed-origin/clean-worktree/fast-forward-only脚本保护均VERIFIED。Stage45/R42新资料已在Task专属分支创建并回读，待PR合并；其后续自然拾取尚未验证。Project Sources 25/25可读，22/22历史Blob SHA匹配，3份历史来源保留，不重传。独立新聊天验收UNVERIFIED；全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停上线依赖。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |

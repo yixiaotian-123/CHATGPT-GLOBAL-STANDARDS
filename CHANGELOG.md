@@ -1,3 +1,24 @@
+## 1.41.0 — 2026-11-25 (Stage45; natural sync verification and R42 handoff)
+
+### Added
+- R42 append-only handoff snapshot, Stage45 audit record and R42 independent new-chat package.
+- Updated Task-scoped navigation to reflect the verified natural LaunchAgent pickup of Stage44 / PR #6.
+
+### Verified
+- GitHub main audit baseline: `5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`; PR #6 merge commit: `33374c621e440c616749e6d07ffb88d909bc71f2`.
+- Natural LaunchAgent run at 20:08:45 followed a 19:53:43 fetch failure by 15m02s; log recorded SUCCESS and before=`8ae7d426...`, after=`5c0fd997...`.
+- Reflog independently recorded the 20:08:45 fast-forward. At 20:12:38 live remote main, Mac HEAD and origin/main all equaled `5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`; worktree clean.
+- LaunchAgent StartInterval=900 and RunAtLoad=true; script guards main, expected origin, clean worktree and fast-forward-only.
+- Project Sources remains accepted at 25/25 readable; Stage42 raw-byte audit 22/22 exact GitHub-backed Blob SHA matches; three historical sources retained. No re-upload.
+
+### Remaining gates
+- Stage45 / R42 main merge and its later natural Mac pickup remain pending.
+- Independent new-chat acceptance remains UNVERIFIED.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- Preserve all historical snapshots, other Tasks, Project Sources, n8n personal assets, production data and Codex security policy.
+
 ## 1.40.0 — 2026-11-25 (Stage44; R41 navigation reconciliation and final acceptance preparation)
 
 ### Added

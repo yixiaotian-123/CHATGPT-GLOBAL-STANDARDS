@@ -2,7 +2,7 @@
 
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Audit date: 2026-11-25
-- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in disposable bare-repository simulation (exit 19); current AUTO-MIRROR local HEAD = origin/main = live remote main = 8ae7d42655467c186ac66ebe277846a95c43a317 with clean worktree at 19:42; StartInterval=900; natural PR #5 pickup UNVERIFIED due un-attributed 19:19 reflog fast-forward and intermittent fetch failures (exit 18); Project Sources 25/25 readable and Stage42 22/22 Blob SHA audit retained; independent new-chat acceptance UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
+- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in disposable bare-repository simulation (exit 19); Stage44 / PR #6 natural 900-second pickup VERIFIED at 20:08:45 (before=8ae7d426..., after=5c0fd997...; 15m02s after 19:53:43 fetch failure); at 20:12:38 live remote main = local HEAD = origin/main = 5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33, clean; LaunchAgent runs=42, last exit code=0; StartInterval=900 and RunAtLoad=true; Project Sources 25/25 readable and Stage42 22/22 Blob SHA audit retained; Stage45/R42 natural pickup pending; independent new-chat acceptance UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
 
 ## 1. Current operating architecture
 
@@ -110,3 +110,17 @@ If the user wants true event-driven capture, use a documented ChatGPT conversati
 - Do not change the 900-second interval or safety guards merely to force a pass. After Stage44 merge, verify a later unassisted natural run; if it fails, preserve the error and leave the gate UNVERIFIED.
 - Independent new-chat acceptance remains UNVERIFIED until a genuinely separate conversation executes the R41 package and returns evidence.
 - Full-account ChatGPT UI background capture remains NOT IMPLEMENTED; Project Sources do not auto-sync from GitHub; Codex GitHub MCP and ChatGPT GitHub Connector remain separate evidence channels.
+
+
+## 12. Stage45 natural-sync verification and R42 handoff (2026-11-25)
+
+- GitHub main at Stage45 start: `5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`; PR #6 merge: `33374c621e440c616749e6d07ffb88d909bc71f2`.
+- LaunchAgent plist read directly: StartInterval=900, RunAtLoad=true.
+- 19:53:43 natural run failed to fetch (exit 18); next run at 20:08:45 was 15m02s later and logged SUCCESS.
+- The 20:08:45 log records fetch of `8ae7d42..5c0fd99`, fast-forward update, and before/after SHA values. Git reflog independently records the same 20:08:45 fast-forward.
+- At 20:12:38, live remote main, local HEAD and origin/main all equal `5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`; worktree clean; LaunchAgent loaded and idle, runs=42, last exit code=0.
+- No manual fetch, pull, kickstart or fast-forward was used for this verification. Stage44 / PR #6 natural 900-second pickup is VERIFIED.
+- A failed fetch still occurred at 19:53:43; the later natural cycle recovered. This proves recovery on the observed cycle, not permanent network reliability.
+- Stage45 / R42 files are on a Task-scoped branch; their main merge and subsequent natural pickup remain pending.
+- Project Sources remains a static accepted 25-file snapshot (25/25 readable; Stage42 audit 22/22 GitHub-backed Blob SHA matches; three legacy sources retained); no re-upload.
+- Independent new-chat takeover remains UNVERIFIED. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
