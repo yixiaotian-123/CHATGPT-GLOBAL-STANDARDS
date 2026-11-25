@@ -6,7 +6,7 @@ This file defines the common operating contract for AI agents working across the
 - A ChatGPT Project is a container, not a Task. Every independent workstream has one stable Task ID.
 - Reuse an existing Task ID when continuing the same work across chats. Never infer identity from the Project name alone.
 - Before work on a long-running task, read this file, `CHATGPT_HANDOFF_POLICY.md`, `PROJECTS.md`, and `registry.json`. While registry migration is in transition, also read `PROJECT_REGISTRY.md`, which remains the authoritative human-readable index. Then read the task's latest handoff pointers.
-- Keep every Task's records under `tasks/<TASK-ID>/`. Never write one Task's notes or snapshots into another Task's directory.
+- Store newly created Task-scoped records under tasks/<TASK-ID>/ (README, notes, and new snapshots/stage records). Preserve existing historical or canonical records at their current paths; use navigation links/pointers rather than moving or duplicating them. Any later migration requires a separate reviewed plan. Never write one Task's notes or snapshots into another Task's directory.
 - If task identity is ambiguous or multiple registry matches exist, stop and ask one focused clarification.
 
 ## Evidence discipline
