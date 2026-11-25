@@ -8,7 +8,7 @@
 ### Verification
 - Current new chat directly read GitHub main governance files, dynamically discovered R31 / Stage32 / R31 package from PROJECT_REGISTRY, and read the Mac local index/site; dynamic takeover chain VERIFIED.
 - Project Sources contained 20 project-backed files before archive; all 20 original-byte Git Blob SHAs matched the GitHub main recursive tree (20/20 VERIFIED).
-- Mac write-after-read-back mirror and index results are recorded in Stage33; TaskHubMirror is an independent Git clone, not the HQ archive or Project Sources.
+- Mac HQ root/Task mirror write-after-read-back for Registry/README/CHANGELOG, R32, Stage33 and R32 package passed 9/9 Blob SHA checks (VERIFIED); indexes were updated and read back. A 23-file Project Sources update package and ZIP were prepared and integrity checked; actual Sources UI deployment and final read-back remain pending. TaskHubMirror is an independent Git clone, not the HQ archive or Project Sources.
 - After this archive, Project Sources must replace the three navigation files and add Stage33, R32 and the R32 package. Until the Project Sources UI update and final read-back, overall status remains CONDITIONAL.
 
 ### Protection
