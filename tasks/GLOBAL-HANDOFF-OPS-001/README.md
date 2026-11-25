@@ -17,6 +17,7 @@
 - Scheduled pickup of a new commit on production main: UNVERIFIED; awaiting reviewed PR merge.
 - Full-account ChatGPT UI background capture: NOT IMPLEMENTED.
 - `PROJECT_REGISTRY.md` remains authoritative; `registry.json` remains shadow-only.
+- Draft PR #1 is open for review: https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/1. It is not merged; explicit approval is required.
 - Feature branch has not been merged to main.
 
 ## Protection
