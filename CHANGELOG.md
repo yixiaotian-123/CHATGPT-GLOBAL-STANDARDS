@@ -1,3 +1,21 @@
+## 1.29.0 — 2026-11-25
+
+### Added
+- Stage33 independent new-chat dynamic takeover acceptance and full Project Sources pre-archive SHA audit.
+- R32 handoff snapshot and R32 complete new-chat package.
+- Updated GLOBAL-HANDOFF-OPS-001 current pointers to R32 / Stage33 / R32 package.
+
+### Verification
+- Current new chat directly read GitHub main governance files, dynamically discovered R31 / Stage32 / R31 package from PROJECT_REGISTRY, and read the Mac local index/site; dynamic takeover chain VERIFIED.
+- Project Sources contained 20 project-backed files before archive; all 20 original-byte Git Blob SHAs matched the GitHub main recursive tree (20/20 VERIFIED).
+- Mac write-after-read-back mirror and index results are recorded in Stage33; TaskHubMirror is an independent Git clone, not the HQ archive or Project Sources.
+- After this archive, Project Sources must replace the three navigation files and add Stage33, R32 and the R32 package. Until the Project Sources UI update and final read-back, overall status remains CONDITIONAL.
+
+### Protection
+- R01–R31, Stage01–Stage32 and all prior new-chat packages remain preserved.
+- No other Task, frozen GLOBAL_STANDARDS.md, test branch, production data, n8n asset or Codex global policy was modified.
+- Codex MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. Full-account background chat monitoring remains NOT IMPLEMENTED.
+
 ## 1.28.0 — 2026-11-24
 
 ### Added
