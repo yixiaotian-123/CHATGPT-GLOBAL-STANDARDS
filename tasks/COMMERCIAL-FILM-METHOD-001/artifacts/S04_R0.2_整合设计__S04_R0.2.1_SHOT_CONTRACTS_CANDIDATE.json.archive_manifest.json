@@ -1,9 +1,9 @@
 {
   "file": "S04_R0.2.1_SHOT_CONTRACTS_CANDIDATE.json",
-  "raw_bytes": 553572,
-  "raw_sha256": "756f656db47ee4f92240d21afb7f69ee5eeb3c5d8c5a62cab77a50cf5b5f8445",
-  "gzip_bytes": 44330,
-  "gzip_sha256": "c7142f59655df146840efecb625b43b0c2986a63b48b24a4897d250a0051927e",
-  "base64_chars": 59108,
-  "parts": 5
+  "raw_bytes": 556359,
+  "raw_sha256": "740e045e4564710255bbe44013aade4804311579cfc2ffc52ba0cb9156ef7dcb",
+  "gzip_bytes": 45419,
+  "gzip_sha256": "41ffb2c8c73c3919eef3eefd3dae01993f6af02d383a1702a729c3053a929ede",
+  "base64_chars": 60560,
+  "parts": 6
 }
