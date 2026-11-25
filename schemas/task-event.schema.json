@@ -1,0 +1,23 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"AI-Task-Hub Task Event",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["schema_version","event_id","event_type","occurred_at","task_id","project","task_name","summary","privacy"],
+  "properties":{
+    "schema_version":{"const":"1.0.0"},
+    "event_id":{"type":"string","format":"uuid"},
+    "event_type":{"enum":["milestone.completed","decision.confirmed","verification.completed","handoff.created","status.changed"]},
+    "occurred_at":{"type":"string","format":"date-time"},
+    "task_id":{"type":"string","pattern":"^[A-Z0-9][A-Z0-9-]{2,80}$"},
+    "project":{"type":"string","minLength":1},
+    "task_name":{"type":"string","minLength":1},
+    "summary":{"type":"string","maxLength":6000},
+    "completed_items":{"type":"array","items":{"type":"string"}},
+    "decisions":{"type":"array","items":{"type":"string"}},
+    "evidence":{"type":"array","items":{"type":"object","required":["status","description"],"properties":{"status":{"enum":["VERIFIED","SOURCE_REPORTED","OBSERVED_ONCE","INFERRED","PROPOSED","UNVERIFIED","BLOCKED"]},"description":{"type":"string"},"artifact_path":{"type":"string"},"commit_sha":{"type":"string"},"blob_sha":{"type":"string"}}}},
+    "blockers":{"type":"array","items":{"type":"string"}},
+    "next_actions":{"type":"array","items":{"type":"string"}},
+    "privacy":{"type":"object","required":["full_transcript_included","secrets_checked"],"properties":{"full_transcript_included":{"const":false},"secrets_checked":{"const":true}}}
+  }
+}
