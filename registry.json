@@ -13,11 +13,11 @@
       "status": "ACTIVE",
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
-      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_38_MAIN_BRANCH_RECONCILIATION_AND_LIVE_ACCEPTANCE.md",
-      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R36.md",
-      "mac_mirror_status": "LAUNCHD_900S_DIRTY_GUARD_AND_DIVERGENCE_GUARD_VERIFIED",
-      "notes": "R36/Stage37 branch baseline reconciled with main R33/Stage34 without rewriting history. PR #1 remains open/draft/unmerged; live checks and explicit approval required. registry.json remains shadow; PROJECT_REGISTRY.md is canonical."
+      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_40_NAVIGATION_RECONCILIATION_AND_FRESH_CHAT_ACCEPTANCE.md",
+      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R37.md",
+      "mac_mirror_status": "STAGE39_KICKSTART_PICKUP_VERIFIED_NATURAL_900S_CYCLE_UNVERIFIED",
+      "notes": "Stage39 PR #1 merged to main at 31aabd9f684ed21fecdf5fedf29017141d8dd2f5. Stage40 audit main baseline d3a28bf6641e9ab0cbff5a414413e8785a4df74e; current independent chat dynamically read R36/Stage39/R36 package and Mac AUTO-MIRROR matched origin/main with clean worktree. Project Sources has 23 files; Registry 1.4.0, README and CHANGELOG differ from main; latest R36/Stage39/R36 package absent. Stage40/R37 navigation correction is on branch fix/global-handoff-ops-001-stage40-navigation-2026-11-25; PROJECT_REGISTRY.md remains canonical and registry.json remains shadow-only. Sources refresh/full SHA audit and natural 900-second post-merge pickup remain pending; full-account ChatGPT UI capture NOT IMPLEMENTED."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
@@ -45,79 +45,49 @@
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
       "status": "PROVISIONAL",
       "evidence": "SOURCE_REPORTED",
-      "directory": null,
-      "latest_snapshot": "GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md",
-      "notes": "Task ID awaits user confirmation."
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/AI-AUTO-EDIT-V2-001/",
+      "notes": "R01 / Stage01; awaiting user confirmation of the provisional Task ID."
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
-      "project": "匠心Talk｜张超元嘉宾任务",
-      "task_name": "张超元采访与人物内容制作",
-      "status": "STATUS_RECHECK_REQUIRED",
+      "project": "匠心Talk｜张超元（张校）第一位嘉宾",
+      "task_name": "第一位嘉宾采访与人物内容制作",
+      "status": "REGISTERED",
       "evidence": "SOURCE_REPORTED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": null,
-      "latest_snapshot": "GLOBAL_HANDOFF_JT-GUEST-ZCY-001_2026-11-19_R01.md"
+      "notes": "Historical handoff R01; actual interview and filming schedule require recheck."
     },
     {
       "task_id": "JT-GUEST-LX-001",
-      "project": "匠心Talk｜雷旭嘉宾任务",
-      "task_name": "雷旭人物研究、采访与拍摄筹备",
-      "status": "ACTIVE",
+      "project": "匠心Talk｜雷旭第三位嘉宾",
+      "task_name": "第三位嘉宾采访与人物内容制作",
+      "status": "REGISTERED",
       "evidence": "SOURCE_REPORTED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": null,
-      "latest_snapshot": "快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md",
-      "latest_stage": "阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md"
+      "notes": "Current progress must be checked from canonical PROJECT_REGISTRY.md."
     },
     {
       "task_id": "RSM-FOUNDER-IP-001",
       "project": "汝山明｜李可明创始人IP与商业增长",
-      "task_name": "创始人IP与商业增长",
-      "status": "ACTIVE",
+      "task_name": "创始人IP与商业增长研究",
+      "status": "REGISTERED",
       "evidence": "SOURCE_REPORTED",
+      "repository": null,
       "directory": null,
-      "latest_snapshot": "GLOBAL_HANDOFF_RSM-FOUNDER-IP-001_2026-11-24_R01.md"
+      "notes": "Current evidence and Project Sources require recheck."
     },
     {
       "task_id": "AIVP-FILM-TEAWARE-001",
-      "project": "AIVP｜AI电影导演与跨平台视觉制作总监",
-      "task_name": "JC02-C《茶器之变》独立内容制作任务",
-      "status": "LOCAL_ONLY_NOT_IN_GITHUB_REGISTRY",
-      "evidence": "VERIFIED",
+      "project": "AIVP｜JC02-C《茶器之变》",
+      "task_name": "JC02-C《茶器之变》制作项目",
+      "status": "LOCAL_ONLY",
+      "evidence": "SOURCE_REPORTED",
+      "repository": null,
       "directory": null,
-      "local_archive": "/Users/jitaji/Desktop/HQ/00_全局交接中枢/任务档案/AIVP-FILM-TEAWARE-001/",
-      "parent_task_id": "AIVP-AGENT-001",
-      "latest_snapshot_candidate": "快照/GLOBAL_HANDOFF_AIVP-FILM-TEAWARE-001_2026-11-23_R02.md",
-      "notes": "Local index points to Stage02 while Stage03 exists; do not silently correct."
-    }
-  ],
-  "transition_status": "SHADOW_NOT_CANONICAL",
-  "unregistered_candidates": [
-    {
-      "task_id": "DOUYIN-AUTO-001",
-      "project": "AI全自动抖音短视频制作中心",
-      "status": "PROVISIONAL_CONTEXT_ONLY",
-      "evidence": "SOURCE_REPORTED"
-    },
-    {
-      "task_id": "GPT-CODEX-WORKBENCH-001",
-      "project": "GPT-Codex AI工作台/工作平台",
-      "status": "PROVISIONAL_CONTEXT_ONLY",
-      "evidence": "SOURCE_REPORTED"
-    }
-  ],
-  "unassigned_projects": [
-    {
-      "project": "匠心Talk｜Bot与n8n团队建设与能力升级",
-      "status": "PROJECT_ROW_WITHOUT_TASK_ID",
-      "evidence": "VERIFIED"
-    }
-  ],
-  "identifier_conflicts": [
-    {
-      "identifier": "AIFILM-SKILL-001",
-      "status": "UNVERIFIED_ALIAS_OR_TASK_ID_CONFLICT",
-      "current_mapping": "AIVP-AGENT-001 -> repository AIFILM-SKILL-001",
-      "action": "Do not rename or split until user confirms."
+      "notes": "Local-only task; no GitHub path should be inferred."
     }
   ]
 }

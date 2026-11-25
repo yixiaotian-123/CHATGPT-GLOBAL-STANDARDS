@@ -1,3 +1,32 @@
+## 1.36.0 — 2026-11-25 (proposed; Task Hub Stage40 navigation reconciliation)
+
+### Added
+- Stage40: independent fresh-chat dynamic takeover, post-merge Mac AUTO-MIRROR baseline check, and Project Sources stale-version audit.
+- R37 handoff snapshot and R37 new-chat package.
+
+### Corrected
+- Reconciled the root README, Task README, SYNC_ARCHITECTURE, canonical PROJECT_REGISTRY and shadow registry.json with the actual Stage39 post-merge state.
+- Updated Task Hub navigation pointers to R37 / Stage40 / R37 package in the Stage40 change set; retained R36 and Stage39 as immutable history.
+- Corrected the Mac mirror path and distinguished manual kickstart pickup from the still-unverified natural 900-second post-merge cycle.
+
+### Verification
+- Stage40 base main HEAD: `d3a28bf6641e9ab0cbff5a414413e8785a4df74e`; base tree: `a4d502f1a6f9f5e700a3255b2501a55e82fdf8f3`.
+- Current independent chat directly read the four governance entry files, dynamically discovered and read R36 / Stage39 / R36 package, and checked the live PR #1 merge state.
+- Mac AUTO-MIRROR local HEAD and origin/main both matched the Stage40 base main SHA; worktree clean.
+- Project Sources list contained 23 files. Sources Registry 1.4.0, README and CHANGELOG differed from main; latest R36 / Stage39 / R36 package were absent. Only the three navigation-file text comparisons were performed; no full 23-file Blob-SHA audit was claimed.
+- No Project Sources management UI write was available; no upload or deployment is claimed.
+
+### Remaining
+- Review and merge this Stage40 correction branch before treating R37 pointers as main.
+- Replace the three Project Sources navigation files, add R37 / Stage40 / R37 package, then read back and verify all 26 source files against the exact merged main Tree.
+- Observe a natural 900-second LaunchAgent pickup of a post-merge main commit.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- GLOBAL_STANDARDS.md remains frozen and unchanged.
+- R01–R36, Stage01–Stage39, preservation branches and all other Task records remain untouched.
+- No Mac HQ archive, n8n asset, production data, Codex global approval policy or credential was changed.
+
 ## 1.35.0 — 2026-11-25 (main; PR #1 merged)
 
 ### Merged

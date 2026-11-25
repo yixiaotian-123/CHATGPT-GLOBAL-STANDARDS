@@ -3,39 +3,32 @@
 - Project: 全局任务交接中枢｜GLOBAL-HANDOFF-OPS
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Status: ACTIVE
-- Working branch: feat/ai-task-hub-bootstrap-2026-11-25 (not merged)
-- Latest snapshot: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md
-- Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_38_MAIN_BRANCH_RECONCILIATION_AND_LIVE_ACCEPTANCE.md
-- Latest new-chat package: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R36.md
+- Canonical registry: `PROJECT_REGISTRY.md` (registry.json remains shadow-only)
+- Post-merge baseline before Stage40: main HEAD `d3a28bf6641e9ab0cbff5a414413e8785a4df74e`; PR #1 merge commit `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`
+- Latest handoff in this change set: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md`
+- Latest stage in this change set: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_40_NAVIGATION_RECONCILIATION_AND_FRESH_CHAT_ACCEPTANCE.md`
+- Latest new-chat package in this change set: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R37.md`
+- Stage40 change branch: `fix/global-handoff-ops-001-stage40-navigation-2026-11-25` (check live PR state before assuming it is merged).
 
-## Current state (2026-11-25)
-- ChatGPT GitHub Connector write/read-back: VERIFIED on an isolated test branch; do not conflate with Codex MCP.
-- Mac GitHub CLI authenticated; dedicated main clone at `~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS`.
-- launchd `com.jitaji.github-authoritative-mirror`: loaded, RunAtLoad, 900-second interval.
-- Dirty-worktree guard: VERIFIED (exit 16; refuses to modify dirty mirror).
-- Non-fast-forward divergence guard: VERIFIED in disposable bare-repository simulation (exit 19; local HEAD and local-only commit preserved; remote-only commit not applied).
-- Scheduled pickup of a new commit on production main: UNVERIFIED; awaiting reviewed PR merge.
+## Current verified state
+
+- PR #1 is CLOSED / MERGED to main at `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`.
+- Stage39 preserved AI-AUTO-EDIT-V2-001 records on its own branch and preserved the original PR head on a separate branch.
+- Mac LaunchAgent: `com.jitaji.github-authoritative-mirror`; dedicated AUTO-MIRROR path: `~/Library/Application Support/TaskHubMirror/CHATGPT-GLOBAL-STANDARDS-AUTO-MIRROR`.
+- At the Stage40 audit, AUTO-MIRROR HEAD and origin/main both equaled `d3a28bf6641e9ab0cbff5a414413e8785a4df74e`; worktree clean. Stage39 manual kickstart pickup was VERIFIED; natural 900-second pickup after the merge remains UNVERIFIED.
+- This independent chat directly read main GLOBAL_STANDARDS.md, PROJECT_REGISTRY.md, README.md and CHANGELOG.md, dynamically discovered and read R36 / Stage39 / R36 package, and restored the correct Task identity.
+- Current Project Sources list: 23 files. Sources Registry is 1.4.0 while main is 1.4.5; Sources README and CHANGELOG differ from main. Latest R36 / Stage39 / R36 package are absent. No Sources upload is claimed.
 - Full-account ChatGPT UI background capture: NOT IMPLEMENTED.
-- `PROJECT_REGISTRY.md` remains authoritative; `registry.json` remains shadow-only.
-- Draft PR #1 is open for review: https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/1. It is not merged; explicit approval is required.
-- Feature branch has not been merged to main.
+- n8n remains paused as an online dependency; existing personal assets remain protected.
+
+## Evidence boundaries
+
+- The 23-file Project Sources inventory was observed, and three navigation-file contents were compared with main. A complete 23-file Blob-SHA audit has NOT been performed in Stage40.
+- Project Sources upload/replacement is BLOCKED in this execution because no Project Sources management UI write action is available.
+- Codex GitHub MCP P2/P3 remain historical VERIFIED evidence from Stage29; not re-tested here.
+- No CI checks before PR #1 merge were reported; absence of checks is not a pass.
+- The 900-second natural-cycle pickup remains UNVERIFIED; a manual kickstart does not prove it.
 
 ## Protection
-Do not initialize/reset the curated HQ archive. Preserve all other Tasks, historical snapshots, n8n assets, production data and Codex global security policy.
 
-- Latest review: Stage36; branch remains unmerged. Check the live PR state and obtain approval before merge.
-
-- Latest review: Stage39. PR #1 merged to main at 31aabd9f684ed21fecdf5fedf29017141d8dd2f5; AI-AUTO-EDIT-V2-001 R02/R03 and Stage02/03 preserved on its own branch. Mac LaunchAgent kickstart picked up main and matched origin/main; natural 900-second scheduled pickup and Project Sources/fresh-chat acceptance remain pending.
-
-- Main baseline R33 / Stage34 is preserved as historical; Task Hub current working branch remains R36 / Stage37 pending Stage38 review and PR #1 approval.
-
-- Stage38: PR #1 current head cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; 0 CI checks and 0 reviews. LaunchAgent now uses a separate clean AUTO-MIRROR clone; manual kickstart exit 0. Periodic production-main pickup remains unverified until merge approval.
-
-
-## Current acceptance — Stage39
-
-- PR #1 merged to main: 31aabd9f684ed21fecdf5fedf29017141d8dd2f5.
-- Cross-Task AI-AUTO-EDIT-V2-001 records preserved separately; see Stage39.
-- Mac LaunchAgent kickstart and GitHub main SHA match verified; scheduled natural-cycle pickup remains pending.
-- Project Sources and independent fresh-chat acceptance remain pending; full-account ChatGPT UI background capture is NOT IMPLEMENTED.
-- Latest stage record: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_39_PR_MERGE_TASK_ISOLATION_AND_MAC_MIRROR_ACCEPTANCE.md
+Preserve R01–R36, Stage01–Stage39, all historical new-chat packages, `preserve/pr1-original-head-2026-11-25`, `preserve/AI-AUTO-EDIT-V2-001-handoffs-2026-11-25`, all other Tasks, the curated HQ archive, original media, personal n8n assets, production data and Codex global security policy. Do not force-push, reset, clean or delete branches. `GLOBAL_STANDARDS.md` remains frozen and unchanged.
