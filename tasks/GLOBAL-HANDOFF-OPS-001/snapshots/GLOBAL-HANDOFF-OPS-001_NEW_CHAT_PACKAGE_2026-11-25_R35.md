@@ -9,6 +9,8 @@ Latest snapshot: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HA
 Latest stage: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_36_BRANCH_REVIEW_AND_PR.md
 Latest package: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R35.md
 
+PR #1: https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/1 (open draft; not merged).
+
 ## First actions
 1. Read main GLOBAL_STANDARDS.md, PROJECT_REGISTRY.md, README.md and CHANGELOG.md.
 2. Read feature branch AGENTS.md, CHATGPT_HANDOFF_POLICY.md, PROJECTS.md, registry.json, SYNC_ARCHITECTURE.md and PROJECT_INHERITANCE_INSTRUCTION.md.
