@@ -2,7 +2,7 @@
 
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Audit date: 2026-11-25
-- Status: active-chat proactive archive VERIFIED; Mac GitHub-to-local LaunchAgent DEPLOYED; dirty-worktree guard VERIFIED (exit 16); non-fast-forward guard VERIFIED in disposable bare-repository simulation (exit 19); Stage44 / PR #6 natural 900-second pickup VERIFIED at 20:08:45 (before=8ae7d426..., after=5c0fd997...; 15m02s after 19:53:43 fetch failure); at 20:12:38 live remote main = local HEAD = origin/main = 5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33, clean; LaunchAgent runs=42, last exit code=0; StartInterval=900 and RunAtLoad=true; Project Sources 25/25 readable and Stage42 22/22 Blob SHA audit retained; Stage45/R42 natural pickup pending; independent new-chat acceptance UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
+- Status: active-chat archive VERIFIED; LaunchAgent StartInterval=900 / RunAtLoad=true; main/fixed-origin/clean-worktree/fast-forward-only guards VERIFIED; Stage44 natural pickup 20:08:45 VERIFIED; Stage45/R42 natural pickup 22:22:15 VERIFIED (5c0fd99 → 103974d); at 22:33:12 Mac HEAD = origin/main = 103974d0363907317fbf04d8744a8d1ccd05288e, clean, runs=44, last exit=0; Project Sources 25/25 readable and Stage42 22/22 Blob SHA audit retained; independent new-chat acceptance UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.
 
 ## 1. Current operating architecture
 
@@ -124,3 +124,14 @@ If the user wants true event-driven capture, use a documented ChatGPT conversati
 - Stage45 / R42 files are on a Task-scoped branch; their main merge and subsequent natural pickup remain pending.
 - Project Sources remains a static accepted 25-file snapshot (25/25 readable; Stage42 audit 22/22 GitHub-backed Blob SHA matches; three legacy sources retained); no re-upload.
 - Independent new-chat takeover remains UNVERIFIED. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+
+## 13. Stage46 / R43 natural-sync and navigation closure (2026-11-25)
+
+- Stage45 merge commit: `103974d0363907317fbf04d8744a8d1ccd05288e`.
+- Natural LaunchAgent run at 22:22:15 SUCCESS; before=`5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`, after=`103974d0363907317fbf04d8744a8d1ccd05288e`.
+- At 22:33:12 Mac HEAD = origin/main = 103974d, worktree clean; LaunchAgent runs=44, last exit=0.
+- Stage44 natural pickup at 20:08:45 also remains VERIFIED.
+- No manual fetch, pull, fast-forward or kickstart was used for either natural pickup.
+- Project Sources remains accepted 25-file static snapshot; no re-upload.
+- Independent new-chat acceptance remains UNVERIFIED; full-account ChatGPT UI background capture NOT IMPLEMENTED.

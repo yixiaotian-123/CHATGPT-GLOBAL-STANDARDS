@@ -1,10 +1,10 @@
 ## AI-Task-Hub current status — 2026-11-25
 
-Current verified GitHub main at the Stage45 audit baseline is `5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`. PR #6 merge commit is `33374c621e440c616749e6d07ffb88d909bc71f2`.
-`PROJECT_REGISTRY.md` is the canonical human-readable registry. `registry.json` and `PROJECTS.md` remain shadow navigation aids.
-Project Sources is an accepted static snapshot: 25/25 files readable; 22/22 GitHub-backed sources matched exact Blob SHA at the Stage42 baseline; three historical sources retained. **Do not ask the user to re-upload, replace, or re-deploy Project Sources.**
-**Stage44 natural sync: VERIFIED.** After a natural fetch failure at 19:53:43, the next unassisted 900-second LaunchAgent cycle succeeded at 20:08:45 (15m02s later), fast-forwarding Mac AUTO-MIRROR from `8ae7d42` to `5c0fd99`. Reflog independently records the same fast-forward. At 20:12:38, live remote main, local HEAD and origin/main all equaled `5c0fd997bd8edc2f35d10e20e4ea9af1f7f4ce33`; worktree clean; LaunchAgent runs=42, last exit code=0. LaunchAgent remains configured with StartInterval=900 and RunAtLoad=true; script guards main, fixed origin, clean worktree and fast-forward-only.
-R42 / Stage45 records are being prepared on a Task-scoped branch. A later natural pickup of the Stage45 merge remains unverified until that merge occurs. Independent new-chat acceptance remains UNVERIFIED. Full-account ChatGPT UI background capture is NOT IMPLEMENTED.
+Current verified GitHub main at Stage45 merge: `103974d0363907317fbf04d8744a8d1ccd05288e`.
+Stage44 and Stage45 natural 900-second LaunchAgent pickups are VERIFIED. Stage44: 20:08:45, 8ae7d42 → 5c0fd99. Stage45: 22:22:15, 5c0fd99 → 103974d. At 22:33:12 Mac HEAD = origin/main = 103974d, worktree clean, LaunchAgent runs=44, last exit=0.
+`PROJECT_REGISTRY.md` is canonical; `registry.json` and `PROJECTS.md` are shadow navigation aids.
+Project Sources remains accepted static snapshot: 25/25 readable; Stage42 raw-byte audit 22/22 GitHub-backed Blob SHA matches; three historical sources retained. Do not re-upload.
+Only defined go-live gate remaining is a genuinely independent new-chat takeover. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 
@@ -273,12 +273,12 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 
 
 
-## GLOBAL-HANDOFF-OPS-001 latest handoff — R42 / Stage45
 
-- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R42.md`
-- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_45_NATURAL_SYNC_AND_FINAL_CHAT_GATE.md`
-- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R42.md`
-- Stage44 natural 900-second pickup VERIFIED at 20:08:45; Mac mirror equaled live main and was clean at 20:12:38.
-- Stage45 / R42 files are being prepared on branch `feat/global-handoff-ops-001-stage45-natural-sync-acceptance-2026-11-25`; verify PR merge and subsequent natural pickup before claiming mirror current with R42.
-- Project Sources remains the accepted 25-file snapshot; do not re-upload.
+## GLOBAL-HANDOFF-OPS-001 latest handoff — R43 / Stage46
+
+- Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R43.md`
+- Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_46_R42_NATURAL_PICKUP_AND_NAVIGATION_CLOSURE.md`
+- New-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R43.md`
+- Stage44 and Stage45 natural pickups VERIFIED; current Mac mirror at 22:33:12 equaled Stage45 merge main 103974d, clean.
+- Project Sources accepted snapshot remains 25 files; do not re-upload.
 - Independent new-chat acceptance remains UNVERIFIED.
