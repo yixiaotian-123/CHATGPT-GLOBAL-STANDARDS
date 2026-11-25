@@ -42,3 +42,18 @@
 - Mac HQ根目录、Task目录、TaskHubMirror最终同步：待完成。
 - Project Sources最终26/26：待用户更新Sources六项后核验。
 - 整体状态：CONDITIONAL；以上未完成项全部通过前不宣布FULL PASS。
+
+
+## 7. GitHub正式归档写后回读补记（VERIFIED）
+
+本节记录本阶段实际GitHub写入和回读；不覆盖前述Sources待用户界面增量更新的状态。
+
+- 本轮GitHub main最新写入提交：`8a8d4681c044afb38dfc9f820f9720aa5d130a70`（PROJECT_REGISTRY状态文字校正）。
+- PROJECT_REGISTRY 1.4.1 Blob：`77073d7bd5dcbcfeac20280e1b11b945169d47a6`。
+- README Blob：`22d978bc36c896579fbb8768b1578a932ccd5a6e`。
+- CHANGELOG 1.30.0 Blob：`03425b6c20ab2fdd2ac343113fcce6f48df2bc31`。
+- R33快照 Blob：`d60990cb683125b364a60d725e5dfc5478f3e201`。
+- Stage34（本补记前）Blob：`0a1701067a581fab1f37f60f871c7c42ba78791a`。
+- R33新聊天包 Blob：`41570396df814d24768f81759e17f36d834bd1ca`。
+- 上述六份文件均已通过GitHub main重新fetch读取正文；Blob SHA与创建/更新回执一致（VERIFIED）。
+- Mac HQ与TaskHubMirror最终同步、Project Sources最终26/26仍待本补记之后执行，不提前标记通过。
