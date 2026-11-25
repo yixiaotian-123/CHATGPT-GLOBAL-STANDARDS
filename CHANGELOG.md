@@ -1,3 +1,25 @@
+## 1.35.0 — 2026-11-25 (main; PR #1 merged)
+
+### Merged
+- PR #1 merged to main with ordinary merge commit `31aabd9f684ed21fecdf5fedf29017141d8dd2f5`.
+- Final PR scope: 29 files; no AI-AUTO-EDIT-V2-001 handoff files included.
+- Preserved the original PR head on `preserve/pr1-original-head-2026-11-25`.
+- Preserved AI-AUTO-EDIT-V2-001 R02/R03 and Stage02/Stage03 on `preserve/AI-AUTO-EDIT-V2-001-handoffs-2026-11-25`; original Blob SHAs retained.
+
+### Verification
+- PR state read back as CLOSED / MERGED; main ref equals merge commit.
+- Main Task README, PROJECT_REGISTRY and Stage39 were read back.
+- Mac AUTO-MIRROR LaunchAgent kickstart fetched the new main commit; local HEAD equals origin/main; worktree clean; last exit code 0.
+- No CI checks or workflow runs were reported before merge; do not describe CI as passing.
+- Natural 900-second scheduled pickup of this merge remains pending observation.
+- Project Sources and independent fresh-chat acceptance remain pending.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No other Task records were deleted or overwritten.
+- No preservation branch deleted; no force-push, reset or clean performed.
+- n8n assets, production data and Codex global approval policy unchanged.
+
 ## 1.34.0 — 2026-11-25 (feature branch; main baseline reconciled)
 
 ### Reconciled
