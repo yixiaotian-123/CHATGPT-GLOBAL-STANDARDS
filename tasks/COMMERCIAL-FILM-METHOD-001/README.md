@@ -10,6 +10,7 @@
 - Latest GitHub stage: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_14_SEEDANCE_2.5_MODEL_SELECTION.md`
 - Latest GitHub Prompt master report: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/S04_R0.6_PROMPT_MASTER_REVIEW_REPORT_2026-11-25.md`
 - Latest model decision: Seedance 2.5 selected by user on 2026-11-25; model adaptation and generation not yet done.
+- Latest model decision: Seedance 2.5 selected by user on 2026-11-25; model adaptation and generation not yet done.
 - Previous Stage09-2 record: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_09_AUDIO_AND_REMAINING20_PLANS_R0.1.md`
 - Latest global handoff snapshot: R05 remains historical; a new R06 snapshot has not yet been created.
 
@@ -57,3 +58,12 @@
 
 ## Protection
 原始视频、V1.2-R1工作簿、S04 R0.1/R0.2历史版本、AIFILM工作区代码/Skill/Schema/Registry/Git及所有未提交成果保持不变。不得把候选设计或结构验证描述为真实生成通过。
+
+
+## Model selection update — 2026-11-25
+- User selected Seedance 2.5.
+- Official capability details and account availability remain UNVERIFIED.
+- Next: verify official/current Seedance 2.5 capability, adapt R0.6 without overwriting it, and begin small-batch real generation.
+- New stage: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_14_SEEDANCE_2.5_MODEL_SELECTION.md`
+- Latest handoff: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R08.md`
+- New-chat package: `tasks/COMMERCIAL-FILM-METHOD-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-METHOD-001_2026-11-25_R02.md`
