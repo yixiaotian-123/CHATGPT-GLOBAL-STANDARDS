@@ -25,8 +25,17 @@ Do not initialize/reset the curated HQ archive. Preserve all other Tasks, histor
 
 - Latest review: Stage36; branch remains unmerged. Check the live PR state and obtain approval before merge.
 
-- Latest review: Stage37. PR #1 remains draft/open/unmerged; zero reported CI checks are not a pass. Do not mark ready or merge without explicit approval.
+- Latest review: Stage39. PR #1 merged to main at 31aabd9f684ed21fecdf5fedf29017141d8dd2f5; AI-AUTO-EDIT-V2-001 R02/R03 and Stage02/03 preserved on its own branch. Mac LaunchAgent kickstart picked up main and matched origin/main; natural 900-second scheduled pickup and Project Sources/fresh-chat acceptance remain pending.
 
 - Main baseline R33 / Stage34 is preserved as historical; Task Hub current working branch remains R36 / Stage37 pending Stage38 review and PR #1 approval.
 
 - Stage38: PR #1 current head cca6247cd63d863c10487aa3e7b643d9e1962465; OPEN/DRAFT/CLEAN/MERGEABLE; 0 CI checks and 0 reviews. LaunchAgent now uses a separate clean AUTO-MIRROR clone; manual kickstart exit 0. Periodic production-main pickup remains unverified until merge approval.
+
+
+## Current acceptance — Stage39
+
+- PR #1 merged to main: 31aabd9f684ed21fecdf5fedf29017141d8dd2f5.
+- Cross-Task AI-AUTO-EDIT-V2-001 records preserved separately; see Stage39.
+- Mac LaunchAgent kickstart and GitHub main SHA match verified; scheduled natural-cycle pickup remains pending.
+- Project Sources and independent fresh-chat acceptance remain pending; full-account ChatGPT UI background capture is NOT IMPLEMENTED.
+- Latest stage record: tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_39_PR_MERGE_TASK_ISOLATION_AND_MAC_MIRROR_ACCEPTANCE.md
