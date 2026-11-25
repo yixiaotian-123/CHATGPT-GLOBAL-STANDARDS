@@ -191,3 +191,16 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 - Stage 01：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`
 - 当前主线：复用成熟专业剪辑 Skill 与工具，以完整真实商业影片验证导演、叙事、镜头、音乐、声音、调色、NLE 工程及成片质量。
 - 当前阻塞：匠仓十周年盛典本地素材仅完成只读目录清点；全量分析与独立工作副本尚未获用户授权。详见 R01。
+
+## GLOBAL-HANDOFF-OPS-001 current authoritative pointer — R32 / Stage33 (2026-11-25)
+
+- Current ChatGPT Project: `全局任务交接中枢｜GLOBAL-HANDOFF-OPS`; Task ID remains `GLOBAL-HANDOFF-OPS-001`.
+- Historical Project ownership in R28/Stage29 remains `全领域专家`; original records are preserved.
+- Latest snapshot: `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R32.md`.
+- Latest stage: `STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_33_NEW_CHAT_ACCEPTANCE_AND_R32_ARCHIVE.md`.
+- Latest complete new-chat package: `GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R32.md`.
+- Stage33 directly re-executed dynamic new-chat takeover in this Project: GitHub governance entry reads, Registry-driven R31/Stage32/R31-package discovery and full reads, plus Mac index/site checks all passed (VERIFIED).
+- Immediately before this archive, the current Project Sources list contained 20 project-backed files; all 20 original-byte Git Blob SHAs matched the GitHub main recursive tree (VERIFIED). This is a pre-archive baseline only.
+- After the new archive commits, Project Sources must replace PROJECT_REGISTRY.md, README.md and CHANGELOG.md, and add Stage33, R32 and the R32 new-chat package. Until the Project Sources management UI update and final read-back, overall status remains CONDITIONAL.
+- Mac root/Task mirror write-after-read-back results are recorded in Stage33 and the R32 local index. TaskHubMirror is a separate Git clone and does not automatically update HQ archives or Project Sources.
+- Codex GitHub MCP P2/P3 remain historical VERIFIED from Stage29 and were not retested. n8n remains paused as a go-live dependency. Full-account background chat monitoring/automatic saving remains NOT IMPLEMENTED.
