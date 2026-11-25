@@ -13,11 +13,11 @@
       "status": "ACTIVE",
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
-      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_35_LAUNCHD_DIRTY_GUARD_VERIFICATION.md",
-      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R34.md",
+      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_36_BRANCH_REVIEW_AND_PR.md",
+      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R35.md",
       "mac_mirror_status": "LAUNCHD_900S_DIRTY_GUARD_AND_DIVERGENCE_GUARD_VERIFIED",
-      "notes": "Mac launchd 900-second mirror deployed; dirty-worktree guard exit16 and disposable non-fast-forward divergence guard exit19 VERIFIED. Production new-main-commit scheduled pickup pending reviewed merge. registry.json remains shadow."
+      "notes": "Stage36 branch review and governance hardening archived. Mac launchd dirty guard exit16 and disposable divergence guard exit19 VERIFIED. PR review/merge status must be checked live; no merge authorized. registry.json remains shadow."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
