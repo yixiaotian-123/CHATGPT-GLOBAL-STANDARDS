@@ -6,8 +6,9 @@
 - Status: R0.2.1_CANDIDATE_IMPLEMENTED / USER_APPROVED_REVISION_SET / NOT_FROZEN
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R11.md
-- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_16_SWEET_SKU_FACT_AUDIT.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R12.md
+- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_17_PUBLIC_LISTING_CONFLICT_AUDIT.md
+- Latest public listing audit: artifacts/紫梅山甜型纯发酵青梅酒_公开商品资料补充核验_R0.3.md
 - Latest product audit: artifacts/紫梅山甜型纯发酵青梅酒_产品事实与传播主张核验台账_R0.2.md
 - Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R10.md
 - Previous product audit: artifacts/紫梅山纯发酵青梅酒_产品事实与传播主张核验台账_R0.1.md
@@ -23,10 +24,10 @@
 不负责逐镜头灯光/摄影参数、AI图像/视频Prompt、模型适配和最终视觉连续性合同；这些由COMMERCIAL-FILM-METHOD-001及独立AIFILM专业能力接口承接。不得将两个Task合并。
 
 ## Current
-R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage16已完成品牌手册/甜型营销文案核验；具体包装、当前正背标、配料、批次检测、证书范围及电商准入仍待核。跨品类内容策划和真实成片质量尚未验证。
+R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage16完成甜型资料核验，Stage17恢复历史商品页并发现公开规格/酒精度冲突；当前正背标仍未恢复，具体包装、配料、批次检测、证书范围及电商准入仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-请用户提供本次推广甜型SKU正背标高清照片并确认具体包装规格；随后核验当前配料、酒精度、净含量、执行标准、批次检测、绿色食品证书和原料追溯。完成SKU Claim/Proof后开展实物品鉴、受众/场景研究，再定内容策略与AV Script。
+请用户提供本次推广甜型SKU正背标高清照片并确认具体包装规格；公开商品页存在冲突，不可替代实物标签。随后核验当前配料、酒精度、净含量、执行标准、批次检测、绿色食品证书和原料追溯。完成SKU Claim/Proof后开展实物品鉴、受众/场景研究，再定内容策略与AV Script。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
