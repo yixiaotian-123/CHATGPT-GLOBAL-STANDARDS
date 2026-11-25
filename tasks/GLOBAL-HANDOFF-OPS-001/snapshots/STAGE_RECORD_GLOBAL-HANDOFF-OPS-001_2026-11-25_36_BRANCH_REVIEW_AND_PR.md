@@ -9,7 +9,9 @@
 - Feature HEAD before Stage36 archive: b1d507fc547d301b4bb6fce26936b31405516856
 - Status: DRAFT_PR_CREATED; PR #1 is open as draft; no merge authorized or performed.
 - PR: https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/1
-- PR creation head SHA: b624d2e6eefc450f53bd15ace2d28227615532b6 (later archive-pointer commits may advance the branch head; read live before review).
+- PR current head SHA at final Stage36 check: af35dbfd2e4e635d29f4a3f95c3ed165957ff65b.
+- Live PR state at final check: OPEN / DRAFT / NOT MERGED / MERGEABLE=true; 55 commits, 25 changed files; base main SHA 6a25c2393b7ee864549689cb77b653c6a91061b8.
+- CI/check-runs: 0 reported. Submitted reviews: 0. Inline review threads: 0. This means no CI evidence is available from this check; it is not a passing CI result.
 
 ## VERIFIED — Governance repairs
 - CHATGPT_HANDOFF_POLICY.md: duplicate registry-transition sentence removed.
@@ -37,6 +39,6 @@
 - Production main scheduled pickup of a new feature commit remains UNVERIFIED until merge approval and a later scheduled launchd run.
 
 ## Next
-1. Review draft PR #1 diff and CI/checks; keep it unmerged pending explicit approval.
+1. Review draft PR #1 diff; configure or run CI if needed (none reported at Stage36 check); keep it unmerged pending explicit approval.
 2. After approval/merge, verify launchd pulls the new main commit and re-read Mac mirror pointers.
 3. Separately complete Project Sources refresh/read-back and fresh independent-chat acceptance.
