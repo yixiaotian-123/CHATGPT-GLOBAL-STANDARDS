@@ -7,7 +7,7 @@
 - Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
 - Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R01.md
-- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_03_TERMINAL_STANDARD_AND_SKILL_AUDIT_R0.1.md
+- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_04_REFERENCE_METHOD_PRODUCTION_MAPPING_R0.1.md
 - New-chat package: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL-HANDOFF-COMMERCIAL-FILM-METHOD-001_NEW_CHAT_PACKAGE_2026-11-25_R01.md
 
 ## Objective
@@ -28,9 +28,11 @@
 
 - 2026-11-25 Stage03：已建立终局质量标准、现有Skill能力审计及终局能力-Skill映射矩阵R0.1；本地文件已回读，GitHub归档分支已写入并回读。63份指定范围Skill清单；S04未充分消费S08/S09的真实字段缺口已确认。该标准为PROPOSED，未冻结。
 
+- 2026-11-25 Stage04：已回到两段原视频及V1.0/V1.2-R1工作簿，恢复原视频六层结构，映射36个成片镜头、31段讲解内容，记录可辨情绪弧线并建立17个关键镜头PROPOSED时间轴；S25膏体动作冲突按V1.2-R1明确修订处理。详细文件：`tasks/COMMERCIAL-FILM-METHOD-001/artifacts/REFERENCE_METHOD_PRODUCTION_MAPPING_R0.1.md`。Excel交付件已在对话提供下载，未声称已部署到Project Sources。
+
 ## Next
-1. 完成参考样片知识→制作能力全映射：六层结构、情绪字典/弧线、人物资产、逐镜执行要求。
-2. 以新版本修正S04，使每镜真实消费S08/S09完整专业方案，并补齐正式资产版本绑定规则。
-3. 核对36镜头完整覆盖与音轨/说话人证据；不把局部16镜等同完整复做。
-4. 与COMMERCIAL-FILM-CONTENT-001协作，把已确认的原创商业故事送入终局导演制作链。
-5. 完整成片制作与终局验收；不以低复杂度样片替代。
+1. 设计S04新版本整合接口，使每镜完整消费S08 LightingPlan与S09 PerformancePlan，而非仅使用短描述。
+2. 定义AssetManifest/AssetVersion绑定规则，只绑定实际存在且已审核的资产。
+3. 复核36镜头镜像几何、左右手、产品状态、服装时间跳跃和前后镜头状态交接。
+4. 保留S04 R0.1；任何修订另存新版本，不覆盖既有成果。
+5. 后续与COMMERCIAL-FILM-CONTENT-001协作，将确认的原创商业故事进入完整成片生产链。
