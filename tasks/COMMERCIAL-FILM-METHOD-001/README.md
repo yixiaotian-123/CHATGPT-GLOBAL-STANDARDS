@@ -7,7 +7,7 @@
 - Status: ACTIVE / PROJECT_SETUP_USER_REPORTED; UI/SOURCES_READBACK_NOT_INDEPENDENTLY_VERIFIED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（独立任务分支，未合并main）
 - Latest snapshot: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-METHOD-001_2026-11-25_R01.md
-- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_04_REFERENCE_METHOD_PRODUCTION_MAPPING_R0.1.md
+- Latest stage: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_05_S04_R0.2_INTEGRATION_DESIGN_R0.1.md
 - New-chat package: tasks/COMMERCIAL-FILM-METHOD-001/snapshots/GLOBAL-HANDOFF-COMMERCIAL-FILM-METHOD-001_NEW_CHAT_PACKAGE_2026-11-25_R01.md
 
 ## Objective
@@ -30,9 +30,11 @@
 
 - 2026-11-25 Stage04：已回到两段原视频及V1.0/V1.2-R1工作簿，恢复原视频六层结构，映射36个成片镜头、31段讲解内容，记录可辨情绪弧线并建立17个关键镜头PROPOSED时间轴；S25膏体动作冲突按V1.2-R1明确修订处理。详细文件：`tasks/COMMERCIAL-FILM-METHOD-001/artifacts/REFERENCE_METHOD_PRODUCTION_MAPPING_R0.1.md`。Excel交付件已在对话提供下载，未声称已部署到Project Sources。
 
+- 2026-11-25 Stage05：只读复核AIFILM S08/S09与contracts.py/continuity.py，发现S04 R0.1的16/16 performance与lighting仅保留摘要字段，16/16资产版本绑定为空；S04仅覆盖36镜头中的16镜，其余20镜无上游S08/S09计划。已在本Task目录建立R0.2整合接口设计、36镜头连续性/资产审查、上游字段消费审计，均已回读；三份文件归档于本分支artifacts目录并逐份回读。未修改AIFILM工作区、Skill、Schema、Registry或Git状态。Stage05快照：`tasks/COMMERCIAL-FILM-METHOD-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-METHOD-001_2026-11-25_05_S04_R0.2_INTEGRATION_DESIGN_R0.1.md`。
+
 ## Next
-1. 设计S04新版本整合接口，使每镜完整消费S08 LightingPlan与S09 PerformancePlan，而非仅使用短描述。
-2. 定义AssetManifest/AssetVersion绑定规则，只绑定实际存在且已审核的资产。
-3. 复核36镜头镜像几何、左右手、产品状态、服装时间跳跃和前后镜头状态交接。
-4. 保留S04 R0.1；任何修订另存新版本，不覆盖既有成果。
-5. 后续与COMMERCIAL-FILM-CONTENT-001协作，将确认的原创商业故事进入完整成片生产链。
+1. 构建16镜S08/S09→S04字段精确映射与snapshot adapter（仅在本Task目录），并做原始字段保真测试。
+2. 重看源帧，核验S14/S26-S29镜面几何、左右手、摄影机轴线和屏幕投影。
+3. 基于真实素材建立候选AssetManifest；无真实资产时标pending，不伪造版本。
+4. 为缺少上游方案的20镜分批完成S09/S08，再生成完整36镜S04合同。
+5. 使用AIFILM当前validator只读验证；真实生成质量单独验收。
