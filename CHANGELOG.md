@@ -1,3 +1,21 @@
+## 1.32.0 — 2026-11-25 (feature branch; not merged)
+
+### Added
+- Stage36 branch review record, R35 handoff snapshot and complete R35 new-chat package.
+- Updated Task and repository navigation to R35 / Stage36.
+
+### Verification
+- Three new archive files were created and read back with exact content equality; Blob SHAs recorded in Stage36 context.
+- Governance repair files and index updates were previously read back and verified.
+- Mac dirty-worktree guard and disposable non-fast-forward guard remain VERIFIED.
+- Feature branch remains unmerged; production main scheduled pickup of a new commit remains pending merge approval.
+- Project Sources refresh and independent fresh-chat acceptance remain pending.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No other Task, historical snapshot, n8n asset, production data, Codex global approval policy or curated HQ archive modified.
+- No merge or branch deletion.
+
 ## 1.31.0 — 2026-11-25 (feature branch; not merged)
 
 ### Corrected
