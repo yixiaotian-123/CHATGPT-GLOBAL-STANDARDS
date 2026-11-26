@@ -2,25 +2,29 @@
 
 - Project: 全局任务交接中枢｜GLOBAL-HANDOFF-OPS
 - Task ID: GLOBAL-HANDOFF-OPS-001
-- Status: ACTIVE / CONDITIONAL PASS — PR #9 merged; post-merge natural pickup pending.
-- Canonical main Registry: version 1.4.14 (this Stage48 branch).
-- Current main commit: `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1`
-- PR #9: MERGED; https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/9
-- Latest snapshot candidate: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R45.md`
-- Latest stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-26_48_PR9_MERGE_AND_POST_MERGE_NATURAL_PICKUP_PENDING.md`
-- Latest new-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-26_R45.md`
+- Status: FULL PASS — defined operational go-live acceptance verified (Stage49).
+- Canonical Registry candidate: version 1.4.15 (Stage50 branch).
+- Audited GitHub main base before Stage50: `c5a21b7c284998887e4d2b29d6089ecfc1d75193`
+- PR #9 and PR #10: MERGED.
+- Latest merged main handoff before Stage50: R45 / Stage48.
+- Latest Stage50 candidate snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R46.md`
+- Latest Stage50 candidate stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-26_50_FINAL_OPERATIONAL_ACCEPTANCE_ARCHIVE.md`
+- Latest Stage50 candidate new-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-26_R46.md`
+- Stage50 branch: `feat/global-handoff-ops-001-stage50-final-acceptance-archive-2026-11-26`
 
-## Verified
-- PR #9 merge confirmed by GitHub; commit `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1`.
-- README, PROJECT_REGISTRY, CHANGELOG, Task README, R44, Stage47 and R44 package read back from main.
-- Project Sources 25/25 full reads verified in Stage47.
-- Mac pre-merge natural mirror checks verified; immediately after merge live remote main advanced but local HEAD/origin/main remained previous commit, clean. No manual sync used.
-- LaunchAgent runs=53, last exit=0; last observed natural run 10:22:52 +0800 preceded merge.
+## Final operational acceptance — VERIFIED
+- Project Sources: 25/25 fully read in Stage47; no warnings or failures.
+- Mac AUTO-MIRROR natural pickup: 2026-11-26 10:37:55 +0800; sync.log SUCCESS and reflog fast-forward.
+- Live remote main = Mac HEAD = origin/main = `c5a21b7c284998887e4d2b29d6089ecfc1d75193`; branch main; worktree clean.
+- LaunchAgent runs=54; last exit=0.
+- HQ Stage49 record read back; root and Task Registry copies matched; five-file pre-write backup retained.
+- Stage49 is now being formally added to GitHub so new chats can discover the final acceptance through the canonical task tree.
 
-## Pending
-- Next natural 900-second pickup to `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1`.
-- Verify HEAD = origin/main = live remote, clean worktree, SUCCESS log and reflog fast-forward.
-- Append post-merge pickup evidence to local HQ audit addendum.
+## Capability boundaries
+- Project Sources are static and do not auto-sync from GitHub.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+- n8n remains paused as an online dependency.
+- Codex GitHub MCP P2/P3 remain historical Stage29 evidence; not retested.
 
-## Boundaries
-Project Sources static; no automatic GitHub sync. Full-account background capture NOT IMPLEMENTED. n8n paused. Codex MCP P2/P3 historical Stage29 evidence not retested. GLOBAL_STANDARDS.md frozen. Preserve all other Tasks and history; no force-push/reset/clean/deletion.
+## Protection
+GLOBAL_STANDARDS.md remains frozen. Preserve all prior snapshots, stages, branches, other Tasks, HQ backups, production data, personal n8n assets and Codex approval policy. No force-push, reset, clean or branch deletion.
