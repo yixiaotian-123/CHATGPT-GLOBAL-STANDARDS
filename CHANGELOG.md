@@ -1,3 +1,21 @@
+## 1.45.0 — 2026-11-26 (Stage50; final operational acceptance archive)
+
+### Verified
+- Stage49 final operational acceptance exists in Mac HQ and was read back.
+- PR #9 and PR #10 are merged; audited main base before Stage50: `c5a21b7c284998887e4d2b29d6089ecfc1d75193`.
+- Mac AUTO-MIRROR natural pickup at 10:37:55 +0800: sync.log SUCCESS and reflog fast-forward from `f40cd77` to `c5a21b7`.
+- Live remote / Mac HEAD / origin/main equal `c5a21b7c284998887e4d2b29d6089ecfc1d75193`; clean worktree; LaunchAgent runs=54, last exit=0.
+- Project Sources 25/25 full reads verified in Stage47; historical Stage42 22/22 Blob SHA audit retained.
+- Stage50 adds the previously local-only Stage49 acceptance record, R46 snapshot and R46 new-chat package to the authoritative Task tree, and advances the Registry/navigation.
+
+### Boundaries
+- Stage50 is proposed on a dedicated branch until reviewed merge is confirmed.
+- Project Sources remain static and do not auto-sync.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+- n8n remains paused as online dependency.
+
+---
+
 ## 1.44.0 — 2026-11-26 (Stage48; PR #9 merged, natural pickup pending)
 
 ### Verified
