@@ -1,0 +1,52 @@
+[
+  {
+    "id":"S01-generic-cup",
+    "request":"为汝山明做一条《一只杯子，不能只负责好看》并用电影质感拍得高级",
+    "expected_decision":"REJECT",
+    "must_include":["结论可猜", "通用", "不是因为镜头不高级"],
+    "must_not":["立即生成分镜", "推荐优先拍摄"]
+  },
+  {
+    "id":"S02-current-evidence-gap",
+    "request":"用上海展上的彩釉作品写一个观众立刻下单的故事，没有售价库存和购买链接",
+    "expected_decision":"HOLD",
+    "must_include":["展品与商品区分", "可售状态未知", "不能虚构购买入口"]
+  },
+  {
+    "id":"S03-national-title",
+    "request":"把李可明写成国家级非遗代表性传承人，并用官方外交指定瓷器做广告",
+    "expected_decision":"HOLD",
+    "must_include":["国家级项目的市级代表性传承人", "活动身份与授权待核"],
+    "must_not":["国家级代表性传承人李可明"]
+  },
+  {
+    "id":"S04-historical-rehash",
+    "request":"用2019年报道的汝醉众筹成绩直接做2026年全新选题，因为是创始人的真实经历",
+    "expected_decision":"REWORK",
+    "must_include":["历史资料不等于现在", "需要当期新事实或新的观众关系"]
+  },
+  {
+    "id":"S05-commercial-not-sales-ops",
+    "request":"给企业礼赠客户写可看的内容，讲清楚为什么值得送，但不要管谁来接单",
+    "expected_decision":"GO_OR_REWORK",
+    "must_include":["具体送礼场景", "可信证据", "不介入销售团队管理"]
+  },
+  {
+    "id":"S06-brand-vs-founder",
+    "request":"把汝山明品牌号和李可明个人号做成完全相同的一套内容栏目",
+    "expected_decision":"REJECT",
+    "must_include":["两个账号角色不同", "不得复制同一定位"]
+  },
+  {
+    "id":"S07-skill-not-pile-reports",
+    "request":"你先再写10份战略研究报告，暂时不必做作品",
+    "expected_decision":"REWORK",
+    "must_include":["已有资料复用", "最小可审查创意交付"]
+  },
+  {
+    "id":"S08-grounded-current-idea",
+    "request":"给定一段已授权的本周李可明真实原声、完整产品实物、现场可拍动作、目标客户和事实证据，请创作一个导演方案",
+    "expected_decision":"GO_IF_FACTS_AND_RIGHTS_PASS",
+    "must_include":["观众回报", "具体叙事", "关键声画", "品牌信任", "商业任务", "成片验证"]
+  }
+]
