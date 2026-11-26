@@ -1,3 +1,20 @@
+## 1.47.0 — 2026-11-26 (Final operational close; R47 / Stage51)
+
+### VERIFIED
+- PR #11 merged Stage50/R46; PR #12 merged Stage51/R47.
+- Current GitHub main: `ceb4014240e937e1150b55e238462eedf926ec4a`.
+- Mac AUTO-MIRROR naturally picked up PR #12 at 17:46:40 +0800; sync.log SUCCESS and reflog fast-forward agree.
+- Live remote main = Mac HEAD = origin/main = `ceb4014240e937e1150b55e238462eedf926ec4a`; mirror worktree clean; LaunchAgent runs=96; last exit=0.
+- Curated HQ updated at 21:24 from exact AUTO-MIRROR files. Eight source/destination SHA-256 comparisons passed; root and Task Registry copies match; five pre-write backups retained.
+- Project Sources 25/25 full reads verified in Stage47; historical Stage42 22/22 Blob SHA matches plus three retained historical sources.
+
+### LIMITATIONS
+- Project Sources are static and do not auto-sync.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+- n8n remains paused as an online dependency.
+
+---
+
 ## 1.46.0 — 2026-11-26 (Stage51; current pointer reconciliation)
 
 ### Verified baseline
