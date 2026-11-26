@@ -49,3 +49,8 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - User-uploaded images: `DSC00002(1).JPG` (SHA-256 `96bc342af51c436314ba025796f4b7b75fbe039c30c4f484d9e093197b4d64a2`) and `IMG_0140.jpg` (SHA-256 `6b3dda430ba1a5a217846652c7bedbaadb4cd645d34c24b38ad2b2cf693c4d0a`).
 - Observed sample label: sweet-type fermented plum wine, 750ml, 12.5%vol; production date marking 2025/05/26; best drinking period 5 years.
 - Original photo bytes remain in the conversation attachments; GitHub stores metadata/hash only, not image binaries. See R0.4 and R13.
+
+- Latest Skill upgrade design: notes/商业产品故事短剧创作Skill_V0.2.0升级设计与差距审查_R1_2026-11-26.md
+- Latest Skill candidate stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-26_20_SKILL_V0.2.0_CANDIDATE_R1.md
+- Local Skill V0.2.0 Candidate R1: /Users/jitaji/.agents/skill-candidates/commercial-product-story-short-film-v0.2.0-candidate-r1/ (not installed or enabled; GitHub source mirror pending)
+- Current production Skill directory remains V0.1 and was not modified. The earlier incomplete V0.2.0 candidate directory is preserved unchanged.
