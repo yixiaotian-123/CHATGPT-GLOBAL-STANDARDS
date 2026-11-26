@@ -1,10 +1,10 @@
-## AI-Task-Hub current status — 2026-11-25
+## AI-Task-Hub current status — 2026-11-26 (Stage47 independent acceptance)
 
-Current verified GitHub main at Stage45 merge: `103974d0363907317fbf04d8744a8d1ccd05288e`.
-Stage44 and Stage45 natural 900-second LaunchAgent pickups are VERIFIED. Stage44: 20:08:45, 8ae7d42 → 5c0fd99. Stage45: 22:22:15, 5c0fd99 → 103974d. At 22:33:12 Mac HEAD = origin/main = 103974d, worktree clean, LaunchAgent runs=44, last exit=0.
-`PROJECT_REGISTRY.md` is canonical; `registry.json` and `PROJECTS.md` are shadow navigation aids.
-Project Sources remains accepted static snapshot: 25/25 readable; Stage42 raw-byte audit 22/22 GitHub-backed Blob SHA matches; three historical sources retained. Do not re-upload.
-Only defined go-live gate remaining is a genuinely independent new-chat takeover. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+Current verified GitHub main baseline: `f40cd775c3bebd8d59e2a7524d2217add3ec4d78` (Tree `bb9cdc4cbc5c1c4bdd8292455d2a5cf23775948d`). Stage46 / R43 is present on main; Stage45 merge commit is `103974d0363907317fbf04d8744a8d1ccd05288e`.
+Independent new-chat acceptance executed on 2026-11-26: Project Sources 25/25 fully readable; Mac AUTO-MIRROR live remote / local HEAD / origin/main equal to `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`, clean worktree; LaunchAgent runs=50, last exit=0; five recent natural successful runs recorded. Stage44–46 natural pickups corroborated by logs and reflog.
+Curated HQ R43 / Stage46 / R43 package local Git Blob SHAs match GitHub main. HQ navigation copies were repaired locally with pre-write backup and SHA-256 read-back; this does not update GitHub main.
+GitHub main README, PROJECT_REGISTRY and Task README still carry Stage45-era pointers. Stage47 navigation reconciliation is proposed on a dedicated feature branch and awaits PR review/merge. Overall status remains CONDITIONAL PASS until reviewed merge and post-merge natural pickup.
+Project Sources are a static 25-file snapshot, not auto-synced from GitHub. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 

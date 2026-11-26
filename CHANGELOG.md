@@ -1,3 +1,29 @@
+## 1.43.0 — 2026-11-26 (Stage47; independent final acceptance — PR branch, not merged)
+
+### Added
+- Stage47 independent new-chat final acceptance record.
+- R44 append-only handoff snapshot and R44 new-chat package.
+
+### Verified
+- Project Sources: all 25 Project-backed files were fully read to EOF; no failures or warnings.
+- GitHub main audited at `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`; R43, Stage46 and R43 package dynamically read.
+- Mac AUTO-MIRROR live remote main, local HEAD and origin/main equal `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`; worktree clean; LaunchAgent runs=50, last exit=0.
+- Five recent successful natural LaunchAgent checks through 2026-11-26 09:36:25; Stage44–46 natural pickups corroborated by sync.log and reflog.
+- Curated HQ R43, Stage46 and R43 package Git Blob SHAs match GitHub main.
+- HQ navigation locally reconciled with five-file pre-write backup, read-back and SHA-256.
+
+### Remaining
+- GitHub main README, PROJECT_REGISTRY and Task README retain Stage45-era navigation. Stage47 proposes corrections on a dedicated branch; review/merge and post-merge natural pickup remain pending.
+- Overall acceptance remains CONDITIONAL PASS, not FULL PASS.
+- Project Sources remain static and are not auto-synced; full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+### Protection
+- No main write or merge in this stage.
+- GLOBAL_STANDARDS.md frozen; no other Task, n8n personal asset, production data or Codex global approval policy changed.
+- No force-push, reset, clean or branch deletion.
+
+---
+
 ## 1.42.0 — 2026-11-25 (Stage46; R42 natural pickup and navigation closure)
 
 ### Verified
