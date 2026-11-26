@@ -16,8 +16,8 @@
       "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R47.md",
       "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-26_51_FINAL_POINTER_RECONCILIATION.md",
       "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-26_R47.md",
-      "mac_mirror_status": "STAGE50_R46_NATURAL_PICKUP_VERIFIED_2026-11-26_110807; STAGE51_PENDING",
-      "notes": "PR #11 merged Stage50/R46 at 2fa9c44a3def15865d3cf0eaffe47d5ca813dda2. Mac AUTO-MIRROR natural pickup verified 11:08:07 +0800; sync.log and reflog agree; live remote/HEAD/origin/main equal; clean worktree; LaunchAgent runs=56, last exit=0. Project Sources 25/25 full reads verified in Stage47; Stage42 historical audit 22/22 Blob SHA matches plus three retained legacy sources. Stage51 corrects stale current navigation and becomes latest only after merge and natural pickup. Sources static; full-account background capture NOT IMPLEMENTED; n8n paused."
+      "mac_mirror_status": "R47_STAGE51_NATURAL_PICKUP_VERIFIED_2026-11-26_174640; HQ_SHA_RECONCILIATION_VERIFIED_2026-11-26_2124",
+      "notes": "PR #11 merged Stage50/R46; PR #12 merged Stage51/R47. Current main ceb4014240e937e1150b55e238462eedf926ec4a. Mac AUTO-MIRROR natural pickup of PR #12 at 17:46:40 +0800; sync.log SUCCESS and reflog fast-forward agree; live remote/HEAD/origin/main equal, mirror worktree clean, LaunchAgent runs=96, last exit=0. HQ updated at 21:24 from exact mirror files; 8 SHA-256 source/destination comparisons passed; root and Task Registry copies match; five pre-write backups retained. Project Sources 25/25 full reads verified Stage47; Stage42 22/22 Blob SHA audit plus 3 retained legacy sources. Sources static; background capture NOT IMPLEMENTED; n8n paused."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
