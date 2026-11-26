@@ -1,12 +1,12 @@
 # 项目与任务注册表
-**版本：** 1.4.14  
+**版本：** 1.4.15  
 **更新日期：** 2026-11-26
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / CONDITIONAL_PASS_STAGE48_PR9_MERGED_POST_MERGE_NATURAL_PICKUP_PENDING（2026-11-26）。main已合并PR #9，merge commit cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1；R44/Stage47及导航修复已进入main。Project Sources 25/25完整读取；Mac合并前自然运行和HQ核心归档SHA核验通过。合并后即时检查：live remote main=cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1，Mac HEAD/origin/main仍为f40cd775c3bebd8d59e2a7524d2217add3ec4d78、工作区clean；尚待下一次自然900秒拾取，未人工同步。R28/Stage29历史Project归属「全领域专家」保留；Sources静态不自动同步；全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停上线依赖。 |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / FULL_PASS_STAGE49_DEFINED_OPERATIONAL_GO_LIVE_ACCEPTANCE_VERIFIED（2026-11-26）。PR #9/#10已合并；main基线 c5a21b7c284998887e4d2b29d6089ecfc1d75193。Stage49最终验收：Mac AUTO-MIRROR于10:37:55自然拾取，sync.log与reflog均记录fast-forward；live remote / HEAD / origin/main一致，工作区clean，LaunchAgent runs=54、last exit=0。Project Sources 25/25完整读取。Stage49此前仅存HQ，本Stage50专门将其正式归档至GitHub并更新R46接管指针。Sources静态不自动同步；全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停上线依赖。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
