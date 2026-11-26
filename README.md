@@ -1,9 +1,9 @@
-## AI-Task-Hub current status — 2026-11-26 (Stage48 post-merge)
+## AI-Task-Hub current status — 2026-11-26 (Stage50 final acceptance archive)
 
-Current verified GitHub main commit: `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1` (PR #9 merged). The Stage47 navigation reconciliation, R44 snapshot, Stage47 record and R44 new-chat package are now present on main. Canonical PROJECT_REGISTRY is version 1.4.13; CHANGELOG includes 1.43.0.
-Stage47 independent acceptance: Project Sources 25/25 fully read; Mac AUTO-MIRROR pre-merge live remote / HEAD / origin/main matched at `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`, clean; five natural checks plus Stage44–46 natural fast-forwards verified. HQ core R43/Stage46 archive Blob SHAs matched.
-Post-merge verification is still pending: immediately after PR #9 merge, live remote main was `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1` while Mac HEAD/origin/main remained at the previous `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`; worktree clean. No manual sync was used. Wait for the next natural 900-second LaunchAgent run before marking FULL PASS.
-Project Sources are static and not auto-synced. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+Defined operational go-live acceptance for GLOBAL-HANDOFF-OPS-001 is FULL PASS. Stage49's Mac HQ final acceptance was read back and its key evidence is now being formally archived to GitHub on a dedicated Stage50 branch.
+Audited GitHub main base before Stage50: `c5a21b7c284998887e4d2b29d6089ecfc1d75193`. PR #9 and PR #10 are merged.
+Mac AUTO-MIRROR natural pickup at 10:37:55 +0800 is VERIFIED: sync.log SUCCESS and Git reflog fast-forward record `f40cd77 → c5a21b7`; live remote main = Mac HEAD = origin/main = `c5a21b7c284998887e4d2b29d6089ecfc1d75193`; worktree clean; LaunchAgent runs=54, last exit=0.
+Project Sources 25/25 full reads verified in Stage47; Sources remain static and do not auto-sync. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 
