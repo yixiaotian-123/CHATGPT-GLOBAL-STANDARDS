@@ -1,0 +1,11 @@
+{
+ "account":"brand","stage":"CONCEPT","current_anchor":"2019年的旧报道",
+ "audience":"喜欢器物的人","viewer_payoff":"理解杯子除了好看也要实用",
+ "creative_premise":"创始人讲杯子设计要兼顾实用和美感",
+ "narrative_beats":["讲设计","杯子空镜","总结"],
+ "filmable_moments":[{"action":"转杯子"},{"action":"倒茶"},{"action":"产品特写"}],
+ "commercial_job":"提高产品信任","evidence":[{"source":"2019年媒体报道","status":"SOURCE_REPORTED"}],
+ "rights_status":"PENDING","generic_template":true,"history_only":true,
+ "current_relevance_verified":false,"claims_unverified_as_fact":false,
+ "invented_scenes_or_testimonials":false,"sales_claim":false
+}
