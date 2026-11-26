@@ -8,7 +8,7 @@
 
 | Task ID | Project / Task | State |
 |---|---|---|
-| GLOBAL-HANDOFF-OPS-001 | 全局任务交接中枢 | ACTIVE / FULL_PASS; latest merged R47 Stage51; Mac natural pickup and HQ SHA reconciliation verified 2026-11-26 |
+| GLOBAL-HANDOFF-OPS-001 | 全局任务交接中枢 | ACTIVE / FULL_PASS; latest merged R48 Stage52; PR13 Mac natural pickup pending |
 | CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
 | AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
 | AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
