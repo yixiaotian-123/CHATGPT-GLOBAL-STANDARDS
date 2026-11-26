@@ -1,10 +1,9 @@
-## AI-Task-Hub current status — 2026-11-26 (Stage47 independent acceptance)
+## AI-Task-Hub current status — 2026-11-26 (Stage48 post-merge)
 
-Current verified GitHub main baseline: `f40cd775c3bebd8d59e2a7524d2217add3ec4d78` (Tree `bb9cdc4cbc5c1c4bdd8292455d2a5cf23775948d`). Stage46 / R43 is present on main; Stage45 merge commit is `103974d0363907317fbf04d8744a8d1ccd05288e`.
-Independent new-chat acceptance executed on 2026-11-26: Project Sources 25/25 fully readable; Mac AUTO-MIRROR live remote / local HEAD / origin/main equal to `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`, clean worktree; LaunchAgent runs=50, last exit=0; five recent natural successful runs recorded. Stage44–46 natural pickups corroborated by logs and reflog.
-Curated HQ R43 / Stage46 / R43 package local Git Blob SHAs match GitHub main. HQ navigation copies were repaired locally with pre-write backup and SHA-256 read-back; this does not update GitHub main.
-GitHub main README, PROJECT_REGISTRY and Task README still carry Stage45-era pointers. Stage47 navigation reconciliation is proposed on a dedicated feature branch and awaits PR review/merge. Overall status remains CONDITIONAL PASS until reviewed merge and post-merge natural pickup.
-Project Sources are a static 25-file snapshot, not auto-synced from GitHub. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+Current verified GitHub main commit: `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1` (PR #9 merged). The Stage47 navigation reconciliation, R44 snapshot, Stage47 record and R44 new-chat package are now present on main. Canonical PROJECT_REGISTRY is version 1.4.13; CHANGELOG includes 1.43.0.
+Stage47 independent acceptance: Project Sources 25/25 fully read; Mac AUTO-MIRROR pre-merge live remote / HEAD / origin/main matched at `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`, clean; five natural checks plus Stage44–46 natural fast-forwards verified. HQ core R43/Stage46 archive Blob SHAs matched.
+Post-merge verification is still pending: immediately after PR #9 merge, live remote main was `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1` while Mac HEAD/origin/main remained at the previous `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`; worktree clean. No manual sync was used. Wait for the next natural 900-second LaunchAgent run before marking FULL PASS.
+Project Sources are static and not auto-synced. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
 
 # CHATGPT-GLOBAL-STANDARDS
 

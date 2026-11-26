@@ -1,3 +1,19 @@
+## 1.44.0 — 2026-11-26 (Stage48; PR #9 merged, natural pickup pending)
+
+### Verified
+- PR #9 merged successfully to main at `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1`.
+- Seven PR #9 files are present on main; exact Blob SHAs are recorded in Stage48.
+- Live remote main is `cc5bb6fdd1f737a0ec52a7bbddae999ee59ec6b1`.
+- Immediately after merge, Mac mirror remained at `f40cd775c3bebd8d59e2a7524d2217add3ec4d78`, clean; no manual sync performed.
+- LaunchAgent runs=53, last exit=0; last observed natural run at 10:22:52 +0800 preceded the merge.
+
+### Pending
+- Verify next natural 900-second pickup and equality of live remote main / Mac HEAD / origin/main.
+- Overall acceptance remains CONDITIONAL PASS until post-merge pickup is verified.
+- Project Sources remain static; full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+
+---
+
 ## 1.43.0 — 2026-11-26 (Stage47; independent final acceptance — PR branch, not merged)
 
 ### Added
