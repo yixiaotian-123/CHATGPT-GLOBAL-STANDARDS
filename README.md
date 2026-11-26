@@ -1,9 +1,8 @@
-## AI-Task-Hub current status — 2026-11-26 (Stage50 final acceptance archive)
+## AI-Task-Hub current status — 2026-11-26 (Stage51 final pointer reconciliation)
 
-Defined operational go-live acceptance for GLOBAL-HANDOFF-OPS-001 is FULL PASS. Stage49's Mac HQ final acceptance was read back and its key evidence is now being formally archived to GitHub on a dedicated Stage50 branch.
-Audited GitHub main base before Stage50: `c5a21b7c284998887e4d2b29d6089ecfc1d75193`. PR #9 and PR #10 are merged.
-Mac AUTO-MIRROR natural pickup at 10:37:55 +0800 is VERIFIED: sync.log SUCCESS and Git reflog fast-forward record `f40cd77 → c5a21b7`; live remote main = Mac HEAD = origin/main = `c5a21b7c284998887e4d2b29d6089ecfc1d75193`; worktree clean; LaunchAgent runs=54, last exit=0.
-Project Sources 25/25 full reads verified in Stage47; Sources remain static and do not auto-sync. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED.
+GLOBAL-HANDOFF-OPS-001 defined operational go-live acceptance: FULL PASS. GitHub main contains PR #11 / Stage50 / R46 at `2fa9c44a3def15865d3cf0eaffe47d5ca813dda2`. Mac AUTO-MIRROR naturally picked up that merge at 11:08:07 +0800; sync.log SUCCESS and Git reflog fast-forward agree. At that check, live remote main = Mac HEAD = origin/main = `2fa9c44a3def15865d3cf0eaffe47d5ca813dda2`; branch main; worktree clean; LaunchAgent runs=56; last exit=0.
+Project Sources 25/25 full reads were verified in Stage47; Stage42 historical byte-level audit recorded 22/22 Git Blob SHA matches plus three intentionally retained historical sources. Sources remain static and do not auto-sync. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED; n8n remains paused as an online dependency.
+Stage51 corrects stale current pointers and establishes R47. R47 / Stage51 is current only after its PR is merged and the next natural mirror pickup is verified.
 
 # CHATGPT-GLOBAL-STANDARDS
 
