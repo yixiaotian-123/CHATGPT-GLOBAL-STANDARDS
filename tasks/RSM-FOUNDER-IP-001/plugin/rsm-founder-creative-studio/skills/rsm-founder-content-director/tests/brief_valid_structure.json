@@ -1,0 +1,12 @@
+{
+ "account":"brand","stage":"CONCEPT","current_anchor":"假设已有本周授权原始产品和当场记录，需人类核验真实性",
+ "audience":"某类已确认的礼赠采购人","viewer_payoff":"通过实际演示比较两个可验证的礼赠选择细节",
+ "creative_premise":"通过可拍摄、可证的两种礼赠使用细节，使观众亲眼看到原本忽视的一个具体差异",
+ "narrative_beats":["实际需求出现","两种选项可视对照","观众看到差异和局限"],
+ "filmable_moments":[{"action":"真实用户取起产品","sound":"环境声"},{"action":"对比包装真实开合","sound":"包装声"},{"action":"把器物放入实际茶席","sound":"瓷器轻碰声"}],
+ "commercial_job":"降低企业礼赠的适配担忧",
+ "evidence":[{"source":"示例：当期已授权产品实拍，正式运行需要换成真实文档编号","status":"VERIFIED"}],
+ "rights_status":"VERIFIED","generic_template":false,"history_only":false,
+ "current_relevance_verified":true,"claims_unverified_as_fact":false,
+ "invented_scenes_or_testimonials":false,"sales_claim":false
+}
