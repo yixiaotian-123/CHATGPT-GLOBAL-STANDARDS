@@ -1,8 +1,8 @@
-## AI-Task-Hub current status — 2026-11-26 (Stage51 final pointer reconciliation)
+## AI-Task-Hub current status — 2026-11-26 (R47 / Stage51 operational close)
 
-GLOBAL-HANDOFF-OPS-001 defined operational go-live acceptance: FULL PASS. GitHub main contains PR #11 / Stage50 / R46 at `2fa9c44a3def15865d3cf0eaffe47d5ca813dda2`. Mac AUTO-MIRROR naturally picked up that merge at 11:08:07 +0800; sync.log SUCCESS and Git reflog fast-forward agree. At that check, live remote main = Mac HEAD = origin/main = `2fa9c44a3def15865d3cf0eaffe47d5ca813dda2`; branch main; worktree clean; LaunchAgent runs=56; last exit=0.
-Project Sources 25/25 full reads were verified in Stage47; Stage42 historical byte-level audit recorded 22/22 Git Blob SHA matches plus three intentionally retained historical sources. Sources remain static and do not auto-sync. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED; n8n remains paused as an online dependency.
-Stage51 corrects stale current pointers and establishes R47. R47 / Stage51 is current only after its PR is merged and the next natural mirror pickup is verified.
+GLOBAL-HANDOFF-OPS-001 has completed its defined operational go-live acceptance: FULL PASS. PR #11 merged Stage50/R46; PR #12 merged Stage51/R47. Current GitHub main is `ceb4014240e937e1150b55e238462eedf926ec4a`. Mac AUTO-MIRROR naturally picked up PR #12 at 2026-11-26 17:46:40 +0800; sync.log SUCCESS and Git reflog fast-forward independently agree. Live remote main = Mac HEAD = origin/main = `ceb4014240e937e1150b55e238462eedf926ec4a`; branch main; mirror worktree clean; LaunchAgent runs=96; last exit code=0.
+The curated Mac HQ navigation and Task archive were reconciled from the exact AUTO-MIRROR main files at 21:24 on 2026-11-26; all eight source/destination SHA-256 comparisons passed, including root README, canonical Registry, CHANGELOG, Task README, Task Registry and R47 stage/snapshot/package. Root and Task Registry copies match. Five pre-write HQ files were preserved in a dated backup.
+Project Sources 25/25 full reads verified in Stage47; Stage42 historical byte-level audit recorded 22/22 Git Blob SHA matches plus three intentionally retained historical sources. Project Sources are static and do not auto-sync. Full-account ChatGPT UI background capture remains NOT IMPLEMENTED. n8n remains paused as an online dependency.
 
 # CHATGPT-GLOBAL-STANDARDS
 
