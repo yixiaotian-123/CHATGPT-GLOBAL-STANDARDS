@@ -1,8 +1,9 @@
-## AI-Task-Hub current status — 2026-11-26 (R48 / Stage52 final operational close)
+## AI-Task-Hub current status — 2026-11-26 (R49 / Stage53 consistency correction)
 
-GLOBAL-HANDOFF-OPS-001 has completed its defined operational go-live acceptance: FULL PASS. PR #11 merged Stage50/R46; PR #12 merged Stage51/R47; PR #13 merged Stage52/R48. Current main before this pointer-only correction: `82b8d94ceae0f6175e46c9bc94a4ee08fc42b208`. Mac AUTO-MIRROR naturally picked up PR #12 at 17:46:40 +0800; sync.log SUCCESS and reflog fast-forward independently agree. The mirror was then verified at `82b8d94ceae0f6175e46c9bc94a4ee08fc42b208`, clean, with LaunchAgent runs=96 and last exit=0.
-The curated Mac HQ navigation and Task archive were reconciled from exact AUTO-MIRROR files at 21:24; eight source/destination SHA-256 comparisons passed; root and Task Registry copies match; five pre-write HQ backups retained. The accidentally modified mirror files were separately preserved as originals plus a binary diff patch before mirror recovery.
-Canonical current handoff is R48 / Stage52. Project Sources 25/25 full reads verified in Stage47; Stage42 historical 22/22 Git Blob SHA matches plus three retained historical sources. Sources are static and do not auto-sync. Full-account ChatGPT UI background capture NOT IMPLEMENTED. n8n remains paused.
+GLOBAL-HANDOFF-OPS-001 remains ACTIVE / CONDITIONAL PASS. PR #11 Stage50/R46, PR #12 Stage51/R47, PR #13 Stage52/R48 and PR #14 pointer correction are merged. Current main before Stage53: `d7aac7fc16d6e863be9421e8e03f06fa365f0fe9`. R48 / Stage52 and the R48 new-chat package remain preserved historical files; their bodies contain obsolete R47/Stage51, ceb4014 and old Mac pending-state claims. Stage53/R49 explicitly supersedes those claims without rewriting history.
+Mac AUTO-MIRROR naturally picked up the PR13/PR14 state at 22:10:13 (ceb4014 → d7aac7f); subsequent scheduled checks at 22:25:14, 22:40:17 and 22:56:24 succeeded. At 22:56:43 live remote main / Mac HEAD / origin/main all equaled `d7aac7fc16d6e863be9421e8e03f06fa365f0fe9`; branch main and worktree clean.
+Mac HQ root and Task local indices were still stale at R43/Stage46 at 22:56:43 and require post-Stage53 natural pickup, dated backups, controlled update and SHA/read-back. Project Sources are static: independent audit reports 25/25 readable but stale (Registry 1.4.7, README R38/Stage41, CHANGELOG 1.37.0); UI refresh and read-back remain required. Full-account background capture NOT IMPLEMENTED; n8n paused.
+
 
 # CHATGPT-GLOBAL-STANDARDS
 
