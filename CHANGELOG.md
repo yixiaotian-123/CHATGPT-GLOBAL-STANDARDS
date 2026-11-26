@@ -1,3 +1,24 @@
+## 1.46.0 — 2026-11-26 (Stage51; current pointer reconciliation)
+
+### Verified baseline
+- PR #11 merged Stage50 / R46 at `2fa9c44a3def15865d3cf0eaffe47d5ca813dda2`.
+- Mac AUTO-MIRROR naturally picked up the merge at 11:08:07 +0800; sync.log SUCCESS and reflog fast-forward agree.
+- Live remote / Mac HEAD / origin/main equal `2fa9c44a3def15865d3cf0eaffe47d5ca813dda2`; worktree clean; LaunchAgent runs=56; last exit=0.
+- Project Sources 25/25 full reads verified in Stage47; Stage42 historical 22/22 Blob SHA audit retained.
+
+### Corrections
+- Remove pre-merge "candidate / proposed branch" language from current navigation; retain historical Stage50 and R46 files unchanged.
+- Advance canonical PROJECT_REGISTRY to 1.4.16.
+- Reconcile root README, Task README, PROJECTS.md and registry.json current pointers.
+- Add Stage51 and R47 handoff package.
+
+### Boundaries
+- Stage51 R47 becomes latest only after its PR is merged.
+- Project Sources remain static and do not auto-sync.
+- Full-account ChatGPT UI background capture remains NOT IMPLEMENTED; n8n remains paused.
+
+---
+
 ## 1.45.0 — 2026-11-26 (Stage50; final operational acceptance archive)
 
 ### Verified

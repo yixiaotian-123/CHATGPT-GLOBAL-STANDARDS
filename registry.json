@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-11-26",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -13,11 +13,11 @@
       "status": "ACTIVE",
       "evidence": "VERIFIED",
       "directory": "tasks/GLOBAL-HANDOFF-OPS-001/",
-      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R43.md",
-      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_46_R42_NATURAL_PICKUP_AND_NAVIGATION_CLOSURE.md",
-      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R43.md",
-      "mac_mirror_status": "STAGE44_AND_STAGE45_NATURAL_PICKUPS_VERIFIED_MAIN_103974D",
-      "notes": "Stage44 natural LaunchAgent pickup VERIFIED 20:08:45 (8ae7d42 -> 5c0fd99). Stage45/R42 natural pickup VERIFIED 22:22:15 (5c0fd99 -> 103974d0363907317fbf04d8744a8d1ccd05288e). At 22:33:12 Mac HEAD = origin/main = Stage45 merge commit, clean worktree; LaunchAgent runs=44, last exit=0. Project Sources 25/25 readable; Stage42 raw Blob SHA audit 22/22 GitHub-backed matches; three legacy sources retained; do not re-upload. Independent new-chat acceptance UNVERIFIED. Full-account ChatGPT UI background capture NOT IMPLEMENTED. n8n paused as online dependency."
+      "latest_snapshot": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R47.md",
+      "latest_stage": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-26_51_FINAL_POINTER_RECONCILIATION.md",
+      "latest_new_chat_package": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-26_R47.md",
+      "mac_mirror_status": "STAGE50_R46_NATURAL_PICKUP_VERIFIED_2026-11-26_110807; STAGE51_PENDING",
+      "notes": "PR #11 merged Stage50/R46 at 2fa9c44a3def15865d3cf0eaffe47d5ca813dda2. Mac AUTO-MIRROR natural pickup verified 11:08:07 +0800; sync.log and reflog agree; live remote/HEAD/origin/main equal; clean worktree; LaunchAgent runs=56, last exit=0. Project Sources 25/25 full reads verified in Stage47; Stage42 historical audit 22/22 Blob SHA matches plus three retained legacy sources. Stage51 corrects stale current navigation and becomes latest only after merge and natural pickup. Sources static; full-account background capture NOT IMPLEMENTED; n8n paused."
     },
     {
       "task_id": "CHATGPT-GLOBAL-001",
