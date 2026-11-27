@@ -3,7 +3,7 @@
 - Task ID: COMMERCIAL-FILM-CONTENT-001（PROPOSED；2026-11-25读取Mac HQ PROJECT_REGISTRY.md V1.4.0未见登记）
 - Task name: 商业短片内容框架、商业目标、故事策划与文案创作
 - Target ChatGPT Project: 商业短片创作方法研究与实战（Project Sources部署未验收）
-- Status: R0.2.1_CANDIDATE / R2_CANDIDATE_STATIC_VALIDATION_PASSED / GITHUB_SOURCE_MIRROR_VERIFIED / NOT_RUNTIME_VALIDATED / PRODUCT_TEST_PAUSED
+- Status: R0.2.1_CANDIDATE / R2_CANDIDATE_STATIC_VALIDATION_PASSED / GITHUB_SOURCE_MIRROR_VERIFIED / NOT_RUNTIME_VALIDATED / PRODUCT_TEST_PAUSED / CONVERSATION_ARCHIVE_PROTOCOL_V1.0_ROUNDTRIP_VERIFIED / SKILL_UPGRADE_PAUSED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
 - Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R18.md (Blob 9f486efc4fb913573b24fc21c921c2b1cea1216c; Commit 04d397147414f23e3d81b707549a02505c9253e6)
@@ -73,5 +73,7 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md
 - Latest metadata conformance stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_23_SKILL_V0.2.0_CANDIDATE_R2_METADATA_CONFORMANCE.md
 - Latest conversation-sync audit: notes/2026-11-27_对话框GitHub同步问题_诊断与处理优先级.md (current-turn summary archived; full ChatGPT UI transcript/background capture not available in this runtime)
+- Conversation archive protocol: notes/对话实质性增量归档协议_V1.0.md (current-chat GitHub round-trip verified; append-only per substantive user turn; no background listener).
+- Latest conversation-sync acceptance: notes/2026-11-27_02_对话增量归档协议确认与当前轮验收.md (user confirmed option A; protocol written/read back; current-turn archive round-trip verified).
 - Project Sources deployment/readability: NOT_VERIFIED in this stage.
 - Case 1 / new product testing remains paused; do not select or test a new SKU until the user asks.
