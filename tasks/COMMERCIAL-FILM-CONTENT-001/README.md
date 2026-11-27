@@ -76,5 +76,6 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.0.md (current-chat GitHub round-trip verified; append-only per substantive user turn; no background listener).
 - Latest conversation-sync acceptance: notes/2026-11-27_02_对话增量归档协议确认与当前轮验收.md (user confirmed option A; protocol written/read back; current-turn archive round-trip verified).
 - Archive branch divergence audit: notes/2026-11-27_03_归档分支与main分叉审计.md (main vs Task branch diverged 247 ahead / 251 behind; do not merge or claim main sync).
+- Latest conversation archive acceptance receipt: notes/2026-11-27_04_GitHub对话增量归档验收回执.md (two consecutive substantive rounds archived; Task-branch round-trip PASS; main/Mac/Project Sources remain unsynced or unverified).
 - Project Sources deployment/readability: NOT_VERIFIED in this stage.
 - Case 1 / new product testing remains paused; do not select or test a new SKU until the user asks.
