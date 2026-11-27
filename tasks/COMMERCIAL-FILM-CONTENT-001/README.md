@@ -7,10 +7,10 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / GITHUB_MAIN_REGISTRATION_VERIFIED / HQ_CURATED_INDEX_SHA_VERIFIED / AUTO_MIRROR_LAST_PICKUP_VERIFIED_2026-11-27_22:40:45_HEAD_454b37 / SUBSEQUENT_COMMITS_WAIT_NEXT_900S_CYCLE / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md (Blob cef337385a30aa902bb288340a750e19a2307d9b; Commit 7ef1690e2e93987a1f9a1bdecff2dc3cde115525)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_25_MAC_NATURAL_PICKUP_AND_HQ_LOCAL_INDEX_VERIFICATION.md (Blob 9c4021e1313456289d7f6a2445c59ec3dce1bf01; Commit 75920f06ef7196a030ff7dd3219135fdb0900d46)
-- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md (Blob 6b958ca78cb4c1ab56700d5ae35ca6d5c40477ba; Commit 04430c08a20879b5c930ebc7f4dad07ac9ee9275)
+- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / REFERENCE_PULL_RESEARCH_PENDING_P1_P3_P5 / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R21.md (Blob 2b6aa65a7395f8276f33b84ae2654487fffb212c; Commit c89bbf41ebef6d3fee4e50420c2668da8139015d)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_26_R2_SKILL_REACTIVATION_AND_BASELINE_AUDIT.md (Blob bb15875650caa35a1cfd4ba077eb66eb258dc7d2; Commit 2e919f486189f34491555e0b5de386bdf3e82ecd)
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R21.md (Blob b7e722c22791ae0b176aa810e73bfe74845b2df6; Commit 376f2c24694f30a6615f717f0ae12ee5eca1029d)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
@@ -27,7 +27,7 @@
 - R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 - V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
 - R2候选18份源文件仍保存在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/。本次不迁移或修改这些源文件。
-- 用户明确暂停Skill升级和新产品实战测试；当前活动工作仅为Task正式注册、对话增量归档和HQ接入验收。
+- 用户于2026-11-28明确恢复R2 Skill升级主线；当前重点为既有参考片P1完整观看、P3精确切点、P5完整声音研究及P6机制复盘。新产品、新SKU和跨品类产品创意测试继续暂停。
 - 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
 
 ## Conversation archive
@@ -54,11 +54,13 @@ Project Sources are a separate static channel. This registration does not upload
 
 ## Next
 
-1. Finish GitHub main registration and verify all canonical files.
-2. Verify AUTO-MIRROR naturally picks up the registration commit.
-3. Back up and update curated HQ root indexes and this Task's local index; verify local Git Blob SHA against GitHub.
-4. Do not touch Project Sources in this stage.
-5. Keep Skill upgrade and new-product tests paused until the user explicitly resumes them.
+1. Continue existing reference-film P1 complete viewing, P3 exact cut-point verification and P5 original-audio/full-sound review.
+2. Complete P6 mechanism synthesis with evidence, applicability conditions, counterexamples and transfer boundaries.
+3. Review R2 Candidate for minimum necessary revisions; preserve all prior versions.
+4. Prepare isolated Skill Runtime acceptance using an unseen reference film; distinguish actual Skill triggering from manual rule application.
+5. Keep new-product/new-SKU/cross-category creative tests paused unless separately authorized.
+6. Do not install/enable R2 or replace V0.1 without a separate approval gate.
+7. Preserve the legacy development branch and do not modify Project Sources.
 
 ## Protection
 
