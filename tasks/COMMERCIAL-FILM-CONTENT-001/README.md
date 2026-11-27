@@ -1,0 +1,65 @@
+# COMMERCIAL-FILM-CONTENT-001
+
+- Task ID: COMMERCIAL-FILM-CONTENT-001
+- Registration: REGISTERED on GitHub main, authorized by the user on 2026-11-27.
+- Current ChatGPT Project: 商业产品短剧创作方法研究与实战（本Task旧版README曾使用“商业短片创作方法研究与实战”这一名称；本次按当前Project上下文登记，不另建Project）。
+- Task name: 商业短片内容框架、商业目标、故事策划与文案创作
+- Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
+- Canonical Task Hub branch: main
+- Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
+- Status: REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_VERIFIED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_24_FORMAL_REGISTRATION_AND_HQ_ONBOARDING.md
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md
+- Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
+- Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
+
+## Objective
+
+负责商业目标、受众洞察、产品/品牌价值、创意概念、故事/论证/体验结构、人物关系、文案、旁白、对白、字幕、产品进入与价值证明、品牌和商业收束，并向独立导演制作Task交付CONTENT_PACKAGE与AV Script。
+
+## Boundary
+
+不负责逐镜头灯光/摄影参数、AI图像/视频Prompt、模型适配和最终视觉连续性合同；这些由独立COMMERCIAL-FILM-METHOD-001及独立AIFILM专业能力接口承接。不得将不同Task合并。本次仅登记COMMERCIAL-FILM-CONTENT-001，不登记或修改COMMERCIAL-FILM-METHOD-001。
+
+## Current
+
+- R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
+- V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
+- R2候选18份源文件仍保存在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/。本次不迁移或修改这些源文件。
+- 用户明确暂停Skill升级和新产品实战测试；当前活动工作仅为Task正式注册、对话增量归档和HQ接入验收。
+- 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
+
+## Conversation archive
+
+从本次正式注册起，日常实质性对话增量以main为唯一规范归档分支，按V1.1协议执行：每轮实质性用户交流新增独立notes文件，写后回读正文并核验Commit、Blob SHA及main HEAD。此机制不是后台监听器，不捕获其他聊天，也不保存完整逐字转录。
+
+## Legacy branch and migration boundary
+
+- Legacy branch: feat/commercial-film-method-handoff-2026-11-25
+- At registration baseline, it was 253 ahead / 253 behind main, merge base 6a25c2393b7ee864549689cb77b653c6a91061b8。
+- Do not merge/rebase or force-update this branch. Preserve all original content, including R2 candidate source, historical research, recovered sources, R01–R18 handoffs and Stage records.
+- Main contains the canonical Task Hub entry and current handoff/navigation. The legacy branch remains the detailed historical development archive until a separate, reviewed selective migration is approved.
+
+## HQ local archive
+
+Canonical curated local path:
+ /Users/jitaji/Desktop/HQ/00_全局交接中枢/任务档案/COMMERCIAL-FILM-CONTENT-001/
+
+The local archive already contains historical task materials. A new 本地索引.md, current README, R19 handoff and Stage24 will be added with dated pre-write backups. The separate TaskHubMirror worktree with untracked task data is protected and must not be cleaned or rewritten.
+
+## Project Sources
+
+Project Sources are a separate static channel. This registration does not upload, replace, or remove any Project Sources. Deployment/readability remains NOT_VERIFIED. Preserve the existing 25-source set unless the user separately authorizes a specific refresh.
+
+## Next
+
+1. Finish GitHub main registration and verify all canonical files.
+2. Verify AUTO-MIRROR naturally picks up the registration commit.
+3. Back up and update curated HQ root indexes and this Task's local index; verify local Git Blob SHA against GitHub.
+4. Do not touch Project Sources in this stage.
+5. Keep Skill upgrade and new-product tests paused until the user explicitly resumes them.
+
+## Protection
+
+Preserve the legacy development branch, all historical snapshots and research, R2 source files, original media, TaskHubMirror untracked data, other Tasks, GLOBAL_STANDARDS.md, Project Sources and all existing local backups. No destructive Git operations.
