@@ -58,3 +58,8 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Latest Case 0 read-only diagnosis: notes/CASE0_十分钟后再走只读诊断报告_V0.2.0-CANDIDATE-R1_2026-11-26.md (MANUAL RUBRIC APPLICATION / OBSERVED_ONCE; not Skill Runtime validation)
 - Latest stage record updated: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-26_20_SKILL_V0.2.0_CANDIDATE_R1.md
 - Case 1 (new plum-wine SKU creative transfer) is pending a distinct SKU and its original/official product source; do not reuse the SKU in 《十分钟后再走》 as the “different product”.
+
+- Latest reference film pull review: notes/参考样片_烧烤店与金色软管产品短片_拉片复核报告_2026-11-27.md (visual/subtitle review observed once; audio review incomplete; not a full pull-analysis completion)
+- Latest Skill V0.2.0 R2 design proposal: notes/商业产品故事短剧创作Skill_V0.2.0_R2升级设计_拉片研究与方法迁移体系_2026-11-27.md (design only; R2 Skill files not yet created)
+- Latest stage record: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_21_PULL_ANALYSIS_R2_DESIGN.md
+- Case 1 / new product testing remains paused; do not select or test a new SKU until the user asks.
