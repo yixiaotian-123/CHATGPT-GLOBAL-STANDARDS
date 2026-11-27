@@ -7,10 +7,10 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / GITHUB_MAIN_REGISTRATION_VERIFIED / MAC_AUTO_MIRROR_PICKUP_PENDING / HQ_CURATED_INDEX_UPDATE_PENDING / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md (Blob 3b4cdbe40aaa408087f6a0ba351566043757c8ba; Commit b269e1acf34ee893563cf54b77b1f74789db4687)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_24_FORMAL_REGISTRATION_AND_HQ_ONBOARDING.md (Blob 1a1f0e0926d926adda4cd3b2f556678f876e7353; Commit 1a656c1562673632d8bc952fd8b28eaa570997e9)
-- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md (Blob 09af1e76530954a10251e8b6f316abdb61267017; Commit a1e74b349a24b3359be550cde4a8c7bb0e974516)
+- Status: REGISTERED / GITHUB_MAIN_REGISTRATION_VERIFIED / REGISTRATION_BATCH_AUTO_MIRROR_VERIFIED / HQ_CURATED_INDEX_SHA_VERIFIED / LATEST_MAIN_PICKUP_PENDING / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md (Blob cef337385a30aa902bb288340a750e19a2307d9b; Commit 7ef1690e2e93987a1f9a1bdecff2dc3cde115525)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_25_MAC_NATURAL_PICKUP_AND_HQ_LOCAL_INDEX_VERIFICATION.md (Blob 9c4021e1313456289d7f6a2445c59ec3dce1bf01; Commit 75920f06ef7196a030ff7dd3219135fdb0900d46)
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md (Blob 6b958ca78cb4c1ab56700d5ae35ca6d5c40477ba; Commit 04430c08a20879b5c930ebc7f4dad07ac9ee9275)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
@@ -46,7 +46,7 @@
 Canonical curated local path:
  /Users/jitaji/Desktop/HQ/00_全局交接中枢/任务档案/COMMERCIAL-FILM-CONTENT-001/
 
-The local archive already contains historical task materials. A new 本地索引.md, current README, R19 handoff and Stage24 will be added with dated pre-write backups. The separate TaskHubMirror worktree with untracked task data is protected and must not be cleaned or rewritten.
+The local curated HQ archive has been updated and SHA-verified. Five pre-write files are preserved in 历史版本保留/2026-11-27_before-COMMERCIAL-FILM-CONTENT-001-registration/. The local root README, PROJECT_REGISTRY, CHANGELOG, Task README, task index and 本地索引.md are present. R18, Stage23, V1.0/V1.1, conversation notes 01–06, R19 and Stage24 were copied; their local git hash-object values match GitHub Blob SHA. Stage25 records the evidence. The 22:25 natural cycle picked up the registration batch; later main HEAD commits remain pending the next natural cycle. The separate TaskHubMirror worktree with untracked task data is protected and must not be cleaned or rewritten.
 
 ## Project Sources
 
