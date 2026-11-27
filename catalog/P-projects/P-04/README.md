@@ -16,3 +16,10 @@ Task ID: GLOBAL-HANDOFF-OPS-001（索引维护）
 - [雷旭定向深访执行包_V0.1.md](https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/blob/main/%E9%9B%B7%E6%97%AD%E5%AE%9A%E5%90%91%E6%B7%B1%E8%AE%BF%E6%89%A7%E8%A1%8C%E5%8C%85_V0.1.md) — GOV
 - [雷旭定向深访策划_V0.1.md](https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/blob/main/%E9%9B%B7%E6%97%AD%E5%AE%9A%E5%90%91%E6%B7%B1%E8%AE%BF%E7%AD%96%E5%88%92_V0.1.md) — GOV
 - [雷旭定向深访记录模板_V0.1.md](https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/blob/main/%E9%9B%B7%E6%97%AD%E5%AE%9A%E5%90%91%E6%B7%B1%E8%AE%BF%E8%AE%B0%E5%BD%95%E6%A8%A1%E6%9D%BF_V0.1.md) — GOV
+
+## 正文核验（2026-11-27）
+
+- 上列 8/8 原件已完整读取；用途归类为采访策划、拍摄筹备或访谈执行记录模板，未发现独立影视剧本或商业传播文案。
+- 正式采访大纲 V1.2 是本清单最新候选修订稿（PROPOSED / 待用户审定），不等于已冻结定稿；V1.0、V1.1 保留为历史候选版本。
+- 调用时先查 Task 当前权威状态，再选择适用版本；不要把访谈提问、素材清单或记录模板当作成片脚本。
+- 本次核验只覆盖上述八份文件，其他分类尚待正文核验。原件路径及内容不变。
