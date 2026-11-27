@@ -137,3 +137,26 @@ P4：按栏目流程推进拍摄、拍后复盘和三类内容产品。
 - 不虚构陈溪竹的职业、企业、成就、经历、原话、情绪或授权。
 - 不覆盖任何既有嘉宾任务文件。
 - 不把计划、交接或研究完成误报为采访、拍摄、剪辑或成片完成。
+
+## 9. GitHub写入与回读证据
+
+本Task登记与初始化文件写入任务专属分支，并逐文件fetch回读核验。main未被直接修改。
+
+- 仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
+- 基础分支：main
+- main基础提交：abf4d5448be8dd61189218a14c0abe9bb303ad35
+- Task分支：feat/jt-guest-cxz-001-initialization-2026-11-27
+- 正式注册表候选版本：PROJECT_REGISTRY.md 1.4.17（仅本分支；PR合并前main仍为1.4.16）
+
+逐文件写入与回读：
+| 文件 | 写入Commit SHA | 回读Blob SHA | 回读 |
+|---|---|---|---|
+| PROJECT_REGISTRY.md（Task新增行） | d3d9731dd156963acf2ecd9ecc2852d920f82c52；版本号更新后commit 9f805883383d4a9db774327ca95ce6219c0e38ee | 5d4537d19901a38ab6edcb1d9c45562edcbe75ad | VERIFIED |
+| PROJECTS.md | cce258d8576eb2209f3ae13bad4d05dbfeccdd8e | d0782f3074c90227398898dfee32ab8735bc961e | VERIFIED |
+| registry.json | a8e4e290067fe0185c522bf96e8ee4d93c1460b7 | 271509820070d0de4d91342e869fc09d693aa193 | VERIFIED |
+| tasks/JT-GUEST-CXZ-001/README.md | 1bf47c904eab014bddcb48d8c744f5467fc6ba43 | d00ace2aacbc359e79cc69c25777995fc932ee79 | VERIFIED |
+| tasks/JT-GUEST-CXZ-001/notes/PROFESSIONAL_METHOD_INHERITANCE.md | 674b54b68c79a08a31f6088ce9d96ddd5a8fd9a5 | 7879ac68fbd39d05b769b82670bf9ce17a3b451d | VERIFIED |
+| tasks/JT-GUEST-CXZ-001/snapshots/STAGE_RECORD...md（首次写入） | 675ec3b15950e904e0a6069fbd020a2aee8489fd | a83cebc66ae9bf70bc4ce1c60da2ba1946735486 | VERIFIED |
+| tasks/JT-GUEST-CXZ-001/snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md | 63a240c81e13bc375078d9e4a8878d481965d3a8 | aefdceae3b83be309c92d78864fff9f9e990bcb2 | VERIFIED |
+
+本阶段记录在补充本节后再次更新；该次最终commit与Blob SHA以本次执行的GitHub回读结果及PR head为准。
