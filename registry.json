@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-27",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -88,6 +88,18 @@
       "repository": null,
       "directory": null,
       "notes": "Local-only task; no GitHub path should be inferred."
+    },
+    {
+      "task_id": "JT-GUEST-CXZ-001",
+      "project": "匠心Talk｜陈溪竹第四位嘉宾",
+      "task_name": "第四位嘉宾采访与人物内容制作",
+      "status": "INITIALIZED_PR_PENDING",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/JT-GUEST-CXZ-001/",
+      "latest_snapshot": "tasks/JT-GUEST-CXZ-001/snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md",
+      "latest_stage": "tasks/JT-GUEST-CXZ-001/snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md",
+      "notes": "Task ID assigned after uniqueness checks against main PROJECT_REGISTRY.md, registry.json, main code search, the current build-branch registry, Project Library search and prior context. Guest materials have not yet been supplied. No initial visit, research, interview, filming or post-production has been completed. This branch is a registration proposal; canonical main registration remains pending PR review/merge."
     }
   ]
 }
