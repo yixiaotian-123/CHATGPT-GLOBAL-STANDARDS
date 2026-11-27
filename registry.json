@@ -93,16 +93,16 @@
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "project": "商业产品短剧创作方法研究与实战",
       "task_name": "商业短片内容框架、商业目标、故事策划与文案创作",
-      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_CANDIDATE_STATIC_AND_METADATA_VALIDATED_REFERENCE_PULL_P1_P3_P5_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED",
+      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_CANDIDATE_STATIC_AND_METADATA_VALIDATED_P1_PARTIAL_PULL_REVIEW_WAITING_CURRENT_CHAT_VIDEO_ATTACHMENT_FOR_FULL_VIEW_P2_P3_P5_P6_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/COMMERCIAL-FILM-CONTENT-001/",
-      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R21.md",
-      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_26_R2_SKILL_REACTIVATION_AND_BASELINE_AUDIT.md",
-      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R21.md",
+      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R22.md",
+      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_27_P1_PARTIAL_VISUAL_AND_ASR_REVIEW.md",
+      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R22.md",
       "archive_branch": "main",
       "legacy_development_branch": "feat/commercial-film-method-handoff-2026-11-25",
-      "notes": "User explicitly resumed the R2 Skill upgrade on 2026-11-28. R2 Candidate has 18 files; local Mac source files match GitHub legacy development branch Blob SHA 18/18; Stage22 static validation and Stage23 metadata conformance passed. R2 is not runtime validated, not installed, not enabled. Next: existing reference film P1 complete viewing, P3 exact cut points, P5 original audio/full sound review, then P6 mechanism synthesis. New product/new SKU/cross-category creative tests remain paused. Preserve V0.1, R1, original V0.2 candidate, R0.2.1 and legacy branch; no merge/rebase/force-push. Project Sources not updated."
+      "notes": "R2 upgrade reactivated 2026-11-28. Candidate 18/18 SHA matched, static and metadata validated; not runtime validated/installed/enabled. P1 partial review completed: 1fps full-duration frame sampling, V1.0 workbook 36-shot table reread, Whisper Medium 31-segment ASR draft. Under R2 P1 rules, sampling/ASR is not continuous full viewing or manual audio review. Original video exists on Mac but is not attached to current chat; awaiting user attachment to complete P1. Then P2, P3, P5, P6. New-product/cross-category tests paused. Preserve V0.1/R1/original V0.2/R0.2.1 and legacy branch; no destructive Git operations. Project Sources unchanged."
     },
     {
       "task_id": "JT-METHOD-INTERVIEW-001",
