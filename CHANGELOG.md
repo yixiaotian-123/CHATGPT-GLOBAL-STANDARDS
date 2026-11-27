@@ -1,3 +1,18 @@
+## 1.49.1 — 2026-11-27 (COMMERCIAL-FILM-CONTENT-001 Mac/HQ onboarding verification)
+
+### Verified
+- Mac AUTO-MIRROR naturally picked up the Task registration batch at 22:25:43 +0800 (ba194195 → 97b40b36; HEAD=origin/main; clean; LaunchAgent exit code 0).
+- Curated Desktop/HQ root indexes and Task-local records were updated with dated backups; local git hash-object values match the relevant GitHub Blob SHAs.
+- Task-local index and root task navigation now include COMMERCIAL-FILM-CONTENT-001; latest handoff R20 / Stage25.
+- Preserve the separate work/reconcile-task-hub-pr1 worktree and its untracked Task data; it is not the AUTO-MIRROR.
+
+### Pending / Protection
+- A later main HEAD beyond 97b40b36 still requires its next natural AUTO-MIRROR pickup.
+- Project Sources were not modified; Skill upgrade and new-product tests remain paused.
+- No merge/rebase/force-push of the legacy development branch; no changes to other Tasks or frozen standards.
+
+---
+
 ## 1.49.0 — 2026-11-27 (COMMERCIAL-FILM-CONTENT-001 formal Task registration)
 
 ### Added
