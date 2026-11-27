@@ -5,7 +5,7 @@
 - 任务名称：第四位嘉宾陈溪竹采访与人物内容制作
 - 嘉宾：陈溪竹
 - 嘉宾序号：第四位
-- 状态：MATERIAL_RECEIVED / SOURCE_INTAKE_AND_PRELIMINARY_PROFILE / REGISTRATION_PR_PENDING
+- 状态：SOURCE_TEXT_REVIEW / PRELIMINARY_TIMELINE / AUDIO_LISTENING_BLOCKED / REGISTRATION_PR_PENDING
 - 初始化日期：2026-11-27
 - 原对话标题：NOT_PROVIDED
 
@@ -15,9 +15,9 @@
 
 ## 当前阶段
 
-**资料已接收；完成来源审阅与初步人物画像。人物研究及录音逐段听校尚未完成。**
+**资料接收、文字稿全文检查、PDF三页视觉核验及人物时间线第一版已完成。原音逐句听校尚未完成；当前环境无可用音频识别/回放工具。**
 
-本轮已收到原始录音、录音文字整理稿和三页个人资料PDF，并完成来源初读、初步职业时间线、外部公开资料交叉检索及关键风险登记。原始音频尚未完成全长逐段听校；人物故事方向尚未确定；正式采访、拍摄和后期制作均未开始。
+已收到原始录音、录音文字整理稿和三页个人资料PDF；已完整阅读1434行文字稿、逐页检查PDF，并建立文字稿纠错台账、职业时间线第一版、经营与授权风险清单。原始音频仅核验格式和时长，尚未完成内容听校；人物故事方向尚未确定；正式采访、拍摄和后期制作均未开始。
 
 ## 任务身份依据
 
@@ -31,7 +31,7 @@ PR合并前，main正式注册仍为PENDING。
 ## 任务目录
 
 - `README.md`：任务导航与当前状态
-- `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界
+- `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界\n- `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_02_SOURCE_INTAKE_AND_PRELIMINARY_PROFILE.md`：资料接收与初步人物画像阶段记录
@@ -47,7 +47,7 @@ PR合并前，main正式注册仍为PENDING。
 - 程前人物内容结构候选V0.1：PROPOSED
 - 持续学习SOP V1.0：PILOT_READY，真实闭环未完成
 - 原始录音、录音文字稿、个人资料PDF：RECEIVED / READABLE
-- 初步人物时间线：SOURCE_REPORTED / PRELIMINARY
+- 初步人物时间线：SOURCE_REPORTED / PRELIMINARY\n- 文字稿全文检查及PDF视觉核验：VERIFIED\n- 文字稿纠错建议：PROPOSED\n- 原音内容听校：BLOCKED（当前环境无可用音频识别/回放工具）
 - 厦门门店招商背景：EXTERNAL_SOURCE_SUPPORTED
 - 开业日期及公司名称差异：UNVERIFIED
 - 广州涉诉主体与厦门经营主体关系：UNVERIFIED
@@ -56,7 +56,7 @@ PR合并前，main正式注册仍为PENDING。
 
 ## 下一步
 
-先逐段听校录音，建立关键字段纠错台账；核对职业时间线、公司主体、授权范围和个人事件；完成证据表与候选故事比较后，再提出正式采访路线。不得套用其他嘉宾的故事、问题或叙事结构。
+先解决原音逐句听校的工具限制；并行核对公司主体、股权、授权范围、开业日期和个人事件；完成事实证据表与候选故事比较后，再提出正式采访路线。不得套用其他嘉宾的故事、问题或叙事结构。
 
 ## GitHub登记请求
 
