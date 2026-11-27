@@ -6,10 +6,12 @@
 - Status: R0.2.1_CANDIDATE / R2_CANDIDATE_STATIC_VALIDATION_PASSED / GITHUB_SOURCE_MIRROR_VERIFIED / NOT_RUNTIME_VALIDATED / PRODUCT_TEST_PAUSED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md (Blob f3f01b685afea3c5be4d0c9f999249434b44bf2c; Commit 7d09aedb93e849d519d7c4eaeeba50a473193d6b)
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R18.md (Blob 9f486efc4fb913573b24fc21c921c2b1cea1216c; Commit 04d397147414f23e3d81b707549a02505c9253e6)
+- Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md (Blob f3f01b685afea3c5be4d0c9f999249434b44bf2c; Commit 7d09aedb93e849d519d7c4eaeeba50a473193d6b)
 - Historical handoff R15: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R15.md (preserve; old product-test instruction superseded)
 - Previous handoff: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R14.md (new-chat package; preserve)
-- Latest build stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_22_SKILL_V0.2.0_CANDIDATE_R2_BUILD.md (Blob 89e2c855a54240af920d55d42348a26472af9497; Commit 11b24df613a55548b8dfbae8b6975edbdb3d0ef9)
+- Latest build stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_23_SKILL_V0.2.0_CANDIDATE_R2_METADATA_CONFORMANCE.md (Blob 5d70d904da7db23e02ce1d293c792c151279fa9f; Commit 5b846fbb7592c7cf387d731d88180616a4d5ed2d)
+- Previous build stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_22_SKILL_V0.2.0_CANDIDATE_R2_BUILD.md (Blob 89e2c855a54240af920d55d42348a26472af9497; Commit 11b24df613a55548b8dfbae8b6975edbdb3d0ef9)
 - Previous research stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_21_PULL_ANALYSIS_R2_DESIGN.md
 - Historical product stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_18_PHYSICAL_LABEL_AUDIT.md
 - Latest public listing audit: artifacts/紫梅山甜型纯发酵青梅酒_公开商品资料补充核验_R0.3.md
@@ -32,7 +34,7 @@
 R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2026-11-25 R15已记录旧聊天42页PDF读取、当前Project Sources八份文件清单、当前会话附件与R14 ZIP状态；R15 Blob SHA及Commit以GitHub回读为准。当前已否决的工艺讲解旁白不得沿用。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage17恢复历史商品页并发现公开规格/酒精度冲突；Stage18读取用户实物标签，确认本次样瓶为甜型750ml、12.5%vol。当前批次检验、企业标准全文、官方许可详情、证书范围及原料追溯仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-按R17接管：R2 Candidate已在Mac建立独立目录，并将18份源文件同步至本分支，静态检查通过；仍未Runtime验证、安装或启用。下一步继续完成既有参考片P1完整观看、P3精确切点和P5原声/声音研究；随后准备未污染Runtime验收。用户暂停所有新品测试，未经重新明确授权不得启动Case1或跨品类产品实战。新聊天只需Task ID或本README入口，动态读取最新快照与相关资料，不重复打包或设置。
+按R17接管：R2 Candidate已在Mac建立独立目录，并将18份源文件同步至本分支；静态检查及OpenAI Skill元数据规范检查通过；仍未Runtime验证、安装或启用。下一步继续完成既有参考片P1完整观看、P3精确切点和P5原声/声音研究；随后准备未污染Runtime验收。用户暂停所有新品测试，未经重新明确授权不得启动Case1或跨品类产品实战。新聊天只需Task ID或本README入口，动态读取最新快照与相关资料，不重复打包或设置。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
@@ -67,6 +69,8 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Latest Skill V0.2.0 Candidate R2 source: artifacts/skill-v0.2.0-candidate-r2/ (18 files; static validation passed; source mirror read-back verified; NOT_RUNTIME_VALIDATED; not installed or enabled)
 - Local Candidate R2: /Users/jitaji/.agents/skill-candidates/commercial-product-story-short-film-v0.2.0-candidate-r2/
 - Latest R2 build stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_22_SKILL_V0.2.0_CANDIDATE_R2_BUILD.md
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R18.md
+- Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md
+- Latest metadata conformance stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_23_SKILL_V0.2.0_CANDIDATE_R2_METADATA_CONFORMANCE.md
 - Project Sources deployment/readability: NOT_VERIFIED in this stage.
 - Case 1 / new product testing remains paused; do not select or test a new SKU until the user asks.
