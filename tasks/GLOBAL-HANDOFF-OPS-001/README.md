@@ -17,7 +17,7 @@
 ## Protection
 Preserve other Tasks, historical snapshots and backups, frozen GLOBAL_STANDARDS.md, production data, personal n8n assets and Codex approval policy. No force-push, reset, clean or branch deletion.
 
-- Latest operational note (append-only, after R49): `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-project-chat-sync-operational-closure-21.md` — Commit `cb9e8d14d6673019b015a4fed0cdd0587466951f`, Blob `daa23f9463c0f5c5e1d1c09ff117781daec9ef4b`.
+- Latest operational note (append-only, after R49): `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-sync-scope-confirmation-22.md` — Commit `6800775d678c296e08444c8837006e87b81bbeec`, Blob `10aa14ee06022486b24b301b239337edfa3d6925`.
 - Current-turn acceptance: GitHub plugin is GLOBAL / ENABLED / installed; app-specific permission is Allow all actions; current Project chat GitHub read/write path is available. Separate new-Project chat runtime remains to be observed independently.
 - Mac AUTO-MIRROR was read-only verified at `9ac206ffaa5d2fc2209d8804b09d1466b9daed4c` (clean) before note21, then the existing guarded sync script was run once after note21; final local HEAD = origin/main = `cb9e8d14d6673019b015a4fed0cdd0587466951f`, worktree clean, note21 Blob matched GitHub.
 - Project Sources were not modified in this operation. They remain static and are not the live GitHub sync mechanism.
