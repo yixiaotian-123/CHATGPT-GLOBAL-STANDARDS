@@ -5,7 +5,7 @@
 - 任务名称：第四位嘉宾陈溪竹采访与人物内容制作
 - 嘉宾：陈溪竹
 - 嘉宾序号：第四位
-- 状态：SOURCE_TEXT_REVIEW / PRELIMINARY_TIMELINE / AUDIO_LISTENING_BLOCKED / REGISTRATION_PR_PENDING
+- 状态：TURNING_POINT_RESEARCH / FOLLOWUP_QUESTION_TREE / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / REGISTRATION_PR_PENDING
 - 初始化日期：2026-11-27
 - 原对话标题：NOT_PROVIDED
 
@@ -15,13 +15,13 @@
 
 ## 当前阶段
 
-**资料接收、文字稿全文检查、PDF三页视觉核验及人物时间线第一版已完成。原音逐句听校尚未完成；当前环境无可用音频识别/回放工具。**
+**关键人生转折研究与补访问题树V0.1已完成；人物核心故事尚未确定。**
 
-已收到原始录音、录音文字整理稿和三页个人资料PDF；已完整阅读1434行文字稿、逐页检查PDF，并建立文字稿纠错台账、职业时间线第一版、经营与授权风险清单。原始音频仅核验格式和时长，尚未完成内容听校；人物故事方向尚未确定；正式采访、拍摄和后期制作均未开始。
+本轮重新读取录音文字稿全文和三页PDF扫描图，按《匠心Talk人物故事策划与编剧方法V0.1.2》整理角色责任时间线、三条驱动力不同的研究路线、补访问题树、事实证据表及候选影像清单。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访大纲、拍摄、脚本和后期制作均未开始。
 
 ## 任务身份依据
 
-第三位嘉宾雷旭的正式Task ID为JT-GUEST-LX-001，已在GitHub main的PROJECT_REGISTRY.md 1.4.16中登记。陈溪竹既有Task检查未发现匹配记录。按现有姓名拼音首字母规则，分配JT-GUEST-CXZ-001。
+第三位嘉宾雷旭的正式Task ID为JT-GUEST-LX-001，已在GitHub main的PROJECT_REGISTRY.md中登记。陈溪竹既有Task检查未发现匹配记录。按现有姓名拼音首字母规则，分配JT-GUEST-CXZ-001。
 
 当前GitHub登记变更位于任务专属分支：
 `feat/jt-guest-cxz-001-initialization-2026-11-27`
@@ -31,11 +31,14 @@ PR合并前，main正式注册仍为PENDING。
 ## 任务目录
 
 - `README.md`：任务导航与当前状态
-- `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界\n- `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
+- `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界
+- `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
+- `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_02_SOURCE_INTAKE_AND_PRELIMINARY_PROFILE.md`：资料接收与初步人物画像阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R01.md`：资料接收后交接快照
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R02.md`：关键转折研究与补访问题树交接快照
 
 ## 当前状态和证据
 
@@ -47,22 +50,46 @@ PR合并前，main正式注册仍为PENDING。
 - 程前人物内容结构候选V0.1：PROPOSED
 - 持续学习SOP V1.0：PILOT_READY，真实闭环未完成
 - 原始录音、录音文字稿、个人资料PDF：RECEIVED / READABLE
-- 初步人物时间线：SOURCE_REPORTED / PRELIMINARY\n- 文字稿全文检查及PDF视觉核验：VERIFIED\n- 文字稿纠错建议：PROPOSED\n- 原音内容听校：BLOCKED（当前环境无可用音频识别/回放工具）
-- 厦门门店招商背景：EXTERNAL_SOURCE_SUPPORTED
-- 开业日期及公司名称差异：UNVERIFIED
-- 广州涉诉主体与厦门经营主体关系：UNVERIFIED
-- 人物核心故事：NOT DETERMINED
-- 初访、正式采访、拍摄和成片：NOT STARTED
+- 录音文字稿全文及PDF三页视觉核验：VERIFIED
+- 原音内容听校：BLOCKED（当前环境无可用音频识别/回放工具）
+- 职业时间线：SOURCE_REPORTED / PRELIMINARY
+- 2012湖北菜项目由集团主导、陈溪竹未参与日常管理：SOURCE_REPORTED（嘉宾录音自述）
+- 2019—2023莲香楼职责变化：UNVERIFIED
+- 2023厦门门店经营责任、股权及风险承担：UNVERIFIED
+- 厦门招商背景：EXTERNAL_SOURCE_SUPPORTED
+- 厦门门店开业日期：CONFLICT_UNRESOLVED（本人自述2024年2月；第三方动态2024-02-13；行业媒体报道2024年5月）
+- 敬老宴及疫情送餐：SOURCE_REPORTED，事件细节待核
+- 人物故事路线：PROPOSED / NOT LOCKED
+- 带代价选择事件：NOT FOUND / NEEDS FOLLOW-UP
+- 正式采访大纲：NOT STARTED
+- 拍摄与成片：NOT STARTED
+
+## 当前核心人物研究问题
+
+她何时开始对餐饮门店的经营结果承担直接责任？当时在产品标准、成本、团队、市场和经营风险之间如何取舍？是否存在可被具体复述、可拍摄、带有真实代价的选择事件？
+
+当前研究优先级：
+1. 路线A：从市场组织者到经营责任承担者（证据基础相对最好，但转折动机和带代价选择待补）
+2. 路线B：长期社区关怀（敬老宴、疫情送餐，情感潜力较高但证据较薄）
+3. 路线C：产品标准与经营压力（具备现场可拍性，但嘉宾本人决策权待核）
+
+以上均为研究假设，不是最终故事方向。
 
 ## 下一步
 
-先解决原音逐句听校的工具限制；并行核对公司主体、股权、授权范围、开业日期和个人事件；完成事实证据表与候选故事比较后，再提出正式采访路线。不得套用其他嘉宾的故事、问题或叙事结构。
+1. 补访厘清2019—2023年陈溪竹在莲香楼中的职责、权限、股权及风险承担。
+2. 深挖2023年厦门门店决策：谁提出、为什么做、具体承担什么、遇到什么问题、作出什么带代价选择。
+3. 回溯2016年退出股权及福建市场合作，判断合作结构和个人自主权如何变化。
+4. 单独核实敬老宴和疫情送餐，取得具体事件与影像证据。
+5. 通过一个真实产品质量事件判断她是否拥有实际产品决策权。
+6. 补充开业日期、企业主体、股权和授权文件。
+7. 证据充分后再提出至少两条驱动力互斥的正式创意路线；未获审定前不写完整脚本。
+
+不得将2012年集团湖北菜项目写成陈溪竹独立经营；不得把莲香楼品牌历史直接写成陈溪竹个人历史；不得把广州涉诉主体与厦门经营主体混同。
 
 ## GitHub登记请求
 
 - PR：#16
 - URL：https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/16
 - 状态：OPEN / NOT MERGED
-- 创建时PR head：844f316f84515cc927671eea28fdc5cc2008cf2c
-- 创建时GitHub返回mergeable=true；该状态仅为当时观察，不代替合并审批。
 - main正式登记仍待PR合并。
