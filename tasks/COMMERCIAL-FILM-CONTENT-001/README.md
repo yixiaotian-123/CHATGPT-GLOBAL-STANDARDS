@@ -3,13 +3,14 @@
 - Task ID: COMMERCIAL-FILM-CONTENT-001（PROPOSED；2026-11-25读取Mac HQ PROJECT_REGISTRY.md V1.4.0未见登记）
 - Task name: 商业短片内容框架、商业目标、故事策划与文案创作
 - Target ChatGPT Project: 商业短片创作方法研究与实战（Project Sources部署未验收）
-- Status: R0.2.1_CANDIDATE / R1_CANDIDATE_SOURCE_MIRROR_PENDING / R2_DESIGN_PROPOSED / PRODUCT_TEST_PAUSED
+- Status: R0.2.1_CANDIDATE / R2_CANDIDATE_STATIC_VALIDATION_PASSED / GITHUB_SOURCE_MIRROR_VERIFIED / NOT_RUNTIME_VALIDATED / PRODUCT_TEST_PAUSED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R16.md (Blob 784b595d159f6348a3010840d1abbdc386fd3f7a; Commit 93a405565fcddfb7f4c6e8676bedc6c2dfe775d0)
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md (Blob f3f01b685afea3c5be4d0c9f999249434b44bf2c; Commit 7d09aedb93e849d519d7c4eaeeba50a473193d6b)
 - Historical handoff R15: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R15.md (preserve; old product-test instruction superseded)
 - Previous handoff: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R14.md (new-chat package; preserve)
-- Latest research stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_21_PULL_ANALYSIS_R2_DESIGN.md
+- Latest build stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_22_SKILL_V0.2.0_CANDIDATE_R2_BUILD.md (Blob 89e2c855a54240af920d55d42348a26472af9497; Commit 11b24df613a55548b8dfbae8b6975edbdb3d0ef9)
+- Previous research stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_21_PULL_ANALYSIS_R2_DESIGN.md
 - Historical product stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_18_PHYSICAL_LABEL_AUDIT.md
 - Latest public listing audit: artifacts/紫梅山甜型纯发酵青梅酒_公开商品资料补充核验_R0.3.md
 - Latest physical label audit: artifacts/紫梅山甜型纯发酵青梅酒_实物标签核验补充_R0.4.md
@@ -31,7 +32,7 @@
 R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2026-11-25 R15已记录旧聊天42页PDF读取、当前Project Sources八份文件清单、当前会话附件与R14 ZIP状态；R15 Blob SHA及Commit以GitHub回读为准。当前已否决的工艺讲解旁白不得沿用。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage17恢复历史商品页并发现公开规格/酒精度冲突；Stage18读取用户实物标签，确认本次样瓶为甜型750ml、12.5%vol。当前批次检验、企业标准全文、官方许可详情、证书范围及原料追溯仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-按R16接管：先读取R1/R2设计及Stage20/21、拉片报告，核对本地R1源文件，再完成R1→R2架构审查与独立候选建设。R2尚未实现，原声拉片未完成。暂停Case1及所有新品测试，未经用户确认不安装启用。R15历史产品实战指令已被替代。新聊天只需Task ID或本README入口，动态读取最新快照与相关资料，不重复打包或设置。
+按R17接管：R2 Candidate已在Mac建立独立目录，并将18份源文件同步至本分支，静态检查通过；仍未Runtime验证、安装或启用。下一步继续完成既有参考片P1完整观看、P3精确切点和P5原声/声音研究；随后准备未污染Runtime验收。用户暂停所有新品测试，未经重新明确授权不得启动Case1或跨品类产品实战。新聊天只需Task ID或本README入口，动态读取最新快照与相关资料，不重复打包或设置。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
@@ -62,6 +63,10 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Case 1 (new plum-wine SKU creative transfer) is pending a distinct SKU and its original/official product source; do not reuse the SKU in 《十分钟后再走》 as the “different product”.
 
 - Latest reference film pull review: notes/参考样片_烧烤店与金色软管产品短片_拉片复核报告_2026-11-27.md (visual/subtitle review observed once; audio review incomplete; not a full pull-analysis completion)
-- Latest Skill V0.2.0 R2 design proposal: notes/商业产品故事短剧创作Skill_V0.2.0_R2升级设计_拉片研究与方法迁移体系_2026-11-27.md (design only; R2 Skill files not yet created)
-- Latest stage record: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_21_PULL_ANALYSIS_R2_DESIGN.md
+- Latest Skill V0.2.0 R2 design proposal: notes/商业产品故事短剧创作Skill_V0.2.0_R2升级设计_拉片研究与方法迁移体系_2026-11-27.md
+- Latest Skill V0.2.0 Candidate R2 source: artifacts/skill-v0.2.0-candidate-r2/ (18 files; static validation passed; source mirror read-back verified; NOT_RUNTIME_VALIDATED; not installed or enabled)
+- Local Candidate R2: /Users/jitaji/.agents/skill-candidates/commercial-product-story-short-film-v0.2.0-candidate-r2/
+- Latest R2 build stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_22_SKILL_V0.2.0_CANDIDATE_R2_BUILD.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md
+- Project Sources deployment/readability: NOT_VERIFIED in this stage.
 - Case 1 / new product testing remains paused; do not select or test a new SKU until the user asks.
