@@ -72,5 +72,6 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R18.md
 - Previous handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R17.md
 - Latest metadata conformance stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_23_SKILL_V0.2.0_CANDIDATE_R2_METADATA_CONFORMANCE.md
+- Latest conversation-sync audit: notes/2026-11-27_对话框GitHub同步问题_诊断与处理优先级.md (current-turn summary archived; full ChatGPT UI transcript/background capture not available in this runtime)
 - Project Sources deployment/readability: NOT_VERIFIED in this stage.
 - Case 1 / new product testing remains paused; do not select or test a new SKU until the user asks.
