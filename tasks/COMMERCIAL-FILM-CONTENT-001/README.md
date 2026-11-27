@@ -3,12 +3,14 @@
 - Task ID: COMMERCIAL-FILM-CONTENT-001（PROPOSED；2026-11-25读取Mac HQ PROJECT_REGISTRY.md V1.4.0未见登记）
 - Task name: 商业短片内容框架、商业目标、故事策划与文案创作
 - Target ChatGPT Project: 商业短片创作方法研究与实战（Project Sources部署未验收）
-- Status: R0.2.1_CANDIDATE_IMPLEMENTED / USER_APPROVED_REVISION_SET / NOT_FROZEN
+- Status: R0.2.1_CANDIDATE / R1_CANDIDATE_SOURCE_MIRROR_PENDING / R2_DESIGN_PROPOSED / PRODUCT_TEST_PAUSED
 - Archive branch: feat/commercial-film-method-handoff-2026-11-25（未合并main）
 - Related Task: COMMERCIAL-FILM-METHOD-001（独立Task）；AIFILM-SKILL-001（独立项目）
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R15.md
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R16.md (Blob 784b595d159f6348a3010840d1abbdc386fd3f7a; Commit 93a405565fcddfb7f4c6e8676bedc6c2dfe775d0)
+- Historical handoff R15: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R15.md (preserve; old product-test instruction superseded)
 - Previous handoff: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-25_R14.md (new-chat package; preserve)
-- Latest stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_18_PHYSICAL_LABEL_AUDIT.md
+- Latest research stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_21_PULL_ANALYSIS_R2_DESIGN.md
+- Historical product stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-25_18_PHYSICAL_LABEL_AUDIT.md
 - Latest public listing audit: artifacts/紫梅山甜型纯发酵青梅酒_公开商品资料补充核验_R0.3.md
 - Latest physical label audit: artifacts/紫梅山甜型纯发酵青梅酒_实物标签核验补充_R0.4.md
 - Latest product audit: artifacts/紫梅山甜型纯发酵青梅酒_产品事实与传播主张核验台账_R0.2.md
@@ -29,7 +31,7 @@
 R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2026-11-25 R15已记录旧聊天42页PDF读取、当前Project Sources八份文件清单、当前会话附件与R14 ZIP状态；R15 Blob SHA及Commit以GitHub回读为准。当前已否决的工艺讲解旁白不得沿用。用户已确认紫梅山甜型纯发酵青梅酒、中国大陆、微信视频号。Stage17恢复历史商品页并发现公开规格/酒精度冲突；Stage18读取用户实物标签，确认本次样瓶为甜型750ml、12.5%vol。当前批次检验、企业标准全文、官方许可详情、证书范围及原料追溯仍待核。跨品类内容策划和真实成片质量尚未验证。
 
 ## Next
-按R15直接进入紫梅山甜型青梅酒内容实战：Brief、受众/场景、产品价值与Claim/Proof、内容引擎选择、创意推荐。后台证明材料仅在具体传播主张依赖时针对性核验，不得让不需要出现在成片中的证明文件无故阻塞创意。
+按R16接管：先读取R1/R2设计及Stage20/21、拉片报告，核对本地R1源文件，再完成R1→R2架构审查与独立候选建设。R2尚未实现，原声拉片未完成。暂停Case1及所有新品测试，未经用户确认不安装启用。R15历史产品实战指令已被替代。新聊天只需Task ID或本README入口，动态读取最新快照与相关资料，不重复打包或设置。
 
 ## Protection
 保留R0.1、R0.2、审计报告、前五轮研究及所有历史阶段记录；不覆盖原始视频、工作簿和关键帧；不修改COMMERCIAL-FILM-METHOD-001、AIFILM-SKILL-001、GLOBAL_STANDARDS、PROJECT_REGISTRY或main分支。
