@@ -14,6 +14,8 @@
 - Project Sources are readable (25/25 reported) but stale; refresh affected files and add current handoff artifacts through Project Sources UI, then verify reads.
 - Full-account background capture NOT IMPLEMENTED; n8n paused.
 
+- Latest rollout closure note: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-28-final-rollout-implementation-and-acceptance-state-26.md` — Blob `896ed8f08034d6b550b3825b312ff855230390a6`.
+
 ## Protection
 Preserve other Tasks, historical snapshots and backups, frozen GLOBAL_STANDARDS.md, production data, personal n8n assets and Codex approval policy. No force-push, reset, clean or branch deletion.
 
