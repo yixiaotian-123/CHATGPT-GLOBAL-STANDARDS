@@ -13,7 +13,7 @@
 | CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
 | AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
 | AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
-| JT-METHOD-INTERVIEW-001 | 匠心Talk栏目采访方法体系升级 | PROPOSED / V0.2 review draft; GitHub Task Hub and Library verified; Project Sources not deployed; cross-guest validation pending; latest R02/Stage02 |
+| JT-METHOD-INTERVIEW-001 | 匠心Talk栏目采访方法体系升级 | PROPOSED / V0.2 full document synced to GitHub main and exact read-back verified; Task Hub and Library verified; Project Sources not deployed; cross-guest validation pending; latest R03/Stage03 |
 | JT-GUEST-ZCY-001 | 张超元嘉宾任务 | REGISTERED / STATUS_RECHECK |
 | JT-GUEST-LX-001 | 雷旭嘉宾任务 | REGISTERED |
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
