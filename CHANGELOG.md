@@ -1,3 +1,22 @@
+## 1.50.1 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 P1 partial visual and ASR review)
+
+### Added
+- P1 research note, Stage27 and R22 handoff/new-chat package.
+
+### Verified
+- Re-read the V1.0 workbook's instructions and all 36 approximate shot segments, plus the 36-frame contact sheet.
+- Generated three 5×7 contact sheets from 1fps full-duration frame sampling of the Mac source video.
+- Whisper Medium processed the full audio track and produced a 31-segment Chinese ASR draft with SRT/TXT/TSV outputs.
+- Preliminary seven-Sequence map and commercial-node map recorded in the P1 research note.
+- R2 P1 rule was enforced: frame sampling/contact sheets do not count as complete viewing; ASR does not count as manual audio review.
+
+### Status / Next
+- P1 remains PARTIAL_PULL_REVIEW / FULL_VIEW_NOT_COMPLETED. The original video exists on Mac but is not attached as a playable video in the current chat. User needs to attach the original stodownload.mp4 here to complete continuous full viewing.
+- P2 formal Sequence/Scene map, P3 exact cut points, P5 manual sound review and P6 mechanism synthesis remain pending.
+- New-product/cross-category tests remain paused; R2 not installed or enabled; Project Sources unchanged.
+
+---
+
 ## 1.50.0 — 2026-11-28 (Project-wide Task Hub instruction rollout)
 
 ### Added / Updated
