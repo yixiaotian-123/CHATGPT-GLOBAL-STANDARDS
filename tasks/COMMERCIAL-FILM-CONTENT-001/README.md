@@ -7,7 +7,7 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / GITHUB_MAIN_REGISTRATION_VERIFIED / REGISTRATION_BATCH_AUTO_MIRROR_VERIFIED / HQ_CURATED_INDEX_SHA_VERIFIED / LATEST_MAIN_PICKUP_PENDING / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Status: REGISTERED / GITHUB_MAIN_REGISTRATION_VERIFIED / HQ_CURATED_INDEX_SHA_VERIFIED / AUTO_MIRROR_LAST_PICKUP_VERIFIED_2026-11-27_22:40:45_HEAD_454b37 / SUBSEQUENT_COMMITS_WAIT_NEXT_900S_CYCLE / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
 - Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md (Blob cef337385a30aa902bb288340a750e19a2307d9b; Commit 7ef1690e2e93987a1f9a1bdecff2dc3cde115525)
 - Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_25_MAC_NATURAL_PICKUP_AND_HQ_LOCAL_INDEX_VERIFICATION.md (Blob 9c4021e1313456289d7f6a2445c59ec3dce1bf01; Commit 75920f06ef7196a030ff7dd3219135fdb0900d46)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md (Blob 6b958ca78cb4c1ab56700d5ae35ca6d5c40477ba; Commit 04430c08a20879b5c930ebc7f4dad07ac9ee9275)
@@ -46,7 +46,7 @@
 Canonical curated local path:
  /Users/jitaji/Desktop/HQ/00_全局交接中枢/任务档案/COMMERCIAL-FILM-CONTENT-001/
 
-The local curated HQ archive has been updated and SHA-verified. Five pre-write files are preserved in 历史版本保留/2026-11-27_before-COMMERCIAL-FILM-CONTENT-001-registration/. The local root README, PROJECT_REGISTRY, CHANGELOG, Task README, task index and 本地索引.md are present. R18, Stage23, V1.0/V1.1, conversation notes 01–06, R19 and Stage24 were copied; their local git hash-object values match GitHub Blob SHA. Stage25 records the evidence. The 22:25 natural cycle picked up the registration batch; later main HEAD commits remain pending the next natural cycle. The separate TaskHubMirror worktree with untracked task data is protected and must not be cleaned or rewritten.
+The local curated HQ archive has been updated and SHA-verified. Five pre-write files are preserved in 历史版本保留/2026-11-27_before-COMMERCIAL-FILM-CONTENT-001-registration/. The local root README, PROJECT_REGISTRY, CHANGELOG, Task README, task index and 本地索引.md are present. R18, Stage23, V1.0/V1.1, conversation notes 01–06, R19 and Stage24 were copied; their local git hash-object values match GitHub Blob SHA. Stage25 records the evidence. The 22:25 cycle picked up the registration batch. A further natural cycle at 22:40:45 +0800 picked up main HEAD 454b37b207039290328df832731900484685e8ce; HEAD=origin/main and worktree clean. Any commits created after that timestamp follow the next 900-second cycle. The separate TaskHubMirror worktree with untracked task data is protected and must not be cleaned or rewritten.
 
 ## Project Sources
 
