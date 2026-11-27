@@ -1,0 +1,11 @@
+# K-01｜专业研究与知识
+
+Task ID: GLOBAL-HANDOFF-OPS-001（索引维护）
+
+原件 1 个，组标签不代表新 Task 注册。
+
+[返回总目录](../../README.md)
+
+
+## AIVP-AGENT-001
+- [04_RESEARCH/AIVP-INSIGHT-001_跨平台AI视频专业制作流程与竞品研究_R02.md](https://github.com/yixiaotian-123/AIFILM-SKILL-001/blob/main/04_RESEARCH/AIVP-INSIGHT-001_%E8%B7%A8%E5%B9%B3%E5%8F%B0AI%E8%A7%86%E9%A2%91%E4%B8%93%E4%B8%9A%E5%88%B6%E4%BD%9C%E6%B5%81%E7%A8%8B%E4%B8%8E%E7%AB%9E%E5%93%81%E7%A0%94%E7%A9%B6_R02.md) — FILM
