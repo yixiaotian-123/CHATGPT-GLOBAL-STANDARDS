@@ -25,6 +25,7 @@
 
 当前GitHub登记变更位于任务专属分支：
 `feat/jt-guest-cxz-001-initialization-2026-11-27`
+
 PR合并前，main正式注册仍为PENDING。
 
 ## 任务目录
@@ -32,7 +33,9 @@ PR合并前，main正式注册仍为PENDING。
 - `README.md`：任务导航与当前状态
 - `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
-- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：跨对话交接快照
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
+- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_02_SOURCE_INTAKE_AND_PRELIMINARY_PROFILE.md`：资料接收与初步人物画像阶段记录
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R01.md`：资料接收后交接快照
 
 ## 当前状态和证据
 
@@ -43,7 +46,12 @@ PR合并前，main正式注册仍为PENDING。
 - 专业方法V0.1.2：READY_FOR_HANDOFF，不自动冻结
 - 程前人物内容结构候选V0.1：PROPOSED
 - 持续学习SOP V1.0：PILOT_READY，真实闭环未完成
-- 原始录音、录音文字稿、个人资料PDF：RECEIVED / READABLE\n- 初步人物时间线：SOURCE_REPORTED / PRELIMINARY\n- 厦门门店招商背景：EXTERNAL_SOURCE_SUPPORTED\n- 开业日期及公司名称差异：UNVERIFIED\n- 广州涉诉主体与厦门经营主体关系：UNVERIFIED\n- 人物核心故事：NOT DETERMINED
+- 原始录音、录音文字稿、个人资料PDF：RECEIVED / READABLE
+- 初步人物时间线：SOURCE_REPORTED / PRELIMINARY
+- 厦门门店招商背景：EXTERNAL_SOURCE_SUPPORTED
+- 开业日期及公司名称差异：UNVERIFIED
+- 广州涉诉主体与厦门经营主体关系：UNVERIFIED
+- 人物核心故事：NOT DETERMINED
 - 初访、正式采访、拍摄和成片：NOT STARTED
 
 ## 下一步
