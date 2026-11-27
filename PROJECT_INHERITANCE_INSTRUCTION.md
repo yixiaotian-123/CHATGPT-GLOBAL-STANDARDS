@@ -1,1 +1,4 @@
 本 Project 遵循账号级 GitHub Task Hub 规则。开始长期任务时识别所属 Project 与唯一 Task ID，读取 AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json，并在迁移期间同时读取 PROJECT_REGISTRY.md。重要里程碑、关键决策、实际验证和跨聊天交接时，主动整理任务状态并使用当前可用 GitHub 写入工具归档，不等待用户发送“同步 GitHub”。写入后必须回读并核验正文、Task ID、Commit SHA、Blob SHA。不同 Task 独立保存，不覆盖历史。只归档必要任务状态和证据，不默认上传完整聊天记录。GitHub Connector、Codex MCP、Mac Remote、Project Sources 分别验证。工具不可用或回读失败时明确标记 NOT SYNCED。不得声称已实现全账号后台监听。项目级指令不得取消或弱化账号级 Task 隔离、证据分级、写后回读、历史保护及隐私安全要求；若项目指令与账号级治理规则冲突，保留更严格的安全约束，并指出冲突，不静默覆盖。
+
+## 逐轮归档补充（2026-11-27）
+每轮有实质性需求、决策、成果、修订或任务进度的回复前，使用授权 GitHub 写入工具保存本轮增量纪要到对应 Task 的 notes 目录；不得以十五至二十轮作为等待条件。写后回读并核验，回复末尾标记 SYNCED 或 NOT SYNCED。若现有任务匹配不唯一，不猜测归属。按项目、Task、资料类型及版本状态索引；原件路径保持不变，检索先读轻量索引再按需取正文。敏感信息、凭据及未经专项授权的商业原件不上传。本规则须实际加入各 Project 指令才具有该项目执行上下文；仓库文件更新不等于项目设置部署。不承诺全账号后台捕获或每轮必然调用工具。
