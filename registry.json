@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-27",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -88,6 +88,21 @@
       "repository": null,
       "directory": null,
       "notes": "Local-only task; no GitHub path should be inferred."
+    },
+    {
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "project": "商业产品短剧创作方法研究与实战",
+      "task_name": "商业短片内容框架、商业目标、故事策划与文案创作",
+      "status": "REGISTERED_ARCHIVE_ACTIVE_SKILL_UPGRADE_PAUSED_PRODUCT_TEST_PAUSED",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/COMMERCIAL-FILM-CONTENT-001/",
+      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md",
+      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_24_FORMAL_REGISTRATION_AND_HQ_ONBOARDING.md",
+      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md",
+      "archive_branch": "main",
+      "legacy_development_branch": "feat/commercial-film-method-handoff-2026-11-25",
+      "notes": "User authorized formal registration on 2026-11-27. Main is the canonical Task Hub and per-turn archive branch. The legacy development branch is preserved and diverged (253 ahead / 253 behind at registration); no merge/rebase. R2 candidate assets remain on the legacy branch, not runtime validated or installed. Skill upgrade and new-product tests paused. Project Sources not updated."
     }
   ]
 }
