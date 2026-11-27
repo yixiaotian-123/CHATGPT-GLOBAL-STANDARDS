@@ -1,3 +1,22 @@
+## 1.49.0 — 2026-11-27 (COMMERCIAL-FILM-CONTENT-001 formal Task registration)
+
+### Added
+- Formally register Task ID COMMERCIAL-FILM-CONTENT-001 in the canonical PROJECT_REGISTRY.md after explicit user authorization.
+- Create the canonical main Task entry, current handoff navigation and per-turn archive protocol V1.1.
+- Selectively preserve the R18 / Stage23 handoff and the current conversation-sync history on main without merging the diverged legacy development branch.
+- Add the Task to PROJECTS.md and registry.json shadow navigation.
+
+### Verified
+- Task identity, role boundary and paused Skill/product-test status are recorded in the canonical registry.
+- The legacy development branch feat/commercial-film-method-handoff-2026-11-25 is preserved; no merge/rebase/force-push.
+- Mac AUTO-MIRROR and curated HQ updates are tracked as separate acceptance steps; Project Sources are not modified.
+
+### Protection
+- No changes to GLOBAL_STANDARDS.md, other Tasks, COMMERCIAL-FILM-METHOD-001, Project Sources, original media, local untracked worktrees or production assets.
+- No destructive Git operations.
+
+---
+
 ## 1.48.0 — 2026-11-26 (Stage53 / R49 consistency correction)
 
 ### VERIFIED
