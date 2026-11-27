@@ -1,12 +1,12 @@
 # 项目与任务注册表
-**版本：** 1.4.16  
-**更新日期：** 2026-11-26
+**版本：** 1.4.17  
+**更新日期：** 2026-11-27
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
-| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / CONDITIONAL PASS。最新交接R49 / Stage53（本阶段合并后为准）；PR #11–#14均已合并。R48 / Stage52正文保留为历史文件，存在旧R47/Stage51、ceb4014和旧Mac待同步陈述，已由Stage53明确纠正，不覆盖历史。Mac AUTO-MIRROR自然拾取PR13/14状态：22:10:13 ceb4014→d7aac7f，后续22:25/22:40/22:56成功；22:56:43 remote/HEAD/origin一致且clean。HQ根与Task本地索引仍为R43/Stage46，待Stage53自然拾取后受控更新。Project Sources可读25/25（独立审计报告），但Registry 1.4.7、README R38/Stage41、CHANGELOG 1.37.0均过期，需通过Project Sources UI刷新。全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停。 |
+| 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / CONDITIONAL PASS。最新正式交接仍为R49 / Stage53；最新快照和新聊天包均保留原路径。2026-11-27资料目录V2已建立：四个可访问仓库、223个原件路径、15个分类；属于路径导航首轮盘点，不等于正文审计完成。P-04八份采访/拍摄筹备原件已完成全文核验；其余分类正文核验、全量依赖审计、索引增量维护及跨模型精准检索验收未完成。最新状态审计：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-github-documentation-organization-status-audit-15.md`；本轮入口统一记录：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-root-governance-entrypoint-consolidation-16.md`。本轮文档修改基于main `64df9f1b9b4108cb6b0f510b6c3b00e88f8edd20`，在Task专属分支等待PR审查；合并前不视为main已更新。Mac镜像最后一次直接记录为Stage53于2026-11-26验证至`d7aac7f`，与后续main状态的当前一致性本轮未核验。Project Sources 25/25可读为Stage53独立报告，但来源已过期、UI刷新及回读待执行，本轮未复测。全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |

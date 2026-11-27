@@ -1,3 +1,25 @@
+## 1.49.0 — 2026-11-27 (Catalog V2 and unified Project instruction entrypoint)
+
+### Added
+- Added the first-pass personal AI material catalog at `catalog/README.md`: 223 original paths across four accessible repositories and 15 categories. The catalog is navigation only; original files remain at their source paths.
+- Consolidated the single-copy Project Task Hub inheritance and per-turn archive module in `PROJECT_INHERITANCE_INSTRUCTION.md`, using the approved source module in Task note 14.
+- Added Task note 15 (documentation organization status audit) and Task note 16 (root governance entrypoint reconciliation evidence).
+
+### Updated
+- Updated `README.md` with current evidence boundaries, catalog entrypoint, canonical Project module, and explicit distinction between repository content and Project Instructions deployment.
+- Updated `PROJECT_REGISTRY.md` to version 1.4.17 with the current catalog audit status and accurate handoff pointer (R49 / Stage53 remains the latest formal handoff).
+- Updated `tasks/GLOBAL-HANDOFF-OPS-001/README.md` as the Task navigation page, linking current notes and recording the documentation branch status.
+- Replaced the short legacy text in `PROJECT_INHERITANCE_INSTRUCTION.md` with the consolidated single-copy Project module; this does not modify any ChatGPT Project settings.
+
+### Verification and boundaries
+- Five existing files were read from main before editing; the branch was created from main `64df9f1b9b4108cb6b0f510b6c3b00e88f8edd20`.
+- Every updated file was fetched back from the task-specific branch and compared with the intended content. Exact read-back, commit and Blob SHA evidence is recorded in Task note 16.
+- Changes are submitted for review on `feat/global-handoff-ops-001-root-entrypoint-reconciliation-2026-11-27`; they are not effective on main until merged.
+- Only navigation/governance documents and the current Task's incremental note are changed. No original business source files, other Tasks, Mac Remote mirror, Project Sources, Codex settings or n8n assets were modified.
+- Full content-level classification, full dependency audit, incremental index maintenance and cross-model retrieval acceptance remain incomplete. Full-account background chat capture remains NOT IMPLEMENTED.
+
+---
+
 ## 1.48.0 — 2026-11-26 (Stage53 / R49 consistency correction)
 
 ### VERIFIED
