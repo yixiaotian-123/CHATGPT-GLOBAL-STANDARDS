@@ -103,6 +103,18 @@
       "archive_branch": "main",
       "legacy_development_branch": "feat/commercial-film-method-handoff-2026-11-25",
       "notes": "User authorized formal registration on 2026-11-27. Main is the canonical Task Hub and per-turn archive branch. The legacy development branch is preserved and diverged (253 ahead / 253 behind at registration); no merge/rebase. R2 candidate assets remain on the legacy branch, not runtime validated or installed. Skill upgrade and new-product tests paused. Project Sources not updated."
+    },
+    {
+      "task_id": "JT-METHOD-INTERVIEW-001",
+      "project": "匠心Talk｜Grok Bot团队建设与能力升级",
+      "task_name": "匠心Talk栏目采访方法体系升级",
+      "status": "PROPOSED",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/JT-METHOD-INTERVIEW-001/",
+      "latest_snapshot": "tasks/JT-METHOD-INTERVIEW-001/snapshots/GLOBAL_HANDOFF_JT-METHOD-INTERVIEW-001_2026-11-27_R01.md",
+      "latest_stage": "tasks/JT-METHOD-INTERVIEW-001/snapshots/STAGE_RECORD_JT-METHOD-INTERVIEW-001_2026-11-27_01_V02_INTERVIEW_METHOD_DRAFT.md",
+      "notes": "V0.2专业审稿版已创建并存入个人Library；用户审阅待进行。Project Sources未部署；旧统一采访框架原件未找到；跨嘉宾真实验证未完成。"
     }
   ]
 }
