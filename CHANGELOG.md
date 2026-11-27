@@ -1,3 +1,22 @@
+## 1.50.0 — 2026-11-28 (Project-wide Task Hub instruction rollout)
+
+### Added / Updated
+- AGENTS.md and CHATGPT_HANDOFF_POLICY.md now require one Task-scoped append-only archive for every substantive turn in active long-term Project chats, with exact post-write read-back.
+- PROJECT_INHERITANCE_INSTRUCTION.md now provides one unified Project module covering Project identity, explicit GitHub app invocation, dynamic Task takeover, per-turn archive and SYNCED / NOT SYNCED / BLOCKED reporting.
+- PROJECT_ONBOARDING_TEMPLATE.md requires GPT-generated long-term Project Instructions to embed the unified module while preserving each Project's professional instructions.
+- PROJECT_REGISTRY.md records current-Project evidence separately from user-reported or unverified existing-Project deployments.
+
+### Verified
+- GitHub app global installation/enabled state and app-specific Allow all actions permission checked in ChatGPT.
+- Current Project GitHub read/write and read-back path is available.
+- Commit e245b15720769523189af0cd10c979ac2a16a948 was read back from GitHub and Mac AUTO-MIRROR; HEAD=origin/main, branch main, clean worktree, and all five changed-file Blob SHAs matched.
+
+### Acceptance boundary
+- Existing native ChatGPT Project settings are independent; repository template updates do not mutate those settings.
+- Do not mark other Projects deployed until their Project Instructions and fresh-chat read/write acceptance are directly verified.
+- Full-account background capture of native ChatGPT messages/replies/tool events remains NOT IMPLEMENTED.
+- No Project Sources replacement, other Task migration, n8n activation, Codex approval change or historical snapshot overwrite was performed.
+
 ## 1.49.3 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 R2 Skill reactivation)
 
 ### Added
