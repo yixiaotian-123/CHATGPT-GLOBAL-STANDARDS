@@ -7,10 +7,10 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_VERIFIED
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_24_FORMAL_REGISTRATION_AND_HQ_ONBOARDING.md
-- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md
+- Status: REGISTERED / GITHUB_MAIN_REGISTRATION_VERIFIED / MAC_AUTO_MIRROR_PICKUP_PENDING / HQ_CURATED_INDEX_UPDATE_PENDING / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md (Blob 3b4cdbe40aaa408087f6a0ba351566043757c8ba; Commit b269e1acf34ee893563cf54b77b1f74789db4687)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_24_FORMAL_REGISTRATION_AND_HQ_ONBOARDING.md (Blob 1a1f0e0926d926adda4cd3b2f556678f876e7353; Commit 1a656c1562673632d8bc952fd8b28eaa570997e9)
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R19.md (Blob 09af1e76530954a10251e8b6f316abdb61267017; Commit a1e74b349a24b3359be550cde4a8c7bb0e974516)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
