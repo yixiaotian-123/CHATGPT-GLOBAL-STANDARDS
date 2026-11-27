@@ -49,3 +49,12 @@ PR合并前，main正式注册仍为PENDING。
 ## 下一步
 
 接收用户提供的陈溪竹原始资料，先建立来源目录、文件清单、资料完整性和授权边界，再开展人物研究与故事发现。不得套用其他嘉宾的故事、问题或叙事结构。
+
+## GitHub登记请求
+
+- PR：#16
+- URL：https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/16
+- 状态：OPEN / NOT MERGED
+- 创建时PR head：844f316f84515cc927671eea28fdc5cc2008cf2c
+- 创建时GitHub返回mergeable=true；该状态仅为当时观察，不代替合并审批。
+- main正式登记仍待PR合并。
