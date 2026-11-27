@@ -112,9 +112,10 @@ FFmpeg scene-score 候选数（不是人工确认的真实镜头数）：
    Script Supervisor：场景与镜头连续性、对白/动作/服装/妆发/道具、演员与摄影机位置记录、轴线与视线；Director of Photography：视觉语言、灯光、色彩、构图、镜头选择与摄影机运动；Sound Editor / Supervising Sound Editor：对白、音效、环境声、拟音、音乐同步及 spotting；Video Editor：叙事结构、表演选择、节奏和速度。  
    URL: https://www.imda.gov.sg/-/media/imda/files/how-we-can-help/media-manpower-plan/skills-framework-for-media-2024.pdf
 
-2. **Michael Rabiger, Directing: Film Techniques and Aesthetics, 4th ed. (Focal Press)**  
+2. **Michael Rabiger & Mick Hurbis-Cherrier, Directing: Film Techniques and Aesthetics, 6th ed. (Routledge/Focal Press, publisher listing)**  
    对戏剧节拍、人物目标后的变化、人物内在活动如何外化、反应镜头、潜台词、对白记录、身体连续性、镜头覆盖和场记工作有具体说明。  
-   URL: https://institutes.abu.edu.ng/idr/public/assets/docs/Directing_%20Film%20Techniques%20and%20Aesthetics%20%20%28%20PDFDrive%20%29.pdf
+   URL: https://www.routledge.com/Directing-Film-Techniques-and-Aesthetics/Rabiger-Hurbis-Cherrier/p/book/9780815394303
+   Also reviewed: Mark Rosman, Shooting the Scene: The Art and Craft of Coverage for Directors and Filmmakers (Routledge, 2024), official publisher catalogue entry: https://www.routledge.com/9780367746124
 
 3. **University of Toronto, Film Analysis**  
    要求把视听形式与作品意义联系起来，以具体影片证据支持分析，避免仅作剧情复述或主观评价。  
