@@ -160,3 +160,15 @@ P4：按栏目流程推进拍摄、拍后复盘和三类内容产品。
 | tasks/JT-GUEST-CXZ-001/snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md | 63a240c81e13bc375078d9e4a8878d481965d3a8 | aefdceae3b83be309c92d78864fff9f9e990bcb2 | VERIFIED |
 
 本阶段记录在补充本节后再次更新；该次最终commit与Blob SHA以本次执行的GitHub回读结果及PR head为准。
+
+## 10. PR登记请求状态（2026-11-27）
+
+- PR #16：https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/16
+- Base：main；创建时base SHA：abf4d5448be8dd61189218a14c0abe9bb303ad35。
+- Head分支：feat/jt-guest-cxz-001-initialization-2026-11-27。
+- 创建PR时head SHA：844f316f84515cc927671eea28fdc5cc2008cf2c。
+- 创建PR时状态：OPEN / NOT MERGED；GitHub返回mergeable=true。
+- 该mergeable值是创建时观察值，不是用户审批或正式合并。
+- main未被直接修改；canonical registration remains pending until PR merge。
+- PR包含7个文件变更；创建时9个commits。
+- 后续接管应读取PR最新状态、head SHA和分支文件，不沿用创建时head作为最新状态。
