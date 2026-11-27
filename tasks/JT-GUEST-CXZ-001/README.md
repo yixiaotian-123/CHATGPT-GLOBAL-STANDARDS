@@ -5,7 +5,7 @@
 - 任务名称：第四位嘉宾陈溪竹采访与人物内容制作
 - 嘉宾：陈溪竹
 - 嘉宾序号：第四位
-- 状态：INITIALIZED / WAITING_FOR_GUEST_MATERIALS / REGISTRATION_PR_PENDING
+- 状态：MATERIAL_RECEIVED / SOURCE_INTAKE_AND_PRELIMINARY_PROFILE / REGISTRATION_PR_PENDING
 - 初始化日期：2026-11-27
 - 原对话标题：NOT_PROVIDED
 
@@ -15,9 +15,9 @@
 
 ## 当前阶段
 
-**任务初始化完成，等待用户提供陈溪竹资料。**
+**资料已接收；完成来源审阅与初步人物画像。人物研究及录音逐段听校尚未完成。**
 
-本轮只确认了嘉宾姓名和第四位顺序，并完成任务身份、专业来源和GitHub治理核查。尚未收到个人资料、履历、作品、企业资料、访谈、音视频或授权文件。尚未开展初访、人物研究、事实核验、采访策划、拍摄或后期制作。
+本轮已收到原始录音、录音文字整理稿和三页个人资料PDF，并完成来源初读、初步职业时间线、外部公开资料交叉检索及关键风险登记。原始音频尚未完成全长逐段听校；人物故事方向尚未确定；正式采访、拍摄和后期制作均未开始。
 
 ## 任务身份依据
 
@@ -43,12 +43,12 @@ PR合并前，main正式注册仍为PENDING。
 - 专业方法V0.1.2：READY_FOR_HANDOFF，不自动冻结
 - 程前人物内容结构候选V0.1：PROPOSED
 - 持续学习SOP V1.0：PILOT_READY，真实闭环未完成
-- 陈溪竹个人资料及人物事实：NOT PROVIDED / UNVERIFIED
+- 原始录音、录音文字稿、个人资料PDF：RECEIVED / READABLE\n- 初步人物时间线：SOURCE_REPORTED / PRELIMINARY\n- 厦门门店招商背景：EXTERNAL_SOURCE_SUPPORTED\n- 开业日期及公司名称差异：UNVERIFIED\n- 广州涉诉主体与厦门经营主体关系：UNVERIFIED\n- 人物核心故事：NOT DETERMINED
 - 初访、正式采访、拍摄和成片：NOT STARTED
 
 ## 下一步
 
-接收用户提供的陈溪竹原始资料，先建立来源目录、文件清单、资料完整性和授权边界，再开展人物研究与故事发现。不得套用其他嘉宾的故事、问题或叙事结构。
+先逐段听校录音，建立关键字段纠错台账；核对职业时间线、公司主体、授权范围和个人事件；完成证据表与候选故事比较后，再提出正式采访路线。不得套用其他嘉宾的故事、问题或叙事结构。
 
 ## GitHub登记请求
 
