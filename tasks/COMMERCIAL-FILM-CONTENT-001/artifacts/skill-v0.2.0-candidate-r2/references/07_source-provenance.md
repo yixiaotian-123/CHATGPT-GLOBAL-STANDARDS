@@ -57,3 +57,9 @@ Skill操作化摘编不能替代原始文件。发现冲突时保留原始资料
 - Case0：MANUAL RUBRIC APPLICATION / OBSERVED_ONCE；不是Runtime验证，且有测试污染风险。
 - 跨品类创作、真人试读、导演交接、真实拍摄/生成、成片质量和商业数据仍须分别验证。
 - 用户已暂停新产品测试；未重新明确要求前不得执行Case D的具体产品创意迁移。
+
+## 7. OpenAI Agent Skill格式规范
+- OpenAI Build skills： https://learn.chatgpt.com/docs/build-skills（2026-11-27读取）。
+- OpenAI Skills仓库的agents/openai.yaml字段规范： https://github.com/openai/skills/blob/main/skills/.system/skill-creator/references/openai_yaml.md（2026-11-27读取）。
+- 规范要点：SKILL.md使用YAML frontmatter，至少包含name和description；agents/openai.yaml为可选UI元数据；字符串值需加引号；short_description长度为25—64字符；default_prompt应是一句简短示例并显式提及$skill-name；references用于渐进式披露，按当前任务需要读取。
+- 该规范用于文件格式和元数据检查，不证明Skill Runtime已加载、触发或具备实际任务能力。
