@@ -10,15 +10,12 @@ Applies to all ChatGPT Projects, independent conversations, and long-running Tas
 4. Check the live GitHub branch and file state before relying on historical summaries.
 5. If no matching Task exists, check for duplicates and assign a stable ID only after confirming the work is genuinely independent.
 
-## 3. Incremental archive triggers
-Prepare and archive a concise update when any of these occurs:
-- a material milestone is completed;
-- a key decision or constraint is confirmed;
-- a real tool, code, file, or deployment test is completed;
-- approximately 15–20 conversation turns have accumulated, when practical;
-- the conversation becomes long or dense enough that continuity is at risk.
+## 3. Per-turn incremental archive
+For every substantive user turn, prepare one concise Task-scoped note before the assistant's final response. A substantive turn includes a new requirement, research finding, professional judgment, recommendation, confirmed decision, constraint, plan change, deliverable, tool execution, test, deployment, verification, or progress change.
 
-These are best-effort conversational triggers, not a guaranteed turn counter or background process. Do not interrupt urgent work merely to produce a low-value archive.
+Do not wait for a milestone or a 15–20-turn threshold. Do not create low-value records for casual greetings, acknowledgements or trivial one-off exchanges. Archive task state and evidence, not the full transcript or hidden reasoning.
+
+At the start of every new long-term Project chat, explicitly invoke the connected **GitHub** app/tool by name, resolve the exact Task ID, read current main governance and latest Task handoff state, then search subsequent Task notes. Project chats can use connected apps by selecting the app from the tools menu or referring to it by name; actual tool availability must still be checked in that chat.
 
 ## 4. Required record fields
 Every full handoff must contain:
@@ -65,8 +62,8 @@ Never archive secrets or sensitive personal data. Do not upload confidential com
 
 Do not infer one channel's success from another.
 
-## 9. Proactive archive triggers
-During active chats, proactively archive material milestones, confirmed decisions, real verifications and handoff points without waiting for a user sync command. This is not a guaranteed turn counter or background listener. Archive concise task state, not full transcripts by default.
+## 9. Per-turn active-chat operation
+The assistant proactively writes one concise incremental note for every substantive turn in an active long-term Project chat, then fetches it back and verifies exact content, Task ID, Commit SHA and Blob SHA. Report `SYNCED` only after read-back. Report `NOT SYNCED` or `BLOCKED` when the write or verification cannot be completed. Do not require a manual sync phrase.
 
 ## 10. Automation boundary
 This policy enables proactive archive actions during an active ChatGPT conversation when tools are available. It does not create an always-on listener for every ChatGPT chat. Background monitoring, scheduled jobs, and automatic archival require a separately configured and tested automation service with appropriate event access and permissions.

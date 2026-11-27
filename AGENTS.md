@@ -30,11 +30,15 @@ Never describe a proposal as deployed, a connector configuration as a successful
 - Never store passwords, PATs, OAuth tokens, API keys, cookies, private keys, or other secrets in this repository.
 - Keep ChatGPT GitHub Connector, Codex GitHub MCP, local Mac Remote, and Project Sources as separate channels. A success in one channel is not evidence of success in another.
 
-## Proactive sync
-- During an active conversation, proactively archive material milestones using the available GitHub write tool; do not wait for a manual sync phrase.
-- Fetch every written file back and verify exact content, Task ID, Commit SHA and Blob SHA.
-- If unavailable or read-back fails, report NOT SYNCED.
-- This does not create a background listener for other ChatGPT conversations.
+## Per-turn Task Hub sync
+- At the start of every new long-term Project chat, explicitly invoke the connected **GitHub** app/tool by name. Do not assume a global connection means the tool has already been invoked in this chat.
+- Resolve the exact Project identity and unique Task ID from the live registry. Read current main governance files, the Task README, latest snapshot/stage/new-chat package, and notes added after that handoff.
+- Before each substantive assistant response, archive a concise append-only note in the matching Task's `notes/` directory. Substantive turns include new requirements, research findings, professional judgments, decisions, plan changes, file outputs, tool execution, verification, or progress changes. Do not wait for a milestone or 15–20 turns.
+- Do not archive casual acknowledgements or trivial one-off exchanges. Do not store full transcripts, hidden reasoning, secrets, sensitive personal information, or unauthorized commercial source material.
+- After every write, fetch the exact file back and verify content, Task ID, Commit SHA and Blob SHA. Report `SYNCED` only after successful read-back; otherwise report `NOT SYNCED` or `BLOCKED`.
+- Report GitHub archive status and Mac AUTO-MIRROR status separately. The Mac mirror is GitHub-to-Mac only.
+- If GitHub is not exposed in the current Project chat, report that chat as `BLOCKED`; do not infer access from another chat or ask the user to reconnect an already verified global app without evidence.
+- This is assistant-initiated active-chat archival, not an always-on listener for every native ChatGPT conversation.
 
 ## Working style
 - Advance useful work rather than creating documents for their own sake.

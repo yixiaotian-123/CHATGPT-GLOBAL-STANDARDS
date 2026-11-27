@@ -2,7 +2,7 @@
 
 - Project: 全局任务交接中枢｜GLOBAL-HANDOFF-OPS
 - Task ID: GLOBAL-HANDOFF-OPS-001
-- Status: ACTIVE / CONDITIONAL PASS.
+- Status: ACTIVE / ACCOUNT-WIDE ROLLOUT IN PROGRESS.
 - Latest canonical handoff: R49 / Stage53.
 - Latest stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-26_53_R48_CONSISTENCY_AND_LOCAL_INDEX_AUDIT.md`
 - Latest snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R49.md`
@@ -22,3 +22,10 @@ Preserve other Tasks, historical snapshots and backups, frozen GLOBAL_STANDARDS.
 - Mac AUTO-MIRROR was read-only verified at `9ac206ffaa5d2fc2209d8804b09d1466b9daed4c` (clean) before note21, then the existing guarded sync script was run once after note21; final local HEAD = origin/main = `cb9e8d14d6673019b015a4fed0cdd0587466951f`, worktree clean, note21 Blob matched GitHub.
 - Project Sources were not modified in this operation. They remain static and are not the live GitHub sync mechanism.
 - Full-account background capture of native ChatGPT conversations remains NOT IMPLEMENTED; active-chat archival is assistant-initiated and requires the Project chat to invoke the connected GitHub app.
+
+
+- Latest rollout note: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-28-project-wide-taskhub-rollout-25.md` — Blob `32d1cb259d6becf15313248b2706e74287adbb17` (added in the same main commit as this pointer).
+- Current Project active-chat GitHub read/write/read-back: VERIFIED.
+- GitHub app global installation and app-specific Allow all actions: VERIFIED.
+- Existing Project instruction deployment: not globally accepted; use the rollout inventory in the note. Do not claim account-wide completion without per-Project settings and fresh-chat evidence.
+- Full-account native ChatGPT background event capture: NOT IMPLEMENTED.
