@@ -111,3 +111,18 @@ P5：根据真实采访与拍摄结果推进后续制作，不提前假定故事
 ---
 
 本快照状态：任务身份和专业来源核查已完成；嘉宾资料、初访、研究、采访、拍摄和成片工作均未开始。
+
+## 10. GitHub登记请求与分支状态
+
+- 仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
+- Task分支：feat/jt-guest-cxz-001-initialization-2026-11-27
+- PR：#16
+- PR链接：https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/16
+- PR状态：OPEN / NOT MERGED
+- Base：main，创建时base SHA：abf4d5448be8dd61189218a14c0abe9bb303ad35
+- 创建时head SHA：844f316f84515cc927671eea28fdc5cc2008cf2c
+- GitHub创建PR时返回mergeable=true；此状态不等于已合并。
+- main未被直接修改；PR合并前，正式权威注册仍待完成。
+- 初始化任务文件、方法继承说明、阶段记录和本快照均已逐文件写入后回读验证；逐文件Blob SHA与Commit SHA见阶段记录第9节及本轮执行回执。
+
+接管时先读取PR最新状态与Task分支当前head，不使用历史head SHA推断最新版本。
