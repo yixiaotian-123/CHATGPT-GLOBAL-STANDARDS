@@ -112,9 +112,9 @@
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/JT-METHOD-INTERVIEW-001/",
-      "latest_snapshot": "tasks/JT-METHOD-INTERVIEW-001/snapshots/GLOBAL_HANDOFF_JT-METHOD-INTERVIEW-001_2026-11-27_R01.md",
-      "latest_stage": "tasks/JT-METHOD-INTERVIEW-001/snapshots/STAGE_RECORD_JT-METHOD-INTERVIEW-001_2026-11-27_01_V02_INTERVIEW_METHOD_DRAFT.md",
-      "notes": "V0.2专业审稿版已创建并存入个人Library；用户审阅待进行。Project Sources未部署；旧统一采访框架原件未找到；跨嘉宾真实验证未完成。"
+      "latest_snapshot": "tasks/JT-METHOD-INTERVIEW-001/snapshots/GLOBAL_HANDOFF_JT-METHOD-INTERVIEW-001_2026-11-27_R02.md",
+      "latest_stage": "tasks/JT-METHOD-INTERVIEW-001/snapshots/STAGE_RECORD_JT-METHOD-INTERVIEW-001_2026-11-27_02_GITHUB_ARCHIVE_READBACK.md",
+      "notes": "V0.2专业审稿版已创建并存入个人Library；Library搜索回读VERIFIED；Task Hub写入及回读SYNCED（main, final commit 97b40b36b69d03ae0824a8ffe169336fcb2bd961）。用户审阅待进行。Project Sources未部署；旧统一采访框架原件未找到；跨嘉宾真实验证未完成。"
     }
   ]
 }
