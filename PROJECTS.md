@@ -14,6 +14,7 @@
 | AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
 | JT-GUEST-ZCY-001 | 张超元嘉宾任务 | REGISTERED / STATUS_RECHECK |
 | JT-GUEST-LX-001 | 雷旭嘉宾任务 | REGISTERED |
+| JT-GUEST-CXZ-001 | 陈溪竹第四位嘉宾任务 | INITIALIZED / PR_PENDING; awaiting guest materials; no interview or filming yet |
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
 | AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
