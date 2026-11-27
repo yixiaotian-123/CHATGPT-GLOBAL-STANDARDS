@@ -172,3 +172,19 @@ P4：按栏目流程推进拍摄、拍后复盘和三类内容产品。
 - main未被直接修改；canonical registration remains pending until PR merge。
 - PR包含7个文件变更；创建时9个commits。
 - 后续接管应读取PR最新状态、head SHA和分支文件，不沿用创建时head作为最新状态。
+
+## 11. PR更新后的最终文件回读核验（2026-11-27）
+
+在PR #16创建后，README、HANDOFF与本阶段记录补入PR状态，并再次fetch回读。以下为本节写入前已验证的当前文件Blob SHA；各文件内容均可从本分支读取：
+
+| 文件 | 最新已验证Commit SHA（本节写入前） | 最新已验证Blob SHA（本节写入前） |
+|---|---|---|
+| PROJECT_REGISTRY.md | 9f805883383d4a9db774327ca95ce6219c0e38ee | 5d4537d19901a38ab6edcb1d9c45562edcbe75ad |
+| PROJECTS.md | cce258d8576eb2209f3ae13bad4d05dbfeccdd8e | d0782f3074c90227398898dfee32ab8735bc961e |
+| registry.json | a8e4e290067fe0185c522bf96e8ee4d93c1460b7 | 271509820070d0de4d91342e869fc09d693aa193 |
+| tasks/JT-GUEST-CXZ-001/README.md | 2724ed46a7f0705b66d8d5d99e876ae476caa892 | f5b16569f8e8a5dcc277bdd90c1bea54883061cd |
+| notes/PROFESSIONAL_METHOD_INHERITANCE.md | 674b54b68c79a08a31f6088ce9d96ddd5a8fd9a5 | 7879ac68fbd39d05b769b82670bf9ce17a3b451d |
+| snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md | db837ee06438543e08b8055da5c480feb435fb0f | de95e554a0c3d0dd1d0d7e966049f5b7ae74f0bd |
+| 本阶段记录（本次更新前版本） | 600192b1cadd0d41552b575814aacc22ec45bab4 | 5db98b5f380aec06402df811f687f1c7fb4e66c5 |
+
+PR #16：OPEN / NOT MERGED；创建时GitHub返回mergeable=true。PR当前head与mergeability应以实时PR信息为准，不用上表历史head推断。
