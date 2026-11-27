@@ -1,9 +1,12 @@
-## AI-Task-Hub current status — 2026-11-26 (R49 / Stage53 consistency correction)
+## AI-Task-Hub current status — 2026-11-27 (R49 / Stage53 handoff; catalog V2)
 
-GLOBAL-HANDOFF-OPS-001 remains ACTIVE / CONDITIONAL PASS. PR #11 Stage50/R46, PR #12 Stage51/R47, PR #13 Stage52/R48 and PR #14 pointer correction are merged. Current main before Stage53: `d7aac7fc16d6e863be9421e8e03f06fa365f0fe9`. R48 / Stage52 and the R48 new-chat package remain preserved historical files; their bodies contain obsolete R47/Stage51, ceb4014 and old Mac pending-state claims. Stage53/R49 explicitly supersedes those claims without rewriting history.
-Mac AUTO-MIRROR naturally picked up the PR13/PR14 state at 22:10:13 (ceb4014 → d7aac7f); subsequent scheduled checks at 22:25:14, 22:40:17 and 22:56:24 succeeded. At 22:56:43 live remote main / Mac HEAD / origin/main all equaled `d7aac7fc16d6e863be9421e8e03f06fa365f0fe9`; branch main and worktree clean.
-Mac HQ root and Task local indices were still stale at R43/Stage46 at 22:56:43 and require post-Stage53 natural pickup, dated backups, controlled update and SHA/read-back. Project Sources are static: independent audit reports 25/25 readable but stale (Registry 1.4.7, README R38/Stage41, CHANGELOG 1.37.0); UI refresh and read-back remain required. Full-account background capture NOT IMPLEMENTED; n8n paused.
+GLOBAL-HANDOFF-OPS-001 remains ACTIVE / CONDITIONAL PASS. The latest canonical handoff remains R49 / Stage53; this documentation reconciliation does not invent a new R/Stage handoff. Main baseline before this reviewable documentation change: `64df9f1b9b4108cb6b0f510b6c3b00e88f8edd20`.
 
+The personal AI catalog V2 at [catalog/README.md](catalog/README.md) provides first-pass navigation for 223 original file paths across four accessible repositories and 15 categories. It is a path/navigation index, not a full content audit. The eight P-04 interview/pre-production source files have a recorded full-body audit; most other category assignments still require content-level review. Full dependency review, incremental index maintenance, and cross-model precision-retrieval acceptance remain incomplete.
+
+The canonical single-copy Project instruction module is [PROJECT_INHERITANCE_INSTRUCTION.md](PROJECT_INHERITANCE_INSTRUCTION.md), consolidated from Task note 14. It must be added to each existing long-term Project Instructions separately and verified there; updating this repository file does not modify ChatGPT Project settings.
+
+Mac AUTO-MIRROR was last directly recorded by Stage53 on 2026-11-26 at commit `d7aac7f`; its state against the newer main baseline above has not been rechecked in this documentation pass. Stage53 reported Project Sources as a static 25-file set with stale root documents and UI refresh/read-back pending; this was not re-tested here. Full-account background chat capture remains NOT IMPLEMENTED; n8n remains paused.
 
 # CHATGPT-GLOBAL-STANDARDS
 
@@ -16,6 +19,8 @@ Mac HQ root and Task local indices were still stale at R43/Stage46 at 22:56:43 a
 3. For a continuing task, locate its Task ID and read the latest handoff snapshot and subsequent stage records.
 4. Read [CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md](CHATGPT_GITHUB_CONNECTION_AND_ACCEPTANCE.md) to configure and test ChatGPT access.
 5. Use [PROJECT_ONBOARDING_TEMPLATE.md](PROJECT_ONBOARDING_TEMPLATE.md) for new projects and [KNOWLEDGE_UPDATE_TEMPLATE.md](KNOWLEDGE_UPDATE_TEMPLATE.md) for controlled learning updates.
+6. For the single Project Task Hub inheritance and per-turn archive module, use [PROJECT_INHERITANCE_INSTRUCTION.md](PROJECT_INHERITANCE_INSTRUCTION.md); add it separately to each applicable Project Instructions and verify deployment.
+7. For classified personal AI material, start with [catalog/README.md](catalog/README.md), then open only the relevant category and original source.
 
 ## Key documents
 
@@ -32,7 +37,11 @@ Mac HQ root and Task local indices were still stale at R43/Stage46 at 22:56:43 a
 | `CHATGPT_HANDOFF_POLICY.md` | Proactive sync and cross-chat handoff policy |
 | `PROJECTS.md` / `registry.json` | Shadow Task navigation and machine-readable registry |
 | `SYNC_ARCHITECTURE.md` | Verified sync capabilities, deployment state and limitations |
-| `PROJECT_INHERITANCE_INSTRUCTION.md` | Short instruction to inherit Task Hub rules in each Project |
+| `PROJECT_INHERITANCE_INSTRUCTION.md` | Canonical single-copy Project module: dynamic GitHub takeover, Task isolation, per-turn archive, read-back and capability boundaries |
+| `catalog/README.md` | Personal AI material catalog V2; navigation only, original files remain in source repositories |
+| `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-unified-project-bootstrap-and-turn-archive-protocol-14.md` | Source design record for the consolidated Project instruction module |
+| `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-github-documentation-organization-status-audit-15.md` | Verified status audit of the GitHub documentation organization |
+| `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-root-governance-entrypoint-consolidation-16.md` | Root governance entrypoint reconciliation and write/read-back evidence |
 | `GLOBAL_HANDOFF_CHATGPT-GLOBAL-001_2026-11-07.md` | Original CHATGPT-GLOBAL-001 deployment handoff |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R02.md` | Previous GLOBAL-HANDOFF-OPS-001 handoff snapshot (preserved) |
 | `GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R03.md` | Previous GLOBAL-HANDOFF-OPS-001 handoff snapshot (preserved) |
@@ -273,7 +282,7 @@ The current task status is defined by `PROJECT_REGISTRY.md` and the following la
 
 
 
-## GLOBAL-HANDOFF-OPS-001 latest handoff — R43 / Stage46
+## GLOBAL-HANDOFF-OPS-001 historical pointer — R43 / Stage46 (superseded by R49 / Stage53)
 
 - Snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R43.md`
 - Stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-25_46_R42_NATURAL_PICKUP_AND_NAVIGATION_CLOSURE.md`
