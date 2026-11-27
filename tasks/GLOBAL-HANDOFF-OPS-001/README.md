@@ -3,16 +3,21 @@
 - Project: 全局任务交接中枢｜GLOBAL-HANDOFF-OPS
 - Task ID: GLOBAL-HANDOFF-OPS-001
 - Status: ACTIVE / CONDITIONAL PASS.
-- Latest canonical handoff: R49 / Stage53.
+- Latest canonical handoff: R49 / Stage53 (unchanged; this documentation-only milestone does not create a new handoff snapshot).
 - Latest stage: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-11-26_53_R48_CONSISTENCY_AND_LOCAL_INDEX_AUDIT.md`
 - Latest snapshot: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R49.md`
 - Latest new-chat package: `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-26_R49.md`
-- PR #11–#14 merged; current main before Stage53: `d7aac7fc16d6e863be9421e8e03f06fa365f0fe9`.
-- R48 / Stage52 and R48 package are preserved historical files with stale R47/Stage51 and old Commit assertions; Stage53 supersedes those assertions.
-- Mac AUTO-MIRROR naturally picked up PR13/14 state at 22:10:13; subsequent 22:25:14, 22:40:17 and 22:56:24 scheduled checks succeeded; at 22:56:43 remote/HEAD/origin equal d7aac7f, clean.
-- HQ root and Task local indices were stale at R43/Stage46 at 22:56:43; update only after Stage53 natural pickup, with backups and SHA/read-back.
-- Project Sources are readable (25/25 reported) but stale; refresh affected files and add current handoff artifacts through Project Sources UI, then verify reads.
-- Full-account background capture NOT IMPLEMENTED; n8n paused.
+- Latest status audit: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-github-documentation-organization-status-audit-15.md`
+- Latest root-entrypoint reconciliation note: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-root-governance-entrypoint-consolidation-16.md`
+- Current main baseline for this documentation change: `64df9f1b9b4108cb6b0f510b6c3b00e88f8edd20`.
+- This reviewable change is on branch `feat/global-handoff-ops-001-root-entrypoint-reconciliation-2026-11-27`; main is not changed until the PR is merged.
+- PR #11–#14 were merged in prior stages. R48 / Stage52 historical files remain preserved; Stage53/R49 remains the latest formal handoff.
+- Catalog V2: 223 original paths across four accessible repositories and 15 categories. This is first-pass navigation, not full content review. P-04's eight source documents have a recorded full-body audit; other category body reviews remain outstanding.
+- Remaining work: full content audit of other categories; dependency audit before any physical move/rename; incremental index maintenance design/test; cross-model retrieval acceptance.
+- Mac AUTO-MIRROR last directly recorded by Stage53 at `d7aac7fc16d6e863be9421e8e03f06fa365f0fe9` on 2026-11-26; current state against the newer main baseline has not been rechecked.
+- Project Sources: Stage53 reported 25/25 readable but stale; UI refresh and read-back remain pending. Not re-tested in this documentation change.
+- Full-account background chat capture NOT IMPLEMENTED; n8n remains paused.
 
 ## Protection
-Preserve other Tasks, historical snapshots and backups, frozen GLOBAL_STANDARDS.md, production data, personal n8n assets and Codex approval policy. No force-push, reset, clean or branch deletion.
+
+Preserve all other Tasks, historical snapshots, original source paths, frozen `GLOBAL_STANDARDS.md`, production data, personal n8n assets and Codex approval policy. No force-push, reset, clean, branch deletion, physical source-file move, or destructive migration is part of this change.
