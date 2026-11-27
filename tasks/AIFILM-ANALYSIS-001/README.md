@@ -3,20 +3,22 @@
 - **Task ID:** AIFILM-ANALYSIS-001
 - **ChatGPT Project:** AI影视专业 Skill 体系建设
 - **Task type:** 独立长期任务；与现有 AIFILM-SKILL-001 协作但不合并
-- **Status:** ACTIVE / INITIAL_CAPABILITY_AUDIT_COMPLETE / MINIMAL_MVP_PROPOSED / IMPLEMENTATION_NOT_STARTED
+- **Status:** ACTIVE / SCOPE_CONFIRMED / METHOD_RESEARCH_REQUIRED / IMPLEMENTATION_NOT_STARTED
 - **Last verified:** 2026-11-27 (Asia/Singapore)
 
 ## 目标
 
-建设一套能够基于真实影视画面与声音，理解作品创作核心、叙事结构、人物动机、表演、镜头语言、摄影、灯光、声音、剪辑、情绪变化、视听因果及幽默机制，并将经证据支持的创作方法迁移到原创作品的专业拉片与创作研究系统。
+建设一套尽可能专业、全面、精确、可复核、可重复执行的AI影视拉片方法与系统，基于真实影视画面、声音、台词和时间轴，研究与还原作品的叙事、导演设计、人物行动与表演、镜头、摄影、灯光、美术、服装、道具、声音、剪辑、连续性及综合视听效果，并解释具体创作选择的功能、可能作用机制、适用条件和限制。
 
-验收以真实拉片质量、证据可复核性和原创迁移效果为准，不以报告数量、文件数量或安装成功作为验收。
+验收只以真实拉片质量、分析覆盖度、时间码与对白准确性、证据可复核性、专业解释深度及跨作品稳定性为准，不以报告数量、文件数量或安装成功作为验收。
 
 ## 边界
 
 - 本任务独立于 AIFILM-SKILL-001、AIVP-AGENT-001、COMMERCIAL-FILM-METHOD-001、COMMERCIAL-FILM-CONTENT-001 和 JITAJI-DIRECTOR-IP-001。
 - 可以复用已验证的方法、工具和专业知识；不接管、不合并、不覆盖其他任务的代码、Skill、知识库、生产文件或历史记录。
 - 首期不预设多智能体，不预先冻结最终 Skill 数量或模型。
+- 本任务不负责原创故事、剧本、分镜、导演方案、生成提示词、AI生成、剪辑或成片交付；原创迁移不是本任务验收项。
+- 拉片成果可以提供给其他创作任务使用，但本任务不负责后续原创生产。
 - 未经授权不上传原片到第三方，不修改现有冻结规范或生产资料。
 - 测试作品须在研究阶段按标准选定；不预设《十分钟后再走》或其他作品。
 
@@ -24,13 +26,15 @@
 
 - 初始能力盘点与差距分析：[`notes/2026-11-27_INITIAL_CAPABILITY_AUDIT.md`](notes/2026-11-27_INITIAL_CAPABILITY_AUDIT.md)
 - 初始交接快照：[`snapshots/HANDOFF_2026-11-27_R01.md`](snapshots/HANDOFF_2026-11-27_R01.md)
+- 范围纠正记录：[`notes/2026-11-27_SCOPE_CORRECTION_PULL_ANALYSIS_ONLY.md`](notes/2026-11-27_SCOPE_CORRECTION_PULL_ANALYSIS_ONLY.md)
+- 最新交接快照：[`snapshots/HANDOFF_2026-11-27_R02_SCOPE_CORRECTED.md`](snapshots/HANDOFF_2026-11-27_R02_SCOPE_CORRECTED.md)
 
 ## 当前主线
 
-1. 完成全球成熟影视分析方法、长视频理解模型、专业Skill和现有工具的针对性研究。
-2. 形成证据优先的最小可执行方案与测试作品遴选标准。
-3. 经确认后，在独立工作区构建最小纵向切片。
-4. 用真实作品验证逐镜头/整体分析、创作因果解释和原创迁移能力。
+1. 研究全球成熟专业拉片、导演分析、摄影灯光分析、剪辑分析、表演研究和连续性管理方法及真实行业材料。
+2. 将用户既有导演资产表作为实践样本，与国际成熟方法对照，形成更完整的可执行观察标准。
+3. 建立作品、场景、镜头、动态事件、对白、声音、视觉资产和连续性之间可追溯的证据组织机制。
+4. 选择真实作品验证完整拉片质量，并据实修复方法与工具。
 
 ## 注册与同步状态
 
