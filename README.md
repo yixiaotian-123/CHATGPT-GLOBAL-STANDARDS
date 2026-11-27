@@ -62,6 +62,7 @@ Mac HQ root and Task local indices were still stale at R43/Stage46 at 22:56:43 a
 - [AIVP](https://github.com/yixiaotian-123/AIFILM-SKILL-001) — project-specific AI film production knowledge.
 - [匠心Talk](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge) — independent knowledge base; do not mix with AIVP.
 - Current project `吉他吉AI提示词智能体`: repository not yet confirmed; do not assume a repository name.
+- Registered Task [COMMERCIAL-FILM-CONTENT-001](tasks/COMMERCIAL-FILM-CONTENT-001/README.md) — 商业产品短剧创作方法研究与实战中的商业短片内容策略与故事创作；独立于导演制作Task。
 
 ## ChatGPT integration note
 
