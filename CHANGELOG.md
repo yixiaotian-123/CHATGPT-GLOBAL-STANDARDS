@@ -1,3 +1,24 @@
+## 1.49.3 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 R2 Skill reactivation)
+
+### Added
+- Stage26 R2 reactivation and baseline audit.
+- R21 handoff and R21 new-chat package.
+
+### Verified
+- User explicitly resumed the R2 Skill upgrade mainline; new-product/new-SKU/cross-category creative tests remain paused.
+- R2 Candidate source contains 18 files; local Mac candidate and GitHub legacy development branch Blob SHA matched 18/18.
+- Stage22 static validation and Stage23 OpenAI Skill metadata conformance remain valid.
+- Formal Skill V0.1, R1, original V0.2 candidate and R0.2.1 remain preserved and unmodified.
+- Original reference video exists locally; SHA-256 f4aa837e777e80ff0a7ab25358e67c124c098999670c43f9bd595f494d430635; 720x1280, 24fps, H.264, approx.104.44s, AAC 44.1kHz stereo.
+
+### Next
+- Complete existing reference-film P1 full viewing, P3 exact cut-point verification, P5 complete audio/sound review, then P6 mechanism synthesis.
+- Prepare isolated Runtime acceptance only after the reference research gaps are addressed.
+- Do not install/enable R2 or resume product tests without separate authorization.
+- Preserve the diverged legacy branch; no merge/rebase/force-push. Project Sources unchanged.
+
+---
+
 ## 1.49.2 — 2026-11-27 (COMMERCIAL-FILM-CONTENT-001 latest natural mirror pickup)
 
 ### Verified
