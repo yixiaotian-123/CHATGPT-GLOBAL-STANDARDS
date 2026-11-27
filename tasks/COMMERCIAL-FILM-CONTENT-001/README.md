@@ -54,3 +54,7 @@ R0.2.1独立审阅通过首个试点准入，但仍为CANDIDATE / NOT_FROZEN。2
 - Latest Skill candidate stage: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-26_20_SKILL_V0.2.0_CANDIDATE_R1.md
 - Local Skill V0.2.0 Candidate R1: /Users/jitaji/.agents/skill-candidates/commercial-product-story-short-film-v0.2.0-candidate-r1/ (not installed or enabled; GitHub source mirror pending)
 - Current production Skill directory remains V0.1 and was not modified. The earlier incomplete V0.2.0 candidate directory is preserved unchanged.
+
+- Latest Case 0 read-only diagnosis: notes/CASE0_十分钟后再走只读诊断报告_V0.2.0-CANDIDATE-R1_2026-11-26.md (MANUAL RUBRIC APPLICATION / OBSERVED_ONCE; not Skill Runtime validation)
+- Latest stage record updated: 阶段记录/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-26_20_SKILL_V0.2.0_CANDIDATE_R1.md
+- Case 1 (new plum-wine SKU creative transfer) is pending a distinct SKU and its original/official product source; do not reuse the SKU in 《十分钟后再走》 as the “different product”.
