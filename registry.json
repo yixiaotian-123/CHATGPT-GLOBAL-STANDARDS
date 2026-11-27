@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -93,16 +93,16 @@
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "project": "商业产品短剧创作方法研究与实战",
       "task_name": "商业短片内容框架、商业目标、故事策划与文案创作",
-      "status": "REGISTERED_ARCHIVE_ACTIVE_AUTO_MIRROR_LAST_PICKUP_VERIFIED_2026-11-27_22:40:45_HQ_INDEX_VERIFIED_SUBSEQUENT_COMMITS_WAIT_NEXT_CYCLE_SKILL_UPGRADE_PAUSED_PRODUCT_TEST_PAUSED",
+      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_CANDIDATE_STATIC_AND_METADATA_VALIDATED_REFERENCE_PULL_P1_P3_P5_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/COMMERCIAL-FILM-CONTENT-001/",
-      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md",
-      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-27_25_MAC_NATURAL_PICKUP_AND_HQ_LOCAL_INDEX_VERIFICATION.md",
-      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-27_R20.md",
+      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R21.md",
+      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_26_R2_SKILL_REACTIVATION_AND_BASELINE_AUDIT.md",
+      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R21.md",
       "archive_branch": "main",
       "legacy_development_branch": "feat/commercial-film-method-handoff-2026-11-25",
-      "notes": "User authorized formal registration 2026-11-27. Main is canonical Task Hub and per-turn archive branch. AUTO-MIRROR naturally picked up main HEAD 454b37b207039290328df832731900484685e8ce at 2026-11-27 22:40:45 +0800; HEAD=origin/main, clean. Curated HQ indexes and Task-local files SHA-verified with dated backups. Commits created after 22:40:45 follow the next 900-second natural cycle. Legacy development branch preserved, diverged; no merge/rebase. R2 candidate source remains there, not runtime validated or installed. Skill upgrade and new-product tests paused. Project Sources not updated."
+      "notes": "User explicitly resumed the R2 Skill upgrade on 2026-11-28. R2 Candidate has 18 files; local Mac source files match GitHub legacy development branch Blob SHA 18/18; Stage22 static validation and Stage23 metadata conformance passed. R2 is not runtime validated, not installed, not enabled. Next: existing reference film P1 complete viewing, P3 exact cut points, P5 original audio/full sound review, then P6 mechanism synthesis. New product/new SKU/cross-category creative tests remain paused. Preserve V0.1, R1, original V0.2 candidate, R0.2.1 and legacy branch; no merge/rebase/force-push. Project Sources not updated."
     },
     {
       "task_id": "JT-METHOD-INTERVIEW-001",
