@@ -15,7 +15,7 @@
 
 ## 当前阶段
 
-**定向补访策划V0.1已形成；等待实际补访；人物核心故事尚未确定。**
+**补访已取消（用户明确无法安排）；已完成无补访案头研究与正式采访策划V0.2草案；人物核心故事尚未确定。**
 
 本轮重新读取录音文字稿全文和三页PDF扫描图，按《匠心Talk人物故事策划与编剧方法V0.1.2》整理角色责任时间线、三条驱动力不同的研究路线、补访问题树、事实证据表及候选影像清单。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访大纲、拍摄、脚本和后期制作均未开始。
 
@@ -34,7 +34,8 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界
 - `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
-- `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（内部执行稿）
+- `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（历史版本，未执行，保留）
+- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）
 - `notes/2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
@@ -42,7 +43,10 @@ PR合并前，main正式注册仍为PENDING。
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R01.md`：资料接收后交接快照
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R02.md`：关键转折研究与补访问题树交接快照
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划阶段记录
-- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R03.md`：定向补访策划完成后的交接快照
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R03.md`：定向补访策划阶段交接快照（历史保留）
+- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_04_NO_FOLLOWUP_RESEARCH_AND_INTERVIEW_PLAN_V0.2.md`：无补访研究与正式采访策划阶段记录
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R04.md`：无补访研究与正式采访策划交接快照
+- `notes/2026-11-28_04_NO_FOLLOWUP_RESEARCH_AND_INTERVIEW_PLAN_V0.2.md`：无补访决策与公开来源研究纪要
 
 ## 当前状态和证据
 
@@ -99,10 +103,13 @@ PR合并前，main正式注册仍为PENDING。
 - main正式登记仍待PR合并。
 
 
-## 最新阶段状态｜2026-11-27
+## 最新阶段状态｜2026-11-28
 
-- 定向补访策划V0.1：PROPOSED / 已形成，尚未实际补访。
-- 最新交接：R03；最新阶段记录：Stage03。
-- 原音逐句听校：BLOCKED（当前环境无可用ASR/回放工具）。
-- 人物故事：NOT LOCKED。
+- 用户明确表示无法安排补访；后续不再以补访为前置条件。
+- 原定补访策划V0.1保留为历史版本，NOT EXECUTED / SUPERSEDED AS ACTIVE PLAN。
+- 无补访案头研究与正式采访策划V0.2已形成，状态PROPOSED。
+- 新增外部公开来源：2024厦门春节面客、2023招商与宝龙选址、2025门店报道、2026陈溪竹毕业宴服务采访。
+- 人物核心故事仍NOT LOCKED；正式采访、拍摄和成片均未开始。
+- 原音逐句听校仍BLOCKED（当前环境无可用ASR/回放工具）。
+- 最新交接：R04；最新阶段记录：Stage04。
 - PR #16：OPEN / NOT MERGED；任务仍仅存在于任务分支，main尚未正式登记。
