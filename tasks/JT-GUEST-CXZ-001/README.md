@@ -15,7 +15,7 @@
 
 ## 当前阶段
 
-**关键人生转折研究与补访问题树V0.1已完成；人物核心故事尚未确定。**
+**定向补访策划V0.1已形成；等待实际补访；人物核心故事尚未确定。**
 
 本轮重新读取录音文字稿全文和三页PDF扫描图，按《匠心Talk人物故事策划与编剧方法V0.1.2》整理角色责任时间线、三条驱动力不同的研究路线、补访问题树、事实证据表及候选影像清单。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访大纲、拍摄、脚本和后期制作均未开始。
 
@@ -34,11 +34,15 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/PROFESSIONAL_METHOD_INHERITANCE.md`：栏目专业知识继承与适用边界
 - `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
+- `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（内部执行稿）
+- `notes/2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_02_SOURCE_INTAKE_AND_PRELIMINARY_PROFILE.md`：资料接收与初步人物画像阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R01.md`：资料接收后交接快照
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R02.md`：关键转折研究与补访问题树交接快照
+- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划阶段记录
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R03.md`：定向补访策划完成后的交接快照
 
 ## 当前状态和证据
 
@@ -93,3 +97,12 @@ PR合并前，main正式注册仍为PENDING。
 - URL：https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS/pull/16
 - 状态：OPEN / NOT MERGED
 - main正式登记仍待PR合并。
+
+
+## 最新阶段状态｜2026-11-27
+
+- 定向补访策划V0.1：PROPOSED / 已形成，尚未实际补访。
+- 最新交接：R03；最新阶段记录：Stage03。
+- 原音逐句听校：BLOCKED（当前环境无可用ASR/回放工具）。
+- 人物故事：NOT LOCKED。
+- PR #16：OPEN / NOT MERGED；任务仍仅存在于任务分支，main尚未正式登记。
