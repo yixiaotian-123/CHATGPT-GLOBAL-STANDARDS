@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.19  
+**版本：** 1.4.20  
 **更新日期：** 2026-11-27
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -7,7 +7,7 @@
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
 | 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / CONDITIONAL PASS。最新交接R49 / Stage53（本阶段合并后为准）；PR #11–#14均已合并。R48 / Stage52正文保留为历史文件，存在旧R47/Stage51、ceb4014和旧Mac待同步陈述，已由Stage53明确纠正，不覆盖历史。Mac AUTO-MIRROR自然拾取PR13/14状态：22:10:13 ceb4014→d7aac7f，后续22:25/22:40/22:56成功；22:56:43 remote/HEAD/origin一致且clean。HQ根与Task本地索引仍为R43/Stage46，待Stage53自然拾取后受控更新。Project Sources可读25/25（独立审计报告），但Registry 1.4.7、README R38/Stage41、CHANGELOG 1.37.0均过期，需通过Project Sources UI刷新。全账号后台聊天捕获NOT IMPLEMENTED；n8n暂停。 |
-| 商业产品短剧创作方法研究与实战｜商业短片内容策划 | ChatGPT Project：商业产品短剧创作方法研究与实战；沿用共享治理仓库，不代表项目专属业务仓库 | COMMERCIAL-FILM-CONTENT-001 | 商业目标、受众洞察、品牌/产品价值、创意概念、故事结构、人物关系、文案/旁白/对白/字幕、产品商业整合及AV Script，向独立导演制作Task交付 | REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED。规范Task入口：tasks/COMMERCIAL-FILM-CONTENT-001/README.md；最新交接R19 / Stage24。R2候选及历史研究保留在分叉开发分支feat/commercial-film-method-handoff-2026-11-25，不直接合并。Project Sources未更新。最后核验：2026-11-27。 |
+| 商业产品短剧创作方法研究与实战｜商业短片内容策划 | ChatGPT Project：商业产品短剧创作方法研究与实战；沿用共享治理仓库，不代表项目专属业务仓库 | COMMERCIAL-FILM-CONTENT-001 | 商业目标、受众洞察、品牌/产品价值、创意概念、故事结构、人物关系、文案/旁白/对白/字幕、产品商业整合及AV Script，向独立导演制作Task交付 | REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / AUTO_MIRROR_REGISTRATION_BATCH_VERIFIED / HQ_CURATED_INDEX_SHA_VERIFIED / LATEST_MAIN_PICKUP_PENDING / SKILL_UPGRADE_PAUSED / PRODUCT_TEST_PAUSED。规范Task入口：tasks/COMMERCIAL-FILM-CONTENT-001/README.md；最新交接R20 / Stage25。R2候选及历史研究保留在分叉开发分支feat/commercial-film-method-handoff-2026-11-25，不直接合并。Project Sources未更新。最后核验：2026-11-27。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
