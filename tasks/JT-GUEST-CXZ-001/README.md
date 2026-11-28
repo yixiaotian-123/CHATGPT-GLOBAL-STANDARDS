@@ -36,7 +36,8 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
 - `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（历史版本，未执行，保留）
 - `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（历史版本，PROPOSED / REVIEW_REQUIRED）
-- `deliverables/陈溪竹正式采访导演执行稿_V2.0.md`：完整正文当前作为会话附件交付，GitHub正文文件NOT SYNCED；V2.0设计与阶段结论见notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md
+- `deliverables/陈溪竹正式采访导演执行稿_V2.0.md`：历史版本，完整正文当前作为会话附件交付，GitHub正文文件NOT SYNCED；设计与阶段结论见notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md
+- `deliverables/陈溪竹正式采访导演执行稿_V2.1.md`：当前二审修订版，PROPOSED / REVIEW_REQUIRED；完整正文作为本会话附件交付，GitHub正文文件NOT SYNCED
 - `notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md`：V2.0重构增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_06_INTERVIEW_DIRECTOR_SCRIPT_V2.0.md`：Stage06阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R06.md`：最新交接快照\n- Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
@@ -73,7 +74,10 @@ PR合并前，main正式注册仍为PENDING。
 - 敬老宴及疫情送餐：SOURCE_REPORTED，事件细节待核
 - 人物故事路线：PROPOSED / NOT LOCKED
 - 带代价选择事件：NOT FOUND / NEEDS FOLLOW-UP
-- 正式采访现场手卡V1.0：历史版本，保留\n- 正式采访导演执行稿V2.0：PROPOSED / REVIEW_REQUIRED；完整正文GitHub源文件NOT SYNCED\n- 正式采访：NOT STARTED
+- 正式采访现场手卡V1.0：历史版本，保留
+- 正式采访导演执行稿V2.0：历史版本，保留
+- 正式采访导演执行稿V2.1：PROPOSED / REVIEW_REQUIRED；完整正文GitHub源文件NOT SYNCED
+- 正式采访：NOT STARTED
 - 拍摄与成片：NOT STARTED
 
 ## 当前核心人物研究问题
