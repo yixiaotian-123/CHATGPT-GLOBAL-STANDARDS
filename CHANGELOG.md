@@ -1,3 +1,20 @@
+## 1.50.4 — 2026-11-28 (GLOBAL-HANDOFF-OPS-001 final Project rollout gate revalidation)
+
+### Verified
+- Re-read current GitHub main governance files, Task handoff pointers, unified Project inheritance module and onboarding template.
+- Confirmed the current Project's active-chat GitHub dynamic read/write/read-back path.
+- Confirmed the unified Task Hub module and new-Project onboarding requirement are present in GitHub main.
+- Revalidated the known existing-Project rollout matrix and preserved its actual per-Project evidence states.
+- Added final-gate audit note30 and updated the Task README and PROJECT_REGISTRY pointers with write/read-back verification.
+
+### Status / Next
+- Existing native ChatGPT Project Instructions rollout remains NOT COMPLETE; independent fresh-chat acceptance remains UNVERIFIED.
+- The current runtime has no supported native Project Instructions editor. ChatGPT page access was explicitly denied by the browser host security policy; no alternate browser surface or policy bypass was attempted.
+- Do not repeat completed GitHub/Mac infrastructure tests. Resume native Project deployment only when an authorized supported Project-settings action is available; preserve existing professional instructions and verify each Project's fresh-chat GitHub read/write/read-back.
+- Full-account background capture of native ChatGPT messages/replies/tool events remains NOT IMPLEMENTED.
+
+---
+
 ## 1.50.3 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 P1 continuous viewing path check)
 
 ### Verified
