@@ -9,7 +9,7 @@
 | Task ID | Project / Task | State |
 |---|---|---|
 | GLOBAL-HANDOFF-OPS-001 | 全局任务交接中枢 | ACTIVE / CONDITIONAL_PASS; latest R49 Stage53; AUTO-MIRROR at d7aac7f verified; HQ local indices stale; Project Sources stale pending UI refresh |
-| COMMERCIAL-FILM-CONTENT-001 | 商业产品短剧创作方法研究与实战｜商业短片内容策略与故事创作 | REGISTERED / R22 Stage27; R2 Skill upgrade active; candidate static+metadata validated; P1 partial visual+ASR review; full continuous view awaits original video attachment in current chat; P2/P3/P5/P6 pending; Runtime not validated; new-product/cross-category tests paused; Project Sources not updated |
+| COMMERCIAL-FILM-CONTENT-001 | 商业产品短剧创作方法研究与实战｜商业短片内容策略与故事创作 | REGISTERED / R23 Stage28; R2 Skill upgrade active; candidate static+metadata validated; source SHA verified; 4fps full-duration visual review and 42 key frames inspected; P1 still partial because continuous playback unavailable; P2/P3/P4/P5/P6 pending; Runtime not validated; new-product/cross-category tests paused; Project Sources not updated |
 | CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
 | AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
 | AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
