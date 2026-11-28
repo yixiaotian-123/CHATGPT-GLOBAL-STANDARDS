@@ -7,10 +7,10 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / P1_PARTIAL_PULL_REVIEW / WAITING_CURRENT_CHAT_VIDEO_ATTACHMENT_FOR_FULL_VIEW / P2_P3_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R22.md (Blob ad7e8665b6785a8814d1c1c62f82ea2f708ae36f; Commit 0a39ee151c76b88cd9357d04acf0aee9af93bec6)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_27_P1_PARTIAL_VISUAL_AND_ASR_REVIEW.md (Blob eb3f634c3ce0f4a5fb780b4f347b68a825e2251b; Commit 48862f34cbacf70ca14e475253895a1b9ef7fce5)
-- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R22.md (Blob 2eefcb6a583a8d6bb64c64ba0b951f815351f4430; Commit 2ec72f7ddb6f4675fe1817441241383482d7211b)
+- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / SOURCE_IDENTITY_VERIFIED / FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE / P1_PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md (Blob ffae4d7b4714da86ee4693774f9ab3f9609a913e; Commit 4bad7fcd1b169c1f2232ae1e92ba4f4be11917f5)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_28_P1_UPLOADED_SOURCE_VISUAL_REVIEW.md (Blob 15745d45b1c11c855e37e1253c4b63e2cec1b99a; Commit 0d... )
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md (Blob 2cf2bc95fa0ae53147dbc7062fc53c2a4dbe4eaf; Commit def60bc07fa0450214fe4ea723c6bc74c772a9ca)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
@@ -27,7 +27,7 @@
 - R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 - V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
 - R2候选18份源文件仍保存在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/。本次不迁移或修改这些源文件。
-- 用户于2026-11-28明确恢复R2 Skill升级主线。本轮完成全片1fps抽帧视觉覆盖、V1.0工作簿36条镜头复读及Whisper Medium 31段ASR初稿；但按R2规则，抽帧不等于完整观看，P1仍为PARTIAL_PULL_REVIEW，等待用户将原始stodownload.mp4重新附加到当前对话以完成连续观看。新产品、新SKU和跨品类创意测试继续暂停。
+- 用户于2026-11-28重新附加原始stodownload.mp4；SHA-256与Mac原片一致。已完成4fps全时长顺序视觉抽样（418帧）、42个原尺寸关键帧检查，修正9段Sequence初稿，并确认约61.75秒完整挤膏动作可见。但R2明确规定抽帧/联系表不能替代连续完整观看；当前工具链不能连续播放视频给模型，P1仍为PARTIAL_PULL_REVIEW。无需再次上传相同文件；需支持连续播放/屏幕共享的观看通道才能严格完成P1。新产品、新SKU和跨品类创意测试继续暂停。
 - 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
 
 ## Conversation archive
@@ -54,16 +54,17 @@ Project Sources are a separate static channel. This registration does not upload
 
 ## Next
 
-1. Complete P1 continuous full viewing after the original stodownload.mp4 is attached to the current chat; correct the draft Sequence map.
-2. Complete formal P2 Sequence/Scene map.
-3. Execute P3 exact cut-point and per-Shot verification; resolve the S25 dispensing-action source conflict.
-4. Execute P5 original-audio manual review and full sound design analysis.
-5. Complete P6 mechanism synthesis with evidence, applicability conditions, counterexamples and transfer boundaries.
-6. Review R2 Candidate for minimum necessary revisions; preserve all prior versions.
-7. Prepare isolated Skill Runtime acceptance after research gates; distinguish actual Skill triggering from manual rule application.
-8. Keep new-product/new-SKU/cross-category creative tests paused unless separately authorized.
-9. Do not install/enable R2 or replace V0.1 without a separate approval gate.
-10. Preserve the legacy development branch and do not modify Project Sources.
+1. Complete strict P1 continuous full viewing only if a supported continuous video/screen-share path becomes available; the original file is already attached and SHA-verified.
+2. If strict playback remains unavailable, preserve PARTIAL_PULL_REVIEW; do not mislabel frame sampling as full viewing.
+3. After P1 passes, complete formal P2 Sequence/Scene map.
+4. Execute P3 exact cut-point and per-Shot verification; P4 deep-dive product dispensing/application, mirror, curtain observation, time jump and Hero Shot.
+5. Execute P5 original-audio manual review and full sound design analysis.
+6. Complete P6 mechanism synthesis with evidence, applicability conditions, counterexamples and transfer boundaries.
+7. Review R2 Candidate for minimum necessary revisions; preserve all prior versions.
+8. Prepare isolated Skill Runtime acceptance after research gates; distinguish actual Skill triggering from manual rule application.
+9. Keep new-product/new-SKU/cross-category creative tests paused unless separately authorized.
+10. Do not install/enable R2 or replace V0.1 without a separate approval gate.
+11. Preserve the legacy development branch and do not modify Project Sources.
 
 ## Protection
 
