@@ -1,3 +1,21 @@
+## 1.50.8 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 Stage32 A/D measurements and HQ sync)
+
+### Verified
+- A 0.0–13.5s and D 95.0–104.44s were extracted as PCM stereo 44.1kHz and measured with FFmpeg 8.0.1.
+- A: -13.1 LUFS / LRA 8.3 LU / true peak 0.0dBTP / RMS -16.23dBFS / mean 0.5s L/R correlation .9875.
+- D: -13.0 LUFS / LRA 5.6 LU / true peak +0.1dBTP / RMS -16.33dBFS / mean 0.5s L/R correlation .2497.
+- Four-region A/B/C/D comparison is documented in the new Stage32 note. The spectrum and signal measurements do not identify music or sound sources; manual listening remains pending.
+- A/D derivative assets (13 files) copied to permanent HQ Task artifacts and SHA-256 verified. B/C derivatives (16 files), Qwen visual report, Whisper transcript and progress file were already copied and verified.
+- R26, Stage31, R26 package, Stage31 note and Task README are present in HQ Task directory with Git Blob SHA matches.
+- Existing Mac AUTO-MIRROR script succeeded at 22:23:46 +0800; HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d, branch main, worktree clean.
+
+### Evidence limits / Next
+- P5 manual audio listening remains pending; P5 is PARTIAL. Strict P1 continuous viewing remains NOT PASSED.
+- HQ curated root indexes still require dated backup, controlled update, read-back and SHA verification.
+- Next: actual Mac QuickTime listening for A/B/C/D; then P3/P4/P6 research. R2 remains uninstalled/disabled; product tests remain paused.
+
+---
+
 ## 1.50.7 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 Stage31 B/C dialogue and audio signal analysis)
 
 ### Verified
