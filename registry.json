@@ -93,16 +93,16 @@
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "project": "商业产品短剧创作方法研究与实战",
       "task_name": "商业短片内容框架、商业目标、故事策划与文案创作",
-      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_SOURCE_IDENTITY_VERIFIED_LOCAL_VLM_209_FRAMES_COMPLETED_WHISPER_31_SEGMENTS_AVAILABLE_USER_DIALOGUE_SOURCE_REPORTED_DIALOGUE_MASTER_PROVISIONAL_B_C_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED_P5_PARTIAL_MANUAL_AUDIO_LISTEN_PENDING_STRICT_P1_CONTINUOUS_NOT_PASSED_A_D_AUDIO_MEASUREMENTS_PENDING_P2_P3_P4_P6_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED_MAC_REMOTE_ONLINE_AGAIN_MAC_MIRROR_PICKUP_PENDING",
+      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_SOURCE_IDENTITY_VERIFIED_USER_DIALOGUE_SOURCE_REPORTED_DIALOGUE_MASTER_PROVISIONAL_A_B_C_D_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED_P5_PARTIAL_MANUAL_AUDIO_LISTEN_PENDING_STRICT_P1_CONTINUOUS_NOT_PASSED_P3_P4_P6_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED_GITHUB_MAIN_SYNCED_MAC_AUTO_MIRROR_SYNCED_HQ_ARTIFACT_SHA_VERIFIED_HQ_CURATED_INDEX_REFRESH_PENDING",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/COMMERCIAL-FILM-CONTENT-001/",
-      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R26.md",
-      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_31_P1_BC_DIALOGUE_AND_AUDIO_SIGNAL_ANALYSIS.md",
-      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R26.md",
+      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md",
+      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_32_P1_FULL_REGION_AUDIO_SIGNAL_MEASUREMENTS_AND_HQ_SYNC.md",
+      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md",
       "archive_branch": "main",
       "legacy_development_branch": "feat/commercial-film-method-handoff-2026-11-25",
-      "notes": "User supplied full dialogue in this chat; dialogue master provisionally aligned to 31 Whisper segments (rough timing only; first-line word timestamps defective; names 舒梅/淑梅 and 素霜/宿霜 unresolved; speakers unverified). B 40.0–55.9s and C 60.5–76.8s PCM audio signal measurements completed: EBU R128, astats, 0.5s RMS/peak/LR correlation, spectrum/waveform, silence threshold. B -15.2 LUFS/LRA 8.3; C -16.3 LUFS/LRA 7.0. Spectrum does not identify music or source; manual audio listening pending; P5 PARTIAL. Strict P1 continuous viewing NOT PASSED. Mac Remote online again; B/C derivatives and Qwen/Whisper reports still need copying to permanent HQ Task archive and SHA verification; Mac AUTO-MIRROR pickup pending. A/D measurements next. R2 not installed/enabled; product/cross-category tests paused; Project Sources unchanged."
+      "notes": "A/B/C/D audio signal measurements completed with FFmpeg 8.0.1. A -13.1 LUFS/LRA 8.3/RMS -16.23/LR correlation .9875; B -15.2/8.3/-18.01/.7981; C -16.3/7.0/-19.13/.3073; D -13.0/5.6/-16.33/.2497 and +0.1dBTP. All four no silence events at -45dB/0.20s threshold; spectra cannot identify sound sources; manual listening pending, P5 PARTIAL. User-supplied dialogue master remains provisional with Whisper rough timing only. Qwen/Whisper and A/B/C/D derivative assets copied to permanent HQ Task artifact directory; B/C 16 files and A/D 13 files SHA-256 verified. R26/Stage31 and related files copied with exact Git Blob SHA. Mac AUTO-MIRROR sync script succeeded at 22:23:46 +0800: HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d, main clean. HQ curated root indexes pending refresh. Strict P1 continuous viewing NOT PASSED. R2 not installed/enabled; product/cross-category tests paused; Project Sources unchanged."
     },
     {
       "task_id": "JT-METHOD-INTERVIEW-001",
