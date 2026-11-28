@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.23  
+**版本：** 1.4.24  
 **更新日期：** 2026-11-28
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -7,7 +7,7 @@
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
 | 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / ACCOUNT-WIDE ROLLOUT IN PROGRESS。当前Project的GitHub动态读取、Task识别、逐轮增量写入与回读VERIFIED；GitHub App为GLOBAL/ENABLED/installed，App-specific permission=Allow all actions（2026-11-28核验）；Mac AUTO-MIRROR已自然拾取最新main并通过HEAD/origin/clean及文件Blob核验。账号级指令要求GPT在生成长期Project Instructions时整合Task Hub模块；仓库统一继承模块与Onboarding模板已更新。新建Project默认整合仍待独立Project验收。既有Project设置未完成全量部署验收：匠心Talk协议添加为用户报告但设置回读/新聊天验收未完成；COMMERCIAL-FILM-CONTENT-001已注册但Project指令部署未独立验证；AIVP、AI-AUTO-EDIT、RSM及其他既有Project仍需逐项核验。不得以仓库更新代替Project设置部署。全账号后台捕获NOT IMPLEMENTED；n8n暂停。 |
-| 商业产品短剧创作方法研究与实战｜商业短片内容策划 | ChatGPT Project：商业产品短剧创作方法研究与实战；沿用共享治理仓库，不代表项目专属业务仓库 | COMMERCIAL-FILM-CONTENT-001 | 商业目标、受众洞察、品牌/产品价值、创意概念、故事结构、人物关系、文案/旁白/对白/字幕、产品商业整合及AV Script，向独立导演制作Task交付 | REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / P1_PARTIAL_PULL_REVIEW / WAITING_CURRENT_CHAT_VIDEO_ATTACHMENT_FOR_FULL_VIEW / P2_P3_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED。规范Task入口：tasks/COMMERCIAL-FILM-CONTENT-001/README.md；最新交接R22 / Stage27。已完成1fps全片抽帧覆盖、V1.0工作簿36镜头复读及Whisper Medium 31段ASR初稿；按R2规定，抽帧不等于完整观看，P1尚未完成。R2候选18份源文件保留在分叉开发分支feat/commercial-film-method-handoff-2026-11-25，未安装、未启用，不直接合并。新产品/跨品类创意测试继续暂停。Project Sources未更新。最后核验：2026-11-28。 |
+| 商业产品短剧创作方法研究与实战｜商业短片内容策划 | ChatGPT Project：商业产品短剧创作方法研究与实战；沿用共享治理仓库，不代表项目专属业务仓库 | COMMERCIAL-FILM-CONTENT-001 | 商业目标、受众洞察、品牌/产品价值、创意概念、故事结构、人物关系、文案/旁白/对白/字幕、产品商业整合及AV Script，向独立导演制作Task交付 | REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / SOURCE_IDENTITY_VERIFIED / FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE / P1_PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED。规范Task入口：tasks/COMMERCIAL-FILM-CONTENT-001/README.md；最新交接R23 / Stage28。用户已重新附加原片，SHA与Mac源文件一致；已完成4fps全时长顺序视觉抽样418帧及42个原尺寸关键帧检查。修正老友重逢/拍照段的过度推断，并确认约61.75秒软管挤膏动作明确可见。但R2规定抽帧/联系表不等于连续完整观看，当前工具链无法连续播放给模型，P1仍未通过。R2候选18份源文件保留在分叉开发分支feat/commercial-film-method-handoff-2026-11-25，未安装、未启用，不直接合并。新产品/跨品类创意测试继续暂停。Project Sources未更新。最后核验：2026-11-28。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
 | AI自动剪辑｜专业 Skill 与真实商业影片实战验证 | ChatGPT Project：AI自动剪辑项目；本地工作区：`/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目`；共享治理归档仓库，不代表业务代码仓库 | `AI-AUTO-EDIT-V2-001`（PROVISIONAL，待用户确认） | 专业剪辑 Skill 整合、成熟方案复用、真实完整商业影片端到端实战验证 | HANDOFF_R01_CREATED：2026-11-24；Skill Professional Edition 1.0 文档已整合，尚未完成完整真实影片实战验收；十周年盛典素材为待授权分析的商业基准候选。快照：`GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md`；阶段：`STAGE_RECORD_AI-AUTO-EDIT-V2-001_2026-11-24_01_BASELINE_RESET_AND_COMMERCIAL_BENCHMARK_DISCOVERY.md`。 |
 | 匠心Talk｜Bot与n8n团队建设与能力升级 |
