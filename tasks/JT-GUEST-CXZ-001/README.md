@@ -41,7 +41,11 @@ PR合并前，main正式注册仍为PENDING。
 - `deliverables/陈溪竹正式采访导演执行稿_V2.1.md`：当前二审修订版，PROPOSED / REVIEW_REQUIRED；完整正文作为本会话附件交付，GitHub正文文件NOT SYNCED
 - `notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md`：V2.0重构增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_06_INTERVIEW_DIRECTOR_SCRIPT_V2.0.md`：Stage06阶段记录
-- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R06.md`：最新交接快照\n- Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R06.md`：历史交接快照（保留）
+- `notes/2026-11-28_07_INTERVIEW_SCRIPT_V2.1_EDITORIAL_REVIEW.md`：V2.1总编二审增量纪要
+- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_07_V2.1_EDITORIAL_REVIEW.md`：Stage07阶段记录
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R07.md`：最新交接快照
+- Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
 - `notes/2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
