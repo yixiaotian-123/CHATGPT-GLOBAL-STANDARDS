@@ -1,3 +1,23 @@
+## 1.50.2 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 uploaded-source visual review)
+
+### Added
+- P1 R0.2 research note, Stage28, R23 handoff and R23 new-chat package.
+
+### Verified
+- User reattached `stodownload(1).mp4`; SHA-256 exactly matches the original Mac source: f4aa837e777e80ff0a7ab25358e67c124c098999670c43f9bd595f494d430635.
+- ffprobe confirms H.264, 720×1280, 24fps, 104.416667 sec; AAC 44.1kHz stereo.
+- Reviewed 418 sequential visual samples at 4fps, 17 contact sheets and 42 full-resolution key frames.
+- Corrected the earlier overstatement that the wife refused the reunion photo; the visible material supports reunion and phone-photo actions, but not a confirmed refusal.
+- Confirmed a complete visible dispensing action at approximately 61.75 sec: white cream exits the tube and lands on the fingertip.
+- Updated the provisional Sequence map to nine segments and corrected the R2 Task pointers.
+
+### Status / Next
+- Strict P1 remains PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED. R2 explicitly states that extracted frames/contact sheets cannot replace continuous full viewing; the current toolchain can decode frames but cannot play the full 104-second video continuously to the model.
+- P2/P3/P4/P5/P6 remain pending. Whisper Medium ASR is only a machine draft; no manual listening or full sound review has occurred.
+- R2 remains not installed/not enabled; product/cross-category tests remain paused; Project Sources unchanged.
+
+---
+
 ## 1.50.1 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 P1 partial visual and ASR review)
 
 ### Added
