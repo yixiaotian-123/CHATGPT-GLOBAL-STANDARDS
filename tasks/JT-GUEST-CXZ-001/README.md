@@ -5,7 +5,7 @@
 - 任务名称：第四位嘉宾陈溪竹采访与人物内容制作
 - 嘉宾：陈溪竹
 - 嘉宾序号：第四位
-- 状态：TURNING_POINT_RESEARCH / FOLLOWUP_QUESTION_TREE / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / REGISTRATION_PR_PENDING
+- 状态：FIELD_CARD_V1.0_PROPOSED / REVIEW_REQUIRED / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / REGISTRATION_PR_PENDING
 - 初始化日期：2026-11-27
 - 原对话标题：NOT_PROVIDED
 
@@ -15,7 +15,7 @@
 
 ## 当前阶段
 
-**补访已取消（用户明确无法安排）；已完成无补访案头研究与正式采访策划V0.2草案；人物核心故事尚未确定。**
+**补访已取消；无补访案头研究与正式采访策划V0.2已完成；正式采访现场手卡V1.0已形成，状态PROPOSED / REVIEW_REQUIRED；人物核心故事尚未确定。**
 
 本轮重新读取录音文字稿全文和三页PDF扫描图，按《匠心Talk人物故事策划与编剧方法V0.1.2》整理角色责任时间线、三条驱动力不同的研究路线、补访问题树、事实证据表及候选影像清单。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访大纲、拍摄、脚本和后期制作均未开始。
 
@@ -35,7 +35,7 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
 - `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（历史版本，未执行，保留）
-- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）
+- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（PROPOSED / REVIEW_REQUIRED）
 - `notes/2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
@@ -45,7 +45,7 @@ PR合并前，main正式注册仍为PENDING。
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R03.md`：定向补访策划阶段交接快照（历史保留）
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_04_NO_FOLLOWUP_RESEARCH_AND_INTERVIEW_PLAN_V0.2.md`：无补访研究与正式采访策划阶段记录
-- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R04.md`：无补访研究与正式采访策划交接快照
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R04.md`：无补访研究与正式采访策划交接快照\n- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_05_FORMAL_INTERVIEW_FIELD_CARD_V1.0.md`：正式采访现场手卡V1.0阶段记录\n- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R05.md`：正式采访现场手卡V1.0交接快照\n- `notes/2026-11-28_05_FORMAL_INTERVIEW_FIELD_CARD_V1.0.md`：本轮正式采访现场手卡增量纪要
 - `notes/2026-11-28_04_NO_FOLLOWUP_RESEARCH_AND_INTERVIEW_PLAN_V0.2.md`：无补访决策与公开来源研究纪要
 
 ## 当前状态和证据
@@ -85,13 +85,11 @@ PR合并前，main正式注册仍为PENDING。
 
 ## 下一步
 
-1. 补访厘清2019—2023年陈溪竹在莲香楼中的职责、权限、股权及风险承担。
-2. 深挖2023年厦门门店决策：谁提出、为什么做、具体承担什么、遇到什么问题、作出什么带代价选择。
-3. 回溯2016年退出股权及福建市场合作，判断合作结构和个人自主权如何变化。
-4. 单独核实敬老宴和疫情送餐，取得具体事件与影像证据。
-5. 通过一个真实产品质量事件判断她是否拥有实际产品决策权。
-6. 补充开业日期、企业主体、股权和授权文件。
-7. 证据充分后再提出至少两条驱动力互斥的正式创意路线；未获审定前不写完整脚本。
+1. 用户审阅正式采访现场手卡V1.0，重点确认问题顺序、P0清单和现场表达。
+2. 用户确认后按实际情况补齐采访日期、地点、采访者/场记和现场安排；不再安排嘉宾额外补访。
+3. 正式采访中完成2019—2023个人角色、厦门项目决策边界、真实经营事件、匠心标准及第二家门店最新状态的核实。
+4. 正式采访后依据真实回答重新判断人物故事路线；如未获得带代价选择，明确标记缺失，不虚构冲突。
+5. 再分别策划两条不同主题的网络内容和一条高端人物视频。
 
 不得将2012年集团湖北菜项目写成陈溪竹独立经营；不得把莲香楼品牌历史直接写成陈溪竹个人历史；不得把广州涉诉主体与厦门经营主体混同。
 
@@ -113,3 +111,15 @@ PR合并前，main正式注册仍为PENDING。
 - 原音逐句听校仍BLOCKED（当前环境无可用ASR/回放工具）。
 - 最新交接：R04；最新阶段记录：Stage04。
 - PR #16：OPEN / NOT MERGED；任务仍仅存在于任务分支，main尚未正式登记。
+
+
+## 最新阶段状态｜2026-11-28｜Stage05 / R05
+
+- 用户明确无法安排额外补访；当前不再以补访为前置条件。
+- 无补访人物研究与正式采访策划V0.2保留为PROPOSED。
+- 正式采访现场手卡V1.0已完成，状态PROPOSED / REVIEW_REQUIRED；Markdown已同步到任务分支及Library。
+- PDF打印版为9页A4，保存在当前会话生成文件区；Mac镜像状态未核验。
+- 人物故事路线仍NOT LOCKED；采访尚未进行。
+- 原音逐句听校仍BLOCKED；2019—2023个人角色、厦门项目权责、开业节点差异和第二家门店最新状态待正式采访核实。
+- 最新交接：R05；最新阶段记录：Stage05。
+- PR #16仍OPEN / NOT MERGED；main正式登记仍待合并。
