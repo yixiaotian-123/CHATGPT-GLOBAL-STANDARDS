@@ -1,3 +1,25 @@
+## 1.50.5 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 local multimodal P1 alternative review)
+
+### Verified
+- Mac local Ollama 0.40.18 has Qwen3-VL 4B/8B models; FFmpeg and Whisper are available. ChatGPT desktop app and built-in microphone are installed.
+- The source video SHA-256 remains verified against the Mac original.
+- Extracted 209 ordered frames at 2fps and completed 27 local Qwen3-VL 4B batches in 625.7 seconds. Local report: `/tmp/p1_qwen_full_review/visual_review_2fps.md`.
+- Existing local Whisper output contains 31 Chinese time-coded segments; organized report: `/tmp/p1_qwen_full_review/audio_transcript.md`.
+- Tested 8 timestamped frames / 4 seconds through the local Ollama images array; inference returned an action-progression description.
+
+### Evidence limits
+- The Ollama request used timestamped image arrays, not native MP4 video input or literal continuous playback. Qwen observations remain INFERRED and require cross-checking.
+- Whisper is ASR, not manual audio listening; music, ambience, SFX, tone and speaker attribution remain pending.
+- Product tube text was read inconsistently by the 4B model (SHUIMI/SHUMEI and Chinese text variants); high-resolution verification remains pending.
+- Strict P1 continuous-viewing acceptance remains NOT PASSED. Mac ChatGPT Desktop Voice Live plus QuickTime speaker output and built-in microphone is a proposed audio-listening path, not yet tested.
+
+### Next
+- User does not need mobile playback. Test Mac Desktop Voice Live for actual audio listening; high-resolution verify product label and key use actions; cross-check local VLM report against original 42 keyframes, 36-shot workbook and ASR timecodes.
+- Do not advance to P2 or mark P1 passed until the strict gate is satisfied or the user explicitly approves an alternative acceptance criterion.
+- R2 remains uninstalled/disabled; product/cross-category tests paused; Project Sources unchanged.
+
+---
+
 ## 1.50.4 — 2026-11-28 (GLOBAL-HANDOFF-OPS-001 final Project rollout gate revalidation)
 
 ### Verified
