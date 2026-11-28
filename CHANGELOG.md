@@ -1,3 +1,19 @@
+## 1.50.6 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 Mac Remote timeout and mirror status)
+
+### Verified
+- After the local Qwen3-VL full-duration review completed, subsequent Remote calls for high-resolution frame extraction/OCR and process inspection timed out with no response from the device.
+- Device listing still showed Online but Last seen 12m ago; no result was returned for the later short recovery check.
+- Added Task note: `tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-28-P1-Mac-Remote-timeout-and-mirror-status.md`.
+
+### Status / Next
+- High-resolution product-label verification and Ollama model unload status are UNVERIFIED.
+- Temporary visual/audio reports were read successfully earlier but were not copied to permanent Task storage.
+- Mac AUTO-MIRROR last verified at the R24-stage HEAD e51104c34a35685a34b0aae5a489287392a84f41 and is NOT SYNCED to current GitHub main.
+- Restore Remote response, verify temporary files, copy reports only after user-authorized path checks, and then run the existing authoritative mirror sync.
+- No original video, Project Sources, R2, V0.1, or other Task files were changed.
+
+---
+
 ## 1.50.5 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 local multimodal P1 alternative review)
 
 ### Verified
