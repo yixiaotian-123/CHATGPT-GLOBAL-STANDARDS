@@ -93,16 +93,16 @@
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "project": "商业产品短剧创作方法研究与实战",
       "task_name": "商业短片内容框架、商业目标、故事策划与文案创作",
-      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_CANDIDATE_STATIC_AND_METADATA_VALIDATED_P1_PARTIAL_PULL_REVIEW_WAITING_CURRENT_CHAT_VIDEO_ATTACHMENT_FOR_FULL_VIEW_P2_P3_P5_P6_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED",
+      "status": "REGISTERED_R2_SKILL_UPGRADE_ACTIVE_CANDIDATE_STATIC_AND_METADATA_VALIDATED_SOURCE_IDENTITY_VERIFIED_FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE_P1_PARTIAL_PULL_REVIEW_FULL_CONTINUOUS_VIEW_NOT_COMPLETED_P2_P3_P4_P5_P6_PENDING_RUNTIME_NOT_VALIDATED_PRODUCT_TEST_PAUSED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/COMMERCIAL-FILM-CONTENT-001/",
-      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R22.md",
-      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_27_P1_PARTIAL_VISUAL_AND_ASR_REVIEW.md",
-      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R22.md",
+      "latest_snapshot": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md",
+      "latest_stage": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_28_P1_UPLOADED_SOURCE_VISUAL_REVIEW.md",
+      "latest_new_chat_package": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md",
       "archive_branch": "main",
       "legacy_development_branch": "feat/commercial-film-method-handoff-2026-11-25",
-      "notes": "R2 upgrade reactivated 2026-11-28. Candidate 18/18 SHA matched, static and metadata validated; not runtime validated/installed/enabled. P1 partial review completed: 1fps full-duration frame sampling, V1.0 workbook 36-shot table reread, Whisper Medium 31-segment ASR draft. Under R2 P1 rules, sampling/ASR is not continuous full viewing or manual audio review. Original video exists on Mac but is not attached to current chat; awaiting user attachment to complete P1. Then P2, P3, P5, P6. New-product/cross-category tests paused. Preserve V0.1/R1/original V0.2/R0.2.1 and legacy branch; no destructive Git operations. Project Sources unchanged."
+      "notes": "R2 upgrade active. Candidate 18/18 SHA matched, static and metadata validated; not runtime validated/installed/enabled. Original video reattached as stodownload(1).mp4; SHA-256 matches Mac source exactly. 4fps sequential visual sampling (418 frames), 17 contact sheets and 42 full-resolution key frames reviewed. Corrected old-friend reunion/photo inference; confirmed tube dispensing white cream onto fingertip at ~61.75s. Strict P1 remains partial because frame sampling/contact sheets do not replace continuous full viewing, and current toolchain cannot play the full 104s video continuously to the model. Earlier Whisper Medium 31-segment ASR is not manually checked and not a P5 audio review. P2/P3/P4/P5/P6 pending. New-product/cross-category tests paused. Preserve V0.1/R1/original V0.2/R0.2.1 and legacy branch; no destructive Git operations. Project Sources unchanged."
     },
     {
       "task_id": "JT-METHOD-INTERVIEW-001",
