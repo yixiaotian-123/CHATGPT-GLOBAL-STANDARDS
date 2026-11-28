@@ -31,3 +31,12 @@ Preserve other Tasks, historical snapshots and backups, frozen GLOBAL_STANDARDS.
 - GitHub app global installation and app-specific Allow all actions: VERIFIED.
 - Existing Project instruction deployment: not globally accepted; use the rollout inventory in the note. Do not claim account-wide completion without per-Project settings and fresh-chat evidence.
 - Full-account native ChatGPT background event capture: NOT IMPLEMENTED.
+
+## Latest final-gate revalidation｜2026-11-28
+
+- Latest append-only audit: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-28-final-acceptance-gate-and-execution-decision-30.md` — Blob `ede59da00e3b220e589d2c0bae2b3f58826b4c50`.
+- Audit Commit: `1aea1b89ef1fbfca5d40d26e41c5128d2f9e5ab9`.
+- Current main and Mac AUTO-MIRROR HEAD/origin/main: `1aea1b89ef1fbfca5d40d26e41c5128d2f9e5ab9`; branch main; worktree clean; guarded sync exit 0 at 2026-11-28 21:04:01 +0800.
+- Current Project active-chat GitHub read/write/read-back: VERIFIED.
+- Existing native Project Instructions rollout and independent fresh-chat acceptance: NOT COMPLETE / UNVERIFIED. The current runtime has no supported native Project-settings editor; ChatGPT page access was explicitly denied by the browser host. Do not bypass that denial.
+- Unified module and new-Project onboarding template are already in GitHub main. Do not repeat GitHub/Mac infrastructure tests. Do not claim account-wide Project rollout complete until each Project's native Instructions and fresh-chat GitHub read/write acceptance are verified.
