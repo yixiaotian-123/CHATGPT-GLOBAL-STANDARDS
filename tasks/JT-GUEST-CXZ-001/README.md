@@ -5,7 +5,7 @@
 - 任务名称：第四位嘉宾陈溪竹采访与人物内容制作
 - 嘉宾：陈溪竹
 - 嘉宾序号：第四位
-- 状态：FIELD_CARD_V1.0_PROPOSED / REVIEW_REQUIRED / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / REGISTRATION_PR_PENDING
+- 状态：INTERVIEW_DIRECTOR_SCRIPT_V2.0_PROPOSED / REVIEW_REQUIRED / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / V2_FULL_SOURCE_NOT_SYNCED / REGISTRATION_PR_PENDING
 - 初始化日期：2026-11-27
 - 原对话标题：NOT_PROVIDED
 
@@ -15,9 +15,9 @@
 
 ## 当前阶段
 
-**补访已取消；无补访案头研究与正式采访策划V0.2已完成；正式采访现场手卡V1.0已形成，状态PROPOSED / REVIEW_REQUIRED；人物核心故事尚未确定。**
+**补访已取消；无补访案头研究V0.2已完成；V1.0现场手卡保留为历史版本；正式采访导演执行稿V2.0已形成，状态PROPOSED / REVIEW_REQUIRED；人物核心故事尚未确定。**
 
-本轮已完成无补访案头研究V0.2和正式采访现场手卡V1.0（PROPOSED / REVIEW_REQUIRED）。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访、拍摄、脚本和后期制作均未开始。
+本轮已完成无补访案头研究V0.2、V1.0现场手卡及V2.0导演执行稿重构。V2.0完整Markdown/PDF作为本会话生成附件交付，13页A4 PDF已核验；完整正文尚未写入GitHub，状态NOT SYNCED。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访、拍摄、脚本和后期制作均未开始。
 
 ## 任务身份依据
 
@@ -35,7 +35,11 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
 - `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（历史版本，未执行，保留）
-- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（PROPOSED / REVIEW_REQUIRED）\n- Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
+- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（历史版本，PROPOSED / REVIEW_REQUIRED）
+- `deliverables/陈溪竹正式采访导演执行稿_V2.0.md`：完整正文当前作为会话附件交付，GitHub正文文件NOT SYNCED；V2.0设计与阶段结论见notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md
+- `notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md`：V2.0重构增量纪要
+- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_06_INTERVIEW_DIRECTOR_SCRIPT_V2.0.md`：Stage06阶段记录
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R06.md`：最新交接快照\n- Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
 - `notes/2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
@@ -69,7 +73,7 @@ PR合并前，main正式注册仍为PENDING。
 - 敬老宴及疫情送餐：SOURCE_REPORTED，事件细节待核
 - 人物故事路线：PROPOSED / NOT LOCKED
 - 带代价选择事件：NOT FOUND / NEEDS FOLLOW-UP
-- 正式采访现场手卡V1.0：PROPOSED / REVIEW_REQUIRED\n- 正式采访：NOT STARTED
+- 正式采访现场手卡V1.0：历史版本，保留\n- 正式采访导演执行稿V2.0：PROPOSED / REVIEW_REQUIRED；完整正文GitHub源文件NOT SYNCED\n- 正式采访：NOT STARTED
 - 拍摄与成片：NOT STARTED
 
 ## 当前核心人物研究问题
@@ -123,3 +127,16 @@ PR合并前，main正式注册仍为PENDING。
 - 原音逐句听校仍BLOCKED；2019—2023个人角色、厦门项目权责、开业节点差异和第二家门店最新状态待正式采访核实。
 - 最新交接：R05；最新阶段记录：Stage05。
 - PR #16仍OPEN / NOT MERGED；main正式登记仍待合并。
+
+
+## 最新阶段状态｜2026-11-28｜Stage06 / R06
+
+- 用户认为V1.0现场手卡质量不足，要求继续优化升级。
+- 已重新读取V0.2人物研究、栏目采访方法V0.2、人物故事方法V0.1.2、65分钟初访文字稿、三页个人资料PDF及雷旭手卡。
+- V1.0复核发现：A/B/C分类被近似当成章节，人物主线牵引不足，初访具体经营场景利用不足，未充分适配嘉宾自然表达偏好。
+- 已形成正式采访导演执行稿V2.0，状态PROPOSED / REVIEW_REQUIRED；文件在本会话附件中，PDF 13页A4并已核验；完整正文未写入GitHub，NOT SYNCED。
+- 本轮GitHub新增Note06、Stage06、R06并写后回读；README已更新。
+- V2.0主线候选：从品牌营销到餐饮经营；采访顺序为当下门店、职业角色变化、厦门项目责任与事件、产品标准、顾客体验、经营现实与未来、人物收束。
+- 人物故事仍NOT_LOCKED；原音逐句听校BLOCKED；正式采访未开始。
+- PR #16仍OPEN / NOT MERGED；main未修改；Mac镜像和Project Sources未核验。
+- 最新交接：R06；最新阶段：Stage06。
