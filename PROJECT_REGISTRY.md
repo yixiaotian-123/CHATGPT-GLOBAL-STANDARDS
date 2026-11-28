@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.25  
+**版本：** 1.4.26  
 **更新日期：** 2026-11-28
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -37,3 +37,14 @@
 3. 任务登记应包含目标、所属项目、状态、交接路径和最后验证时间。
 4. 不因同一 Project 中的多个聊天而合并任务。
 5. 不因仓库创建而推断 ChatGPT Project Sources 已部署。
+
+## Latest final acceptance audit｜2026-11-28
+
+- Task: `GLOBAL-HANDOFF-OPS-001`.
+- Latest audit note: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-28-final-acceptance-gate-and-execution-decision-30.md` — Blob `ede59da00e3b220e589d2c0bae2b3f58826b4c50`.
+- Unified inheritance module and onboarding template are present in GitHub main.
+- Current Project active-chat GitHub dynamic read/write/read-back is VERIFIED.
+- Existing Project native Instructions rollout remains NOT COMPLETE; the known Project matrix above remains the acceptance inventory, not proof of full account coverage.
+- Independent fresh-chat acceptance for existing and newly created Projects remains UNVERIFIED.
+- Full-account background capture of native ChatGPT conversations remains NOT IMPLEMENTED.
+- No Project settings or Project Sources were changed during the final-gate revalidation.
