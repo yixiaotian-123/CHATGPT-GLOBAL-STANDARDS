@@ -1,3 +1,19 @@
+## 1.50.3 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 P1 continuous viewing path check)
+
+### Verified
+- Mac Remote device online; macOS environment confirmed.
+- Original source at `/Users/jitaji/Downloads/stodownload.mp4` matches the uploaded source SHA-256: f4aa837e777e80ff0a7ab25358e67c124c098999670c43f9bd595f494d430635.
+- QuickTime Player opened the original source and was queried at currentTime=0.0, playing=false (paused at start).
+- Current Remote tool surface provides file/terminal/process operations, not a live display/audio stream; no continuous playback was viewed or heard in this turn.
+
+### Status / Next
+- Added P1 path-check note, Stage29, R24 handoff and R24 new-chat package.
+- Strict P1 remains PARTIAL_PULL_REVIEW / BLOCKED_WAITING_USER_ADVANCED_VOICE_VIDEO_OR_SCREEN_SHARE.
+- If available, user-side mobile Advanced Voice can share live video/screen; Live mode does not support live video or screen sharing. The user must play the source continuously from 0:00 to end and leave a reviewable observation record in the same chat.
+- Do not substitute more frame sampling, GIF/contact sheets, OCR or ASR for continuous viewing. P2–P6 remain pending; R2 is not installed/enabled; product/cross-category tests remain paused; Project Sources unchanged.
+
+---
+
 ## 1.50.2 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 uploaded-source visual review)
 
 ### Added
