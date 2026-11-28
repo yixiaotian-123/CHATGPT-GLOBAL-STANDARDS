@@ -1,3 +1,22 @@
+## 1.50.9 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 HQ curated index refresh acceptance)
+
+### Verified
+- Created dated pre-write backup: `历史版本保留/2026-11-28_before-R27-Stage32-HQ-refresh` for root Registry, Changelog, task index and Task README/local index.
+- Updated HQ canonical root PROJECT_REGISTRY.md and CHANGELOG.md from AUTO-MIRROR; exact Git Blob SHA matches verified.
+- Updated Task README from AUTO-MIRROR; exact Git Blob SHA match verified.
+- Copied R27 handoff, Stage32, R27 new-chat package and A/D research note; exact Git Blob SHA matches verified.
+- Updated root task index and Task local index; read-back confirms R27/Stage32 pointers and a single COMMERCIAL-FILM-CONTENT-001 navigation row.
+- Preserved the customized HQ root README because it differs from the GitHub repository README; no overwrite.
+- P1 artifact archive contains Qwen/Whisper reports and A/B/C/D derivatives; B/C 16 files and A/D 13 files SHA-256 verified.
+
+### Boundaries
+- Project Sources were not changed.
+- The note and this changelog entry were added after the previously verified Mac mirror HEAD; the existing AUTO-MIRROR script must be run again after this GitHub update and HEAD/origin/clean checked.
+- Strict P1 continuous viewing remains NOT PASSED; manual audio listening remains pending; P5 is PARTIAL.
+- R2 remains uninstalled/disabled; new-product tests remain paused.
+
+---
+
 ## 1.50.8 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 Stage32 A/D measurements and HQ sync)
 
 ### Verified
