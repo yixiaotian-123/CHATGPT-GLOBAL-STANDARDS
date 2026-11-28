@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.18  
+**版本：** 1.4.19  
 **更新日期：** 2026-11-28
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -14,7 +14,7 @@
 | 匠心Talk｜雷旭第三位嘉宾采访与人物内容制作 | ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级 | `JT-GUEST-LX-001` | 第三位嘉宾独立任务；人物研究、事实核验、正式采访策划与拍摄筹备 | FORMAL_INTERVIEW_OUTLINE_V1_2_DRAFT_READY：2026-11-24；两份录音转写与人物故事策划编剧方法V0.1.2已用于V1.2专业审稿；14个主问题、三条候选故事路线；V1.2待用户审定。R08快照及阶段记录08已归档。拍摄安排仍待落实。 |
 | 汝山明｜李可明创始人IP与商业增长 | ChatGPT Project：当前可读取Project-backed Sources（本轮已读取02/03/04/05核心文件；完整Sources清单未审计）；Library：`/汝山明｜李可明创始人IP与商业增长`；暂无独立项目仓库 | `RSM-FOUNDER-IP-001` | 李可明真实人物价值、汝山明品牌、客户信任与多业务商业转化研究 | 第二阶段北京市场与「汝醉」案例研究V0.1-R1已完成；创始人深度访谈提纲V0.1-R1已创建并回读，实际访谈尚未进行；当前客户购买路径与经营数据待验证。最新交接：Library `RSM-FOUNDER-IP-001_交接快照_2026-11-15_R1.md`；最新阶段报告：Library `RSM-FOUNDER-IP-001_第二阶段_北京市场与汝醉商业案例研究_V0.1-R1(1).md`；访谈提纲：Library `RSM-FOUNDER-IP-001_李可明创始人深度访谈提纲_V0.1-R1.md` 2026-11-24已完成GitHub显式增量归档（VERIFIED）：内容战略与制作兑现底线快照 `GLOBAL_HANDOFF_RSM-FOUNDER-IP-001_2026-11-24_R01.md`；阶段记录 `STAGE_RECORD_RSM-FOUNDER-IP-001_2026-11-24_01_CONTENT_STRATEGY_HANDOFF_AND_GITHUB_ARCHIVE.md`。当前优先品牌号内容差异化证据矩阵（PROPOSED/尚未完成）；2026-11-12历史交接仍保留。未验证Mac/Project Sources同步与实时后台同步。 |
 
-| AI影视专业 Skill 体系建设｜AI影视专业拉片与创作研究系统 | ChatGPT Project：AI影视专业 Skill 体系建设；共享治理仓库，暂未创建独立代码仓库 | `AIFILM-ANALYSIS-001` | 既有影视作品证据化拉片、完整视听分析、创作设计还原与专业方法研究 | ACTIVE / SCOPE_CONFIRMED / REUSE_AUDIT_IN_PROGRESS / METHOD_RESEARCH_IN_PROGRESS / CALIBRATION_PILOT_STARTED / IMPLEMENTATION_NOT_STARTED。用户自制样片资产表已读取；本地媒体链路已部分验证；尚未完成完整逐镜头拉片，未选择最终基准作品，未创建新Skill。最新记录：`tasks/AIFILM-ANALYSIS-001/notes/2026-11-28_FIRST_EXECUTION_REUSE_AND_CALIBRATION.md`；交接：`tasks/AIFILM-ANALYSIS-001/snapshots/HANDOFF_2026-11-27_R03_EXECUTION_COMMITMENT.md`。与 AIFILM-SKILL-001、AIVP-AGENT-001及其他商业短片/个人IP任务独立。 |
+| AI影视专业 Skill 体系建设｜AI影视专业拉片与创作研究系统 | ChatGPT Project：AI影视专业 Skill 体系建设；共享治理仓库，暂未创建独立代码仓库 | `AIFILM-ANALYSIS-001` | 既有影视作品证据化拉片、完整视听分析、创作设计还原与专业方法研究 | ACTIVE / SCOPE_CONFIRMED / FIRST_SHOT_BOUNDARY_AUDIT_COMPLETE / DIALOGUE_PASS1_COMPLETE / FULL_VISUAL_SOUND_ANALYSIS_IN_PROGRESS / IMPLEMENTATION_NOT_STARTED。104.416667秒画面流完成首轮切点复核：32个确认硬切、33个镜头；0.20阈值39个候选中7个为运动/遮挡误报，0.15补充候选未发现新增硬切。ASR与字幕逐帧交叉校正出首轮对白；中文词级时间戳不可靠，声音非对白事件尚未完成听审。尚未创建新Skill。最新记录：`tasks/AIFILM-ANALYSIS-001/notes/2026-11-28_SHOT_BOUNDARY_DIALOGUE_AUDIT_PASS1.md`；交接：`tasks/AIFILM-ANALYSIS-001/snapshots/HANDOFF_2026-11-28_R04_SHOT_BOUNDARY_AUDIT.md`。与 AIFILM-SKILL-001、AIVP-AGENT-001及其他商业短片/个人IP任务独立。 |
 
 ## 注册规则
 
