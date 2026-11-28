@@ -5,7 +5,7 @@
 - 任务名称：第四位嘉宾陈溪竹采访与人物内容制作
 - 嘉宾：陈溪竹
 - 嘉宾序号：第四位
-- 状态：INTERVIEW_DIRECTOR_SCRIPT_V2.0_PROPOSED / REVIEW_REQUIRED / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / V2_FULL_SOURCE_NOT_SYNCED / REGISTRATION_PR_PENDING
+- 状态：INTERVIEW_DIRECTOR_SCRIPT_V2.1_PROPOSED / REVIEW_REQUIRED / STORY_NOT_LOCKED / AUDIO_LISTENING_BLOCKED / V2.1_FULL_SOURCE_NOT_SYNCED / REGISTRATION_PR_PENDING
 - 初始化日期：2026-11-27
 - 原对话标题：NOT_PROVIDED
 
@@ -15,9 +15,9 @@
 
 ## 当前阶段
 
-**补访已取消；无补访案头研究V0.2已完成；V1.0现场手卡保留为历史版本；正式采访导演执行稿V2.0已形成，状态PROPOSED / REVIEW_REQUIRED；人物核心故事尚未确定。**
+**补访已取消；无补访案头研究V0.2已完成；V1.0与V2.0保留为历史版本；正式采访导演执行稿V2.1已形成，状态PROPOSED / REVIEW_REQUIRED；人物核心故事尚未确定。**
 
-本轮已完成无补访案头研究V0.2、V1.0现场手卡及V2.0导演执行稿重构。V2.0完整Markdown/PDF作为本会话生成附件交付，13页A4 PDF已核验；完整正文尚未写入GitHub，状态NOT SYNCED。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访、拍摄、脚本和后期制作均未开始。
+本轮已完成无补访案头研究V0.2、V1.0现场手卡、V2.0结构重构及V2.1总编二审修订。V2.1完整Markdown/PDF作为本会话生成附件交付，13页A4 PDF已核验；完整正文尚未写入GitHub，状态NOT SYNCED。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访、拍摄、脚本和后期制作均未开始。
 
 ## 任务身份依据
 
@@ -140,3 +140,15 @@ PR合并前，main正式注册仍为PENDING。
 - 人物故事仍NOT_LOCKED；原音逐句听校BLOCKED；正式采访未开始。
 - PR #16仍OPEN / NOT MERGED；main未修改；Mac镜像和Project Sources未核验。
 - 最新交接：R06；最新阶段：Stage06。
+
+
+## 最新阶段状态｜2026-11-28｜Stage07 / R07
+
+- 用户要求执行V2.0审阅后的下一步，由GPT独立完成总编二审和定向修订。
+- V2.0二审发现：主线措辞易预设角色转型；职业时间线过长；初访具体现场和经营事件利用不足；问题字段未完全覆盖栏目V0.2要求。
+- 已形成V2.1《陈溪竹正式采访导演执行稿》，状态PROPOSED / REVIEW_REQUIRED；13个核心问题，PDF 13页A4并已核验。
+- V2.1完整Markdown/PDF保存在本会话生成附件，尚未同步GitHub，状态NOT SYNCED。
+- V2.1将“角色与责任变化”设为优先验证路线，将“产品标准”和“品牌表达与授权边界”保留为候选，不冻结成片路线。
+- 原音逐句听校仍BLOCKED；2019/2023个人角色、厦门门店实际决策权和责任仍待核实；第二家门店最新进展待正式采访更新。
+- 最新交接：R07；最新阶段：Stage07。
+- PR #16仍OPEN / NOT MERGED；main未修改。
