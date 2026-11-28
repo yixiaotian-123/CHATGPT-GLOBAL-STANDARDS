@@ -7,10 +7,10 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / SOURCE_IDENTITY_VERIFIED / FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE / P1_PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md (Blob ffae4d7b4714da86ee4693774f9ab3f9609a913e; Commit 4bad7fcd1b169c1f2232ae1e92ba4f4be11917f5)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_28_P1_UPLOADED_SOURCE_VISUAL_REVIEW.md (Blob 15745d45b1c11c855e37e1253c4b63e2cec1b99a; Commit a2e45eecd389620f43ad3d4be21e32eb24f21e5f)
-- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md (Blob 2cf2bc95fa0ae53147dbc7062fc53c2a4dbe4eaf; Commit def60bc07fa0450214fe4ea723c6bc74c772a9ca)
+- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / SOURCE_IDENTITY_VERIFIED / FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE / P1_PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED / BLOCKED_WAITING_USER_ADVANCED_VOICE_VIDEO_OR_SCREEN_SHARE / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R24.md (Blob 89d3dfdecb38706bb048560700205acb03279261; Commit 75b080564a3a8c453fdfa2e7bfbeadf98f3c7e4b)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_29_P1_CONTINUOUS_VIEW_PATH_CHECK.md (Blob 8f7cf2ea842c0f0b5e75d0c115249ff816699e5f; Commit b71573a90d312d4cda47113d02994f316ce60f15)
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R24.md (Blob 57a3128d0efb95876fe2d6912e360b5f9a850125; Commit a9a97b458ea42ad859178ead9f77f7c7f39e5e22)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
@@ -27,7 +27,7 @@
 - R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 - V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
 - R2候选18份源文件仍保存在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/。本次不迁移或修改这些源文件。
-- 用户于2026-11-28重新附加原始stodownload.mp4；SHA-256与Mac原片一致。已完成4fps全时长顺序视觉抽样（418帧）、42个原尺寸关键帧检查，修正9段Sequence初稿，并确认约61.75秒完整挤膏动作可见。但R2明确规定抽帧/联系表不能替代连续完整观看；当前工具链不能连续播放视频给模型，P1仍为PARTIAL_PULL_REVIEW。无需再次上传相同文件；需支持连续播放/屏幕共享的观看通道才能严格完成P1。新产品、新SKU和跨品类创意测试继续暂停。
+- 用户已重新附加原始stodownload.mp4；SHA-256与Mac原片一致。已完成4fps全时长顺序视觉抽样（418帧）、42个原尺寸关键帧检查，修正9段Sequence初稿，并确认约61.75秒挤膏动作可见。Stage29已核实Mac Remote在线、原片路径/哈希，并通过QuickTime打开原片且暂停在0.0秒。Remote工具没有实时屏幕流/音频回传，故P1仍为PARTIAL_PULL_REVIEW / BLOCKED_WAITING_USER_ADVANCED_VOICE_VIDEO_OR_SCREEN_SHARE。无需再次上传；用户需在移动端同一聊天使用旧版Advanced Voice视频/屏幕共享（若可用）完成连续播放。新产品、新SKU和跨品类创意测试继续暂停。
 - 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
 
 ## Conversation archive
