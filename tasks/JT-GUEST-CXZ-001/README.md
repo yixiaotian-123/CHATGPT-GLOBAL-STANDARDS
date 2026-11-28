@@ -17,7 +17,7 @@
 
 **补访已取消；无补访案头研究与正式采访策划V0.2已完成；正式采访现场手卡V1.0已形成，状态PROPOSED / REVIEW_REQUIRED；人物核心故事尚未确定。**
 
-本轮重新读取录音文字稿全文和三页PDF扫描图，按《匠心Talk人物故事策划与编剧方法V0.1.2》整理角色责任时间线、三条驱动力不同的研究路线、补访问题树、事实证据表及候选影像清单。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访大纲、拍摄、脚本和后期制作均未开始。
+本轮已完成无补访案头研究V0.2和正式采访现场手卡V1.0（PROPOSED / REVIEW_REQUIRED）。原始录音文件可读取并已核验技术元数据，但尚未完成逐句听校；当前环境无可用音频ASR/回放工具。正式采访、拍摄、脚本和后期制作均未开始。
 
 ## 任务身份依据
 
@@ -35,7 +35,7 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
 - `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（历史版本，未执行，保留）
-- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（PROPOSED / REVIEW_REQUIRED）
+- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（PROPOSED / REVIEW_REQUIRED）\n- Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
 - `notes/2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划增量纪要
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_01_INITIALIZATION_AND_SOURCE_AUDIT.md`：初始化阶段证据记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R00.md`：初始化交接快照（保留）
@@ -69,7 +69,7 @@ PR合并前，main正式注册仍为PENDING。
 - 敬老宴及疫情送餐：SOURCE_REPORTED，事件细节待核
 - 人物故事路线：PROPOSED / NOT LOCKED
 - 带代价选择事件：NOT FOUND / NEEDS FOLLOW-UP
-- 正式采访大纲：NOT STARTED
+- 正式采访现场手卡V1.0：PROPOSED / REVIEW_REQUIRED\n- 正式采访：NOT STARTED
 - 拍摄与成片：NOT STARTED
 
 ## 当前核心人物研究问题
@@ -101,7 +101,7 @@ PR合并前，main正式注册仍为PENDING。
 - main正式登记仍待PR合并。
 
 
-## 最新阶段状态｜2026-11-28
+## 历史阶段状态｜2026-11-28｜Stage04
 
 - 用户明确表示无法安排补访；后续不再以补访为前置条件。
 - 原定补访策划V0.1保留为历史版本，NOT EXECUTED / SUPERSEDED AS ACTIVE PLAN。
@@ -118,7 +118,7 @@ PR合并前，main正式注册仍为PENDING。
 - 用户明确无法安排额外补访；当前不再以补访为前置条件。
 - 无补访人物研究与正式采访策划V0.2保留为PROPOSED。
 - 正式采访现场手卡V1.0已完成，状态PROPOSED / REVIEW_REQUIRED；Markdown已同步到任务分支及Library。
-- PDF打印版为9页A4，保存在当前会话生成文件区；Mac镜像状态未核验。
+- PDF打印版为9页A4，已保存至个人Library；当前会话生成文件路径为 /mnt/data/JT-GUEST-CXZ-001_陈溪竹正式采访现场手卡_V1.0.pdf；Mac镜像状态未核验。
 - 人物故事路线仍NOT LOCKED；采访尚未进行。
 - 原音逐句听校仍BLOCKED；2019—2023个人角色、厦门项目权责、开业节点差异和第二家门店最新状态待正式采访核实。
 - 最新交接：R05；最新阶段记录：Stage05。
