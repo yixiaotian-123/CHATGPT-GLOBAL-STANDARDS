@@ -9,7 +9,7 @@
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
 - Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / SOURCE_IDENTITY_VERIFIED / FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE / P1_PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
 - Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md (Blob ffae4d7b4714da86ee4693774f9ab3f9609a913e; Commit 4bad7fcd1b169c1f2232ae1e92ba4f4be11917f5)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_28_P1_UPLOADED_SOURCE_VISUAL_REVIEW.md (Blob 15745d45b1c11c855e37e1253c4b63e2cec1b99a; Commit 0d... )
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_28_P1_UPLOADED_SOURCE_VISUAL_REVIEW.md (Blob 15745d45b1c11c855e37e1253c4b63e2cec1b99a; Commit b5c3c967b37ffe218c2be68887fc0814acc22d75)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R23.md (Blob 2cf2bc95fa0ae53147dbc7062fc53c2a4dbe4eaf; Commit def60bc07fa0450214fe4ea723c6bc74c772a9ca)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
