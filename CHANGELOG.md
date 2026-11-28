@@ -1,3 +1,27 @@
+## 1.50.7 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 Stage31 B/C dialogue and audio signal analysis)
+
+### Verified
+- Mac Remote is Online again; original source SHA-256 rechecked and unchanged.
+- User supplied the complete dialogue in this chat. A provisional dialogue master was aligned against 31 Whisper segments; wording is user-supplied, while Whisper timecodes are rough only and speaker identity is unverified.
+- B 40.0–55.9s and C 60.5–76.8s were extracted as PCM stereo 44.1kHz and measured with FFmpeg 8.0.1: EBU R128, astats, 0.5s RMS/peak/L/R correlation, spectrum/waveform and -45dB/0.2s silence threshold.
+- B: -15.2 LUFS / LRA 8.3 LU / overall RMS -18.01 dBFS; C: -16.3 LUFS / LRA 7.0 LU / overall RMS -19.13 dBFS.
+- B has a transient around 46.5–48.0s without ASR dialogue; C has a peak around 71.5–72.5s overlapping the “好看” line. Possible visual correlations are recorded as INFERRED only.
+
+### Evidence limits
+- Frequency spectra do not identify music, instruments, ambience, SFX or source; manual listening remains pending, P5 is PARTIAL.
+- B/C contain no silence events at the chosen -45dB / 0.20s threshold; this is not equivalent to no perceived quiet.
+- L/R level similarity does not prove identical stereo content; C window correlation is lower and includes negative windows.
+- True peak rounded to 0.0dBFS does not prove clipping.
+- Strict P1 continuous full-video viewing remains NOT PASSED. Qwen timestamped image arrays are not native MP4/continuous playback.
+
+### Next
+- Analyze A 0–13.5s and D 95–104.44s using the same method.
+- Complete real audio listening on Mac; verify B/C transients and sound sources.
+- Copy B/C derivatives and Qwen/Whisper reports to permanent HQ Task storage, SHA-verify, then check Mac AUTO-MIRROR pickup.
+- Keep new-product tests paused and R2 uninstalled/disabled.
+
+---
+
 ## 1.50.6 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 Mac Remote timeout and mirror status)
 
 ### Verified
