@@ -7,10 +7,10 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / R2_CANDIDATE_STATIC_AND_METADATA_VALIDATED / SOURCE_IDENTITY_VERIFIED / FULL_DURATION_VISUAL_REVIEW_OBSERVED_ONCE / P1_PARTIAL_PULL_REVIEW / FULL_CONTINUOUS_VIEW_NOT_COMPLETED / BLOCKED_WAITING_USER_ADVANCED_VOICE_VIDEO_OR_SCREEN_SHARE / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
-- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R24.md (Blob 89d3dfdecb38706bb048560700205acb03279261; Commit 75b080564a3a8c453fdfa2e7bfbeadf98f3c7e4b)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_29_P1_CONTINUOUS_VIEW_PATH_CHECK.md (Blob 8f7cf2ea842c0f0b5e75d0c115249ff816699e5f; Commit b71573a90d312d4cda47113d02994f316ce60f15)
-- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R24.md (Blob 57a3128d0efb95876fe2d6912e360b5f9a850125; Commit a9a97b458ea42ad859178ead9f77f7c7f39e5e22)
+- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / SOURCE_IDENTITY_VERIFIED / LOCAL_FULL_DURATION_VLM_REVIEW_COMPLETED_209_FRAMES_2FPS / ASR_31_SEGMENTS_AVAILABLE / STRICT_P1_CONTINUOUS_NOT_PASSED / MAC_VOICE_AUDIO_LISTEN_PENDING / PRODUCT_LABEL_HIGHRES_VERIFICATION_PENDING / P2_P3_P4_P5_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / PROJECT_SOURCES_NOT_UPDATED
+- Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R25.md (Blob 0d59973c598eaed2bc044d101c30a0b9d8093b08; Commit 5d9331022a50a50ac446ed243d382b5950c786c8)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_30_P1_LOCAL_MULTIMODAL_ALTERNATIVE_REVIEW.md (Blob 62d7c475d7be1a9cceb1d58258d5a892733d7ad6; Commit 000799b7c72c43a0e3af334dc211565d1047078c)
+- Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R25.md (Blob 44118c8864ed71546a5dd175129dd3c015409a0f; Commit c8f581bf00f74b63aefe41364811674193da164b)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
@@ -27,7 +27,7 @@
 - R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 - V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
 - R2候选18份源文件仍保存在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/。本次不迁移或修改这些源文件。
-- 用户已重新附加原始stodownload.mp4；SHA-256与Mac原片一致。已完成4fps全时长顺序视觉抽样（418帧）、42个原尺寸关键帧检查，修正9段Sequence初稿，并确认约61.75秒挤膏动作可见。Stage29已核实Mac Remote在线、原片路径/哈希，并通过QuickTime打开原片且暂停在0.0秒。Remote工具没有实时屏幕流/音频回传，故P1仍为PARTIAL_PULL_REVIEW / BLOCKED_WAITING_USER_ADVANCED_VOICE_VIDEO_OR_SCREEN_SHARE。无需再次上传；用户需在移动端同一聊天使用旧版Advanced Voice视频/屏幕共享（若可用）完成连续播放。新产品、新SKU和跨品类创意测试继续暂停。
+- 用户原片SHA-256与Mac原片一致。Stage30已在Mac本机用FFmpeg提取209帧（2fps），通过Ollama本地Qwen3-VL 4B分27批完成全时长时间码视觉分析，耗时625.7秒；报告位于/tmp/p1_qwen_full_review/visual_review_2fps.md（Mac本地临时路径，非GitHub附件）。本机Whisper已有中文31段时间码转写，整理报告位于/ tmp/p1_qwen_full_review/audio_transcript.md。Mac已安装ChatGPT桌面App并有内置麦克风，可作为Voice Live音轨听审路径。注意：Qwen输入为时间码图像序列而非原生MP4，输出属INFERRED；Whisper不是人工听审。因此严格P1连续观看仍NOT PASSED，音轨实际听审及产品管身高分辨率文字核验待完成。用户无需手机播放；可在Mac同一聊天用Voice Live听QuickTime外放音频。新产品、新SKU和跨品类创意测试继续暂停。
 - 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
 
 ## Conversation archive
@@ -54,9 +54,9 @@ Project Sources are a separate static channel. This registration does not upload
 
 ## Next
 
-1. Complete strict P1 continuous full viewing only if a supported continuous video/screen-share path becomes available; the original file is already attached and SHA-verified.
-2. If strict playback remains unavailable, preserve PARTIAL_PULL_REVIEW; do not mislabel frame sampling as full viewing.
-3. After P1 passes, complete formal P2 Sequence/Scene map.
+1. Complete original-audio listening via ChatGPT Desktop Voice Live on Mac if the built-in microphone reliably captures QuickTime speaker output; this path is pending user-side test.
+2. High-resolution verify the product tube label and key product-use actions; cross-check the Qwen3-VL 2fps report against the original 42 keyframes, 36-shot workbook and Whisper timecodes.
+3. Preserve STRICT_P1_CONTINUOUS_NOT_PASSED: the local Qwen review uses timestamped image sequences, not native MP4/continuous playback. Do not claim P1 passed or enter P2 until the strict gate is satisfied or the user explicitly approves a revised acceptance criterion.
 4. Execute P3 exact cut-point and per-Shot verification; P4 deep-dive product dispensing/application, mirror, curtain observation, time jump and Hero Shot.
 5. Execute P5 original-audio manual review and full sound design analysis.
 6. Complete P6 mechanism synthesis with evidence, applicability conditions, counterexamples and transfer boundaries.
