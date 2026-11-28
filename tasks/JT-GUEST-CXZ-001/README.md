@@ -35,7 +35,8 @@ PR合并前，main正式注册仍为PENDING。
 - `notes/2026-11-27_01_TRANSCRIPT_TEXT_REVIEW_AND_TIMELINE_RECONSTRUCTION.md`：录音文字稿校对与人物经历复原V0.1
 - `notes/2026-11-27_02_TURNING_POINT_RESEARCH_AND_FOLLOWUP_QUESTION_TREE.md`：关键人生转折研究与补访问题树V0.1
 - `deliverables/陈溪竹定向补访策划_V0.1.md`：定向补访策划V0.1（历史版本，未执行，保留）
-- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）\n- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（历史版本，PROPOSED / REVIEW_REQUIRED）
+- `deliverables/陈溪竹无补访人物研究与正式采访策划_V0.2.md`：无补访案头研究与正式采访策划V0.2（PROPOSED）
+- `deliverables/陈溪竹正式采访现场手卡_V1.0.md`：正式采访现场手卡V1.0（历史版本，PROPOSED / REVIEW_REQUIRED）
 - `deliverables/陈溪竹正式采访导演执行稿_V2.0.md`：历史版本，完整正文当前作为会话附件交付，GitHub正文文件NOT SYNCED；设计与阶段结论见notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md
 - `deliverables/陈溪竹正式采访导演执行稿_V2.1.md`：当前二审修订版，PROPOSED / REVIEW_REQUIRED；完整正文作为本会话附件交付，GitHub正文文件NOT SYNCED
 - `notes/2026-11-28_06_INTERVIEW_SCRIPT_RESTRUCTURE_V2.0.md`：V2.0重构增量纪要
@@ -50,7 +51,10 @@ PR合并前，main正式注册仍为PENDING。
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-27_03_TARGETED_FOLLOWUP_PLAN_V0.1.md`：定向补访策划阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-27_R03.md`：定向补访策划阶段交接快照（历史保留）
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_04_NO_FOLLOWUP_RESEARCH_AND_INTERVIEW_PLAN_V0.2.md`：无补访研究与正式采访策划阶段记录
-- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R04.md`：无补访研究与正式采访策划交接快照\n- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_05_FORMAL_INTERVIEW_FIELD_CARD_V1.0.md`：正式采访现场手卡V1.0阶段记录\n- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R05.md`：正式采访现场手卡V1.0交接快照\n- `notes/2026-11-28_05_FORMAL_INTERVIEW_FIELD_CARD_V1.0.md`：本轮正式采访现场手卡增量纪要
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R04.md`：无补访研究与正式采访策划交接快照
+- `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_05_FORMAL_INTERVIEW_FIELD_CARD_V1.0.md`：正式采访现场手卡V1.0阶段记录
+- `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R05.md`：正式采访现场手卡V1.0交接快照
+- `notes/2026-11-28_05_FORMAL_INTERVIEW_FIELD_CARD_V1.0.md`：本轮正式采访现场手卡增量纪要
 - `notes/2026-11-28_04_NO_FOLLOWUP_RESEARCH_AND_INTERVIEW_PLAN_V0.2.md`：无补访决策与公开来源研究纪要
 
 ## 当前状态和证据
@@ -82,12 +86,13 @@ PR合并前，main正式注册仍为PENDING。
 
 ## 当前核心人物研究问题
 
-她何时开始对餐饮门店的经营结果承担直接责任？当时在产品标准、成本、团队、市场和经营风险之间如何取舍？是否存在可被具体复述、可拍摄、带有真实代价的选择事件？
+她在莲香楼厦门项目中究竟承担什么责任？她如何在产品标准、团队能力、顾客体验和经营现实之间作判断？是否存在可被具体复述、可拍摄的个人行动与选择事件？
 
-当前研究优先级：
-1. 路线A：从市场组织者到经营责任承担者（证据基础相对最好，但转折动机和带代价选择待补）
-2. 路线B：长期社区关怀（敬老宴、疫情送餐，情感潜力较高但证据较薄）
-3. 路线C：产品标准与经营压力（具备现场可拍性，但嘉宾本人决策权待核）
+当前研究优先级（依据V2.1更新）：
+1. 路线A：角色与责任变化（优先验证；实际权限、个人事件和结果仍待核）
+2. 路线B：经营者如何守住产品标准（匠心内容潜力高；本人决策权待核）
+3. 路线C：品牌表达与授权边界（有独特性；须控制法律和商业风险）
+辅助线：毕业宴顾客体验、经营波动与第二家门店、敬老宴与疫情送餐。
 
 以上均为研究假设，不是最终故事方向。
 
