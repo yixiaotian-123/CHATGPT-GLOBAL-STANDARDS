@@ -55,10 +55,11 @@ P1永久artifact目录：
 - A/D清单13项：本轮按清单所在目录重新计算SHA-256，13/13匹配，无缺失、无不匹配。
 - 合计29项派生文件重新核验通过：VERIFIED。
 
-GitHub main与Mac AUTO-MIRROR：
-- 当前main HEAD：f27a1a612cafe2f8c943b8b3d8009a3cee5a543a
-- Mac AUTO-MIRROR最近核验：HEAD=origin/main，branch=main，worktree clean；2026-11-29 18:48:02 +0800同步脚本SUCCESS。
-- 本记录写入后必须再次检查AUTO-MIRROR是否拾取新提交，不能沿用写入前状态。
+GitHub main与Mac AUTO-MIRROR（时间点记录）：
+- 本次接管核验开始时main HEAD：f27a1a612cafe2f8c943b8b3d8009a3cee5a543a。
+- 本记录首次创建提交：2986a9670f45877285e4e37f90eaff54bd44c52c。
+- 首次写入后Mac AUTO-MIRROR已核验：HEAD=origin/main=2986a9670f45877285e4e37f90eaff54bd44c52c，branch=main，worktree clean；2026-11-29 18:57:03 +0800同步脚本SUCCESS。
+- 以上为本轮接管记录的历史时间点，不将其冒充后续提交后的永久当前HEAD；后续最新HEAD以本对话最终回读为准。
 
 ## 4. 仍未完整恢复的原聊天材料
 
