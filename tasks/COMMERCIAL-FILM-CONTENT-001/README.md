@@ -12,7 +12,7 @@
 - Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_32_P1_FULL_REGION_AUDIO_SIGNAL_MEASUREMENTS_AND_HQ_SYNC.md (Blob 398d281edbad67028aeb9d6ec73052374907a440; Commit 2169c8b5e951a9a591b91fdc1bf73322d3b2037d)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob 7ff54f96ecc9d2a16ab3ca1a9cbdd46c0b341d0f; Commit d970dc7e8e82d66e0c350b5db9a27b32e7c3a671)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
-- Latest note: notes/2026-11-28-HQ-curated-index-refresh-R27-acceptance.md (Blob 371d45faee9541c2810310a7eb196175da13f0ee)
+- Latest note: notes/2026-11-29-R2-human-voice-additive-patch-implementation.md (Blob edbd05dc1a5b07a30e2e485264304a948e98e2f2; Commit 4f097e92035945a6b238f3001dc89e87ff2510b7)
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
 ## Objective
