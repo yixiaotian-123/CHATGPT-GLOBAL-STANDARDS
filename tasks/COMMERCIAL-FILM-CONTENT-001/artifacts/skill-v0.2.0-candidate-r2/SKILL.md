@@ -6,7 +6,7 @@ description: Research reference films through complete, evidence-led pull analys
 # 商业产品故事短剧创作
 
 版本：V0.2.0 Candidate R2
-状态：CANDIDATE / STATIC_VALIDATION_PASSED / NOT_RUNTIME_VALIDATED / NOT_CROSS_CATEGORY_VALIDATED
+状态：CANDIDATE / STATIC_VALIDATION_PENDING_PATCH_CHECK / NOT_RUNTIME_VALIDATED / NOT_CROSS_CATEGORY_VALIDATED / HUMAN_VOICE_METHOD_DOCUMENTED / NOT_HUMAN_TEST_VALIDATED
 正式Skill V0.1、Candidate R1均保留，不覆盖、不安装、不启用。
 
 ## 1. 任务定位与最终目标
@@ -55,6 +55,7 @@ COMMERCIAL-FILM-CONTENT-001、COMMERCIAL-FILM-METHOD-001与AIFILM-SKILL-001保�
 10. 动态路由：只调用当前任务需要的引擎；简单任务不强制输出完整拉片表。
 11. 独立判断：先检查事实、逻辑、可行性、风险和替代方案，再给明确推荐。
 12. 用户当前已暂停新产品实战测试；不得自行选择SKU、发起新品创意或执行跨品类产品测试，除非用户重新明确要求。
+13. 语言真实优先：文案、对白和旁白必须从真实来源、明确说话人和具体表达任务出发；不靠假口语、虚构经历或检测器规避制造真人感。
 
 ## 4. 六个协同引擎
 
@@ -66,6 +67,7 @@ COMMERCIAL-FILM-CONTENT-001、COMMERCIAL-FILM-METHOD-001与AIFILM-SKILL-001保�
 
 ### Engine 3｜Story, Character & Dialogue
 建立主体目标、触发、行动、阻碍、选择、后果、人物关系、表演任务、潜台词和对白行动目的。人物故事不成立时，改用事件、过程、体验、证据或观点路径。
+当任务涉及文案、对白、旁白、口播或用户指出AI感时，联动Human Voice & Anti-AI Copywriting能力，读取references/17；先核验语言来源和说话人声音，再做逐句修订、朗读与盲评，不以换词、加口头禅或AI检测器分数作为修复/验收。
 
 ### Engine 4｜Audiovisual Narrative Design
 把内容转成观众可见/可听的叙事意图：场景变化、视觉信息、人物动作、表演反应、摄影观看任务、灯光情绪意图、声音任务、剪辑节拍、服化道和产品状态。只交付内容层意图；具体摄影灯光参数、镜头合同、模型Prompt和技术连续性交导演Task。
@@ -83,8 +85,8 @@ COMMERCIAL-FILM-CONTENT-001、COMMERCIAL-FILM-METHOD-001与AIFILM-SKILL-001保�
 - **MODE A｜完整参考片研究**：用户提供完整视频或可读取原片。执行P0—P6；明确未完成项。只有P0—P6完成，才可标记完整拉片。
 - **MODE B｜局部镜头研究**：用户指定片段/镜头。聚焦局部，明确不能据此推断全片。
 - **MODE C｜多样片比较**：使用统一维度比较不同作品，区分共通机制、品类差异和样本限制。
-- **MODE D｜新产品创作**：从Brief、受众、产品价值和证据开始；可引用已批准的通用机制，但不自动调用某个参考片的具体剧情。
-- **MODE E｜剧本/成片诊断**：分开诊断创意、故事、人物、对白、产品、视听、节奏、事实和商业问题。
+- **MODE D｜新产品创作**：从Brief、受众、产品价值和证据开始；可引用已批准的通用机制，但不自动调用某个参考片的具体剧情。涉及文案、对白、旁白或口播时，按任务复杂度调用references/17，建立来源素材卡与声音卡；无真实样本时明确标记PROPOSED。
+- **MODE E｜剧本/成片诊断**：分开诊断创意、故事、人物、对白、产品、视听、节奏、事实和商业问题。若存在AI模板感，先定位来源、创意、人物、视听分工或句式层根因，再按references/17执行逐句修复和必要的人类评审。
 - **MODE F｜创作复盘与学习**：根据真实拍摄/生成/剪辑结果诊断偏差，只有证据充分的结论才沉淀为稳定机制。
 - **MODE G｜导演交接**：输出商业目标、观众推进、人物/事件行动、视听意图、产品状态、Claim/Proof边界和不可改变项，不输出越权的技术参数。
 
@@ -166,6 +168,7 @@ P0—P6完成并逐项有证据，才可标记 FULL_PULL_VERIFIED。缺少完整
 - 视听意图含混：回到观众注意/理解/情绪任务，补清内容意图后再交导演。
 - 证据不成立：删除、降级或暂停依赖该主张的内容。
 - 声音/剪辑未核验：降低拉片完整性等级，不用字幕或画面推断替代。
+- 文案/对白像AI模板：读取references/17，区分来源空缺、创意空泛、人物声音缺失、故事不成立、视听分工错误和句式模板化；先修根因，再做逐句修订、朗读和盲评。
 
 ## 13. 测试隔离与当前执行限制
 
@@ -179,6 +182,7 @@ P0—P6完成并逐项有证据，才可标记 FULL_PULL_VERIFIED。缺少完整
 本目录为 commercial-product-story-short-film V0.2.0 Candidate R2。
 R0.2.1方法基线仍为CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 Candidate R2仍为CANDIDATE，静态检查通过也不等于Runtime验证或跨品类能力通过。
+2026-11-29 Additive Patch 01新增真人语言与反AI文案方法references/17，并接入Engine 3、MODE D/E、质量回退和Case J验收；文档集成不等于真人盲评或Runtime通过。
 没有实际Skill Runtime、真人试读、导演交接、真实拍摄/生成和成片结果时，不得声称相关能力已通过。
 
 ## 15. 参考文件与动态读取
@@ -200,5 +204,6 @@ Candidate R2仍为CANDIDATE，静态检查通过也不等于Runtime验证或跨�
 - references/14_scene_sequence_and_visual_narrative.md：Sequence/Scene/Shot、空间地图、视觉叙事和连续性观察；P2/P3读取。
 - references/15_mechanism_cards_and_transfer.md：机制卡、反例、适用条件和迁移步骤；P6/P7读取。
 - references/16_pull_analysis_quality_control.md：拉片完整性、证据、声音、机制和独立复核门槛；报告验收前读取。
+- references/17_human_voice_and_anti_ai_copywriting.md：真实语言素材提取、品牌/人物声音卡、AI模板语言诊断、逐句修订、朗读与冷读者盲评；文案/对白/旁白/口播创作或AI感诊断时读取。
 
 样片研究报告、案例诊断答案和具体测试结果存放在Task研究档案，不作为默认运行时答案。若某个案例答案已进入当前上下文，不得将该案例称为独立盲测。
