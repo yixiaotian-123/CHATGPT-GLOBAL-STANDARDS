@@ -7,7 +7,7 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / SOURCE_IDENTITY_VERIFIED / LOCAL_VLM_209_FRAMES_ARCHIVED_HQ / WHISPER_31_SEGMENTS_ARCHIVED_HQ / USER_DIALOGUE_SOURCE_REPORTED / DIALOGUE_MASTER_PROVISIONAL / A_B_C_D_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED / P5_PARTIAL / MANUAL_AUDIO_LISTEN_PENDING / STRICT_P1_CONTINUOUS_NOT_PASSED / P3_P4_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / GITHUB_MAIN_SYNCED / MAC_AUTO_MIRROR_SYNCED / HQ_ARTIFACT_SHA_VERIFIED / HQ_CURATED_INDEX_REFRESH_VERIFIED / PROJECT_SOURCES_NOT_UPDATED
+- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / SOURCE_IDENTITY_VERIFIED / LOCAL_VLM_209_FRAMES_ARCHIVED_HQ / WHISPER_31_SEGMENTS_ARCHIVED_HQ / USER_DIALOGUE_SOURCE_REPORTED / DIALOGUE_MASTER_PROVISIONAL / A_B_C_D_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED / P5_PARTIAL / MANUAL_AUDIO_LISTEN_PENDING / STRICT_P1_CONTINUOUS_NOT_PASSED / P3_P4_P6_PENDING / R2_HUMAN_VOICE_PATCH_STATIC_VALIDATION_PASSED / NOT_HUMAN_TEST_VALIDATED / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / GITHUB_MAIN_SYNCED / MAC_AUTO_MIRROR_SYNCED / HQ_ARTIFACT_SHA_VERIFIED / HQ_CURATED_INDEX_REFRESH_VERIFIED / PROJECT_SOURCES_NOT_UPDATED
 - Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob c79b8ba23a26f4b48eff591a7a1501a32482fa12; Commit d8bb252d5570602054e0664ebfdfdc8e397df748)
 - Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-28_32_P1_FULL_REGION_AUDIO_SIGNAL_MEASUREMENTS_AND_HQ_SYNC.md (Blob 398d281edbad67028aeb9d6ec73052374907a440; Commit 2169c8b5e951a9a591b91fdc1bf73322d3b2037d)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob 7ff54f96ecc9d2a16ab3ca1a9cbdd46c0b341d0f; Commit d970dc7e8e82d66e0c350b5db9a27b32e7c3a671)
@@ -27,7 +27,7 @@
 
 - R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 - V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
-- R2候选18份源文件仍保存在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/。本次不迁移或修改这些源文件。
+- 原始R2 18份候选源文件继续保留在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/；原始基线未修改。2026-11-29用户明确授权后，从该分支精确HEAD 5d57d4b2c7a44d2f0904fdbd14aaccb92eb20a34创建独立补强分支 feat/commercial-film-r2-human-voice-2026-11-29。补强分支R2候选共19文件（SKILL.md 1、agents/openai.yaml 1、references 17），新增references/17真人语言与反AI文案方法，并更新SKILL.md动态路由和references/08 Case J验收。静态检查通过；Runtime、真人朗读/盲评、跨品类验证未完成；未安装、未启用，不合并或变基原分支。阶段记录：snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-11-29_R2_HUMAN_VOICE_ADDITIVE_PATCH_01.md。
 - 用户原片SHA-256与Mac原片一致。Stage30完成Qwen3-VL 4B全片209帧（2fps）时间码图像序列分析，Whisper有31段中文转写；二者不等于原生视频连续观看/人工听审。用户在本聊天提供全片对白，已整理为对白主表（SOURCE_REPORTED，Whisper时间码仅粗定位）。Stage31完成B 40.0–55.9秒、C 60.5–76.8秒信号测量；Stage32完成A 0–13.5秒、D 95–104.44秒测量及四区对照。A/B/C/D响度依次为-13.1/-15.2/-16.3/-13.0 LUFS；L/R窗口相关均值分别为0.9875/0.7981/0.3073/0.2497。频谱不能识别音乐/声源，人工听审仍待完成；P5仅PARTIAL，严格P1连续观看仍NOT PASSED。Mac永久HQ Task artifact目录已接收Qwen/Whisper报告及A/B/C/D派生音频、频谱、波形和统计文件；B/C 16项、A/D 13项逐文件SHA-256核验通过。R26、Stage31、R26 package、Stage31 note及Task README已复制并与Git Blob SHA匹配。既有AUTO-MIRROR脚本执行成功，HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d，branch main、worktree clean；HQ curated root indexes仍待R27刷新。新产品、新SKU和跨品类创意测试继续暂停。
 - 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
 
@@ -63,7 +63,7 @@ Project Sources are a separate static channel. This registration does not upload
 4. Execute P3 exact cut-point and per-Shot verification; P4 deep-dive product dispensing/application, mirror, curtain observation, time jump and Hero Shot.
 5. Execute P5 original-audio manual review and full sound design analysis.
 6. Complete P6 mechanism synthesis with evidence, applicability conditions, counterexamples and transfer boundaries.
-7. Review R2 Candidate for minimum necessary revisions; preserve all prior versions.
+7. R2最小增量修订已在独立补强分支完成（真人语言与反AI文案能力、Case J及静态检查）；下一步审阅补丁，并以中性非商业文本或既有授权材料进行语言专项小样本验证，不启动新品测试。
 8. Prepare isolated Skill Runtime acceptance after research gates; distinguish actual Skill triggering from manual rule application.
 9. Keep new-product/new-SKU/cross-category creative tests paused unless separately authorized.
 10. Do not install/enable R2 or replace V0.1 without a separate approval gate.
