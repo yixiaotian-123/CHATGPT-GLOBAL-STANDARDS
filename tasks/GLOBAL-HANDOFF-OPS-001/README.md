@@ -40,3 +40,12 @@ Preserve other Tasks, historical snapshots and backups, frozen GLOBAL_STANDARDS.
 - Current Project active-chat GitHub read/write/read-back: VERIFIED.
 - Existing native Project Instructions rollout and independent fresh-chat acceptance: NOT COMPLETE / UNVERIFIED. The current runtime has no supported native Project-settings editor; ChatGPT page access was explicitly denied by the browser host. Do not bypass that denial.
 - Unified module and new-Project onboarding template are already in GitHub main. Do not repeat GitHub/Mac infrastructure tests. Do not claim account-wide Project rollout complete until each Project's native Instructions and fresh-chat GitHub read/write acceptance are verified.
+
+## Latest native Project deployment decision｜2026-11-29
+
+- Latest execution record: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-29-native-project-deployment-final-path-37.md` — Blob `a80a6184440b61b19ea13a14cc28057f5dd7acf9`.
+- GitHub main source-of-truth protocol and compact one-time Project Instructions launcher are already present (see note35).
+- Official OpenAI documentation confirms native Project Instructions are configured separately in each Project; connected apps can be invoked in Project chats by tool selection or app name.
+- Current runtime has no supported native Project Instructions editor; ChatGPT browser access remains explicitly denied by host policy. No paid service or bypass used.
+- Existing other Projects have not been changed or accepted. Owner-side insertion of the launcher once per existing Project, followed by fresh-chat GitHub read/write acceptance, is still required. Do not ask the user to paste the protocol into every new chat.
+- Current Project GitHub archive and Mac AUTO-MIRROR remain previously verified; do not rebuild or repeat infrastructure tests.
