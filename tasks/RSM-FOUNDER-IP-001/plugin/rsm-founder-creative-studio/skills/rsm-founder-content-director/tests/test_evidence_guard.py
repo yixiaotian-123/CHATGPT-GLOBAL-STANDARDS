@@ -1,0 +1,35 @@
+import importlib.util, unittest
+from pathlib import Path
+
+p=Path(__file__).resolve().parents[1]/'scripts'/'evidence_guard.py'
+spec=importlib.util.spec_from_file_location('evidence_guard',p)
+g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
+
+def base():
+    return dict(stage='CONCEPT',evidence=[dict(status='VERIFIED',source='2026-11-28真实授权现场拍摄日志',source_id='S-101',observed_at='2026-11-28')],
+      brand_substitution_review='对照同品类产品的可见差异，待资深审稿复核',audience_specific_payoff='展示一次真实的开盒手感比较',
+      filmable_proof='授权拍摄日志及两版器物实物对照',publish_claims=[], rights_status='VERIFIED')
+class TestEvidenceGuard(unittest.TestCase):
+    def test_valid_structural_sample_not_claimed_true(self):
+        a=g.preflight(base());self.assertEqual(a['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
+    def test_fake_verified_fixture_block(self):
+        b=base();b['evidence'][0]['source']='示例：假设已授权产品';self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_verified_missing_provenance_block(self):
+        b=base();b['evidence'][0].pop('source_id');self.assertTrue(any('可回查编号' in x for x in g.preflight(b)['blocks']))
+    def test_proposed_manual_not_public_fact(self):
+        b=base();b['evidence']=[dict(status='PROPOSED',source='品牌手册第40页包装优化方向')];b['publish_claims']=[dict(text='李可明已经砍掉旧包装',evidence_ids=[1])];self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_no_purchase_claim_without_stock(self):
+        b=base();b.update(product_selling_claim=True,product_sellable_verified=False);self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_founder_fake_quote(self):
+        b=base();b['founder_quote']='我一直相信...';self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_international_claim_with_no_special_review(self):
+        b=base();b['publish_claims']=[dict(text='官方指定外交茶具',evidence_ids=[1])];self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_brand_generic_detect_missing_review(self):
+        b=base();b.pop('brand_substitution_review');self.assertEqual(g.preflight(b)['status'],'REWORK_CREATIVE_PREVIEW')
+    def test_unverified_event_as_fact(self):
+        b=base();b['real_world_event_as_fact']=True;self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_explicit_fixture_never_goes_public(self):
+        b=base();b['fictional_test_fixture']=True;self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_no_claims_not_forced_to_advertise(self):
+        b=base();self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
+if __name__=='__main__':unittest.main(verbosity=2)
