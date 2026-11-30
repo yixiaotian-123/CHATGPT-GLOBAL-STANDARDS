@@ -71,3 +71,5 @@
 6. **内部失败先修正再对外**：最多一轮针对性创意修正；修完不成立就直接标 HOLD/REJECT。不把内部负例和未成熟候选交给用户替代团队审稿。
 
 新增脚本回归：`tests/test_evidence_guard.py`（11个明确边界用例），不构成真人内容质量验证；切勿将其中模拟的“已授权”情境当作真实业务事实。
+
+**新增针对性回归发现（2026-11-30）**：真实品牌手册第40页提出包装工艺优化，并不等于李可明已实施。每条待发布事实在 `publish_claims` 中必须标出 `claim_kind`：`document_attribution`（正文需明确"手册提出/报道记载"）或 `current_completed_action/current_result/attributed_founder_quote/other_fact`；当期已实施、已取得结果或本人原话必须提供对应 `claim_verification_record`、直接验证的证据。缺失即 `HOLD_SOURCE_OR_RIGHTS`。内部设想应留在创意假设，不写进对外事实主张。字符串/元数据不能证明真伪，依旧要人工核对来源全文与现实。
