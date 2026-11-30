@@ -26,3 +26,10 @@
 ## 核心限制
 
 不得把历史媒体报道直接变成当期选题；必须保护品牌手册、问卷等原始文件，重要宣传事实核验后再发布。没有真实素材的创意应标明假设。未来的 Skill 行为、真人素材与成片验收尚未完成。Mac Remote 离线，未声称已安装到电脑或写入 Project Sources。
+
+## 最新语言审查升级｜v0.1.2（2026-11-30）
+
+- 私有插件 [rsm-founder-creative-studio](https://chatgpt.com/plugins/plugins_6b0788ec81d8819185226272b45c8d23) 已更新并回读为 **v0.1.2**。
+- 新增 [逐句去AI模板审查规则](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/references/anti-ai-language-audit.md)，强化 [准入评估](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/references/gates-and-evals.md)；保留旧商业/事实评审。
+- 新增 [提示脚本](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/scripts/audit_language.py) 和 [6个语言层回归例](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/tests/anti_ai_cases.json)。脚本仅词法提示；真正的事实、人物语气和创意质量需人工审核。
+- [Stage03 执行与回读记录](snapshots/STAGE_RECORD_RSM-FOUNDER-IP-001_2026-11-30_03_ANTI_AI_LANGUAGE_GATE_V0_1_2.md)。Skill行为/成片/商业效果尚未验收；Mac本地安装与Project Sources部署未验证。主分支 main 未因本次插件源码升级而被合并。
