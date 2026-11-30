@@ -30,6 +30,20 @@ class TestEvidenceGuard(unittest.TestCase):
         b=base();b['real_world_event_as_fact']=True;self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
     def test_explicit_fixture_never_goes_public(self):
         b=base();b['fictional_test_fixture']=True;self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_manual_proposal_cannot_be_published_as_completed(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='2026品牌手册第40页优化方向',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='李可明已经把包装钱全部转到烫金',evidence_ids=[1],claim_kind='current_completed_action')]
+        z=g.preflight(b)
+        self.assertEqual(z['status'],'HOLD_SOURCE_OR_RIGHTS')
+        self.assertTrue(any('当前行为/结果' in x or '尚未直接核验' in x for x in z['blocks']))
+    def test_attributed_manual_claim_is_reviewable_not_completed_fact(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='2026品牌手册第40页优化方向',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='品牌手册提出简化包装结构',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
+    def test_manual_attribution_missing_in_copy_block(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='2026品牌手册第40页',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='包装已经简化了',evidence_ids=[1],claim_kind='document_attribution')]
+        self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
     def test_no_claims_not_forced_to_advertise(self):
         b=base();self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
 if __name__=='__main__':unittest.main(verbosity=2)
