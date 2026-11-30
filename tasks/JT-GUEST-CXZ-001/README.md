@@ -43,6 +43,7 @@ PR合并前，main正式注册仍为PENDING。
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_06_INTERVIEW_DIRECTOR_SCRIPT_V2.0.md`：Stage06阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R06.md`：历史交接快照（保留）
 - `notes/2026-11-28_07_INTERVIEW_SCRIPT_V2.1_EDITORIAL_REVIEW.md`：V2.1总编二审增量纪要
+- `notes/2026-11-30_01_NEW_CHAT_TAKEOVER_AND_STATUS_RECONCILIATION.md`：新对话接管与状态复核增量纪要（2026-11-30；不替代R07交接快照）
 - `snapshots/STAGE_RECORD_JT-GUEST-CXZ-001_2026-11-28_07_V2.1_EDITORIAL_REVIEW.md`：Stage07阶段记录
 - `snapshots/HANDOFF_JT-GUEST-CXZ-001_2026-11-28_R07.md`：最新交接快照
 - Library PDF：`/匠心Talk/JT-GUEST-CXZ-001/陈溪竹正式采访现场手卡_V1.0.pdf`（9页A4打印版；不作为GitHub二进制文件提交）
