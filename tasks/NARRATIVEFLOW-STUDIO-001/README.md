@@ -4,7 +4,7 @@
 - Task name: 吉他吉叙事工坊 NarrativeFlow Studio 系统优化
 - 所属 ChatGPT Project: NOT PROVIDED（待用户确认；不得根据应用名称推断）
 - Canonical Task Hub: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS / main
-- Status: ACTIVE / INITIAL_READONLY_SOURCE_AUDIT_VERIFIED / SOURCE_ZIP_HASH_VERIFIED / LIVE_DEPLOYMENT_MATCH_UNVERIFIED / NO_SOURCE_MODIFICATION / NO_RUNTIME_BUILD_OR_TEST
+- Status: ACTIVE / AI_STUDIO_PROJECT_IDENTITY_VERIFIED / ZIP_EXPORT_ID_MATCHED / GITHUB_APP_SOURCE_REPO_NOT_FOUND_IN_DEFAULT_BRANCH_AUDIT / AI_STUDIO_NATIVE_GITHUB_SYNC_UNVERIFIED / ZIP_TO_LIVE_FILE_PARITY_UNVERIFIED / NO_CODE_CHANGE
 - First audit date: 2026-11-30
 
 ## Objective
@@ -25,9 +25,14 @@
 - SHA-256: 6527b7867b7a3a8505482aab25406456f1c250a21f84ed1b8378db03c79c37a4
 - Contents: 60 files; 17 directory entries; includes React/TypeScript source, Express server, Gemini service, GitHub service, assets, tests and AI Studio implementation plan.
 - The archive contains no .git metadata, node_modules or .env.local; deployed revision and source commit are therefore not established.
+- The ZIP README points to Google AI Studio App `https://aistudio.google.com/apps/67ceff33-492d-4107-85a0-e8e3ea489e69`; the `.aistudio/artifacts/brain/67ceff33-492d-4107-85a0-e8e3ea489e69/` directory uses the same App ID.
+- The currently open Google AI Studio Build project was observed with matching title `吉他吉叙事工坊 NarrativeFlow Studio`, matching App ID, and the expected React/TypeScript/Express source tree. This establishes project identity; exact file-by-file parity between the current live editor and ZIP is not yet verified.
+- Authoritative editable source location: Google AI Studio Build App `67ceff33-492d-4107-85a0-e8e3ea489e69`. The uploaded ZIP is the verified export snapshot and must be preserved as the baseline.
 - implementation_plan.md is present inside .aistudio/artifacts/brain/...; metadata updatedAt 2026-11-29T12:27:26.428413702Z.
-- Candidate GitHub repository yixiaotian-123/cinebreak-director-studio was read on main and contains only README.md at this audit; it is not verified as the source-code repository.
-- Knowledge repository yixiaotian-123/jiangxintalk-grok-knowledge is a separate knowledge publication repository, not this app's source repository.
+- GitHub account audit covered six accessible repositories and their main default-branch trees; no NarrativeFlow source tree was found. Candidate `yixiaotian-123/cinebreak-director-studio` has only a generic AI Studio README and is described as a separate “CineBreak 导演拉片台”; do not treat it as this app's source repository.
+- Knowledge repository `yixiaotian-123/jiangxintalk-grok-knowledge` is a separate knowledge publication repository, not this app's source repository.
+- The app's own `GitHubRepoView.tsx` is a content integration: it pushes generated script/publishing Markdown and pulls public Markdown skill files. It is not the AI Studio app source-code sync mechanism.
+- Google AI Studio also has a separate native GitHub integration for source-code import and two-way sync via Settings > GitHub. Whether it is connected for this specific app is UNVERIFIED; no Settings change was made.
 
 ## Initial verified audit findings
 
@@ -45,7 +50,10 @@
 ## Evidence and execution boundary
 
 - Source archive inventory and static code inspection: VERIFIED.
-- GitHub candidate repository state: VERIFIED on main at time of inspection.
+- GitHub candidate repository state and six-account-repository default-branch inventory: VERIFIED on main at time of inspection.
+- AI Studio project identity (App ID, title, and source-tree observation) matched to ZIP: VERIFIED.
+- ZIP-to-current-AI-Studio full file-content parity: UNVERIFIED.
+- AI Studio native Settings > GitHub sync state: UNVERIFIED.
 - Live deployment matching the uploaded archive: UNVERIFIED.
 - Build, lint and unit tests: NOT RUN; dependencies are not included and package.json has no test script.
 - No source files, GitHub application repositories, deployments or Project Sources were modified during the initial audit.
@@ -53,11 +61,11 @@
 ## Next actions
 
 1. Confirm whether the product remains focused on B站/视频号 1.5–4.5 minute creative brand films or is intended to broaden.
-2. Identify/establish the authoritative application source repository and verify that it matches the live AI Studio project.
+2. Await explicit approval before creating a dedicated private `narrativeflow-studio` source repository; if approved, connect it through AI Studio's native Settings > GitHub two-way sync, then verify a clean push/pull round-trip. Do not repurpose `cinebreak-director-studio` or other Task repositories.
 3. Define a representative real creative benchmark and baseline scoring rubric.
 4. Prioritize correctness, data preservation and endpoint abuse protection before expanding agent orchestration or adding features.
 5. Implement only after explicit approval, using small changes, focused tests and read-back verification.
 
 ## Protection
 
-Preserve the uploaded source archive and its SHA-256 baseline. Do not rewrite, delete, move, or overwrite original files; do not modify GitHub application repositories or deploy changes without explicit approval. Never archive API keys, OAuth secrets, tokens or cookies.
+Preserve the uploaded source archive and its SHA-256 baseline. Current editable source is the Google AI Studio Build App linked above; the ZIP is its identified export snapshot. Do not rewrite, delete, move, or overwrite original files; do not create a GitHub source repository, alter AI Studio Settings > GitHub, push source code, or deploy without explicit approval. Never archive API keys, OAuth secrets, tokens or cookies.
