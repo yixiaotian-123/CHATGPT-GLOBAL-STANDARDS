@@ -1,11 +1,12 @@
 # 项目与任务注册表
-**版本：** 1.4.31  
-**更新日期：** 2026-11-28
+**版本：** 1.4.32  
+**更新日期：** 2026-11-30
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
 
 | 项目 | Project / Repository | Task ID | 用途 | 当前状态 |
 |---|---|---|---|---|
+| 匠仓文化｜非遗故事化内容系统建设 | ChatGPT Project：匠仓文化｜独立商业影像品牌与AI制作体系建设；沿用共享治理仓库，不代表项目专属代码仓库 | `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓中国文化/非遗故事内容系统建设；先建系统再以真实案例验证；研究、证据、故事、动态IP、制作与审核闭环 | ACTIVE / STAGE1_CONDITIONAL_PASS / STAGE2_METHOD_REVIEW_REVISE_REQUIRED / NO_CODE / NO_CASE_PRODUCTION / PROJECT_REPO_UNVERIFIED。最新交接R01；方法论V1.0尚未通过评审，不冻结、不开发。项目专属代码仓库与Project Sources未核验。 |
 | 全局任务交接中枢｜GLOBAL-HANDOFF-OPS | ChatGPT Project；沿用共享治理仓库，不代表项目专属仓库 | GLOBAL-HANDOFF-OPS-001 | 全局交接中枢运行能力审计与闭环完善 | ACTIVE / ACCOUNT-WIDE ROLLOUT IN PROGRESS。当前Project的GitHub动态读取、Task识别、逐轮增量写入与回读VERIFIED；GitHub App为GLOBAL/ENABLED/installed，App-specific permission=Allow all actions（2026-11-28核验）；Mac AUTO-MIRROR已自然拾取最新main并通过HEAD/origin/clean及文件Blob核验。账号级指令要求GPT在生成长期Project Instructions时整合Task Hub模块；仓库统一继承模块与Onboarding模板已更新。新建Project默认整合仍待独立Project验收。既有Project设置未完成全量部署验收：匠心Talk协议添加为用户报告但设置回读/新聊天验收未完成；COMMERCIAL-FILM-CONTENT-001已注册但Project指令部署未独立验证；AIVP、AI-AUTO-EDIT、RSM及其他既有Project仍需逐项核验。不得以仓库更新代替Project设置部署。全账号后台捕获NOT IMPLEMENTED；n8n暂停。 |
 | 商业产品短剧创作方法研究与实战｜商业短片内容策划 | ChatGPT Project：商业产品短剧创作方法研究与实战；沿用共享治理仓库，不代表项目专属业务仓库 | COMMERCIAL-FILM-CONTENT-001 | 商业目标、受众洞察、品牌/产品价值、创意概念、故事结构、人物关系、文案/旁白/对白/字幕、产品商业整合及AV Script，向独立导演制作Task交付 | REGISTERED / CONVERSATION_ARCHIVE_ACTIVE / R2_SKILL_UPGRADE_ACTIVE / SOURCE_IDENTITY_VERIFIED / USER_DIALOGUE_SOURCE_REPORTED / DIALOGUE_MASTER_PROVISIONAL / A_B_C_D_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED / P5_PARTIAL / MANUAL_AUDIO_LISTEN_PENDING / STRICT_P1_CONTINUOUS_NOT_PASSED / P3_P4_P6_PENDING / RUNTIME_NOT_VALIDATED / PRODUCT_TEST_PAUSED / GITHUB_MAIN_SYNCED / MAC_AUTO_MIRROR_SYNCED / HQ_ARTIFACT_SHA_VERIFIED / HQ_CURATED_INDEX_REFRESH_VERIFIED。规范Task入口：tasks/COMMERCIAL-FILM-CONTENT-001/README.md；最新交接R27 / Stage32。A/B/C/D四区信号测量已完成；响度-13.1/-15.2/-16.3/-13.0 LUFS，L/R窗口相关均值0.9875/0.7981/0.3073/0.2497。频谱不能识别音乐或声源，人工听审仍待完成，P5仅PARTIAL。Qwen/Whisper及A/B/C/D派生文件已复制至HQ Task artifact目录并SHA核验；R26、Stage31及相关文件与Git Blob SHA匹配。Mac AUTO-MIRROR HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d，main、clean，22:23:46 +0800 SUCCESS。HQ curated root indexes待R27刷新。严格P1连续观看仍未通过；209帧抽样不是连续观看。R2候选18份源文件保留在分叉开发分支feat/commercial-film-method-handoff-2026-11-25，未安装、未启用，不直接合并。新产品/跨品类创意测试继续暂停。Project Sources未更新。最后核验：2026-11-28。 |
 | AIVP｜AI电影导演与跨平台视觉制作总监 | `yixiaotian-123/AIFILM-SKILL-001` | `AIVP-AGENT-001` | 电影创作、视觉制作、模型适配与评估 | 六模块治理与九份原始专业文件已导入；ChatGPT Project Sources部署待验收 |
