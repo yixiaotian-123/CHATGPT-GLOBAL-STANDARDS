@@ -1,69 +1,68 @@
 # JCH-CULTURE-CONTENT-SYSTEM-001｜匠仓文化非遗故事化内容系统建设
 
-- **Task ID：** `JCH-CULTURE-CONTENT-SYSTEM-001`
+- **Task ID：** JCH-CULTURE-CONTENT-SYSTEM-001
 - **所属 ChatGPT Project：** 匠仓文化｜独立商业影像品牌与AI制作体系建设
-- **原对话标题：** 继续测试09娱乐主管
+- **原对话标题：** 继续测试09娱乐主管（SOURCE_REPORTED）
 - **任务名称：** 匠仓文化非遗故事化内容系统建设
-- **Task Hub：** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅用于任务登记、交接与治理记录，不代表项目代码仓库）
-- **项目专属代码仓库：** NOT_CREATED；建议新建私有仓库 `yixiaotian-123/jiangcang-heritage-content-system`。当前共享Task Hub `CHATGPT-GLOBAL-STANDARDS` 为PUBLIC，仅用于任务登记、交接与非敏感状态记录。
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / NO_CODE / NO_CASE_PRODUCTION / PROJECT_REPO_NOT_CREATED / GEMINI_ACCESS_UNVERIFIED
+- **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC；仅任务登记、治理与非敏感交接）
+- **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
+- **当前分支：** main
+- **项目仓库当前 HEAD：** 2a629e4e265bddc811fabb28fd5fc47ba6c04a61
+- **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CODE / NO_CASE_PRODUCTION
 - **最后核验：** 2026-11-30
 
 ## 最终目标
 
-建设一套匠仓文化专属、可实际运行的软件内容生产系统，支持中国文化与非遗题材的选题研究、证据管理、故事创作、匠仓IP动态选角、影视制作策划、真实性审核、版本归档和发布复盘。先把系统搭建并验证，再用真实题材案例进行端到端验证；不得以提示词合集或大量制度文件替代可运行软件。
+建设一套匠仓文化专属、可实际运行的软件内容生产系统，支持中国文化与非遗题材的选题研究、证据管理、故事创作、匠仓IP动态选角、影视制作策划、真实性审核、版本归档、交付和发布复盘。先建设可运行系统，再用真实题材项目进行端到端验证；不以提示词合集或大量制度文件替代软件能力。
 
-## 已确认要求
+## 已确认要求与保护边界
 
-1. **系统先于案例：** 先建设系统，再用真实故事案例验证，不先批量写案例。
-2. **GitHub协作：** 项目需要与GitHub保持可追溯同步；当前只确认共享治理仓库可用，尚未确认项目专属仓库。
-3. **参考研究：** 参考账号不局限于最初举例的两个，需扩展同类型国内外账号与成熟内容方法。
-4. **真实性底线：** AI不得补造史实、传说来源、人物经历、工艺原理或历史因果；事实、传说、艺术演绎和未知事项必须分开。
-5. **制作基础（历史已确认）：** 真人实拍与AI画面结合；实拍包含新拍摄和既有素材复用。具体镜头按内容需要动态选择，不强迫全片使用单一制作方式。
-6. **IP基础（历史已确认）：** 匠仓IP为多人物、动态选角，不固定同一位主演；不得虚构真实人物身份、经历、性格和能力。
-7. **内容边界（历史已确认）：** 聚焦中国文化与非遗相关内容，不把本任务改造成商业品牌故事或产品广告系统。
+1. 系统先于案例；不先批量写案例。
+2. 聚焦中国文化与非遗，不把本任务改造成商业品牌故事或产品广告系统。
+3. 真人实拍与AI画面结合；实拍包含新拍与既有素材复用，具体镜头按内容需要选择。
+4. 匠仓IP动态选角，不固定主演；不得虚构真实人物身份、经历、性格和能力。
+5. 现有HC岗位配置保持独立，不覆盖、不重写、不擅自改变冻结状态。
+6. HC-A1事实核查四态与HC-00任务执行六态严格分离。
+7. AI只做辅助研究、草稿和预检，不得事实签发、替代真人专业审核或用户审批。
+8. 每个具体任务必须有且只有一个OWNER。
+9. G1–G4质量门禁与四个用户审批冻结节点分离。
+10. Brief、方案、生成执行记录、实际资产、验收记录、正式冻结记录是不同业务对象。
+11. 大型音视频不直接存Git；不保存凭证、Token、API Key、Cookie或密码。
 
-## 当前阶段与状态
+## 当前阶段
 
-- **阶段一：** 《国内外优秀内容账号与创作方法深度研究报告 V1.1》已获用户“有条件通过”；保留未验证项，不等同市场机会已证实。
-- **阶段二：** 《匠仓文化非遗故事化创作方法论 V1.0-R1.1.1》作为当前工作基线，仍为 **NOT_APPROVED / NOT_FROZEN**；不再因非关键文档细节反复启动全面修订。真实性规则、HC岗位权责/用户审批、业务对象与状态边界作为阶段三架构硬约束继续收口。
-- **阶段三：** 总体软件架构草案已启动；需形成产品边界、端到端流程、HC协作、真实性底座、权限审批、候选业务对象、MVP和集成边界。当前为架构草案，不代表已冻结技术方案。
-- **GitHub：** 共享Task Hub为 `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC），当前ChatGPT Connector读写可用；仅用于任务登记、交接与非敏感状态记录。尚无本项目专属私有仓库；Google AI Studio/Gemini对任何私有仓库的授权状态未验证。
-- **软件开发：** 未开始；不得把方法论文档、架构草案、数据对象示例或原型描述为已实现功能。
-- **案例生产：** 未开始；遵守“先建系统再写案例”。
+- **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；V1.0、V1.1和勘误均已归档；原片直看及部分一手资料缺口保留。
+- **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；不再因非关键文档细节启动全面修订。
+- **阶段三：** 已在项目私有仓库形成总体架构与人机协作蓝图 V1.0-DRAFT、MVP范围与验收标准 V0.1-DRAFT；均未批准、未冻结。
+- **软件开发/数据库/部署：** NOT_STARTED。
+- **真实案例生产：** NOT_STARTED。
 
-## 尚未确认 / 不得擅自假定
+## 项目私有仓库与接入状态
 
-- 六轮需求访谈中，第1—6轮用户逐项回答未取得可核验原文；平台优先级、平台适配、具体时长、团队实际人员配置、MVP交付终点、产品露出规则及项目专属仓库均须标记 UNVERIFIED，不能把AI提出的选项写成用户决定。
-- 用户此前已确认的“真人实拍+AI画面”“既有素材复用”“动态IP选角”应优先沿用，不得要求用户重复回答。
-- 60–90秒短版只能作为待实测假设；主片时长不预设。
-
-## 现有资产保护
-
-以下既有匠仓岗位配置与项目资料必须保持独立，不得覆盖、重写、删除或擅自改变其冻结状态：
-
-- HC-C2｜短剧编剧与叙事策划师｜V1.0｜已批准、已冻结
-- HC-C3｜IP人物与传播策划师｜V1.0｜已批准、已冻结
-- HC-A2｜非遗选题与工艺研究员｜V1.0 REV-002｜已批准、已冻结
-- HC-C1、HC-A1及其他HC岗位的现行批准/冻结配置，按权威归档索引执行
-- JC02-C《一席千年》、既有匠仓IP项目、花灯/瓷器实拍素材、AI画面提示词智能体规范及其他独立项目成果
-
-新方法论只能作为内容系统的补充工作方法，并须与现有岗位职责、HC-00六态和事实签发权限对齐。
-
-## 下一步优先级
-
-1. 完成《匠仓文化非遗故事化内容生产系统总体架构与人机协作蓝图 V1.0》草案。
-2. 将真实性规则、HC岗位权责/用户审批、业务对象与状态边界作为架构硬约束；非关键未确认事项登记待办，不阻塞架构草案。
-3. 用户创建项目专属私有仓库并分别授权ChatGPT GitHub Connector与Google AI Studio/Gemini后，将完整项目文档、架构蓝图、原型说明和后续源码同步到该仓库。
-4. 架构评审后进入可交互原型与MVP范围确认。
-5. 开发、测试与真实案例生产分阶段推进；任何阶段均以实际运行和回读证据报告状态。
+- 仓库：https://github.com/yixiaotian-123/jiangcang-heritage-content-system
+- Private / main；本轮已通过ChatGPT GitHub Connector读取、写入和逐文件回读验证。
+- Gemini / Google AI Studio对私有仓库的读取权限仍为UNVERIFIED。
+- Mac Remote本地镜像与Project Sources本轮未检查、未部署。
+- 完整阶段成果、架构草案和未来源码只放项目PRIVATE仓库；本PUBLIC Task Hub不存放完整内部架构或敏感业务资料。
 
 ## 关键交接文件
 
-- 阶段二方法论评审记录：`notes/2026-11-30-methodology-review.md`
-- 阶段三架构启动与GitHub仓库方案：`notes/2026-11-30-stage3-architecture-kickoff-and-repo-plan.md`
-- 初始交接快照：`snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R01.md`
+- 私有仓库任务入口：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md
+- 私有仓库最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R02.md
+- 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
+- 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R02.md
+- 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-private-repo-created-and-stage3-architecture-draft.md
+- 原始阶段二评审记录：notes/2026-11-30-methodology-review.md
+
+## 下一步优先级
+
+1. 对阶段三架构草案做一次聚焦评审，只处理影响产品边界、真实性、权限和MVP的重大问题。
+2. 直接制作五个核心工作区的可交互原型：项目总览、研究证据、故事剧本与人物、导演制作与资产、质量门禁与交付。
+3. 用明确标记的Demo数据走通流程；不将虚构Demo内容冒充史实。
+4. 原型评审通过后确认MVP范围与技术选型，再进入最小可运行版本开发。
+5. MVP通过功能、权限、证据、版本和审计验收后，再进入真实题材端到端试点。
 
 ## 新对话接管指令
 
-接管本任务时，先读取本README、最新snapshot及其后全部notes；再核对共享治理仓库main和现有HC岗位权威文件。沿用本Task ID，不与HC团队建设、AI自动剪辑、通用抖音自动化或AI影视Skill任务合并。当前主线为阶段三总体架构草案；V1.0-R1.1.1仅作未批准、未冻结的工作基线；核心真实性、岗位权责/用户审批、业务对象/状态边界作为架构硬约束。不得把Task Hub公开仓库当成本项目私有源码仓库。
+继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取本README、最新snapshot及其后notes，再核对项目PRIVATE仓库main的当前HEAD与文件状态。不要重做阶段一研究，不要重写阶段二方法论；当前主线是阶段三架构评审与可交互原型。不得把方案文档描述为已实现软件，不得弱化真实性、HC权责、AI权限和用户审批边界。
