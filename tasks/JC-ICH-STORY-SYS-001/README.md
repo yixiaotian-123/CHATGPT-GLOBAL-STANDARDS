@@ -128,7 +128,9 @@ Google AI Studio官方Build文档说明：可从GitHub导入现有代码、在�
 
 ## Latest handoff pointers
 
-- Latest snapshot: `tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R02.md`
+- Latest snapshot: `tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R03.md`
 - Latest research note: `tasks/JC-ICH-STORY-SYS-001/notes/2026-11-30-account-research-expansion-R02.md`
 - Previous snapshot preserved: `tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R01.md`
 - Latest branch: `feat/jc-ich-story-system-bootstrap-2026-11-30` (not merged to main)
+
+- Google AI Studio kickoff prompt: `tasks/JC-ICH-STORY-SYS-001/notes/Google_AI_Studio_项目启动对话指令_V0.1.md`
