@@ -1,0 +1,63 @@
+# NARRATIVEFLOW-STUDIO-001
+
+- Task ID: NARRATIVEFLOW-STUDIO-001
+- Task name: 吉他吉叙事工坊 NarrativeFlow Studio 系统优化
+- 所属 ChatGPT Project: NOT PROVIDED（待用户确认；不得根据应用名称推断）
+- Canonical Task Hub: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS / main
+- Status: ACTIVE / INITIAL_READONLY_SOURCE_AUDIT_VERIFIED / SOURCE_ZIP_HASH_VERIFIED / LIVE_DEPLOYMENT_MATCH_UNVERIFIED / NO_SOURCE_MODIFICATION / NO_RUNTIME_BUILD_OR_TEST
+- First audit date: 2026-11-30
+
+## Objective
+
+对用户自建的 NarrativeFlow Studio 应用进行专业产品、软件架构、AI工作流、创作质量、数据安全与可靠性优化。以实际源码和真实运行结果为依据，先诊断再确定最小必要改造；不以增加专家数量或堆砌提示词代替真实能力提升。
+
+## Scope and boundaries
+
+- 本 Task 管理 NarrativeFlow Studio 应用本身：React/TypeScript 前端、Express 服务端、Gemini 调用与提示词、项目数据、GitHub 集成、运行与验收。
+- 与 COMMERCIAL-FILM-CONTENT-001（商业内容方法与创作能力）及 AIVP-AGENT-001（影视导演/视觉制作专业能力）保持独立；必要时通过明确接口复用方法，不合并 Task 或覆盖其资料。
+- 当前产品资料记载的定位为 B站/视频号中长篇创意品牌片内容工作台；该定位是否仍为最终目标，待用户确认。
+- 不负责未经用户授权的生产代码修改、Git提交、部署、OAuth/权限变更、付费服务调用或外部发布。
+
+## Source baseline
+
+- User-uploaded archive: 吉他吉叙事工坊-narrativeflow-studio.zip
+- Archive size: 20,903,225 bytes
+- SHA-256: 6527b7867b7a3a8505482aab25406456f1c250a21f84ed1b8378db03c79c37a4
+- Contents: 60 files; 17 directory entries; includes React/TypeScript source, Express server, Gemini service, GitHub service, assets, tests and AI Studio implementation plan.
+- The archive contains no .git metadata, node_modules or .env.local; deployed revision and source commit are therefore not established.
+- implementation_plan.md is present inside .aistudio/artifacts/brain/...; metadata updatedAt 2026-11-29T12:27:26.428413702Z.
+- Candidate GitHub repository yixiaotian-123/cinebreak-director-studio was read on main and contains only README.md at this audit; it is not verified as the source-code repository.
+- Knowledge repository yixiaotian-123/jiangxintalk-grok-knowledge is a separate knowledge publication repository, not this app's source repository.
+
+## Initial verified audit findings
+
+1. The app is a React 19 + TypeScript + Vite frontend with an Express server and server-side Google GenAI integration.
+2. Existing functions include dual intake, topic generation, story blueprint, storyboard/script generation, automatic de-AI rewrite, script stress test, single-beat alternatives, publish/compliance pack, paradigm library, local project history and GitHub repository integration.
+3. The six expert seats are role-routed workflow labels, not six independently running agents. The three-critic stress test is one model call simulating three viewpoints.
+4. Project artifacts are stored in browser localStorage. On quota fallback, older project imageDataUrl values after the newest three are stripped from the persisted copy; save failures are not surfaced by App.
+5. Downstream artifacts are not consistently invalidated when topics, blueprints or scripts are changed, allowing stale script/publish data to remain attached to a different upstream choice.
+6. The /api/studio/* endpoints have no app-level authentication or rate limiting in the inspected source; public deployment exposure and platform-level protections remain unverified.
+7. Runtime output is parsed as JSON and cast to TypeScript types, but semantic checks for beat count, timecode continuity, duration and cross-stage consistency are absent.
+8. User materials and image-derived observations lack a structured provenance/verification ledger. The image is compressed to 1024px before it is sent to Gemini, differing from the implementation plan's stated original-image strategy.
+9. The de-AI detector is a static phrase/rhythm linter, not a validated AI detector. Initial raw script is automatically rewritten before returning and is not retained as a full original version snapshot.
+10. GitHub push can update an existing path without a separate overwrite confirmation; exported Markdown is not a complete project backup.
+
+## Evidence and execution boundary
+
+- Source archive inventory and static code inspection: VERIFIED.
+- GitHub candidate repository state: VERIFIED on main at time of inspection.
+- Live deployment matching the uploaded archive: UNVERIFIED.
+- Build, lint and unit tests: NOT RUN; dependencies are not included and package.json has no test script.
+- No source files, GitHub application repositories, deployments or Project Sources were modified during the initial audit.
+
+## Next actions
+
+1. Confirm whether the product remains focused on B站/视频号 1.5–4.5 minute creative brand films or is intended to broaden.
+2. Identify/establish the authoritative application source repository and verify that it matches the live AI Studio project.
+3. Define a representative real creative benchmark and baseline scoring rubric.
+4. Prioritize correctness, data preservation and endpoint abuse protection before expanding agent orchestration or adding features.
+5. Implement only after explicit approval, using small changes, focused tests and read-back verification.
+
+## Protection
+
+Preserve the uploaded source archive and its SHA-256 baseline. Do not rewrite, delete, move, or overwrite original files; do not modify GitHub application repositories or deploy changes without explicit approval. Never archive API keys, OAuth secrets, tokens or cookies.
