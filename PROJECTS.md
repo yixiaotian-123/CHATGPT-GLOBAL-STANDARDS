@@ -10,7 +10,7 @@
 |---|---|---|
 | GLOBAL-HANDOFF-OPS-001 | 全局任务交接中枢 | ACTIVE / CONDITIONAL_PASS; latest R49 Stage53; AUTO-MIRROR at d7aac7f verified; HQ local indices stale; Project Sources stale pending UI refresh |
 | COMMERCIAL-FILM-CONTENT-001 | 商业产品短剧创作方法研究与实战｜商业短片内容策略与故事创作 | REGISTERED / R27 Stage32; source SHA verified; user dialogue master provisional; A/B/C/D audio signal measurements completed; manual audio listening pending; strict P1 continuous viewing not passed; P3/P4/P6 pending; Mac Remote online; Qwen/Whisper and A/B/C/D derivatives copied to HQ Task artifacts with SHA verification; R26/Stage31 files copied with Git Blob SHA match; Mac AUTO-MIRROR HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d, main clean; HQ curated root indexes pending refresh; Runtime not validated; new-product/cross-category tests paused; Project Sources not updated |
-| JC-ICH-STORY-SYS-001 | 匠仓文化非遗故事化内容生产平台 | REGISTERED / SYSTEM_FIRST / REFERENCE_ACCOUNT_RESEARCH_ACTIVE; latest R01; app/code repo not created; no case script until platform is built |
+| JC-ICH-STORY-SYS-001 | 匠仓文化非遗故事化内容生产平台 | REGISTERED / R02 / REFERENCE_ACCOUNT_RESEARCH_EXPANDED / SYSTEM_FIRST_CASES_LATER; AI Studio app/code repo not created; latest snapshot tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R02.md; main merge, Mac mirror and Project Sources pending |
 | CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
 | AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
 | AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
