@@ -67,6 +67,19 @@ def preflight(brief: dict) -> dict:
             unsupported = [k for k in ids if isinstance(evs[k-1], dict) and evs[k-1].get('status') in {"UNVERIFIED","BLOCKED","INFERRED","PROPOSED"}]
             if unsupported:
                 blocks.append(f"宣传主张{j}依赖非事实级证据：{unsupported}")
+        # Distinguish "a source says it plans X" from "X has happened".
+        # A document being real does not verify that its proposal was implemented.
+        kind = claim.get("claim_kind")
+        claim_kinds = {"document_attribution", "current_completed_action", "current_result", "attributed_founder_quote", "other_fact"}
+        if kind not in claim_kinds:
+            blocks.append(f"宣传主张{j}缺事实类型：不能把手册提案自动写成已实施")
+        if kind in {"current_completed_action", "current_result", "attributed_founder_quote"}:
+            if not claim.get("claim_verification_record"):
+                blocks.append(f"宣传主张{j}把当前行为/结果当事实，缺针对该主张的独立核查记录")
+            if any(isinstance(evs[k-1], dict) and evs[k-1].get('status') != 'VERIFIED' for k in ids if isinstance(k,int) and 1<=k<=len(evs)):
+                blocks.append(f"宣传主张{j}所引来源尚未直接核验当前已发生的事实")
+        if kind == 'document_attribution' and not claim.get('attribution_in_copy'):
+            blocks.append(f"宣传主张{j}是来源转述，正文必须明确归于手册/报道，不得写成已发生的事实")
         text = str(claim.get("text") or "")
         if any(kw in text for kw in HIGH_RISK) and not claim.get("high_risk_review_record"):
             blocks.append(f"宣传主张{j}含高风险称号、业绩或官方背书，缺专项核查记录")
