@@ -44,6 +44,26 @@ class TestEvidenceGuard(unittest.TestCase):
         b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='2026品牌手册第40页',source_id='MANUAL-P40')]
         b['publish_claims']=[dict(text='包装已经简化了',evidence_ids=[1],claim_kind='document_attribution')]
         self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_boolean_attribution_cannot_hide_false_completed_action(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='汝山明品牌手册第40页包装优化方向',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='李可明已经把包装的钱转投烫金',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_proposal_cannot_be_translated_to_completed_even_with_attribution(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='汝山明品牌手册第40页包装优化方向',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='品牌手册说已经将包装成本转投烫金',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_quoted_founder_in_manual_needs_audio_source(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='汝山明品牌手册第40页优化方向',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='品牌手册说李可明表示要牺牲包装',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_manual_proposal_still_allowed_as_proposal(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='汝山明品牌手册第40页包装优化方向',source_id='MANUAL-P40')]
+        b['publish_claims']=[dict(text='品牌手册提出简化包装结构，把工艺预算更多用于可感知之处',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
+    def test_completed_action_from_planning_document_even_if_suspiciously_marked_verified(self):
+        b=base();b['evidence']=[dict(status='VERIFIED',source='2026汝山明品牌手册第40页包装优化方向',source_id='MANUAL-P40',observed_at='2026-11-30')]
+        b['publish_claims']=[dict(text='汝山明已经完成包装升级',evidence_ids=[1],claim_kind='current_completed_action',claim_verification_record='已核实')]
+        self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
     def test_no_claims_not_forced_to_advertise(self):
         b=base();self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
 if __name__=='__main__':unittest.main(verbosity=2)
