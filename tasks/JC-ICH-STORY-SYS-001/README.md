@@ -124,3 +124,11 @@ Google AI Studio官方Build文档说明：可从GitHub导入现有代码、在�
 ## 9. 下一步
 
 先完成重点参考账号视频级研究和产品需求/总体架构设计；不写《大红袍是怎么来的》正式案例，不生成案例剧本，不创建AI Studio应用代码，直到系统架构与交互原型得到用户确认。
+
+
+## Latest handoff pointers
+
+- Latest snapshot: `tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R02.md`
+- Latest research note: `tasks/JC-ICH-STORY-SYS-001/notes/2026-11-30-account-research-expansion-R02.md`
+- Previous snapshot preserved: `tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R01.md`
+- Latest branch: `feat/jc-ich-story-system-bootstrap-2026-11-30` (not merged to main)
