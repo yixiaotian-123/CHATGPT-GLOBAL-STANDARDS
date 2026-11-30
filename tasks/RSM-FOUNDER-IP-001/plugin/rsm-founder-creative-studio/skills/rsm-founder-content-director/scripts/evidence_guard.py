@@ -14,6 +14,10 @@ from pathlib import Path
 ALLOWED = {"VERIFIED", "SOURCE_REPORTED", "OBSERVED_ONCE", "INFERRED", "PROPOSED", "UNVERIFIED", "BLOCKED"}
 BAD_SOURCE = re.compile(r"(示例|模拟|假设|虚构|编造|待提供|待核实|待确认|样例|placeholder|dummy|test[ -]?fixture)", re.I)
 HIGH_RISK = {"外交", "指定", "国家级", "元首", "官方", "联合国", "获奖", "销量", "成交", "毛利", "首创"}
+ATTRIBUTION_MARKERS = ("品牌手册", "手册写", "手册提出", "手册称", "资料显示", "根据", "报道", "文件中", "方案提出")
+PROPOSAL_MARKERS = re.compile(r"(?:优化方向|调整方向|品牌规划|策划方向|规划|建议|拟议|待实施|提出.{0,12}方向|产品设计优化)")
+DONE_MARKERS = re.compile(r"(?:已经|已完成|已实施|已落地|现已|正式采用|已经全部|已把|已将|已转投|已替换)")
+FOUNDER_QUOTE_MARKERS = re.compile(r"(?:李可明|李老师|创始人).{0,8}(?:说|表示|原话|讲过|认为)")
 
 
 def preflight(brief: dict) -> dict:
@@ -78,9 +82,17 @@ def preflight(brief: dict) -> dict:
                 blocks.append(f"宣传主张{j}把当前行为/结果当事实，缺针对该主张的独立核查记录")
             if any(isinstance(evs[k-1], dict) and evs[k-1].get('status') != 'VERIFIED' for k in ids if isinstance(k,int) and 1<=k<=len(evs)):
                 blocks.append(f"宣传主张{j}所引来源尚未直接核验当前已发生的事实")
-        if kind == 'document_attribution' and not claim.get('attribution_in_copy'):
-            blocks.append(f"宣传主张{j}是来源转述，正文必须明确归于手册/报道，不得写成已发生的事实")
         text = str(claim.get("text") or "")
+        source_texts = " ".join(str(evs[k-1].get("source", "")) for k in ids if isinstance(k,int) and 1<=k<=len(evs) and isinstance(evs[k-1],dict))
+        if kind == 'document_attribution':
+            if not claim.get('attribution_in_copy') or not any(marker in text for marker in ATTRIBUTION_MARKERS):
+                blocks.append(f"宣传主张{j}是来源转述，但正文没有可见的手册/报道归属（不能仅凭布尔标记放行）")
+            if PROPOSAL_MARKERS.search(source_texts) and DONE_MARKERS.search(text):
+                blocks.append(f"宣传主张{j}的手册来源是计划/优化方向，不能改写成已经实施的事实")
+            if FOUNDER_QUOTE_MARKERS.search(text) and not claim.get('founder_quote_original_source_id'):
+                blocks.append(f"宣传主张{j}将手册内容改作李可明本人的话，缺独立原声出处")
+        if kind in {'current_completed_action','current_result'} and PROPOSAL_MARKERS.search(source_texts):
+            blocks.append(f"宣传主张{j}引用的是计划/优化方向，不足以支持已经实施/形成结果的主张")
         if any(kw in text for kw in HIGH_RISK) and not claim.get("high_risk_review_record"):
             blocks.append(f"宣传主张{j}含高风险称号、业绩或官方背书，缺专项核查记录")
     if brief.get("product_selling_claim") and brief.get("product_sellable_verified") is not True:
