@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Provenance preflight for RSM briefs. No claim of external fact verification.
+
+This complements audit_brief.py: checking claims rather than just required fields.
+It never declares an idea excellent, an external fact true, or rights actually granted.
+"""
+from __future__ import annotations
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+ALLOWED = {"VERIFIED", "SOURCE_REPORTED", "OBSERVED_ONCE", "INFERRED", "PROPOSED", "UNVERIFIED", "BLOCKED"}
+BAD_SOURCE = re.compile(r"(示例|模拟|假设|虚构|编造|待提供|待核实|待确认|样例|placeholder|dummy|test[ -]?fixture)", re.I)
+HIGH_RISK = {"外交", "指定", "国家级", "元首", "官方", "联合国", "获奖", "销量", "成交", "毛利", "首创"}
+
+
+def preflight(brief: dict) -> dict:
+    blocks, rework, flags = [], [], []
+    evs = brief.get("evidence")
+    if not isinstance(evs, list) or not evs:
+        blocks.append("没有可追溯来源条目")
+        evs = []
+    for i, ev in enumerate(evs, 1):
+        if not isinstance(ev, dict):
+            blocks.append(f"来源{i}非对象")
+            continue
+        status = ev.get("status")
+        source = str(ev.get("source") or "").strip()
+        identifier = str(ev.get("source_id") or "").strip()
+        observed = str(ev.get("observed_at") or "").strip()
+        if status not in ALLOWED:
+            blocks.append(f"来源{i}证据等级无效")
+        if not source:
+            blocks.append(f"来源{i}缺来源说明")
+        if status == "VERIFIED":
+            if BAD_SOURCE.search(source + " " + identifier):
+                blocks.append(f"来源{i}用模拟/待核实文本冒充已核实")
+            if not identifier or not observed:
+                blocks.append(f"来源{i}自称VERIFIED却缺可回查编号或核验日期")
+            elif observed:
+                try:
+                    date.fromisoformat(observed)
+                except ValueError:
+                    blocks.append(f"来源{i}核验日期格式无效，应为YYYY-MM-DD")
+        elif status in {"UNVERIFIED", "BLOCKED", "INFERRED", "PROPOSED"}:
+            flags.append(f"来源{i}尚不足以单独支撑公开事实宣称")
+        if source and BAD_SOURCE.search(source):
+            flags.append(f"来源{i}是模拟或待核实材料")
+
+    stage = str(brief.get("stage") or "CONCEPT").upper()
+    publish_claims = brief.get("publish_claims") or []
+    if not isinstance(publish_claims, list):
+        blocks.append("publish_claims必须是列表")
+        publish_claims = []
+    for j, claim in enumerate(publish_claims, 1):
+        if not isinstance(claim, dict) or not str(claim.get("text") or "").strip():
+            blocks.append(f"宣传主张{j}缺具体句子")
+            continue
+        ids = claim.get("evidence_ids") or []
+        if not isinstance(ids, list) or not ids:
+            blocks.append(f"宣传主张{j}没有对应来源编号")
+        elif any(not isinstance(k, int) or k<1 or k>len(evs) for k in ids):
+            blocks.append(f"宣传主张{j}引用的来源编号无效")
+        else:
+            unsupported = [k for k in ids if isinstance(evs[k-1], dict) and evs[k-1].get('status') in {"UNVERIFIED","BLOCKED","INFERRED","PROPOSED"}]
+            if unsupported:
+                blocks.append(f"宣传主张{j}依赖非事实级证据：{unsupported}")
+        text = str(claim.get("text") or "")
+        if any(kw in text for kw in HIGH_RISK) and not claim.get("high_risk_review_record"):
+            blocks.append(f"宣传主张{j}含高风险称号、业绩或官方背书，缺专项核查记录")
+    if brief.get("product_selling_claim") and brief.get("product_sellable_verified") is not True:
+        blocks.append("带有现货购买承诺但未核对可售状态")
+    if brief.get("founder_quote") and not brief.get("founder_quote_original_source_id"):
+        blocks.append("声称李可明原话但未提供原声编号")
+    if brief.get("real_world_event_as_fact") and not brief.get("event_source_id"):
+        blocks.append("真实事件被写成既成事实但没有证据编号")
+    if brief.get("fictional_test_fixture") is True:
+        blocks.append("此样例是测试虚构情境，不得直接发布或通过真人事实验收")
+    if stage in {"SCRIPT", "DIRECT", "PUBLISH"} and brief.get("rights_status") == "PENDING":
+        blocks.append("当前阶段素材授权未落实")
+    if not brief.get("brand_substitution_review"):
+        rework.append("缺少去品牌名后是否仍然成立的具体评审")
+    if not brief.get("audience_specific_payoff"):
+        rework.append("缺少具体观众收获的核查")
+    if not brief.get("filmable_proof"):
+        rework.append("缺少可拍实物/声音/动作与事实主张的逐项对应")
+    if blocks:
+        status = "HOLD_SOURCE_OR_RIGHTS"
+    elif rework:
+        status = "REWORK_CREATIVE_PREVIEW"
+    else:
+        status = "READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED"
+    return {"status": status, "blocks": blocks, "rework": rework, "flags": flags,
+            "disclaimer": "只查结构及明显矛盾；VERIFIED标签和日期由输入者声明，不能证明外部事实真实。创意质量和人物口吻必须独立专业复审。"}
+
+
+def main():
+    p=Path(sys.argv[1])
+    print(json.dumps(preflight(json.loads(p.read_text(encoding="utf-8"))), ensure_ascii=False, indent=2))
+
+if __name__ == '__main__':
+    main()
