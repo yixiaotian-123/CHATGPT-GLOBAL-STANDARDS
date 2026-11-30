@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rsm-founder-creative-studio",
-  "version": "0.1.3",
-  "description": "汝山明与李可明创始人内容创意 Skill（逐句去模板 + 事实出处审查 + 内部创意准入）",
+  "version": "0.1.4",
+  "description": "汝山明原创内容 Skill（逐句去模板、手册提案与已实施事实分离、内部证据准入）",
   "keywords": [
     "rsm",
     "creative",
