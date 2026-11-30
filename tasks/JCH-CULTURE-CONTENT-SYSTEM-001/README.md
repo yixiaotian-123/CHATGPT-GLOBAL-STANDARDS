@@ -5,8 +5,8 @@
 - **原对话标题：** 继续测试09娱乐主管
 - **任务名称：** 匠仓文化非遗故事化内容系统建设
 - **Task Hub：** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅用于任务登记、交接与治理记录，不代表项目代码仓库）
-- **项目专属代码仓库：** UNVERIFIED / NOT PROVIDED
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS / STAGE2_METHOD_REVIEW_REVISE_REQUIRED / NO_CODE / NO_CASE_PRODUCTION
+- **项目专属代码仓库：** NOT_CREATED；建议新建私有仓库 `yixiaotian-123/jiangcang-heritage-content-system`。当前共享Task Hub `CHATGPT-GLOBAL-STANDARDS` 为PUBLIC，仅用于任务登记、交接与非敏感状态记录。
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / NO_CODE / NO_CASE_PRODUCTION / PROJECT_REPO_NOT_CREATED / GEMINI_ACCESS_UNVERIFIED
 - **最后核验：** 2026-11-30
 
 ## 最终目标
@@ -26,8 +26,10 @@
 ## 当前阶段与状态
 
 - **阶段一：** 《国内外优秀内容账号与创作方法深度研究报告 V1.1》已获用户“有条件通过”；保留未验证项，不等同市场机会已证实。
-- **阶段二：** 《匠仓文化非遗故事化创作方法论 V1.0》已收到并完成独立评审，结论为 **REVISE_REQUIRED / NOT_APPROVED / NOT_FROZEN**。
-- **软件开发：** 未开始；不得把方法论文档、数据对象示例或产品方案描述为已实现功能。
+- **阶段二：** 《匠仓文化非遗故事化创作方法论 V1.0-R1.1.1》作为当前工作基线，仍为 **NOT_APPROVED / NOT_FROZEN**；不再因非关键文档细节反复启动全面修订。真实性规则、HC岗位权责/用户审批、业务对象与状态边界作为阶段三架构硬约束继续收口。
+- **阶段三：** 总体软件架构草案已启动；需形成产品边界、端到端流程、HC协作、真实性底座、权限审批、候选业务对象、MVP和集成边界。当前为架构草案，不代表已冻结技术方案。
+- **GitHub：** 共享Task Hub为 `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC），当前ChatGPT Connector读写可用；仅用于任务登记、交接与非敏感状态记录。尚无本项目专属私有仓库；Google AI Studio/Gemini对任何私有仓库的授权状态未验证。
+- **软件开发：** 未开始；不得把方法论文档、架构草案、数据对象示例或原型描述为已实现功能。
 - **案例生产：** 未开始；遵守“先建系统再写案例”。
 
 ## 尚未确认 / 不得擅自假定
@@ -50,17 +52,18 @@
 
 ## 下一步优先级
 
-1. 根据本轮独立评审形成《方法论 V1.0-R1 修订候选稿》及逐项修订记录。
-2. 修订稿须标明研究事实、用户已确认、合理推断、专业建议、未来计划和未知事项。
-3. 用户审阅通过后，才决定是否冻结方法论。
-4. 随后进入系统总体架构、MVP范围、交互原型、开发与真实任务测试。
-5. 项目专属代码仓库与Project Sources部署另行核验；当前不得声称已建立或部署。
+1. 完成《匠仓文化非遗故事化内容生产系统总体架构与人机协作蓝图 V1.0》草案。
+2. 将真实性规则、HC岗位权责/用户审批、业务对象与状态边界作为架构硬约束；非关键未确认事项登记待办，不阻塞架构草案。
+3. 用户创建项目专属私有仓库并分别授权ChatGPT GitHub Connector与Google AI Studio/Gemini后，将完整项目文档、架构蓝图、原型说明和后续源码同步到该仓库。
+4. 架构评审后进入可交互原型与MVP范围确认。
+5. 开发、测试与真实案例生产分阶段推进；任何阶段均以实际运行和回读证据报告状态。
 
 ## 关键交接文件
 
-- 最新阶段评审记录：`notes/2026-11-30-methodology-review.md`
+- 阶段二方法论评审记录：`notes/2026-11-30-methodology-review.md`
+- 阶段三架构启动与GitHub仓库方案：`notes/2026-11-30-stage3-architecture-kickoff-and-repo-plan.md`
 - 初始交接快照：`snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R01.md`
 
 ## 新对话接管指令
 
-接管本任务时，先读取本README、最新snapshot及其后全部notes；再核对共享治理仓库main和现有HC岗位权威文件。沿用本Task ID，不与HC团队建设、AI自动剪辑、通用抖音自动化或AI影视Skill任务合并。先完成方法论定向修订，不提前冻结、不写案例、不开发代码。
+接管本任务时，先读取本README、最新snapshot及其后全部notes；再核对共享治理仓库main和现有HC岗位权威文件。沿用本Task ID，不与HC团队建设、AI自动剪辑、通用抖音自动化或AI影视Skill任务合并。当前主线为阶段三总体架构草案；V1.0-R1.1.1仅作未批准、未冻结的工作基线；核心真实性、岗位权责/用户审批、业务对象/状态边界作为架构硬约束。不得把Task Hub公开仓库当成本项目私有源码仓库。
