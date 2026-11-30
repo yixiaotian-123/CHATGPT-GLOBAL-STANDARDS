@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-30",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -115,6 +115,20 @@
       "latest_snapshot": "tasks/JT-METHOD-INTERVIEW-001/snapshots/GLOBAL_HANDOFF_JT-METHOD-INTERVIEW-001_2026-11-27_R03.md",
       "latest_stage": "tasks/JT-METHOD-INTERVIEW-001/snapshots/STAGE_RECORD_JT-METHOD-INTERVIEW-001_2026-11-27_03_V02_FULL_DOCUMENT_SYNC.md",
       "notes": "V0.2完整正文已同步至GitHub main并精确回读VERIFIED（720 lines / 16,330 chars; blob 36a8a83c594ad744036e940bc7f1f9854651bd88）。Task Hub与Library回读已验证。用户审阅待进行。Project Sources未部署；旧统一采访框架原件未找到；跨嘉宾真实验证未完成。"
+    },
+    {
+      "task_id": "JC-ICH-STORY-SYS-001",
+      "project": "匠仓文化｜独立商业影像品牌与AI制作体系建设",
+      "task_name": "匠仓文化非遗故事化内容生产平台",
+      "status": "ACTIVE_REQUIREMENTS_AND_REFERENCE_RESEARCH",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/JC-ICH-STORY-SYS-001/",
+      "latest_snapshot": "tasks/JC-ICH-STORY-SYS-001/snapshots/GLOBAL_HANDOFF_JC-ICH-STORY-SYS-001_2026-11-30_R01.md",
+      "latest_stage": null,
+      "latest_new_chat_package": null,
+      "archive_branch": "feat/jc-ich-story-system-bootstrap-2026-11-30",
+      "notes": "User confirmed system-first, cases-after; expand research beyond 方桃子 and 来看苏吧. Local AI短剧内容生产系统 is a separate generic system with M01 frozen/M02 rules and no code or GitHub remote; do not merge or modify. Google AI Studio Build is proposed; app source repo not yet created. Task archive README, research note and R01 snapshot are on the task branch and individually read-back verified. Main merge, Mac mirror and Project Sources are pending."
     }
   ]
 }
