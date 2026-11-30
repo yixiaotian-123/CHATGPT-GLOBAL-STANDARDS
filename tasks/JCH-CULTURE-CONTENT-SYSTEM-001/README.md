@@ -7,7 +7,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC；仅任务登记、治理与非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **当前分支：** main
-- **项目仓库当前 HEAD：** 2a629e4e265bddc811fabb28fd5fc47ba6c04a61
+- **项目仓库当前 HEAD：** 8759b96407e0908b07dd4405bbc3448bdafcd5c7
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
 - **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CODE / NO_CASE_PRODUCTION
 - **最后核验：** 2026-11-30
@@ -53,6 +53,7 @@
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
 - 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R02.md
 - 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-private-repo-created-and-stage3-architecture-draft.md
+- Gemini接入研究：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md
 - 原始阶段二评审记录：notes/2026-11-30-methodology-review.md
 
 ## 下一步优先级
