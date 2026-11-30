@@ -4,7 +4,7 @@
 - Task name: 吉他吉叙事工坊 NarrativeFlow Studio 系统优化
 - 所属 ChatGPT Project: NOT PROVIDED（待用户确认；不得根据应用名称推断）
 - Canonical Task Hub: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS / main
-- Status: ACTIVE / AI_STUDIO_PROJECT_IDENTITY_VERIFIED / ZIP_EXPORT_ID_MATCHED / GITHUB_APP_SOURCE_REPO_NOT_FOUND_IN_DEFAULT_BRANCH_AUDIT / AI_STUDIO_NATIVE_GITHUB_SYNC_UNVERIFIED / ZIP_TO_LIVE_FILE_PARITY_UNVERIFIED / NO_CODE_CHANGE
+- Status: ACTIVE / USER_APPROVAL_RECEIVED_FOR_PRIVATE_SOURCE_REPO_AND_NATIVE_SYNC / EXECUTION_BLOCKED_REMOTE_TIMEOUT_AND_TINYFISH_WALLET / REPO_NOT_CREATED / AI_STUDIO_NATIVE_GITHUB_SYNC_UNVERIFIED / ZIP_TO_LIVE_FILE_PARITY_UNVERIFIED / NO_APP_CODE_CHANGE
 - First audit date: 2026-11-30
 
 ## Objective
@@ -32,7 +32,7 @@
 - GitHub account audit covered six accessible repositories and their main default-branch trees; no NarrativeFlow source tree was found. Candidate `yixiaotian-123/cinebreak-director-studio` has only a generic AI Studio README and is described as a separate “CineBreak 导演拉片台”; do not treat it as this app's source repository.
 - Knowledge repository `yixiaotian-123/jiangxintalk-grok-knowledge` is a separate knowledge publication repository, not this app's source repository.
 - The app's own `GitHubRepoView.tsx` is a content integration: it pushes generated script/publishing Markdown and pulls public Markdown skill files. It is not the AI Studio app source-code sync mechanism.
-- Google AI Studio also has a separate native GitHub integration for source-code import and two-way sync via Settings > GitHub. Whether it is connected for this specific app is UNVERIFIED; no Settings change was made.
+- Google AI Studio also has a separate native GitHub integration for source-code import and two-way sync via Settings > GitHub. The user has explicitly approved creating a dedicated private source repository and configuring this integration. Current connection state remains UNVERIFIED; no Settings change was made because execution was blocked.
 
 ## Initial verified audit findings
 
@@ -58,14 +58,27 @@
 - Build, lint and unit tests: NOT RUN; dependencies are not included and package.json has no test script.
 - No source files, GitHub application repositories, deployments or Project Sources were modified during the initial audit.
 
+## Latest source-repository setup attempt (2026-11-30)
+
+- User approval: RECEIVED for creating a dedicated private `yixiaotian-123/narrativeflow-studio` repository and configuring AI Studio native GitHub sync.
+- GitHub account `yixiaotian-123` authentication: VERIFIED via GitHub profile and Mac `gh auth status`; repo scope present; no token value stored.
+- Official AI Studio two-way sync workflow: VERIFIED from Google documentation.
+- Mac Remote device: initially Online and `gh` available, then subsequent Remote calls timed out with `Timeout - no response from device`; last-seen heartbeat became stale.
+- TinyFish browser automation: BLOCKED before run start because wallet balance was -$0.296 USD; no browser session or page mutation occurred.
+- Repository creation: NOT DONE. AI Studio Settings changes: NOT DONE. Source push/pull: NOT DONE. App code/deployment: unchanged.
+- Detailed execution record: `tasks/NARRATIVEFLOW-STUDIO-001/notes/2026-11-30-source-repository-setup-authorization-and-execution-blocker.md`.
+
 ## Next actions
 
-1. Confirm whether the product remains focused on B站/视频号 1.5–4.5 minute creative brand films or is intended to broaden.
-2. Await explicit approval before creating a dedicated private `narrativeflow-studio` source repository; if approved, connect it through AI Studio's native Settings > GitHub two-way sync, then verify a clean push/pull round-trip. Do not repurpose `cinebreak-director-studio` or other Task repositories.
+1. Restore Mac Desktop Commander Remote responsiveness; then create the approved private `narrativeflow-studio` repository using the authenticated `gh` session, checking that the name remains unoccupied first.
+2. Inspect AI Studio Settings > GitHub for existing binding and pending changes; connect the dedicated repository only after confirming no overwrite risk.
+3. Execute first Push and verify the complete source tree and commit; perform a controlled Pull/round-trip check and compare key file contents/Blob SHAs.
+4. Record repository URL, visibility, default branch, commit SHA, file inventory, sync status and verification evidence.
+5. Separately confirm whether the product remains focused on B站/视频号 1.5–4.5 minute creative brand films or is intended to broaden.
 3. Define a representative real creative benchmark and baseline scoring rubric.
 4. Prioritize correctness, data preservation and endpoint abuse protection before expanding agent orchestration or adding features.
 5. Implement only after explicit approval, using small changes, focused tests and read-back verification.
 
 ## Protection
 
-Preserve the uploaded source archive and its SHA-256 baseline. Current editable source is the Google AI Studio Build App linked above; the ZIP is its identified export snapshot. Do not rewrite, delete, move, or overwrite original files; do not create a GitHub source repository, alter AI Studio Settings > GitHub, push source code, or deploy without explicit approval. Never archive API keys, OAuth secrets, tokens or cookies.
+Preserve the uploaded source archive and its SHA-256 baseline. Current editable source is the Google AI Studio Build App linked above; the ZIP is its identified export snapshot. The user has approved creating a dedicated private source repository and configuring AI Studio Settings > GitHub. This approval does not authorize modifying application business code, overwriting existing remote files, changing unrelated repositories, deploying production, or storing API keys/OAuth secrets/tokens/cookies. Before first Push, inspect the sync diff and stop if it proposes overwriting unrelated or newer remote content.
