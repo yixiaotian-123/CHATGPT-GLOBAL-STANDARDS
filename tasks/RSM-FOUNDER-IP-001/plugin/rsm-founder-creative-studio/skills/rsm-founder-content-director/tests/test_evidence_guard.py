@@ -64,6 +64,14 @@ class TestEvidenceGuard(unittest.TestCase):
         b=base();b['evidence']=[dict(status='VERIFIED',source='2026汝山明品牌手册第40页包装优化方向',source_id='MANUAL-P40',observed_at='2026-11-30')]
         b['publish_claims']=[dict(text='汝山明已经完成包装升级',evidence_ids=[1],claim_kind='current_completed_action',claim_verification_record='已核实')]
         self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
+    def test_brand_slogan_not_misread_as_diplomatic_official_claim(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='汝山明品牌手册第1页品牌定位',source_id='MANUAL-P01')]
+        b['publish_claims']=[dict(text='品牌手册提出以外交茶叙为品牌定位',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
+    def test_official_diplomatic_endorsement_still_needs_special_review(self):
+        b=base();b['evidence']=[dict(status='SOURCE_REPORTED',source='品牌宣传资料',source_id='P01')]
+        b['publish_claims']=[dict(text='品牌手册称已被官方指定为外交茶叙用杯',evidence_ids=[1],claim_kind='document_attribution',attribution_in_copy=True)]
+        self.assertEqual(g.preflight(b)['status'],'HOLD_SOURCE_OR_RIGHTS')
     def test_no_claims_not_forced_to_advertise(self):
         b=base();self.assertEqual(g.preflight(b)['status'],'READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED')
 if __name__=='__main__':unittest.main(verbosity=2)
