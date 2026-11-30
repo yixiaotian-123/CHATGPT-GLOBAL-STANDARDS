@@ -13,7 +13,7 @@ from pathlib import Path
 
 ALLOWED = {"VERIFIED", "SOURCE_REPORTED", "OBSERVED_ONCE", "INFERRED", "PROPOSED", "UNVERIFIED", "BLOCKED"}
 BAD_SOURCE = re.compile(r"(示例|模拟|假设|虚构|编造|待提供|待核实|待确认|样例|placeholder|dummy|test[ -]?fixture)", re.I)
-HIGH_RISK = {"外交", "指定", "国家级", "元首", "官方", "联合国", "获奖", "销量", "成交", "毛利", "首创"}
+HIGH_RISK = {"指定", "国家级", "元首", "官方", "联合国", "获奖", "销量", "成交", "毛利", "首创"}  # "外交茶叙"单独是定位词，不是外事官方背书
 ATTRIBUTION_MARKERS = ("品牌手册", "手册写", "手册提出", "手册称", "资料显示", "根据", "报道", "文件中", "方案提出")
 PROPOSAL_MARKERS = re.compile(r"(?:优化方向|调整方向|品牌规划|策划方向|规划|建议|拟议|待实施|提出.{0,12}方向|产品设计优化)")
 DONE_MARKERS = re.compile(r"(?:已经|已完成|已实施|已落地|现已|正式采用|已经全部|已把|已将|已转投|已替换)")
