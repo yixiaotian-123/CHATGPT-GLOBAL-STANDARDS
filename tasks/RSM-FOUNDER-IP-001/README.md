@@ -33,3 +33,10 @@
 - 新增 [逐句去AI模板审查规则](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/references/anti-ai-language-audit.md)，强化 [准入评估](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/references/gates-and-evals.md)；保留旧商业/事实评审。
 - 新增 [提示脚本](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/scripts/audit_language.py) 和 [6个语言层回归例](plugin/rsm-founder-creative-studio/skills/rsm-founder-content-director/tests/anti_ai_cases.json)。脚本仅词法提示；真正的事实、人物语气和创意质量需人工审核。
 - [Stage03 执行与回读记录](snapshots/STAGE_RECORD_RSM-FOUNDER-IP-001_2026-11-30_03_ANTI_AI_LANGUAGE_GATE_V0_1_2.md)。Skill行为/成片/商业效果尚未验收；Mac本地安装与Project Sources部署未验证。主分支 main 未因本次插件源码升级而被合并。
+
+## 内部实测｜2026-11-30 · v0.1.6
+
+- 用户私有插件 [rsm-founder-creative-studio](https://chatgpt.com/plugins/plugins_6b0788ec81d8819185226272b45c8d23) 已发布/回读为 **v0.1.6**，release `pluginrel_6b0cc9d51094819194bb9956c4699dd2`。
+- 本轮 Python 单元测试：`tests/test_evidence_guard.py` **21/21 通过**。新增覆盖“错误将品牌手册优化方案写成已实施事实”“仅填归属标记未在正文归属”“品牌定位‘外交茶叙’不应被误判为官方背书”“官方指定用瓷仍须专项核验”。
+- 实际素材内部概念测试：使用用户品牌手册第1页和第38页的两段文字对照，机器只给 `READY_FOR_EDITORIAL_REVIEW_NOT_VERIFIED`；**编辑复审判 HOLD**，因为缺当期产品、本人决策和可授权真实使用场景，禁止进入可发布剧本。
+- 这是规则与反例的实际测试，**不是独立插件对话触发验收、真正高水平原创作品验收或商业效果证明**。Mac Remote安装/Project Sources仍未验证，原始文件未改。
