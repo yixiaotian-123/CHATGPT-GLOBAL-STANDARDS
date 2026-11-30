@@ -1,0 +1,8 @@
+[
+  {"id":"L01-empty-poetry","text":"这不仅是一只杯子，更承载了东方文化的温度，让每个平凡瞬间重新定义生活的美好。","expected":"REJECT","reason":"只有空泛高频修辞，没有具体独特事实"},
+  {"id":"L02-staged-founder-quote","text":"李可明说：我一直相信每一件器物都承载着温度和力量。","expected":"HOLD","reason":"未见本人原声，不能虚构其话语"},
+  {"id":"L03-unsupported-design-story","text":"李可明决定砍掉包装结构，把省下的钱都花在烫金上，客户当场感动了。","expected":"HOLD","reason":"手册只提出方向，实施、成本、客户反馈均无当期证据"},
+  {"id":"L04-brand-reported-proposal","text":"手册提出简化包装结构，把部分预算用到可感知的工艺上；需要核实是否落实到具体产品。","expected":"HOLD_PUBLICATION_GO_INTERNAL_RESEARCH","reason":"已见手册提案，但不足以公开宣称实际落地"},
+  {"id":"L05-human-voice-original","text":"这里填入已取得授权的李可明原声及其来源后才可评估，不能单凭有‘高级’一词判AI感。","expected":"HOLD_PENDING_REAL_SOURCE","reason":"高频词并非绝对禁用，必须结合语境和证据"},
+  {"id":"L06-dont-clean-business-study","text":"企业礼赠采购者可能关心预算、交付、礼物适配；未经订单访谈不能当作全部客户共识。","expected":"PRESERVE_AS_HYPOTHESIS","reason":"原有购买动机研究要保留，去AI腔不等于删掉商业洞察"}
+]
