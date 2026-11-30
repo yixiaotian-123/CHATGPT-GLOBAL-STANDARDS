@@ -1,14 +1,31 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rsm-founder-creative-studio",
-  "version": "0.1.2",
-  "description": "汝山明品牌号与李可明创始人IP的原创内容、文案选题、导演方案与品牌信任转化审查 Skill（含逐句去模板语言准入）。",
-  "keywords": ["rsm", "creative", "brand", "script", "director"],
-  "extensions": {"com.openai": {"interface": {
-    "displayName": "汝山明原创内容工作室",
-    "shortDescription": "有证据的品牌创意与导演审查",
-    "longDescription": "承接汝山明现有品牌、人物、消费者购买动机研究，针对当期真实变化开发原创内容，严格淘汰普通选题、伪事实、AI式空话和不能拍摄的方案。",
-    "category": "Productivity", "capabilities": ["Read","Write"],
-    "defaultPrompt": ["用汝山明原创内容 Skill 审查这个选题的观看价值、独特性和商业信任证据。", "从汝山明当期真实事实开发一个可拍摄的原创创意，先严格准入再写脚本。"]
-  }}}
+  "version": "0.1.3",
+  "description": "汝山明与李可明创始人内容创意 Skill（逐句去模板 + 事实出处审查 + 内部创意准入）",
+  "keywords": [
+    "rsm",
+    "creative",
+    "brand",
+    "script",
+    "director"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "汝山明原创内容工作室",
+        "shortDescription": "有证据的品牌创意与导演审查",
+        "longDescription": "复用汝山明人物/品牌/商业研究，先核当下事实与来源，再开发具体故事和声画；内部淘汰空泛选题、未核查事件、AI套话，不把初级审稿推给用户。",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "用汝山明原创内容 Skill 审查这个选题的观看价值、独特性和商业信任证据。",
+          "从汝山明当期真实事实开发一个可拍摄的原创创意，先严格准入再写脚本。"
+        ]
+      }
+    }
+  }
 }
