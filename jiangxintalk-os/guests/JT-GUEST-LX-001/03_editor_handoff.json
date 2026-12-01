@@ -16,7 +16,7 @@
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
         "passed": true,
-        "detail": "3 条账号脚本全部通过原话核验",
+        "detail": "6 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -153,6 +153,96 @@
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
         "label": "宫斗剧活不过两集！外人眼里嗨到爆，一个人时却掉进黑洞｜嗯，再透过后面当我慢慢成长的时候，其实我的个性哈，你你会看到我的"
+      },
+      {
+        "eventNumber": 10,
+        "clipId": "RA_004_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:17:34",
+        "outTc": "02:18:24",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "客户只有周日有空怎么办？我宁愿被抱怨也要给团队双休｜对，就嗯，科在古之林，是在古之林的。那你你的服务，你觉得你的服务"
+      },
+      {
+        "eventNumber": 11,
+        "clipId": "RA_004_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:19:23",
+        "outTc": "02:19:50",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "客户只有周日有空怎么办？我宁愿被抱怨也要给团队双休｜所以，那个健康是一个尊严，健康是一种尊严。嗯，真的。如果啊，有一"
+      },
+      {
+        "eventNumber": 12,
+        "clipId": "RA_004_03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:26:47",
+        "outTc": "02:27:35",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "客户只有周日有空怎么办？我宁愿被抱怨也要给团队双休｜但是我在想说，我的员工他也有家人呢，他的家人、他的孩子，他也有自"
+      },
+      {
+        "eventNumber": 13,
+        "clipId": "RA_005_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:03:16",
+        "outTc": "03:04:08",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "如果我妈不会表达爱，你们今天根本见不到我！｜她曾经跟我说，她很盲目的，她就跟我说：“不管如何，我相信我的女儿"
+      },
+      {
+        "eventNumber": 14,
+        "clipId": "RA_005_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:02:44",
+        "outTc": "03:03:28",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "如果我妈不会表达爱，你们今天根本见不到我！｜悲哀激励，我这个过程当中，其实我我我小时候我是感觉我是缺爱的。但"
+      },
+      {
+        "eventNumber": 15,
+        "clipId": "RA_005_03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:10:31",
+        "outTc": "03:11:05",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "如果我妈不会表达爱，你们今天根本见不到我！｜嗯，我觉得做我们这个。事业如果没有你原始的一份爱心，你坚持不下去"
+      },
+      {
+        "eventNumber": 16,
+        "clipId": "RA_006_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:02:57",
+        "outTc": "02:03:32",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "别再把骨雕当普通正骨！揭开“古代的古”与人体钢筋水泥的秘密｜他其实讲的就是中国功夫，然后各个南北派的各种拳法，然后包括八卦掌"
+      },
+      {
+        "eventNumber": 17,
+        "clipId": "RA_006_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:04:06",
+        "outTc": "02:04:48",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "别再把骨雕当普通正骨！揭开“古代的古”与人体钢筋水泥的秘密｜一个外在的一个调养方式，它其实还还还有内在。那我们就传承了五千年"
+      },
+      {
+        "eventNumber": 18,
+        "clipId": "RA_006_03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:52:25",
+        "outTc": "00:53:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "别再把骨雕当普通正骨！揭开“古代的古”与人体钢筋水泥的秘密｜所以，功夫骨雕，嗯，它是一个塑造一个人的一个健康体态、体态也好，"
       }
     ]
   },
