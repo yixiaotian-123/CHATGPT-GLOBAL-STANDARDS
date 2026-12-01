@@ -3,7 +3,7 @@
 - **ChatGPT Project**：匠心Talk｜Grok Bot团队建设与能力升级
 - **Task ID**：JT-SYSTEM-CHALLENGER-001
 - **任务名称**：匠心Talk AI内容生产系统·挑战者版
-- **状态**：MVP_V0.1_CREATED / PROPOSED / NOT_DEPLOYED / NOT_RUNTIME_VALIDATED / AB_TEST_NOT_RUN
+- **状态**：BUILD_PACKAGE_V0.2_CREATED / PROPOSED / PRIVATE_GITHUB_READBACK_VERIFIED / NOT_DEPLOYED / NOT_RUNTIME_VALIDATED / AB_TEST_NOT_RUN
 - **日期**：2026-12-01
 - **权威Task Hub**：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
 - **专业方法原件**：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
@@ -17,20 +17,26 @@
 ## 系统边界
 
 - A系统：当前Project Instructions及现有专业方法，保持原样。
-- B系统：PRIVATE仓库`06_挑战者系统/JT-SYSTEM-CHALLENGER-001/`中的挑战者主控Skill与六大专业模块。
+- B系统：PRIVATE仓库`06_挑战者系统/JT-SYSTEM-CHALLENGER-001/`中的独立系统建设包V0.2（系统蓝图、主控Skill、六模块、数据合同、三产品方法、运行手册、Project Instructions、Sources索引、建设验收和视觉导演规程）。
 - 两套系统都由GPT执行；不同工作视角不代表多个独立模型。
 - 本Task不修改旧Bot、Routine、权限、共享Skill V0.9、冻结规范、嘉宾原始档案或其他专业方法Task。
 - 本Task不代表已创建独立软件、已安装自定义GPT/Skill、已部署Project Sources或已具备自动剪辑/发布能力。
 
 ## 当前核心成果
 
-PRIVATE仓库：
-- `06_挑战者系统/JT-SYSTEM-CHALLENGER-001/README.md`
-- `06_挑战者系统/JT-SYSTEM-CHALLENGER-001/01_挑战者系统主控Skill_V0.1.md`
-- `06_挑战者系统/JT-SYSTEM-CHALLENGER-001/02_六大专业模块_V0.1.md`
-- `06_挑战者系统/JT-SYSTEM-CHALLENGER-001/03_AB对决测试协议_V0.1.md`
+PRIVATE仓库当前建设包：
+- 00_系统架构与部署蓝图_V0.2.md
+- 01_挑战者系统主控Skill_V0.2.md
+- 02_六大专业模块执行规范_V0.2.md
+- 03_统一数据合同与质量门禁_V0.2.md
+- 04_三类内容产品方法模块_V0.2-R1.md
+- 05_系统运行手册与标准模板_V0.1-R1.md
+- 06_ProjectInstructions_挑战者独立项目_V0.1.md
+- 07_ProjectSources来源索引与部署验收_V0.1-R1.md
+- 08_系统建设验收清单_V0.1.md
+- 09_视觉导演与AI去AI感执行规程_V0.1.md
 
-PRIVATE挑战者分支当前HEAD：`1431c2d6b55f54d1a4e1c23b4ec30427448bd6d0`。四份核心文件、根README和资料地图均已通过GitHub写后回读；核心文件Blob SHA见本Task阶段记录，导航索引Blob SHA见`notes/2026-12-01_02_private_index_and_registry_readback.md`。
+PRIVATE挑战者分支HEAD：1431c2d6b55f54d1a4e1c23b4ec30427448bd6d0。系统建设文件、Task README、根README和资料地图均已通过精确路径写后回读；Blob SHA及证据见本Task最新阶段记录。
 
 ## 来源与适用边界
 
@@ -43,17 +49,20 @@ PRIVATE挑战者分支当前HEAD：`1431c2d6b55f54d1a4e1c23b4ec30427448bd6d0`。
 
 ## 最新指针
 
-- 最新增量记录：`notes/2026-12-01_02_private_index_and_registry_readback.md`
+- 最新增量记录：`notes/2026-12-01_03_system_build_package_v0.2.md`
+- 前序增量记录：`notes/2026-12-01_02_private_index_and_registry_readback.md`
 - 初始来源审查与创建记录：`notes/2026-12-01_01_challenger_system_mvp_bootstrap.md`
-- 阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_01_MVP_BOOTSTRAP.md`
-- 交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R01.md`
+- 最新阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_02_SYSTEM_PACKAGE_V0.2_BUILD.md`
+- 历史阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_01_MVP_BOOTSTRAP.md`
+- 最新交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R02.md`
+- 历史交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R01.md`
 
 ## 下一步
 
-1. 审阅挑战者主控Skill和六大模块。
-2. 固定首轮测试输入、Brief、交付格式和评分表。
-3. 分别在独立会话执行A系统与B系统，避免互相读取对方中间结果。
-4. 盲评两条网络内容和一条高端人物视频的独立质量。
+1. 用户审阅V0.2系统建设包。
+2. 用户创建独立挑战者Project，粘贴Project Instructions并添加Project Sources。
+3. 完成新Project新对话读取和系统建设验收。
+4. 只有独立部署和建设验收通过后，才选择真实嘉宾样本并开始A/B实战测试。
 5. 真实成片、音频校听和授权核验完成后，再补充制作级验证。
 6. 只有经真实项目和对照复测验证的改进，才提出进入栏目共用方法的候选变更。
 
