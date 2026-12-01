@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-01
-- 当前状态：`INTERVIEW_MEDIA_UPLOADED / CONTENT_READ_BLOCKED_PENDING_RETRY`
+- 当前状态：`TRANSCRIPT_FULL_TEXT_READ_VERIFIED / AUDIO_LISTENING_PENDING / STORY_ROUTES_PROPOSED`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -16,7 +16,8 @@
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
-- 最新拍后进度增量：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
+- 最新拍后进度增量：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
+- 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
 - 当前拍摄筹备候选稿：[`拍摄筹备/雷旭正式采访与拍摄筹备方案_V0.1_候选执行稿.md`](../../拍摄筹备/雷旭正式采访与拍摄筹备方案_V0.1_候选执行稿.md)
@@ -33,12 +34,12 @@
 - R08与阶段记录08已读取；V1.2专业审稿完成，但其历史审批状态仍为 `PROPOSED / 待用户审定`。
 - 个人Library中存在V1.2采访精简版（2026-11-25）及彩色采访手卡（2026-11-27）；均保留为历史候选版本。
 - **SOURCE_REPORTED：用户于2026-12-01明确告知雷旭正式采访已经拍摄完成，现有约3小时采访音频。**
-- 用户已上传时间码文稿Markdown（175,170 bytes）和采访MP3（462,133,490 bytes），上传记录及文件元数据已核验；但本轮运行环境未能读取正文或播放音频，内容分析状态为BLOCKED。实际音频时长、声道、采样率、逐字稿时间码覆盖及说话人标注均未核验。
+- 用户已上传时间码文稿DOCX（219,235 bytes）；本轮已全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3此前上传记录与元数据见前序纪要（462,133,490 bytes），本轮未播放或逐段回听，音频校听仍待完成。
 
 ### 尚未完成 / 未核验
 - 3小时采访原始音频的接收、登记、完整性检查与只读母版保护。
-- 完整带时间码逐字稿、说话人标注及专名/数字/否定词校对。
-- 采访内容结构拆解、事实对照、人物故事复盘及新故事路线发现。
+- 原始MP3只读母版登记、完整性检查与逐段回听；说话人归属及专名/数字/否定词校对。
+- 采访内容结构拆解已形成V0.1初稿；事实对照、人物故事路线最终评审仍待音频校听与资料核验。
 - 其他现场视频素材（工作纪实、训练纪实、环境空镜等）的实际完成情况和素材目录。
 - 嘉宾及第三方的拍摄、肖像、声音、患者/客户信息和公开传播授权范围。
 - 根据真实采访素材形成定向补充素材清单。
@@ -53,8 +54,8 @@
 
 ## 下一步优先级
 
-1. 恢复对已上传时间码文稿与MP3的实际读取；不得要求用户重复上传已收到的文件。
-2. 保留原始音频只读母版，完成文件登记、完整性检查、转写和逐字稿校对。
+1. 对已上传MP3进行只读母版登记、完整性检查和关键段落回听；不得要求用户重复上传已收到的文稿。
+2. 完成说话人归属、关键专名/数字/否定词及时间码校对；保持DOCX原件不变。
 3. 依据真实录音拆解事件、选择、行动、代价、结果、人物变化及关键表达；与采访前研究逐项对照。
 4. 重新评估原候选故事路线A/B/C，允许推翻全部旧假设或发现新主线。
 5. 建立事实待核清单和定向补充素材清单，确认其他拍摄素材与授权状态。
