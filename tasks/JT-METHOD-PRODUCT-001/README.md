@@ -3,9 +3,9 @@
 - ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - Task ID：JT-METHOD-PRODUCT-001
 - Task名称：匠心Talk三类内容产品定义与GPT专业制作方法
-- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.6_CANDIDATE
+- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.7_CANDIDATE
 - 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
-- 当前总体方法：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md；个人高端名片专项当前候选：V0.6
+- 当前总体方法：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md；个人高端名片专项当前候选：V0.7
 - 最新案例拆解：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md`；Task Hub增量记录：`notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md`。案例OBSERVED_ONCE，方法PROPOSED。
 - 最新纠偏：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_纠偏补充_2026-12-01.md`；Task Hub纪要：`notes/2026-12-01_03_wildhorse_case_context_correction.md`。明确野马为匠仓联合创始人、栏目属匠仓；“个人故事与栏目使命连接”仅是本案例的组织关系语境，不是外部嘉宾通用规则。
   - PRIVATE案例文件Commit：`de4ec3a8a977bcc2ebb827613da8766277ab23c9`；Blob：`9efafa2e54f20fb45d83abdc74fe693bc29c76d8`；已回读验证。
@@ -15,6 +15,8 @@
 - 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `f40ade9fcf1965ac02a584739c2cfdd77fca4db8`；Blob `e7fe029653e44af1a84593d6a4ab61a5fa687bdb`；已写后回读，状态PROPOSED。
 - Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
 - 时长规则确认纪要：`notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md`；Commit `a7a699c21f7e369bf9a3d2f0d239b38475ee105e`；Blob `3d83da73f27a18427421bc1761ef8207a50d6b87`；已回读验证。
+- 个人高端名片V0.7候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.7_候选.md`；Commit `fb38aab3e0eb311f3105f4ee992579ca06e70262`；Blob `8659c7a18815dc64b57a509ea860a09a2f968477`；写后回读VERIFIED。新增去AI感实操规程：R/E/G/D真实性分级、真实素材采集、AI单镜头生成卡、常见痕迹修复矩阵、剪辑声音控制及五项验收。
+- V0.7增量纪要：`tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_11_personal_profile_de_ai_execution_v0_7.md`；Commit `e8d952371d16a06d6e8a2692dfec14150eadcb14`；Blob `1823cae85aa40d8543b208a98f6a73b33ef54d2c`；写后回读VERIFIED。
 - 个人高端名片V0.6候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.6_候选.md`；Commit `2d978eb52f3b97d1761b737594d968ab3707cd1d`；Blob `b553ce5835a75c14a9a45db10bd0ace103b3aba7`；写后回读VERIFIED。新增六类开头钩子机制、视听五要素、0–3/3–8/8–15秒节奏参考、钩子债务、野马开头复核、开头创作工作流及质量评审。
 - V0.6增量纪要：`tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_10_personal_profile_opening_hook_system_v0_6.md`；Commit `c6b2013a2f88904ca2417f386d4af25345545ff8`；Blob `1638962b095a944b29103cf306ebb99292d8a220`；写后回读VERIFIED。
 - 个人高端名片V0.5候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.5_候选.md`；Commit `64b96bb2cb9fbc8394397f038ee1be7acc8b02b0`；Blob `00341f8aef019fbe4f56b0f9d135427b479e48fd`；写后回读VERIFIED。划清M1/M2/M3/M4/M5职责边界，明确M2/M3/M4去重规则，并区分三项产品功能与五模块。
@@ -39,8 +41,8 @@
 ## 当前真实状态
 
 - 总体V0.1整合审查稿已写入PRIVATE专业知识仓库main并完成写后回读验证。
-- 个人高端名片专项V0.6候选已写入PRIVATE专业知识仓库main并完成写后回读验证；在V0.5模块职责边界基础上新增短视频开头吸引力设计系统，仍待栏目审阅和真实项目验证，未冻结。V0.2/V0.3/V0.4/V0.4-R1/V0.5历史版本保留。
-- V0.3/V0.4/V0.4-R1/V0.5/V0.6个人名片专项规则尚未整合回总体三类产品方法V0.1；总体V0.1保留原版本，不静默覆盖，后续经审阅后再形成新整合版本。
+- 个人高端名片专项V0.7候选已写入PRIVATE专业知识仓库main并完成写后回读验证；在V0.6开头吸引力体系基础上新增去AI感实操规程，仍待栏目审阅和真实项目验证，未冻结。V0.2/V0.3/V0.4/V0.4-R1/V0.5/V0.6历史版本保留。
+- V0.3/V0.4/V0.4-R1/V0.5/V0.6/V0.7个人名片专项规则尚未整合回总体三类产品方法V0.1；总体V0.1保留原版本，不静默覆盖，后续经审阅后再形成新整合版本。
 - Task Hub已创建本Task入口及本轮增量纪要，均已写入并回读验证。
 - 本Task为跨嘉宾共用方法任务，与JT-GUEST-LX-001、JT-METHOD-INTERVIEW-001、JT-CAPABILITY-CASE-001、JT-METHOD-CHENGQIAN-001独立。
 - 旧共享Skill V0.9、Bot配置、Project Sources均未修改。
@@ -56,7 +58,7 @@
 
 ## 下一步
 
-1. 用户/栏目审阅个人高端名片专项V0.6候选稿，重点检查开头钩子机制、视听开头设计、钩子兑现规则及其与五模块/人物故事方法的接口；时长标准已确认。
+1. 用户/栏目审阅个人高端名片专项V0.7候选稿，重点检查去AI感实操规程、镜头真实性分级、真实素材采集与成片验收；并核对V0.6开头体系及五模块接口。
 2. 按审阅意见修订个人高端名片专项方法，保留所有历史版本；之后再整合三类产品方法总稿。
 3. 与采访方法V0.2、故事方法V0.1.2及栏目流程V0.1核对接口和状态。
 4. 经批准后再确定Skill实际文件结构与Project Sources部署清单。
