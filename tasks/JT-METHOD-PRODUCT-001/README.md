@@ -12,8 +12,9 @@
   - Task Hub增量纪要Commit：`88443dc38f28e411a6cda7e2c06985e56362d699`；Blob：`79102bb56a35cfef5bdc33a0f03074980357d2e7`；已回读验证。
 - 当前交付Commit SHA：f9cd9a5abbf52feea28746f46d1a2504ef1634e7
 - 当前交付Blob SHA：6de8bccc7b081794551c0998ab8eee3069b889e3
-- 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `6e73ede31bbb51cb3438b5a15b2edac4c765a033`；Blob `267279ecca1057c9b9e645fdfc4c78c6ddf0a9e3`；已写后回读，状态PROPOSED。
+- 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `f40ade9fcf1965ac02a584739c2cfdd77fca4db8`；Blob `e7fe029653e44af1a84593d6a4ab61a5fa687bdb`；已写后回读，状态PROPOSED。
 - Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
+- 时长规则确认纪要：`notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md`；Commit `a7a699c21f7e369bf9a3d2f0d239b38475ee105e`；Blob `3d83da73f27a18427421bc1761ef8207a50d6b87`；已回读验证。
 - 当前Task README：本文件
 
 ## 目标
@@ -37,13 +38,13 @@
 ## 关键待确认事项
 
 - A/B两条网络内容的正式名称、目标平台、时长和商业功能。
-- 个人高端名片时长冲突：一份原件为1–2分钟，另一份为3分钟；审批状态未核实。
+- 原始时长文件存在1–2分钟与3分钟的历史差异；当前执行标准已由用户明确确认：通常2–3分钟，内容丰富时2分30秒–3分钟，内容精简时2–2分30秒，最低2分钟，常规控制在3分钟以内。
 - 高端名片五模块的必选/可选边界及CTA。
 - 三类产品的交付规格、验收责任人与质量阈值。
 
 ## 下一步
 
-1. 用户/栏目审阅个人高端名片专项V0.2候选稿，先确认五模块、第四模块核心地位、第五模块使用边界、时长与CTA。
+1. 用户/栏目审阅个人高端名片专项V0.2候选稿，先确认五模块、第四模块核心地位、第五模块使用边界与CTA；时长标准已确认。
 2. 按审阅意见修订个人高端名片专项方法，保留所有历史版本；之后再整合三类产品方法总稿。
 3. 与采访方法V0.2、故事方法V0.1.2及栏目流程V0.1核对接口和状态。
 4. 经批准后再确定Skill实际文件结构与Project Sources部署清单。
