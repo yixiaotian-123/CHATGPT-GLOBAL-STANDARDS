@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-01
-- 当前状态：`PRODUCT_ROLE_CORRECTION_RECORDED / V0_3_REJECTED_FOR_PRODUCT_SELECTION / STORY_REASSESSMENT_REQUIRED / AUDIO_LISTENING_PENDING / NOT_APPROVED_FOR_SCRIPT`
+- 当前状态：`PERSONAL_PROFILE_COPY_V0.1_DRAFT_READY / V0_3_REJECTED_FOR_PRODUCT_SELECTION / AUDIO_LISTENING_PENDING / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -17,6 +17,7 @@
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
 - 最新产品定位纠偏：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)；V0.3故事卡已被用户否定，不再作为选题方案，仅保留历史记录：[`2026-12-01_06_three_story_cards_development_v0_3.md`](notes/2026-12-01_06_three_story_cards_development_v0_3.md)；前一轮故事路线重评：[`2026-12-01_05_story_route_reassessment_v0_2.md`](notes/2026-12-01_05_story_route_reassessment_v0_2.md)；全文读取与初步复盘：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
+- 当前个人高端名片片文案初稿：[`2026-12-01_09_personal_profile_copy_draft_v0_1.md`](notes/2026-12-01_09_personal_profile_copy_draft_v0_1.md)；Commit `32c83bc122de18b69be0b18bac2cfbceb9fb0a23`；Blob `5dbfaf67e302294417e3b604f2c51866159fe7a5`；写后回读VERIFIED。按《个人高端名片片创作方法V1.0》形成V0.1初稿；基于时间码文稿，非音频校听稿；机构/产品/价值证明、事实和授权仍待核。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -43,6 +44,7 @@
 - 3小时采访原始音频的接收、登记、完整性检查与只读母版保护。
 - 原始MP3只读母版登记、完整性检查与逐段回听；说话人归属及专名/数字/否定词校对。
 - 上一轮故事路线V0.1已被用户明确认为吸引力不足，不再作为当前推荐；新路线V0.2已提出但仍为PROPOSED，待音频校听、事实核验和授权审查，不提前定稿。
+- 用户于2026-12-01明确要求按个人高端名片片创作方法V1.0整理雷旭文案；已形成《既做经营，也做匠人》V0.1初稿（基于时间码文稿），状态DRAFT_READY / NOT_FINAL。该初稿只涉及个人高端名片，不代表两条网络专访的选题已完成。
 - 其他现场视频素材（工作纪实、训练纪实、环境空镜等）的实际完成情况和素材目录。
 - 嘉宾及第三方的拍摄、肖像、声音、患者/客户信息和公开传播授权范围。
 - 根据真实采访素材形成定向补充素材清单。
@@ -51,13 +53,15 @@
 ### 阶段状态
 - 正式采访录音：用户报告已完成（`SOURCE_REPORTED`）。
 - 拍后素材接收与分析：待开始。
+- 个人高端名片片文案V0.1：已形成可审阅初稿；音频校听、事实核验、价值证明链与授权尚未完成。
 - 阶段06：正式采访素材整理与分析，当前主线。
 - 阶段07：拍后故事复盘与定向素材补充，待阶段06形成可靠分析后进入。
 - 不据此推断工作纪实、武术训练纪实、补拍或所有拍摄均已完成。
 
 ## 下一步优先级
 
-1. 对已上传MP3进行只读母版登记、完整性检查和关键段落回听；不得要求用户重复上传已收到的文稿。
+1. 用户审阅个人高端名片片V0.1的定位、片名和整体表达；补齐当前机构/品牌、准确职务、实际服务产品、目标客户及可公开价值证明。
+2. 对已上传MP3进行只读母版登记、完整性检查和关键段落回听；不得要求用户重复上传已收到的文稿。
 2. 完成说话人归属、关键专名/数字/否定词及时间码校对；保持DOCX原件不变。
 3. 依据真实录音拆解事件、选择、行动、代价、结果、人物变化及关键表达；与采访前研究逐项对照。
 4. 按三类产品的独立定位重新开发：网络A人物故事向专访（理解这个人）；网络B商业思想向专访（认识其专业与事业）；个人高端名片片（身份、事业、产品/服务、目标客户价值与资源连接）。V0.3故事卡不得继续作为当前选题方案。
