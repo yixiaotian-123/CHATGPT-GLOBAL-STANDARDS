@@ -1,3 +1,23 @@
+## 1.50.14 — 2026-12-01 (JT-GUEST-LX-001 product-role correction; V0.3 selection retracted)
+
+### Verified
+- User rejected the V0.3 story cards as mismatched to the three content products.
+- Re-read the Library planning source `匠心Talk高端个人名片视频策划(1).docx` and the project visual-style structure draft's distinction between `人物故事向专访` and `商业思想向专访`.
+- Recorded the product-role correction in `tasks/JT-GUEST-LX-001/notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`; updated Task README and PROJECT_REGISTRY; all writes were fetched back and matched exactly.
+
+### Corrected working definitions
+- Network interview A: character-story interview — help viewers understand how the person became who they are.
+- Network interview B: business-thought interview — help viewers understand and recognize the person's expertise, business judgment and career value.
+- High-end personal card film: concise premium personal-brand/value card, organized around identity, work, product/service, customer value and resource connection; the source planning document identifies service value as the central module.
+
+### Evidence boundaries
+- The A/B labels are working labels supported by historical assistant summaries and the project visual draft; exact user-approved naming was not recovered, so not marked frozen.
+- The personal-card planning document was read in full; its approval/latest-version status is not established by the file itself.
+- V0.3 remains preserved as history but is rejected for product selection; no scripts or new story directions were approved.
+- Original MP3 listening and factual/rights checks remain pending.
+
+---
+
 ## 1.50.13 — 2026-12-01 (JT-GUEST-LX-001 three independent story cards V0.3)
 
 ### Verified
