@@ -16,7 +16,7 @@
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
         "passed": true,
-        "detail": "6 条账号脚本全部通过原话核验",
+        "detail": "8 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -243,6 +243,66 @@
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
         "label": "别再把骨雕当普通正骨！揭开“古代的古”与人体钢筋水泥的秘密｜所以，功夫骨雕，嗯，它是一个塑造一个人的一个健康体态、体态也好，"
+      },
+      {
+        "eventNumber": 19,
+        "clipId": "C07_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:11:58",
+        "outTc": "02:12:59",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "顺手给客户先生把了个脉，我手心直冒汗：40多岁竟摸出弥留脉象｜那这个时候她的先生就说：“诶，我也很久没没有找你拔脉，要不然你给"
+      },
+      {
+        "eventNumber": 20,
+        "clipId": "C07_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:12:40",
+        "outTc": "02:13:20",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "顺手给客户先生把了个脉，我手心直冒汗：40多岁竟摸出弥留脉象｜他说有，而且他晕倒过，然后他太太就哭了，说为什么你从来不说？哦，"
+      },
+      {
+        "eventNumber": 21,
+        "clipId": "C07_03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:13:10",
+        "outTc": "02:14:06",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "顺手给客户先生把了个脉，我手心直冒汗：40多岁竟摸出弥留脉象｜好的一些医疗的一些路径哈，然后帮他去找到好的医生给他。其实他是有"
+      },
+      {
+        "eventNumber": 22,
+        "clipId": "C08_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:58:16",
+        "outTc": "01:59:09",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "朋友半年赚4个小目标去纳斯达克敲钟，我为什么死磕慢手艺？｜他们确实啊，我记得他们那时候敲钟，在酒店，他们准备要去纳斯达克上"
+      },
+      {
+        "eventNumber": 23,
+        "clipId": "C08_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:12:34",
+        "outTc": "00:13:22",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "朋友半年赚4个小目标去纳斯达克敲钟，我为什么死磕慢手艺？｜会变得更好，对，所以当我们在这两三年，我们需要构建一些东西，等到"
+      },
+      {
+        "eventNumber": 24,
+        "clipId": "C08_03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:07:12",
+        "outTc": "00:08:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "朋友半年赚4个小目标去纳斯达克敲钟，我为什么死磕慢手艺？｜嗯，所以当我在这几年沉淀下来之后，我就会发现我自己很清楚的感觉说"
       }
     ]
   },

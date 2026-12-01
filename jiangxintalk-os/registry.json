@@ -1,6 +1,6 @@
 {
   "schemaVersion": "jxt-os-registry-1.0",
-  "generatedAt": "2026-12-01T10:54:02.893Z",
+  "generatedAt": "2026-12-01T10:54:13.581Z",
   "channel": "匠心Talk",
   "constitutionCount": 9,
   "customAntiAiRuleCount": 2,
@@ -30,7 +30,7 @@
       "taskId": "JT-GUEST-LX-001",
       "guestName": "雷旭",
       "companyOrBrand": "雷旭骨雕非遗工作室（26 份主分支资产）",
-      "workflowStatus": "TRANSCRIPT_ANCHORED",
+      "workflowStatus": "READY_FOR_HANDOFF",
       "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
       "isBenchmarkExclusive": false,
       "snapshotPath": "guests/JT-GUEST-LX-001/AI_HANDOFF_SNAPSHOT.md",
