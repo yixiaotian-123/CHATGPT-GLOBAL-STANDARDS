@@ -1,3 +1,29 @@
+## 1.50.25 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001: user-authored product-story asset crosswalk and R2 candidate integration)
+
+### User asset research
+- Directly read and hash-verified the user's original 产品剧情短剧资产投喂.xlsx on Mac: 7 scene headings, 9 time segments, 15 embedded screenshots.
+- Cross-mapped all 9 user time segments and 15 screenshots to the 36-shot professional breakdown; preserved mismatched boundaries instead of forcing one-to-one mapping.
+- Integrated the later V1.2-R1 readable text extraction and corrected S25: the reference frame shows cream already on the fingertip with the tube open; it does not show the complete squeeze-to-formation action.
+- Extracted 10 candidate transferable mechanisms with applicability conditions and failure boundaries; these remain single-sample candidate mechanisms, not cross-category validated methods.
+
+### R2 candidate integration
+- Added CASE-001 case dossier and references/19 candidate mechanism library to the separate R2 enhancement branch.
+- Updated SKILL dynamic routing, Layer A/Layer B crosswalk method, user-specific creative defaults, and Case N acceptance protocol.
+- Corrected the stale blanket "all new product tests paused" wording to reflect the actual per-SKU authorization boundary and the rejected ZMS V0.1 concept.
+- R2 candidate branch final write commit: 1e628f2b0077ede7183b4f7f66e3a704000f9106; 22 files total.
+- Branch remains DIVERGED from main; no merge, rebase, force-push, or changes to the legacy source branch.
+
+### Task Hub archive and verification
+- Task note: tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-user-asset-crosswalk-and-r2-integration.md (Commit 6d3b0c3fa310ce383cfd84caaa5ad010ce7867f9; Blob d832831a383b4de635bb3847bbc03866e577c561).
+- Stage 35: tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_35_USER_ASSET_CROSSWALK_AND_R2_INTEGRATION.md (Commit 1aa3cc96df3fe98745f777373608e80998d038d9; Blob abbfca845638f4e334492f45456264ec8b37a33c).
+- Updated Task README and PROJECT_REGISTRY.md pointers/status.
+- Mac AUTO-MIRROR after this main update was not checked; Project Sources were not changed.
+
+### Boundaries
+- Strict P1 continuous full viewing remains NOT PASSED; P5 manual audio listening remains pending; P3/P4 and full P6 remain in progress.
+- R2 Runtime, installation/enablement, human blind review, cross-category production, real film quality and business outcomes remain NOT VALIDATED.
+- No product script was rewritten; the rejected ZMS V0.1 concept remains untouched.
+
 ## 1.50.25 — 2026-12-01 (Personal profile V0.5 module-role boundaries and de-duplication)
 
 ### Sources actually read
