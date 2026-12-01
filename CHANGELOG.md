@@ -5,7 +5,7 @@
 - The video was produced by Jiangcang using Wildhorse as a personal-profile case; it is to be studied for its personal high-end profile copy structure and storytelling methods.
 - Reclassified the case as an internal company co-founder personal profile/brand film, not an external guest profile.
 - Corrected the ending interpretation: “这是我的匠心故事，你的故事也值得被看见” is a company/column mission expression in the context of a co-founder speaking within his own company's content environment. It is not external guest endorsement, a guest recruitment CTA, or a universal ending requirement.
-- Created a correction addendum in the PRIVATE knowledge repository: 02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片拆解_纠偏补充_2026-12-01.md (commit 679508f772462b8d798f97754f0f9b0c8aff110f).
+- Created a correction addendum in the PRIVATE knowledge repository: 02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_纠偏补充_2026-12-01.md (commit 679508f772462b8d798f97754f0f9b0c8aff110f).
 - Created append-only Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_03_wildhorse_case_context_correction.md.
 
 ### Method impact
