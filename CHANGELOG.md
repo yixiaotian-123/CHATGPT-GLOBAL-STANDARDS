@@ -1923,3 +1923,12 @@ No other Task, frozen GLOBAL_STANDARDS.md, historical snapshots, production data
 - R04 and earlier history preserved.
 - Local untracked `app/` and formal SQLite database remain untouched.
 - Prototype branch remains separate and unapproved.
+
+
+## 2026-12-01 — COMMERCIAL-FILM-CONTENT-001 Stage36 / R2 Final Upgrade Research
+
+- 新增Stage36：P3五处争议位置局部帧序列观察，P4产品拿取/点涂/镜面/关系反馈/Hero Shot重点复核。
+- P1严格连续完整观看仍NOT PASSED；P5原声人工听审仍PENDING；P6十项机制保持CANDIDATE_MECHANISM。
+- 核实R2候选包22文件；Mac本地候选目录只有16份Reference，正式V0.1保持不变。
+- 发现R2 references/08重复章节编号，待用户确认后最小修复；Codex CLI可用但Runtime尚未执行。
+- GitHub Task入口：tasks/COMMERCIAL-FILM-CONTENT-001/README.md；Stage36与Note已写入并回读。
