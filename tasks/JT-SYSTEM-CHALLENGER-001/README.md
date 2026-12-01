@@ -36,7 +36,7 @@ PRIVATE仓库当前建设包：
 - 08_系统建设验收清单_V0.1.md
 - 09_视觉导演与AI去AI感执行规程_V0.1.md
 
-PRIVATE挑战者分支HEAD：1431c2d6b55f54d1a4e1c23b4ec30427448bd6d0。系统建设文件、Task README、根README和资料地图均已通过精确路径写后回读；Blob SHA及证据见本Task最新阶段记录。
+PRIVATE挑战者分支HEAD：d10296db03cb9d1db25321845cfd02f4397bef62。Task README Blob：0bfc329b6ef9f94bd827bdb829b29a2678e04c66。系统建设文件、Task README、根README和资料地图均已通过精确路径写后回读；Blob SHA及证据见本Task最新阶段记录。
 
 ## 来源与适用边界
 
@@ -49,7 +49,8 @@ PRIVATE挑战者分支HEAD：1431c2d6b55f54d1a4e1c23b4ec30427448bd6d0。系统�
 
 ## 最新指针
 
-- 最新增量记录：`notes/2026-12-01_03_system_build_package_v0.2.md`
+- 最新增量记录：`notes/2026-12-01_04_private_task_readme_final_readback.md`
+- 系统建设包记录：`notes/2026-12-01_03_system_build_package_v0.2.md`
 - 前序增量记录：`notes/2026-12-01_02_private_index_and_registry_readback.md`
 - 初始来源审查与创建记录：`notes/2026-12-01_01_challenger_system_mvp_bootstrap.md`
 - 最新阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_02_SYSTEM_PACKAGE_V0.2_BUILD.md`
