@@ -53,7 +53,8 @@
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
 - 原型分支：prototype/jch-content-workbench-v0.1（prototype/index.html、prototype/README.md；待用户评审）
 - 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R03.md
-- 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-interactive-prototype-v0.1.md
+- 本Task Hub里程碑记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-interactive-prototype-v0.1.md
+- 最新状态补充：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-main-status-pointer-update.md
 - 新聊天接管包：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-12-01_R03.md
 - Gemini接入研究：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md
 - 原始阶段二评审记录：notes/2026-11-30-methodology-review.md
