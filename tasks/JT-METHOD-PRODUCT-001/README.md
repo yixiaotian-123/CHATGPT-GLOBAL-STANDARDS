@@ -7,6 +7,8 @@
 - 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
 - 当前交付：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md
 - 最新案例拆解：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md`；Task Hub增量记录：`notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md`。案例OBSERVED_ONCE，方法PROPOSED。
+  - PRIVATE案例文件Commit：`de4ec3a8a977bcc2ebb827613da8766277ab23c9`；Blob：`9efafa2e54f20fb45d83abdc74fe693bc29c76d8`；已回读验证。
+  - Task Hub增量纪要Commit：`88443dc38f28e411a6cda7e2c06985e56362d699`；Blob：`79102bb56a35cfef5bdc33a0f03074980357d2e7`；已回读验证。
 - 当前交付Commit SHA：f9cd9a5abbf52feea28746f46d1a2504ef1634e7
 - 当前交付Blob SHA：6de8bccc7b081794551c0998ab8eee3069b889e3
 - 当前Task README：本文件
