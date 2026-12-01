@@ -5,7 +5,7 @@
 - Analyzed the sample's identity-contrast hook, mission-led career throughline, concrete turning points, hardship and doubt, external outcome claims, business pivot, product/result proof, identity synthesis and brand/column connection.
 - Mapped the five personal modules to the actual script. The fifth “resource connection” module is absent; the ending is a column/brand connection (“你的故事，也值得被看见”), not a personal resource request.
 - Derived a key distinction for the next product-method revision: five modules are content coverage, not fixed script order; the sample's narrative architecture is a separate layer.
-- Created a case analysis in the PRIVATE knowledge repository: 02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md (commit de4ec3a8a977bcc2ebb827613da8766277ab23c9).
+- Created a case analysis in the PRIVATE knowledge repository: 02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md (commit de4ec3a8a977bcc2ebb827613da8766277ab23c9; Blob 9efafa2e54f20fb45d83abdc74fe693bc29c76d8); exact content read-back verified.
 - Created an append-only Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md.
 
 ### Boundaries
