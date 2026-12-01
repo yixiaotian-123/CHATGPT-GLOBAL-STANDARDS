@@ -1,0 +1,207 @@
+{
+  "taskId": "JT-GUEST-WXM-001",
+  "guestName": "王心明",
+  "roleTitle": "心理与成长陪伴实践者",
+  "companyOrBrand": "心明陪伴工作室（归档代称）",
+  "industry": "心理咨询与家庭成长陪伴",
+  "workflowStatus": "OUTLINE_PROPOSED",
+  "sourceVersion": "程前方法应用手册 V1.0 / 大纲 R0.2.3（PROPOSED）",
+  "governanceNote": "C 方向（从推动成交到等待与陪伴）为优先假设，A 方向教育为备选；存在严格未成年人/来访者/医疗合规隐私红线。",
+  "updatedAt": "2026-11-30",
+  "preInterview": {
+    "initialVisitNotes": "结合《程前人物内容创作方法》完成综合归纳；C 方向核心张力最突出，但需正式采访验证真实代价与转折点。",
+    "rawMaterials": "经历过从“强结果/推动成交”到“学会等待与陪伴”的职业观念大转弯；涉及大量真实咨询与家庭故事，必须严格脱敏，不得触碰医疗诊断承诺与未成年人隐私。",
+    "voiceprint": {
+      "cadence": "温和笃定、有停顿留白、善用生活化比喻",
+      "colloquialPhrases": [
+        "急是没有用的",
+        "你先得坐在他旁边",
+        "不是替他做决定"
+      ],
+      "domainVocabulary": [
+        "陪伴",
+        "边界感",
+        "情绪承接",
+        "等待"
+      ],
+      "avoidTone": [
+        "心理鸡汤说教",
+        "夸大疗愈效果",
+        "消费来访者痛苦"
+      ]
+    },
+    "factMatrix": [
+      {
+        "id": "F-WXM-1",
+        "claim": "C 方向“从推动成交到等待与陪伴”被确立为优先采访假设",
+        "source": "HANDOFF_JT-GUEST-WXM-001_2026-11-21",
+        "status": "VERIFIED",
+        "note": "仍需在正式访谈中拿到真实事件核验，不得提前锁死。"
+      },
+      {
+        "id": "F-WXM-2",
+        "claim": "任何涉及具体来访者、未成年人或医疗诊断/治愈率的案例表述",
+        "source": "合规与伦理红线审查",
+        "status": "DO_NOT_PUBLISH",
+        "note": "严禁露出真实身份、可识别细节，严禁出现“包治/根治”类医疗违规表述。"
+      }
+    ],
+    "storyAngles": [
+      {
+        "id": "ANG-WXM-1",
+        "title": "切口 C（优先假设）：从“推动成交”到“学会等待与陪伴”",
+        "coreTension": "商业效率要求快速给答案、促成转化，而真正帮到一个人往往必须慢下来等对方自己走出来。",
+        "costlyChoice": "主动劝退还没准备好或只求速成秘籍的付费客户，短期营收承压。",
+        "scopeTag": "可迁移",
+        "whyMutuallyExclusive": "聚焦“反效率的商业克制与自我转向”，自带强反差好奇心。"
+      },
+      {
+        "id": "ANG-WXM-2",
+        "title": "切口 A（备选）：家庭教育误区里的“减法实践”",
+        "coreTension": "父母越用力管教，关系越紧绷。",
+        "costlyChoice": "放弃高焦虑营销话术，坚持做低噪音长期陪伴。",
+        "scopeTag": "条件",
+        "whyMutuallyExclusive": "聚焦受众痛点共鸣，作为 C 方向现场素材不足时的备选主线。"
+      }
+    ],
+    "warmUpGuide": "从“你平时见一个人之前，桌子怎么摆、茶怎么泡”切入，用具体动作破冰。",
+    "initialDeclarationPrompt": "先用一句最朴素的话说说，你觉得自己现在到底在帮别人做什么？",
+    "finalDeclarationPrompt": "如果给十年前那个急着证明自己、急着促成结果的你写一句话，你会说什么？",
+    "interviewOutline": [
+      {
+        "id": "Q-WXM-01",
+        "layer": "C定制",
+        "priority": "P0",
+        "dropOrder": 9,
+        "craftDimension": "选择与代价",
+        "narrativeLine": "故事线",
+        "question": "你什么时候突然意识到，以前那套“帮人快速拿结果、推动成交”的办法其实行不通了？",
+        "intent": "抓观念反转的具体触发事件。",
+        "followUpLadder": [
+          "那天具体发生了什么？",
+          "转变之后前半年收入受影响了吗？"
+        ],
+        "redLineWarning": "案例必须匿名化，不出现来访者可识别信息。"
+      },
+      {
+        "id": "Q-WXM-02",
+        "layer": "B匠心",
+        "priority": "P0",
+        "dropOrder": 8,
+        "craftDimension": "标准",
+        "narrativeLine": "逻辑线",
+        "question": "有人拿着钱来找你，什么情况下你会直接拒绝接单？",
+        "intent": "通过“拒绝标准”建立高端专业信任感，极适合轨道 A 切片。",
+        "followUpLadder": [
+          "拒绝的时候对方什么反应？",
+          "你心里划的那条界线是什么？"
+        ]
+      },
+      {
+        "id": "Q-WXM-03",
+        "layer": "B匠心",
+        "priority": "P1",
+        "dropOrder": 5,
+        "craftDimension": "细节",
+        "narrativeLine": "情绪线",
+        "question": "你说“等待”也是一种专业，现场什么都不说、只陪着的那十分钟，你脑子里其实在做什么判断？",
+        "intent": "把抽象的“陪伴”拆成可感知的真实专业动作。",
+        "followUpLadder": [
+          "普通人的沉默和你的等待差别在哪？"
+        ],
+        "redLineWarning": "严禁使用临床诊断或医疗疗效承诺字眼。"
+      }
+    ],
+    "fieldCardSummary": {
+      "mustAskAnchors": [
+        "01 从推成交转向等待的具体触发事件",
+        "02 拿着钱来也拒绝接单的底线标准",
+        "03 “沉默十分钟”里的专业判断细节"
+      ],
+      "followUpLadderCore": [
+        "具体哪一次？",
+        "当时你忍住没说什么？",
+        "代价是什么？"
+      ],
+      "redLineReminders": [
+        "未成年人/来访者零可识别信息露出",
+        "严格规避医疗诊断与疗效承诺红线词"
+      ]
+    },
+    "shootPrepBroll": {
+      "archetypeMatched": "HUMANISTIC_NARRATIVE",
+      "locationAndLighting": "安静暖调自然窗光咨询室/茶空间，中长焦浅景深营造克制、不打扰的呼吸感。",
+      "mandatoryActionShots": [
+        "安静整理两把椅子间距、倒水、翻看空白笔记本的特写",
+        "窗边独自静坐停顿的背影与侧面光影",
+        "手部自然安放与细微停顿动作"
+      ],
+      "soundDesignNotes": "保留倒水声、翻页声与空间安静底噪，剪辑时善用 0.8 秒静默呼吸。"
+    },
+    "historicalAssetChecklist": [
+      {
+        "id": "HA-WXM-1",
+        "assetType": "过往工作笔记/手写书稿（已脱敏）",
+        "purpose": "体现长期专业积累的真实物证。",
+        "status": "待征集",
+        "note": "确保页面上无任何来访者姓名或联系方式。"
+      },
+      {
+        "id": "HA-WXM-2",
+        "assetType": "早期做商业/销售阶段与如今空间的对比环境照",
+        "purpose": "视觉化呈现“从快到慢”的人生转折。",
+        "status": "待征集",
+        "note": "用于高端片前 45 秒反差转折。"
+      }
+    ],
+    "guestOnePager": {
+      "shootingDateAndPlace": "待定 · 安静自然光实景空间",
+      "wardrobeAndAtmosphere": "柔和中性色（米白/浅驼/深灰），放松对话节奏。",
+      "threeCoreTopics": [
+        "一、从追求快成交到学会等待的那次转弯",
+        "二、什么情况会主动拒绝客户",
+        "三、真正有用的陪伴到底是什么样子"
+      ],
+      "reassuranceNote": "所有涉及他人的故事均作严格匿名与合规把关，只聊您自己的真实经历与思考。"
+    },
+    "preAudioTranscripts": [],
+    "intakeMaterials": []
+  },
+  "postInterview": {
+    "mediaSources": [],
+    "transcript": [],
+    "trackA": [],
+    "trackB": {
+      "archetype": "HUMANISTIC_NARRATIVE",
+      "outroMode": "FLAGSHIP_CHANNEL",
+      "targetDurationSec": 150,
+      "title": "王心明｜个人高端片（待正式采访导入）",
+      "voiceoverDraftBefore": "",
+      "voiceoverScript": "",
+      "rewriteDiffNotes": [],
+      "flagshipOutroLine": "你的故事，也值得被看见。",
+      "privateBusinessOutroLine": "如果你也正在寻找不急不躁的长期陪伴，欢迎聊聊。",
+      "avStoryboard": [],
+      "guestVoiceoverSheet": []
+    },
+    "trackC": {
+      "coverSpecs": [],
+      "motionDataCards": [],
+      "guestInviteCardCopy": "《匠心Talk》人物对话｜王心明：慢下来，才看得见人。"
+    },
+    "approvalAudit": {
+      "approvedBy": "待终审",
+      "approvedAt": "",
+      "approvedScope": "大纲 R0.2.3（PROPOSED）",
+      "sourceVersion": "R0.2.3",
+      "factDisciplineScore": 4,
+      "riskClearance": "PENDING_REDLINES",
+      "decisionNote": "大纲仍处 PROPOSED 状态，需正式拍摄核验并严守隐私合规红线。"
+    }
+  },
+  "finalReview": {
+    "status": "PENDING",
+    "chiefEditorNote": "",
+    "reviewedAt": ""
+  }
+}

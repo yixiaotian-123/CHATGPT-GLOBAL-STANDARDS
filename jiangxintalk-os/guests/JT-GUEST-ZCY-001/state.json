@@ -1,0 +1,122 @@
+{
+  "taskId": "JT-GUEST-ZCY-001",
+  "guestName": "张超元（张校）",
+  "roleTitle": "校长 / 教育机构创办人",
+  "companyOrBrand": "一线教育实操团队（归档代称）",
+  "industry": "教育培训与教学管理",
+  "workflowStatus": "OUTLINE_PROPOSED",
+  "sourceVersion": "正式采访大纲 V1.0-R2（2026-11-08 冻结）/ 筹备包 V0.1",
+  "governanceNote": "历史正式大纲 V1.0-R2 已冻结；筹备包 V0.1 处于 PREPARING；含 9 条已确认栏目实操做法及严格隐私/事实禁播红线。",
+  "updatedAt": "2026-11-30",
+  "preInterview": {
+    "initialVisitNotes": "1–2 小时轻松初访已完成，重点建立信任与观察教学空间，刻意保留核心转折追问留待正式开机。严禁发长篇大纲给嘉宾。",
+    "rawMaterials": "嘉宾长期深耕一线教学管理，对标准、师资培养与学生真实反馈有极强实操坚持；初访沉淀 9 条栏目现场工作规范，涉及部分具体学生及内部敏感细节须标注 DO_NOT_PUBLISH。",
+    "preAudioTranscripts": [],
+    "voiceprint": {
+      "cadence": "沉稳克制、逻辑清晰、重具体事例不爱喊口号",
+      "colloquialPhrases": [
+        "说白了就是",
+        "你得真在教室里待过",
+        "这事儿没法糊弄"
+      ],
+      "domainVocabulary": [
+        "教研标准",
+        "一线课堂",
+        "复盘",
+        "基本功"
+      ],
+      "avoidTone": [
+        "鸡血励志腔",
+        "宏大教育口号",
+        "夸大升学承诺"
+      ]
+    },
+    "factMatrix": [
+      {
+        "id": "FM-01",
+        "source": "原始资料",
+        "status": "VERIFIED",
+        "note": ""
+      }
+    ],
+    "storyAngles": [],
+    "warmUpGuide": "",
+    "initialDeclarationPrompt": "",
+    "finalDeclarationPrompt": "",
+    "interviewOutline": [],
+    "fieldCardSummary": {
+      "mustAskAnchors": [
+        "01 刚站上讲台最清楚的一幕（破冰取画面）",
+        "02 别人劝别那么轴的代价选择（核心转折）",
+        "03 进教室前五分钟盯哪三个细节（硬核标准）",
+        "04 初版 & 终版匠心宣言（双时间码锚定）"
+      ],
+      "followUpLadderCore": [
+        "具体哪一天/什么场景？",
+        "当时你第一反应做了什么？",
+        "代价是什么？",
+        "现在回头看值不值？"
+      ],
+      "redLineReminders": [
+        "严禁曝光具体学生真实姓名、成绩单或未授权家长聊天记录",
+        "未核实的经营数字仅作口述记录，不承诺上屏幕大字卡片",
+        "视觉风格由导演组主导，避免现场临时妥协成会议纪录片"
+      ]
+    },
+    "shootPrepBroll": {
+      "archetypeMatched": "HUMANISTIC_NARRATIVE",
+      "locationAndLighting": "",
+      "mandatoryActionShots": [],
+      "soundDesignNotes": ""
+    },
+    "historicalAssetChecklist": [],
+    "guestOnePager": {
+      "shootingDateAndPlace": "正式拍摄前由制片统筹确认具体日期 · 教学实景主空间",
+      "wardrobeAndAtmosphere": "建议深灰、藏青或纯色棉麻/衬衫（避免细条纹与亮面反光）；整体像老友对谈，不用背稿。",
+      "threeCoreTopics": [
+        "一、当年怎么一头扎进一线教学，哪一幕至今记得最牢",
+        "二、一路上最难、代价最大的一次取舍",
+        "三、你心里一条好课、一份好教育不能退让的底线"
+      ],
+      "reassuranceNote": "无需提前准备标准答案，现场聊到不方便公开的细节随时示意即可，后期会严格为您做隐私把关。"
+    },
+    "intakeMaterials": []
+  },
+  "postInterview": {
+    "mediaSources": [],
+    "transcript": [],
+    "trackA": [],
+    "trackB": {
+      "archetype": "HUMANISTIC_NARRATIVE",
+      "outroMode": "FLAGSHIP_CHANNEL",
+      "targetDurationSec": 150,
+      "title": "张超元｜个人高端片（待正式采访录音导入后生成）",
+      "voiceoverDraftBefore": "",
+      "voiceoverScript": "",
+      "rewriteDiffNotes": [],
+      "flagshipOutroLine": "你的故事，也值得被看见。",
+      "privateBusinessOutroLine": "如果你也在意一线交付的长期标准，欢迎同频交流。",
+      "avStoryboard": [],
+      "guestVoiceoverSheet": []
+    },
+    "trackC": {
+      "coverSpecs": [],
+      "motionDataCards": [],
+      "guestInviteCardCopy": "《匠心Talk》特邀对话｜张超元：不走捷径的一线坚持。"
+    },
+    "approvalAudit": {
+      "approvedBy": "总编（待终审）",
+      "approvedAt": "",
+      "approvedScope": "拍前大纲 V1.0-R2",
+      "sourceVersion": "V1.0-R2",
+      "factDisciplineScore": 4,
+      "riskClearance": "PENDING_REDLINES",
+      "decisionNote": "拍前大纲已冻结，待正式拍摄后导入采访录音进入拍后双轨工厂。"
+    }
+  },
+  "finalReview": {
+    "status": "PENDING",
+    "chiefEditorNote": "拍前筹备阶段，等待正式拍摄录音导入。",
+    "reviewedAt": ""
+  }
+}

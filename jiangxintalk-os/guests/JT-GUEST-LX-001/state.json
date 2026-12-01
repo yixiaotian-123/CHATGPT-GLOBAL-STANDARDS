@@ -1,0 +1,202 @@
+{
+  "taskId": "JT-GUEST-LX-001",
+  "guestName": "雷旭",
+  "roleTitle": "非遗骨雕技艺传承人 / 创作者",
+  "companyOrBrand": "雷旭骨雕非遗工作室（26 份主分支资产）",
+  "industry": "非遗骨雕与传统工艺传承",
+  "workflowStatus": "SHOOT_PREPARING",
+  "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
+  "governanceNote": "主分支已沉淀 R01–R08 / Stage 01–08 共 26 份文件；核心锚点锁定为「骨雕 · 非遗 · 传承」，所有具体事实与金句以正式采访逐字稿为准。",
+  "updatedAt": "2026-12-01",
+  "preInterview": {
+    "initialVisitNotes": "核心人物主轴为非遗骨雕技艺与当代传承；所有具体师承年份、作品细节与人生转折均以正式采访逐字稿实拍真话为单一事实源。",
+    "rawMaterials": "雷旭深耕非遗骨雕领域，兼具传统非遗技艺坚守与当代传承视角。导入正式采访逐字稿后将由阶段 07 实拍定魂引擎提取全片真实细节。",
+    "voiceprint": {
+      "cadence": "沉静笃定、有呼吸感、讲到骨雕与非遗传承时情绪真挚有分量",
+      "colloquialPhrases": [
+        "（以正式采访逐字稿真实口头禅为准）"
+      ],
+      "domainVocabulary": [
+        "骨雕",
+        "非遗",
+        "传承",
+        "刀法",
+        "料子"
+      ],
+      "avoidTone": [
+        "空泛口号",
+        "悬浮鸡汤",
+        "廉价招商腔"
+      ]
+    },
+    "factMatrix": [
+      {
+        "id": "F-LX-1",
+        "claim": "正式采访大纲 V1.2 已形成 14 问与 3 条互斥路线（PROPOSED）",
+        "source": "CHATGPT-GLOBAL-STANDARDS main (R08 / Stage08)",
+        "status": "VERIFIED",
+        "note": "拍后成片以正式采访逐字稿实拍内容为准，锁定「骨雕 · 非遗 · 传承」核心锚点。"
+      },
+      {
+        "id": "F-LX-2",
+        "claim": "具体非遗等级称号、师承脉络、从艺年限与代表作细节",
+        "source": "待从正式采访逐字稿与证书原件核验",
+        "status": "SELF_REPORT",
+        "note": "动效卡打字前须核对原始证书/授牌或以实拍原话口径表述。"
+      }
+    ],
+    "storyAngles": [
+      {
+        "id": "ANG-LX-1",
+        "title": "路线一：一刀一毫米守住非遗骨雕的传承人",
+        "coreTension": "快消与机器批量复制的时代，为何死磕慢工出细活的非遗骨雕。",
+        "costlyChoice": "（以正式采访实拍原话中的真实代价抉择为准）",
+        "scopeTag": "专属",
+        "whyMutuallyExclusive": "聚焦非遗骨雕核心技艺门槛与机器替代不了的手工灵魂。"
+      },
+      {
+        "id": "ANG-LX-2",
+        "title": "路线二：把非遗从玻璃柜带回当代生活的传承之路",
+        "coreTension": "老手艺面临断层与误解，如何既守住古法血脉又让今天的人真正看懂、爱上。",
+        "costlyChoice": "（以正式采访实拍原话中的传承探索为准）",
+        "scopeTag": "专属",
+        "whyMutuallyExclusive": "聚焦非遗传承的代际使命、现实困境与当代生命力。"
+      }
+    ],
+    "warmUpGuide": "从她手边正在雕刻或随身带着的一件骨雕器物、一把常用刻刀聊起，快速进入沉静真实的创作状态。",
+    "initialDeclarationPrompt": "先聊一句最直白的：很多人只听过玉雕木雕，外行第一次见到骨雕，最容易误解的是什么？",
+    "finalDeclarationPrompt": "如果只留一句话给十年后看到你骨雕作品的人，你最想留住什么？",
+    "interviewOutline": [
+      {
+        "id": "Q-LX-01",
+        "layer": "B匠心",
+        "priority": "P0",
+        "dropOrder": 10,
+        "craftDimension": "标准",
+        "narrativeLine": "逻辑线",
+        "question": "一块骨料拿到手里，外行看不出来、但您一眼就能定生死的门槛在哪里？",
+        "intent": "用非遗骨雕最硬核的选料与刀法信息差，制造参哥式高完播账号片爆点。",
+        "followUpLadder": [
+          "机器雕和您手工一刀刀雕出来的，差别到底在哪？",
+          "最难雕的一件废过多少功夫？"
+        ]
+      },
+      {
+        "id": "Q-LX-02",
+        "layer": "C定制",
+        "priority": "P0",
+        "dropOrder": 9,
+        "craftDimension": "传承与价值",
+        "narrativeLine": "情绪线",
+        "question": "做非遗骨雕最难熬、差点想放弃的时候是什么场景？最后是什么把您拉回来的？",
+        "intent": "挖出个人高端片最核心的情感代价与非遗传承记忆点。",
+        "followUpLadder": [
+          "现在带徒弟或者面向年轻人讲骨雕，最让您欣慰的一刻是什么？"
+        ]
+      }
+    ],
+    "fieldCardSummary": {
+      "mustAskAnchors": [
+        "01 骨雕非遗技艺与机器复制的本质鸿沟（轨道 A 爆点）",
+        "02 最难熬的坚守代价与非遗传承血脉（轨道 B 灵魂骨架）",
+        "03 实拍手部运刀微距与代表骨雕器物特写"
+      ],
+      "followUpLadderCore": [
+        "举一件具体代表作",
+        "当时花了多久、废过几块料？",
+        "传承最难的到底是什么？"
+      ],
+      "redLineReminders": [
+        "涉及骨料来源务必严格合规表述（如合法合规动物骨料/非遗传统材质），避免违禁歧义",
+        "非遗称号等级以原始证书核验口径为准，严禁拔高"
+      ]
+    },
+    "shootPrepBroll": {
+      "archetypeMatched": "CRAFTSMAN_SPIRIT",
+      "locationAndLighting": "半天沉静暗调人文访谈间 + 半天骨雕工作台侧逆光微距实拍（突出刻刀、骨屑与手部细节）。",
+      "mandatoryActionShots": [
+        "刻刀落骨、细微骨屑卷起的微距特写与真实同期声",
+        "自然光下转动端详成品骨雕纹理的手部与眼神特写",
+        "工作台排开的旧刻刀、手稿与非遗作品陈列实景"
+      ],
+      "soundDesignNotes": "重点收音刻刀雕琢骨料的细微沙沙声、磨刀声与停顿呼吸声，建立顶级电影纪录片质感。"
+    },
+    "historicalAssetChecklist": [
+      {
+        "id": "HA-LX-1",
+        "assetType": "非遗传承相关证书 / 展陈或获奖实景照片",
+        "purpose": "个人高端片权威背书与动效卡核验依据。",
+        "status": "待征集",
+        "note": "仅上屏经核实的真实称号与年份。"
+      },
+      {
+        "id": "HA-LX-2",
+        "assetType": "早期学艺老照片 / 历年骨雕代表作高清图",
+        "purpose": "补齐时间跨度与非遗传承脉络视觉实证。",
+        "status": "待征集",
+        "note": "拍后按成片分镜缺口精准索取。"
+      }
+    ],
+    "guestOnePager": {
+      "shootingDateAndPlace": "待定 · 半天棚拍访谈 + 半天骨雕工作室实拍",
+      "wardrobeAndAtmosphere": "素雅质感中式/亚麻/深色极简服装，衬托手部与骨雕温润质感。",
+      "threeCoreTopics": [
+        "一、外行看不懂的骨雕非遗门道与手艺门槛",
+        "二、一路守着这门手艺经历的真实抉择与代价",
+        "三、怎么让古老的非遗骨雕真正传下去、活在今天"
+      ],
+      "reassuranceNote": "不背稿不端着，就像带一位老朋友走进工作室聊骨雕、聊传承。"
+    },
+    "preAudioTranscripts": [],
+    "intakeMaterials": []
+  },
+  "postInterview": {
+    "mediaSources": [],
+    "transcript": [],
+    "soulAnchor": {
+      "trueIdentity": "非遗骨雕技艺传承人",
+      "coreCraftCarrier": "手工骨雕技艺与非遗器物创作",
+      "heritageOrAuthority": "非物质文化遗产骨雕技艺与手工微雕不可替代门槛",
+      "inheritanceLine": "守住古法骨雕非遗血脉，让老手艺走进当代生活与年轻一代",
+      "memoryPointSentence": "待导入正式采访逐字稿后由阶段 07 实拍定魂引擎自动提炼",
+      "mustKeepKeywords": [
+        "骨雕",
+        "非遗",
+        "传承"
+      ]
+    },
+    "trackA": [],
+    "trackB": {
+      "archetype": "CRAFTSMAN_SPIRIT",
+      "outroMode": "FLAGSHIP_CHANNEL",
+      "targetDurationSec": 168,
+      "title": "雷旭｜非遗骨雕传承人个人高端片（待拍后导入）",
+      "voiceoverDraftBefore": "",
+      "voiceoverScript": "",
+      "rewriteDiffNotes": [],
+      "flagshipOutroLine": "你的故事，也值得被看见。",
+      "privateBusinessOutroLine": "如果你同样珍视非遗手工的温度与长期传承，欢迎来工作室坐坐。",
+      "avStoryboard": [],
+      "guestVoiceoverSheet": []
+    },
+    "trackC": {
+      "coverSpecs": [],
+      "motionDataCards": [],
+      "guestInviteCardCopy": "《匠心Talk》对话｜雷旭：一刀一毫米，把非遗骨雕传下去。"
+    },
+    "approvalAudit": {
+      "approvedBy": "待终审",
+      "approvedAt": "",
+      "approvedScope": "大纲 V1.2（PROPOSED）",
+      "sourceVersion": "V1.2",
+      "factDisciplineScore": 4,
+      "riskClearance": "PENDING_REDLINES",
+      "decisionNote": "需先将筹备包对齐至 V1.2 再进场拍摄。"
+    }
+  },
+  "finalReview": {
+    "status": "PENDING",
+    "chiefEditorNote": "",
+    "reviewedAt": ""
+  }
+}

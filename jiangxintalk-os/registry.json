@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "jxt-os-registry-1.0",
+  "generatedAt": "2026-12-01T10:43:53.138Z",
+  "channel": "匠心Talk",
+  "constitutionCount": 9,
+  "customAntiAiRuleCount": 2,
+  "learningCaseCount": 2,
+  "guests": [
+    {
+      "taskId": "JT-GUEST-ZCY-001",
+      "guestName": "张超元（张校）",
+      "companyOrBrand": "一线教育实操团队（归档代称）",
+      "workflowStatus": "OUTLINE_PROPOSED",
+      "sourceVersion": "正式采访大纲 V1.0-R2（2026-11-08 冻结）/ 筹备包 V0.1",
+      "isBenchmarkExclusive": false,
+      "snapshotPath": "guests/JT-GUEST-ZCY-001/AI_HANDOFF_SNAPSHOT.md",
+      "statePath": "guests/JT-GUEST-ZCY-001/state.json"
+    },
+    {
+      "taskId": "JT-GUEST-WXM-001",
+      "guestName": "王心明",
+      "companyOrBrand": "心明陪伴工作室（归档代称）",
+      "workflowStatus": "OUTLINE_PROPOSED",
+      "sourceVersion": "程前方法应用手册 V1.0 / 大纲 R0.2.3（PROPOSED）",
+      "isBenchmarkExclusive": false,
+      "snapshotPath": "guests/JT-GUEST-WXM-001/AI_HANDOFF_SNAPSHOT.md",
+      "statePath": "guests/JT-GUEST-WXM-001/state.json"
+    },
+    {
+      "taskId": "JT-GUEST-LX-001",
+      "guestName": "雷旭",
+      "companyOrBrand": "雷旭骨雕非遗工作室（26 份主分支资产）",
+      "workflowStatus": "SHOOT_PREPARING",
+      "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
+      "isBenchmarkExclusive": false,
+      "snapshotPath": "guests/JT-GUEST-LX-001/AI_HANDOFF_SNAPSHOT.md",
+      "statePath": "guests/JT-GUEST-LX-001/state.json"
+    },
+    {
+      "taskId": "JT-GUEST-CXZ-001",
+      "guestName": "陈溪竹",
+      "companyOrBrand": "陈溪竹项目档案（PR #16 待合并分支）",
+      "workflowStatus": "OUTLINE_PROPOSED",
+      "sourceVersion": "导演台本 V2.1（PROPOSED / REVIEW_REQUIRED · 尚未同步主干）",
+      "isBenchmarkExclusive": false,
+      "snapshotPath": "guests/JT-GUEST-CXZ-001/AI_HANDOFF_SNAPSHOT.md",
+      "statePath": "guests/JT-GUEST-CXZ-001/state.json"
+    }
+  ]
+}

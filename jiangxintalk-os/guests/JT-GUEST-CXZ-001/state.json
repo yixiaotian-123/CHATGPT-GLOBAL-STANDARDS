@@ -1,0 +1,182 @@
+{
+  "taskId": "JT-GUEST-CXZ-001",
+  "guestName": "陈溪竹",
+  "roleTitle": "主理人 / 跨界品牌创始人",
+  "companyOrBrand": "陈溪竹项目档案（PR #16 待合并分支）",
+  "industry": "美学器物与生活方式品牌",
+  "workflowStatus": "OUTLINE_PROPOSED",
+  "sourceVersion": "导演台本 V2.1（PROPOSED / REVIEW_REQUIRED · 尚未同步主干）",
+  "governanceNote": "源自未合并 PR #16（27 份文件，R07/Stage07）；原始音频复核当前为 BLOCKED，故事线 NOT_LOCKED，待录音核实与主干同步。",
+  "updatedAt": "2026-11-30",
+  "preInterview": {
+    "initialVisitNotes": "已完成 R07 迭代并输出 13 问导演台本 V2.1；原始前期音频复核处于 BLOCKED，尚未解锁最终故事定调。",
+    "rawMaterials": "高度契合匠人器物美学调性，需先解除原始音频复核阻断，再确认正式开拍终版台本。",
+    "voiceprint": {
+      "cadence": "细腻敏感、有画面感、注重材质与直觉体验",
+      "colloquialPhrases": [
+        "上手一摸就知道",
+        "差一点点意思都不行",
+        "得让它自己长出来"
+      ],
+      "domainVocabulary": [
+        "器物",
+        "肌理",
+        "留白",
+        "分寸感"
+      ],
+      "avoidTone": [
+        "矫情文艺套话",
+        "玄学空谈"
+      ]
+    },
+    "factMatrix": [
+      {
+        "id": "F-CXZ-1",
+        "claim": "导演台本 V2.1（13 问）目前为 PROPOSED / REVIEW_REQUIRED 且尚未合并至 GitHub 主分支",
+        "source": "PR #16 feat/jt-guest-cxz-001-initialization-2026-11-27",
+        "status": "VERIFIED",
+        "note": "可通过本系统跨 AI GitHub 同步中心统一归档。"
+      },
+      {
+        "id": "F-CXZ-2",
+        "claim": "前期原始沟通音频复核状态",
+        "source": "Stage07 交接记录",
+        "status": "CONFLICT",
+        "note": "当前标记 BLOCKED，需补传原始录音或带时间码逐字稿解除阻断。"
+      }
+    ],
+    "storyAngles": [
+      {
+        "id": "ANG-CXZ-1",
+        "title": "切口 A：在“差一点点都不行”里守住分寸感",
+        "coreTension": "商业量产追求快和省，而器物本身只在慢和克制里成立。",
+        "costlyChoice": "整批返工报废不达标的成品，宁愿推迟上新也不降标准。",
+        "scopeTag": "可迁移",
+        "whyMutuallyExclusive": "聚焦“器物标准与报废代价”，贴合匠人精神型高端片。"
+      },
+      {
+        "id": "ANG-CXZ-2",
+        "title": "切口 B：从个人审美执念走向被真实生活使用",
+        "coreTension": "艺术家式自我表达与普通人日常实用之间的博弈。",
+        "costlyChoice": "为了日常手感砍掉最炫目但难打理的装饰结构。",
+        "scopeTag": "条件",
+        "whyMutuallyExclusive": "聚焦“从为自己做到为用的人做”的视角转折。"
+      }
+    ],
+    "warmUpGuide": "从桌上摆着的一件失败样品和一件成品对比聊起，让手先动起来再说话。",
+    "initialDeclarationPrompt": "先拿着手里这件东西说说，普通人第一眼看不出来、但你最在意的那一毫米在哪里？",
+    "finalDeclarationPrompt": "聊到最后，如果只能留下一句话给以后用这件器物的人，你会说什么？",
+    "interviewOutline": [
+      {
+        "id": "Q-CXZ-01",
+        "layer": "C定制",
+        "priority": "P0",
+        "dropOrder": 9,
+        "craftDimension": "细节",
+        "narrativeLine": "逻辑线",
+        "question": "把你最不满意的那件废品和成品放一起，普通人看不出差别，你一眼就能指出来的问题在哪？",
+        "intent": "用肉眼可见的实物对照替代抽象形容词。",
+        "followUpLadder": [
+          "这一毫米偏差怎么造成的？",
+          "为了改掉它前后折腾了多久？"
+        ]
+      },
+      {
+        "id": "Q-CXZ-02",
+        "layer": "B匠心",
+        "priority": "P0",
+        "dropOrder": 8,
+        "craftDimension": "选择与代价",
+        "narrativeLine": "故事线",
+        "question": "团队或者合作伙伴觉得你太倔、没必要继续改的时候，最激烈的一次争执是怎么收场的？",
+        "intent": "拿到真实冲突与人际代价，破除单薄唯美感。",
+        "followUpLadder": [
+          "那次坚持最后被证明对了吗，还是你也妥协过？"
+        ]
+      }
+    ],
+    "fieldCardSummary": {
+      "mustAskAnchors": [
+        "01 废品 vs 成品的一毫米实物对照",
+        "02 团队觉得太倔时的真实争执与代价",
+        "03 先解除原始音频复核 BLOCKED 状态"
+      ],
+      "followUpLadderCore": [
+        "拿出来指给我看",
+        "当时吵什么？",
+        "报废了多少件？"
+      ],
+      "redLineReminders": [
+        "故事线尚未锁死（NOT_LOCKED），现场按真实反应灵活切换切口"
+      ]
+    },
+    "shootPrepBroll": {
+      "archetypeMatched": "CRAFTSMAN_SPIRIT",
+      "locationAndLighting": "全天专注细节实拍：大侧光勾勒材质肌理，微距镜头拍手部打磨、触碰、修整。",
+      "mandatoryActionShots": [
+        "手部触摸材质与使用工具的极近微距（收清脆材质实音）",
+        "站在不满意的废品堆前拿起又放下的真实动作",
+        "器物回到真实生活场景（泡茶/桌面/日常使用）的自然光影"
+      ],
+      "soundDesignNotes": "极致放大材质摩擦声、工具声与呼吸声，音乐极度克制甚至前半段无配乐。"
+    },
+    "historicalAssetChecklist": [
+      {
+        "id": "HA-CXZ-1",
+        "assetType": "不同迭代版本的报废样品与手绘图纸",
+        "purpose": "匠人精神型最具说服力的实物时间线。",
+        "status": "待征集",
+        "note": "现场直接陈列拍摄。"
+      }
+    ],
+    "guestOnePager": {
+      "shootingDateAndPlace": "待音频复核解锁后排期 · 工作室/展厅实景",
+      "wardrobeAndAtmosphere": "素雅纯色天然面料（亚麻/棉质），留出双手工作的自然状态。",
+      "threeCoreTopics": [
+        "一、废品与成品之间那一毫米的执念",
+        "二、为了守标准和现实妥协/对抗的瞬间",
+        "三、器物真正进入别人生活后的回响"
+      ],
+      "reassuranceNote": "现场可以边摸作品边聊，不用刻意端着。"
+    },
+    "preAudioTranscripts": [],
+    "intakeMaterials": []
+  },
+  "postInterview": {
+    "mediaSources": [],
+    "transcript": [],
+    "trackA": [],
+    "trackB": {
+      "archetype": "CRAFTSMAN_SPIRIT",
+      "outroMode": "FLAGSHIP_CHANNEL",
+      "targetDurationSec": 150,
+      "title": "陈溪竹｜匠人精神型个人高端片（待拍摄与音频解锁）",
+      "voiceoverDraftBefore": "",
+      "voiceoverScript": "",
+      "rewriteDiffNotes": [],
+      "flagshipOutroLine": "你的故事，也值得被看见。",
+      "privateBusinessOutroLine": "欢迎来工作室坐坐，亲手摸一摸这些器物。",
+      "avStoryboard": [],
+      "guestVoiceoverSheet": []
+    },
+    "trackC": {
+      "coverSpecs": [],
+      "motionDataCards": [],
+      "guestInviteCardCopy": "《匠心Talk》人物对话｜陈溪竹：一毫米的分寸。"
+    },
+    "approvalAudit": {
+      "approvedBy": "待终审",
+      "approvedAt": "",
+      "approvedScope": "导演台本 V2.1（PROPOSED）",
+      "sourceVersion": "V2.1",
+      "factDisciplineScore": 3,
+      "riskClearance": "BLOCKED",
+      "decisionNote": "原始音频复核 BLOCKED，须先补传音频核验后解锁下一步。"
+    }
+  },
+  "finalReview": {
+    "status": "PENDING",
+    "chiefEditorNote": "PR #16 待合并，原始音频复核阻断待解除。",
+    "reviewedAt": ""
+  }
+}

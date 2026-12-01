@@ -1,0 +1,25 @@
+[
+  {
+    "id": "LEARN-001",
+    "createdAt": "2026-11-30",
+    "guestTaskId": "JT-METHOD-PERSONAL-FILM-002",
+    "stage": "VERIFIED_CASE",
+    "triggerSource": "总编终审挑刺",
+    "rawFeedback": "外部参考策划稿里混入了“大家好我是XX创始人”“匠心就是和时间做朋友”“这个行业90%的人都在骗你”“私信666”等重度AI与营销号腔调，会毁掉高端片质感。",
+    "rootCause": "未将轨道 A（流量切片）与轨道 B（高端个人片）在底层规则物理隔离，且缺少代码级黑名单拦截。",
+    "proposedRulePatch": "吸收三原型骨架与拍摄提示，将宣传片报幕腔、伪匠心鸡汤与营销号诱导词全部写入代码级 Anti-AI Linter 高危拦截库。",
+    "promotedAntiAiTerm": "匠心，就是和时间做朋友",
+    "promotedToConstitution": true
+  },
+  {
+    "id": "LEARN-002",
+    "createdAt": "2026-11-08",
+    "guestTaskId": "JT-GUEST-ZCY-001",
+    "stage": "VERIFIED_CASE",
+    "triggerSource": "现场拍摄复盘",
+    "rawFeedback": "初次拜访 1–2 小时若聊得太透，正式开机采访时会损失情绪新鲜感；给嘉宾发太长的文件会增加心理负担。",
+    "rootCause": "拍前沟通材料与内部深度采访大纲未做视角拆分。",
+    "proposedRulePatch": "确立栏目实操规则：初访以建立信任与观察环境为主（不掏空正式核心问题）；对外仅发 1 页极简嘉宾筹备卡，附拍前历史素材征集清单。",
+    "promotedToConstitution": true
+  }
+]

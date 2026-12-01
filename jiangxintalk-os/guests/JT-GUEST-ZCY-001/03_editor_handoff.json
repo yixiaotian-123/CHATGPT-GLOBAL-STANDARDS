@@ -1,0 +1,77 @@
+{
+  "gate": {
+    "readyForEdit": false,
+    "passedCount": 1,
+    "totalCount": 7,
+    "factDisciplineHardFailed": false,
+    "conditions": [
+      {
+        "id": "gate-1",
+        "label": "原始逐字稿与秒级时间码锚定",
+        "passed": false,
+        "detail": "缺少带 HH:MM:SS 时间码的逐字稿",
+        "isHardBlocker": true
+      },
+      {
+        "id": "gate-2",
+        "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
+        "passed": false,
+        "detail": "当前仅 0 条（至少需要 2 条）",
+        "isHardBlocker": true
+      },
+      {
+        "id": "gate-3",
+        "label": "轨道 B 个人高端片脚本、AV分镜与配音提词单齐备",
+        "passed": false,
+        "detail": "高端片脚本、AV分镜或嘉宾配音提词单尚不完整",
+        "isHardBlocker": true
+      },
+      {
+        "id": "gate-4",
+        "label": "事实纪律评分 ≥ 3 分（<3 一票否决）",
+        "passed": true,
+        "detail": "当前评分 4/5（通过）",
+        "isHardBlocker": true
+      },
+      {
+        "id": "gate-5",
+        "label": "隐私脱敏与高危红线全部核清",
+        "passed": false,
+        "detail": "当前状态：PENDING_REDLINES（需核清后方可进机剪辑）",
+        "isHardBlocker": true
+      },
+      {
+        "id": "gate-6",
+        "label": "7 项审批审计字段完整闭环",
+        "passed": false,
+        "detail": "审批人、时间、范围、版本号或决断备注存在空缺",
+        "isHardBlocker": true
+      },
+      {
+        "id": "gate-7",
+        "label": "去 AI 感代码级质检 0 阻断项",
+        "passed": false,
+        "detail": "尚未生成个人高端片文案，待拍后生产后自动执行去AI感体检",
+        "isHardBlocker": true
+      }
+    ]
+  },
+  "trackATimeline": {
+    "schemaVersion": "jxt-timeline-1.0",
+    "multiCamReady": true,
+    "taskId": "JT-GUEST-ZCY-001",
+    "guestName": "张超元（张校）",
+    "track": "TRACK_A",
+    "sourceVersion": "正式采访大纲 V1.0-R2（2026-11-08 冻结）/ 筹备包 V0.1",
+    "events": []
+  },
+  "trackBTimeline": {
+    "schemaVersion": "jxt-timeline-1.0",
+    "multiCamReady": true,
+    "taskId": "JT-GUEST-ZCY-001",
+    "guestName": "张超元（张校）",
+    "track": "TRACK_B",
+    "sourceVersion": "正式采访大纲 V1.0-R2（2026-11-08 冻结）/ 筹备包 V0.1",
+    "events": []
+  }
+}

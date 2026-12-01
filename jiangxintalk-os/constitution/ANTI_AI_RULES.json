@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "jxt-anti-ai-1.0",
+  "promotedCustomRules": [
+    {
+      "id": "rule-seed-1",
+      "phrase": "匠心，就是和时间做朋友",
+      "category": "宣传片报幕腔",
+      "replacementHint": "删掉泛用鸡汤尾句，换成该嘉宾独有的反差身份句 + 栏目统一片尾“你的故事，也值得被看见”。",
+      "sourceCaseId": "LEARN-001"
+    },
+    {
+      "id": "rule-seed-2",
+      "phrase": "有缘一起干点大事",
+      "category": "营销号套话",
+      "replacementHint": "改用克制真诚的商务链接句或直接留白交给栏目片尾。",
+      "sourceCaseId": "LEARN-001"
+    }
+  ]
+}
