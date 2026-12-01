@@ -6,11 +6,11 @@
 - **任务名称：** 匠仓文化非遗故事化内容系统建设
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC；仅任务登记、治理与非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
-- **当前分支：** main
-- **项目仓库当前 HEAD：** 8759b96407e0908b07dd4405bbc3448bdafcd5c7
+- **项目正式基线分支：** main（当前 HEAD：4a244246ceb1d91dcf72afb2de4e6c2d4c0050aa）
+- **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CODE / NO_CASE_PRODUCTION
-- **最后核验：** 2026-11-30
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / INTERACTIVE_PROTOTYPE_V0.1_CREATED_NOT_APPROVED_NOT_FROZEN / PROTOTYPE_BRANCH_VERIFIED / NO_BACKEND / NO_MVP / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CODE / NO_CASE_PRODUCTION
+- **最后核验：** 2026-12-01
 
 ## 最终目标
 
@@ -35,7 +35,7 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；V1.0、V1.1和勘误均已归档；原片直看及部分一手资料缺口保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；不再因非关键文档细节启动全面修订。
 - **阶段三：** 已在项目私有仓库形成总体架构与人机协作蓝图 V1.0-DRAFT、MVP范围与验收标准 V0.1-DRAFT；均未批准、未冻结。
-- **软件开发/数据库/部署：** NOT_STARTED。
+- **软件开发/数据库/部署：** NOT_STARTED。交互原型不是MVP，不代表软件已实现。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
