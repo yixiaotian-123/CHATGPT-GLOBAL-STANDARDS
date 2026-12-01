@@ -16,7 +16,7 @@
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
         "passed": true,
-        "detail": "3 条账号脚本全部通过原话核验",
+        "detail": "6 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -173,6 +173,116 @@
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
         "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜如果是有机会你可以看一下我们的这个过程，你就会发现哇，就就很有意"
+      },
+      {
+        "eventNumber": 12,
+        "clipId": "C04-01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:14:17",
+        "outTc": "00:15:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
+      },
+      {
+        "eventNumber": 13,
+        "clipId": "C04-02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:14:17",
+        "outTc": "00:15:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
+      },
+      {
+        "eventNumber": 14,
+        "clipId": "C04-03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:25:06",
+        "outTc": "01:26:11",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜他得花多少钱？所以有的时候我们会为了疗愈一个人或一个家庭，为了拯"
+      },
+      {
+        "eventNumber": 15,
+        "clipId": "C04-04",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:14:17",
+        "outTc": "00:15:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
+      },
+      {
+        "eventNumber": 16,
+        "clipId": "C05-01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:05:34",
+        "outTc": "03:06:14",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜对，脑连痴呆。过了，我们后来就这次，就是我们在健保公园玩了以后，"
+      },
+      {
+        "eventNumber": 17,
+        "clipId": "C05-02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:04:28",
+        "outTc": "03:05:16",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜“小雷，你去哪里了？我到处找你，我一直找你。”然后我很尴尬，我在"
+      },
+      {
+        "eventNumber": 18,
+        "clipId": "C05-03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:10:31",
+        "outTc": "03:11:05",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜嗯，我觉得做我们这个。事业如果没有你原始的一份爱心，你坚持不下去"
+      },
+      {
+        "eventNumber": 19,
+        "clipId": "C05-04",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:09:58",
+        "outTc": "03:10:34",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜嗯，匠心宣言，忘记了，忘记想这个事儿了，太专注的聊了。嗯，那没关"
+      },
+      {
+        "eventNumber": 20,
+        "clipId": "C06-01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:24:22",
+        "outTc": "02:25:09",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜对，所以这个部分其实是我们曾经有过很长时间的一个你要去纠偏，你要"
+      },
+      {
+        "eventNumber": 21,
+        "clipId": "C06-02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:04:06",
+        "outTc": "02:04:48",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜一个外在的一个调养方式，它其实还还还有内在。那我们就传承了五千年"
+      },
+      {
+        "eventNumber": 22,
+        "clipId": "C06-03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:10:31",
+        "outTc": "03:11:05",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜嗯，我觉得做我们这个。事业如果没有你原始的一份爱心，你坚持不下去"
       }
     ]
   },
