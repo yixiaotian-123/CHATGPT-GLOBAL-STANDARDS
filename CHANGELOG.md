@@ -1,3 +1,34 @@
+## 1.50.21 — 2026-12-01 (User-confirmed flexible duration for personal profile film)
+
+### Decision
+- User confirmed the personal high-end profile film should be flexible rather than locked to one exact runtime.
+- Normal range: 2–3 minutes.
+- Content-rich profiles: generally 2:30–3:00.
+- More concise profiles: 2:00–2:30.
+- Minimum runtime: 2:00.
+- Normal ceiling: 3:00; any justified exception beyond 3:00 requires separate confirmation.
+- Runtime follows effective content density and narrative completeness; do not pad with repeated introductions or empty slogans, and do not cut essential story/value/commercial information just to hit a timer.
+
+### Historical-source handling
+- The two original planning files remain unchanged: one states 1–2 minutes, the other states 3 minutes.
+- Their historical discrepancy and original approval relationship are preserved; the user's latest explicit duration rule is now the current production standard and removes runtime as an execution blocker.
+
+### Updated deliverable
+- Updated PRIVATE candidate method: 02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md.
+- Commit SHA: f40ade9fcf1965ac02a584739c2cfdd77fca4db8.
+- Blob SHA: e7fe029653e44af1a84593d6a4ab61a5fa687bdb.
+- Added append-only Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md.
+- Note Commit SHA: a7a699c21f7e369bf9a3d2f0d239b38475ee105e.
+- Note Blob SHA: 3d83da73f27a18427421bc1761ef8207a50d6b87.
+- Updated PRIVATE Task README and Task Hub Task README to reflect the confirmed rule and remove runtime from unresolved items.
+
+### Boundaries
+- The overall V0.1 three-product method and personal-profile V0.2 candidate remain PROPOSED.
+- Only the duration rule is user-confirmed; CTA, fifth-module use, formal column naming, and cross-guest validation remain open.
+- No original source files were modified; no GPT Skill was created/installed; no Project Sources deployment was performed.
+
+---
+
 ## 1.50.20 — 2026-12-01 (Personal high-end profile film method V0.2 candidate)
 
 ### Sources read
