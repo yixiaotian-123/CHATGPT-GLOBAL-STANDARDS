@@ -6,7 +6,7 @@
 - **任务名称：** 匠仓文化非遗故事化内容系统建设
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC；仅任务登记、治理与非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
-- **项目正式基线分支：** main（当前 HEAD：4a244246ceb1d91dcf72afb2de4e6c2d4c0050aa）
+- **项目正式基线分支：** main（当前 HEAD：e790c84abbfd0bdfd20abebba18bb59e0e1e6bcd）
 - **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
 - **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / INTERACTIVE_PROTOTYPE_V0.1_CREATED_NOT_APPROVED_NOT_FROZEN / LOCAL_MVP_ALPHA_PRESENT_UNCOMMITTED / INITIAL_TESTS_8_OF_8_PASS / GITHUB_APP_SOURCE_NOT_SYNCED / BROWSER_VISUAL_QA_PENDING / NO_PRODUCTION_DEPLOYMENT / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_BACKEND / NO_MVP / NO_CASE_PRODUCTION
@@ -52,20 +52,20 @@
 - 私有仓库最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
 - 原型分支：prototype/jch-content-workbench-v0.1（prototype/index.html、prototype/README.md；待用户评审）
-- 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R03.md
+- 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
 - 本Task Hub里程碑记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-local-mvp-alpha-initial-verification.md
 - 最新状态补充：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-main-status-pointer-update.md
-- 新聊天接管包：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-12-01_R03.md
+- 新聊天接管包：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-12-01_R04.md
 - Gemini接入研究：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md
 - 原始阶段二评审记录：notes/2026-11-30-methodology-review.md
 
 ## 下一步优先级
 
-1. 对阶段三架构草案做一次聚焦评审，只处理影响产品边界、真实性、权限和MVP的重大问题。
-2. 直接制作五个核心工作区的可交互原型：项目总览、研究证据、故事剧本与人物、导演制作与资产、质量门禁与交付。
-3. 用明确标记的Demo数据走通流程；不将虚构Demo内容冒充史实。
-4. 原型评审通过后确认MVP范围与技术选型，再进入最小可运行版本开发。
-5. MVP通过功能、权限、证据、版本和审计验收后，再进入真实题材端到端试点。
+1. 接管Mac本地未跟踪MVP Alpha，保护app/和SQLite数据库。
+2. 做安全、权限、业务闭环与前端交互审计，使用隔离临时数据库补充端到端测试。
+3. 按风险排序小步修复和回归，不覆盖现有未提交成果。
+4. 完成验收后再受控同步GitHub项目分支。
+5. 正式部署前完成备份恢复、HTTPS、数据权限和并发审计。
 
 ## 新对话接管指令
 
