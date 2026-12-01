@@ -1812,3 +1812,21 @@ No other Task, frozen GLOBAL_STANDARDS.md, historical snapshots, production data
 - 核验实例OAuth授权服务器元数据支持Authorization Code、Refresh Token、PKCE S256及动态客户端注册。
 - 新增阶段记录06和R07交接快照。
 - 真实外部HTTP认证、用户consent、token管理、锁故障恢复、审批和双端自动归档仍未完成；工作流保持未发布。
+
+
+## 2026-12-01 — JCH-CULTURE-CONTENT-SYSTEM-001 R05 live-state correction
+
+### Added
+- Task-scoped live takeover and security audit note in the JCH task directory.
+- R05 handoff snapshots in the project PRIVATE repository and the PUBLIC Task Hub.
+
+### Updated
+- Private project README and Task README to reflect the verified local MVP Alpha state.
+- Public Task README and canonical `PROJECT_REGISTRY.md` to correct stale setup status and private repository HEAD.
+- Current local state: MVP Alpha remains untracked/uncommitted/unsynced; 9/9 tests pass; first admin exists; active user=1; active session=1; project count=0; database integrity=ok; setupRequired=false.
+- Security audit findings F1/F2/F3-A/F3-B remain open; no app source code or formal database was modified in this handoff.
+
+### Protection
+- R04 and earlier history preserved.
+- Local untracked `app/` and formal SQLite database remain untouched.
+- Prototype branch remains separate and unapproved.
