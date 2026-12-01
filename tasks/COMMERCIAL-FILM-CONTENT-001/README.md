@@ -7,12 +7,12 @@
 - Repository: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（共享治理仓库，不代表项目专属业务仓库）
 - Canonical Task Hub branch: main
 - Legacy development/archive branch: feat/commercial-film-method-handoff-2026-11-25（保留原有资产；与main分叉；禁止直接merge/rebase/force-push）
-- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / SOURCE_IDENTITY_VERIFIED / USER_AUTHORED_PRODUCT_STORY_ASSET_VERIFIED / R2_USER_ASSET_INTEGRATION_GAP_VERIFIED / R2_STALE_PRODUCT_TEST_PAUSE_RULE / LOCAL_VLM_209_FRAMES_ARCHIVED_HQ / WHISPER_31_SEGMENTS_ARCHIVED_HQ / USER_DIALOGUE_SOURCE_REPORTED / DIALOGUE_MASTER_PROVISIONAL / A_B_C_D_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED / P5_PARTIAL / MANUAL_AUDIO_LISTEN_PENDING / STRICT_P1_CONTINUOUS_NOT_PASSED / SAMPLE_ASSET_INVENTORY_VERIFIED / SAMPLE_RESEARCH_SUBSTANTIAL / NO_USER_REUPLOAD_REQUIRED / P3_EXACT_CUT_RECONCILIATION_PENDING / P4_TARGETED_DEEPENING_ONLY / P6_MECHANISM_CARD_SYNTHESIS_PENDING / R2_HUMAN_VOICE_PATCH_STATIC_VALIDATION_PASSED / R2_GROWTH_LAYER_DOCUMENT_INTEGRATION_VERIFIED / CASE_KLM_NOT_EXECUTED / NOT_HUMAN_TEST_VALIDATED / RUNTIME_NOT_VALIDATED / NOT_PLATFORM_ADAPTER_VALIDATED / NOT_GROWTH_OUTCOME_VALIDATED / PRODUCT_TEST_REAUTHORIZED_ZMS_500ML_14_5_ONLY / ZMS_500ML_14_5_EMOTIONAL_STORY_TEST_V0_1_USER_REJECTED / RETURN_TO_REFERENCE_SAMPLE_METHOD / NO_REWRITE_YET / GITHUB_MAIN_SYNCED / MAC_AUTO_MIRROR_LAST_VERIFIED_2026-11-28 / MAC_SYNC_AFTER_2026-12-01_NOT_RECHECKED / HQ_ARTIFACT_SHA_VERIFIED / HQ_STAGE34_LOCAL_COPY_SHA_VERIFIED / HQ_CURATED_INDEX_REFRESH_2026-12-01_VERIFIED / PROJECT_SOURCES_NOT_UPDATED
+- Status: REGISTERED / R2_SKILL_UPGRADE_ACTIVE / SOURCE_IDENTITY_VERIFIED / USER_AUTHORED_PRODUCT_STORY_ASSET_VERIFIED / USER_ASSET_CROSSWALK_COMPLETED / CASE_001_15_IMAGES_INDEXED / R2_CASE_DERIVED_CANDIDATE_METHODS_INTEGRATED / R2_TEST_SCOPE_RULE_CORRECTED / LOCAL_VLM_209_FRAMES_ARCHIVED_HQ / WHISPER_31_SEGMENTS_ARCHIVED_HQ / USER_DIALOGUE_SOURCE_REPORTED / DIALOGUE_MASTER_PROVISIONAL / A_B_C_D_AUDIO_SIGNAL_MEASUREMENTS_VERIFIED / P5_PARTIAL / MANUAL_AUDIO_LISTEN_PENDING / STRICT_P1_CONTINUOUS_NOT_PASSED / SAMPLE_ASSET_INVENTORY_VERIFIED / SAMPLE_RESEARCH_SUBSTANTIAL / NO_USER_REUPLOAD_REQUIRED / P3_EXACT_CUT_RECONCILIATION_PENDING / P4_TARGETED_DEEPENING_ONLY / P6_CANDIDATE_MECHANISMS_EXTRACTED_FULL_P6_PENDING / R2_HUMAN_VOICE_PATCH_STATIC_VALIDATION_PASSED / R2_GROWTH_LAYER_DOCUMENT_INTEGRATION_VERIFIED / CASE_N_CROSSWALK_ACCEPTANCE_ADDED / CASE_KLM_NOT_EXECUTED / NOT_HUMAN_TEST_VALIDATED / RUNTIME_NOT_VALIDATED / NOT_PLATFORM_ADAPTER_VALIDATED / NOT_GROWTH_OUTCOME_VALIDATED / PRODUCT_TEST_AUTH_SCOPE_ZMS_500ML_14_5_ONLY / ZMS_500ML_14_5_EMOTIONAL_STORY_TEST_V0_1_USER_REJECTED / RETURN_TO_REFERENCE_SAMPLE_METHOD / NO_REWRITE_YET / GITHUB_MAIN_SYNCED / MAC_AUTO_MIRROR_AFTER_2026-12-01_NOT_RECHECKED / HQ_ARTIFACT_SHA_VERIFIED / HQ_STAGE34_LOCAL_COPY_SHA_VERIFIED / HQ_CURATED_INDEX_REFRESH_2026-12-01_VERIFIED / PROJECT_SOURCES_NOT_UPDATED
 - Latest handoff: snapshots/GLOBAL_HANDOFF_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob c79b8ba23a26f4b48eff591a7a1501a32482fa12; Commit d8bb252d5570602054e0664ebfdfdc8e397df748)
-- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_34_R2_GROWTH_LAYER_INTEGRATION.md (Blob 5bde74831b2977990d45cb1d84dea8416efc27f9; Commit 8339a625819bd8f56861c2ca46894cc036e2366f)
+- Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_35_USER_ASSET_CROSSWALK_AND_R2_INTEGRATION.md (Blob PENDING_READBACK; Commit PENDING_READBACK)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob 7ff54f96ecc9d2a16ab3ca1a9cbdd46c0b341d0f; Commit d970dc7e8e82d66e0c350b5db9a27b32e7c3a671)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
-- Latest note: notes/2026-12-01-user-authored-product-story-asset-audit.md (Blob 4fb0e4708c63dcd4f89daf3306eac4fd45230aa2; Commit a2cf6d0e34ae0d52280428123b5ae50cad71ff32; SOURCE_FILE_VERIFIED / USER_ANALYSIS_CONTENT_READ / 15_EMBEDDED_IMAGES_COUNT_VERIFIED / R2_SOURCE_INTEGRATION_GAP_VERIFIED / R2_RUNTIME_NOT_VALIDATED)
+- Latest note: notes/2026-12-01-user-asset-crosswalk-and-r2-integration.md (Blob PENDING_READBACK; Commit PENDING_READBACK; USER_ASSET_CROSSWALK_COMPLETED / R2_CANDIDATE_FILES_READBACK_VERIFIED / NOT_FULL_PULL_VERIFIED / RUNTIME_NOT_VALIDATED)
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
 ## Objective
@@ -26,10 +26,10 @@
 ## Current
 
 - R0.2.1内容方法基线：CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
-- 2026-12-01通过Mac Remote重新定位并读取用户自有《产品剧情短剧资产投喂.xlsx》：路径 /Users/jitaji/Desktop/产品剧情短剧资产投喂.xlsx；单工作表14×5，7个场景、9个时间段条目、15张内嵌PNG。该文件包含用户逐段导演/内容观察及《十分钟后再走》自我复盘。核验发现R2 references/06仅有偏好摘要，references/02仅有通用迁移方法；没有该用户资产的样片专属机制卡或动态调用映射。详见最新Note。R2 SKILL.md第13节及references/06还保留过期的“新品测试暂停”文字，与ZMS单SKU重新授权冲突。原始Excel未修改；该文件本轮仍是Mac本地来源，未部署到Project Sources。
+- 2026-12-01已直接读取用户原始《产品剧情短剧资产投喂.xlsx》，核验1张工作表14×5、7个场景标题、9段时间分析、15张嵌入截图及SHA-256；原始文件未修改。已将9段用户时间线与36镜头逐段交叉映射，并把15张截图索引到对应Shot；详细交叉映射、边界差异和证据等级见Stage35与最新Note。S25动作事实依据V1.2-R1文本修订为“指尖已有膏体+打开的软管口同框”，不再沿用V1.0旧的完整挤膏描述。
 - V0.1正式Skill、原V0.2候选、R1和R2候选均保留；R2静态格式检查通过，但未Runtime验证、未安装、未启用。
-- 原始R2 18份候选源文件继续保留在legacy development branch：feat/commercial-film-method-handoff-2026-11-25，路径 tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/；原始基线未修改。2026-11-29用户明确授权后，从该分支精确HEAD 5d57d4b2c7a44d2f0904fdbd14aaccb92eb20a34创建独立补强分支 feat/commercial-film-r2-human-voice-2026-11-29。补强分支原有R2候选共19文件（SKILL.md 1、agents/openai.yaml 1、references 17），包含references/17真人语言与反AI文案方法，并更新SKILL.md动态路由和references/08 Case J验收。2026-12-01新增references/18_growth_and_audience_response.md（476行，Commit d5cb98c3b83d7138071a38341edbd71904bb61be，Blob 9c8d4ad261331aca3bc32c07de1f8c6e5bc28442），当前补强分支共20文件（SKILL.md 1、agents/openai.yaml 1、references 18）。references/18已接入R2候选SKILL.md的Engine 2/3/5/6与MODE H动态路由、references/05的5套增长模板、references/08的Case K/L/M测试设计；三文件写后回读和结构检查通过。补强分支最终HEAD 20636b54829a9123282a2ab02340de508b9a582d，相对Stage33基准ahead 4、behind 0。SKILL.md Blob 400baf8a8713205a46fefeb9839a20baeb3edb5d；references/05 Blob ea71710d3f38db89e159bbad9bc58df1ad6062f1；references/08 Blob 9699abb7a7909aa3aa9fccd817e61979536b7774。Runtime、真人评审、平台官方Adapter和真实增长结果未验证；Case K/L/M尚未执行。未安装、未启用，不合并或变基原分支。阶段记录：snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_33_R2_GROWTH_METHOD_REFERENCE.md。
-- 2026-12-01用户明确重新授权对紫梅山500mL / 14.5%vol型号开展单SKU实战创作；此前750mL / 12.5%vol甜型样瓶为同品牌不同SKU，资料严格隔离。当前R2候选Skill按方法手工应用，不代表Runtime验证。产品创意发现Note：notes/2026-12-01-ZMS-500ML-14.5-R2-creative-discovery.md。其他SKU和跨品类测试仍暂停。\n- 用户原片SHA-256与Mac原片一致。Stage30完成Qwen3-VL 4B全片209帧（2fps）时间码图像序列分析，Whisper有31段中文转写；二者不等于原生视频连续观看/人工听审。用户在本聊天提供全片对白，已整理为对白主表（SOURCE_REPORTED，Whisper时间码仅粗定位）。Stage31完成B 40.0–55.9秒、C 60.5–76.8秒信号测量；Stage32完成A 0–13.5秒、D 95–104.44秒测量及四区对照。A/B/C/D响度依次为-13.1/-15.2/-16.3/-13.0 LUFS；L/R窗口相关均值分别为0.9875/0.7981/0.3073/0.2497。频谱不能识别音乐/声源，人工听审仍待完成；P5仅PARTIAL，严格P1连续观看仍NOT PASSED。Mac永久HQ Task artifact目录已接收Qwen/Whisper报告及A/B/C/D派生音频、频谱、波形和统计文件；B/C 16项、A/D 13项逐文件SHA-256核验通过。R26、Stage31、R26 package、Stage31 note及Task README已复制并与Git Blob SHA匹配。既有AUTO-MIRROR脚本执行成功，HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d，branch main、worktree clean；HQ curated root indexes仍待R27刷新。新产品、新SKU和跨品类创意测试继续暂停。
+- R2原始候选和历史分支继续保留；补强分支feat/commercial-film-r2-human-voice-2026-11-29已接入CASE-001完整用户资产交叉档案与references/19十项候选迁移机制。当前补强分支最终写入Commit 1e628f2b0077ede7183b4f7f66e3a704000f9106，包内共22文件（SKILL.md 1、agents 1、references 19、cases 1）。SKILL.md Blob 8b08b55b7094121cd385960308b0d54712e2c4ae；CASE-001 Blob 6ad1f71cad428b3e35d8067e60b2a4e70c0c3c16；references/19 Blob ebf71d5294f6f2db9dad56ad477ff1dc04a31424；references/02 Blob d0eaba7213f4ebe72b39ccbc4a0df947f931d0b5；references/06 Blob d42e3253358a903b4f0fddaa7c902a683248d42a；references/08 Blob 71cbf8a96c7ef0a7eea6604620a2e9671627c5f9。分支与main仍DIVERGED，未merge/rebase；Runtime、真人评审、跨品类和真实增长结果未验证。
+- 2026-12-01紫梅山500mL / 14.5%vol曾获该SKU范围内单次创意测试授权；此前情感故事V0.1已被用户拒绝，当前主线回到参考样片研究，未获明确要求前不重写该被拒概念。单SKU历史授权不覆盖其他SKU/品牌；目前无新的产品脚本测试正在执行。
 - 既有参考片完整拉片仍未完成：P1完整观看未独立证明，P3精确切点未核，P5声音研究未完成；见legacy branch的参考片拉片报告。
 
 ## Conversation archive
@@ -58,19 +58,13 @@ Project Sources are a separate static channel. This registration does not upload
 
 ## Next
 
-1. Refresh HQ curated root PROJECT_REGISTRY, task index, Task local index and CHANGELOG with dated pre-write backup, read-back and SHA verification.
-2. Complete real original-audio listening on Mac QuickTime to identify music, ambience, SFX, voice tone and sound-source details; current frequency/signal measurements do not identify these.
-3. Verify B 46.5–48.0s, C 71.5–72.5s and D tail by listening.
-4. Continue P3 exact cut-point/per-Shot verification, P4 product dispensing/application, mirror, curtain observation, time jump and Hero Shot; then P6 mechanism synthesis.
-5. Preserve STRICT_P1_CONTINUOUS_NOT_PASSED: Qwen timestamped image arrays are not native MP4/continuous playback. Do not claim P1 passed or enter P2 until the strict gate is satisfied or the user explicitly approves a revised criterion.
-4. Execute P3 exact cut-point and per-Shot verification; P4 deep-dive product dispensing/application, mirror, curtain observation, time jump and Hero Shot.
-5. Execute P5 original-audio manual review and full sound design analysis.
-6. Complete P6 mechanism synthesis with evidence, applicability conditions, counterexamples and transfer boundaries.
-7. R2最小增量修订已在独立补强分支完成（真人语言与反AI文案、增长层、Case J/K/L/M设计及静态检查）；2026-12-01用户明确授权ZMS 500mL / 14.5%vol单SKU实战，按MODE D/Engine 2/3/5/6/MODE H手工应用候选方法。当前创意为PROPOSED，尚未完成SKU背标/批次证明、实物品鉴、真人朗读/盲评及最终脚本批准。
-8. Prepare isolated Skill Runtime acceptance after research gates; distinguish actual Skill triggering from manual rule application.
-9. Keep all other new-product/new-SKU/cross-category creative tests paused; only ZMS 500mL / 14.5%vol is reauthorized by the user's explicit 2026-12-01 instruction.
-10. Do not install/enable R2 or replace V0.1 without a separate approval gate.
-11. Preserve the legacy development branch and do not modify Project Sources.
+1. 继续P3精确剪辑切点复核和P4关键段落深挖：人物行为、产品拿取/点涂、镜面关系、门帘观察、时间/状态跳跃及S36商品镜头；优先复用已读取的V1.2-R1文本提取和36镜头资料，不要求用户重新投喂。
+2. 完成P5原声人工听审，重点复核B 46.5–48.0s、C 71.5–72.5s及D尾部；确认BGM、环境声、SFX、语气、停顿和说话人。
+3. 严格P1连续完整观看仍NOT PASSED；Qwen时间戳图像序列、截图和字幕提取不能替代连续观看/完整听审。未通过前不标FULL_PULL_VERIFIED。
+4. 在P1/P3/P4/P5证据齐备后完成P6机制卡综合；CASE-001的10项机制仍为CANDIDATE_MECHANISM，不得直接升为ACCEPTED_METHOD。
+5. R2 Runtime、真人朗读/盲评及跨品类实战另行验收；未经用户单独批准，不安装、不启用、不替换V0.1。
+6. 不重写已被拒绝的紫梅山情感故事V0.1；不自行选择其他品牌/SKU。具体产品测试按用户最新明确授权执行。
+7. Mac AUTO-MIRROR与HQ本地Stage35归档尚未复核；与GitHub main同步状态分开报告。Project Sources保持未更新。
 
 ## Protection
 
