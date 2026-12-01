@@ -9,7 +9,7 @@
 - **项目正式基线分支：** main（当前 HEAD：4a244246ceb1d91dcf72afb2de4e6c2d4c0050aa）
 - **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / INTERACTIVE_PROTOTYPE_V0.1_CREATED_NOT_APPROVED_NOT_FROZEN / PROTOTYPE_BRANCH_VERIFIED / NO_BACKEND / NO_MVP / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CODE / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / INTERACTIVE_PROTOTYPE_V0.1_CREATED_NOT_APPROVED_NOT_FROZEN / PROTOTYPE_BRANCH_VERIFIED / NO_BACKEND / NO_MVP / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_BACKEND / NO_MVP / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-01
 
 ## 最终目标
@@ -34,7 +34,7 @@
 
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；V1.0、V1.1和勘误均已归档；原片直看及部分一手资料缺口保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；不再因非关键文档细节启动全面修订。
-- **阶段三：** 已在项目私有仓库形成总体架构与人机协作蓝图 V1.0-DRAFT、MVP范围与验收标准 V0.1-DRAFT；均未批准、未冻结。
+- **阶段三：** 总体架构与人机协作蓝图 V1.0-DRAFT、MVP范围与验收标准 V0.1-DRAFT均未批准、未冻结；五工作区交互原型V0.1已在独立原型分支创建，待用户评审。原型不是MVP。
 - **软件开发/数据库/部署：** NOT_STARTED。交互原型不是MVP，不代表软件已实现。
 - **真实案例生产：** NOT_STARTED。
 
@@ -49,10 +49,12 @@
 ## 关键交接文件
 
 - 私有仓库任务入口：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md
-- 私有仓库最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R02.md
+- 私有仓库最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R03.md
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
-- 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R02.md
-- 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-private-repo-created-and-stage3-architecture-draft.md
+- 原型分支：prototype/jch-content-workbench-v0.1（prototype/index.html、prototype/README.md；待用户评审）
+- 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R03.md
+- 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-interactive-prototype-v0.1.md
+- 新聊天接管包：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-12-01_R03.md
 - Gemini接入研究：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md
 - 原始阶段二评审记录：notes/2026-11-30-methodology-review.md
 
@@ -66,4 +68,4 @@
 
 ## 新对话接管指令
 
-继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取本README、最新snapshot及其后notes，再核对项目PRIVATE仓库main的当前HEAD与文件状态。不要重做阶段一研究，不要重写阶段二方法论；当前主线是阶段三架构评审与可交互原型。不得把方案文档描述为已实现软件，不得弱化真实性、HC权责、AI权限和用户审批边界。
+继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取本README、最新snapshot及其后notes，再核对项目PRIVATE仓库main的当前HEAD与文件状态。不要重做阶段一研究，不要重写阶段二方法论；当前主线是用户评审交互原型V0.1。不得把方案或原型描述为已实现MVP；不得未经用户评审合并原型分支；不得弱化真实性、HC权责、AI权限和用户审批边界。
