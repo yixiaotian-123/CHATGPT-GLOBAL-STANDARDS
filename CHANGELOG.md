@@ -1,3 +1,49 @@
+## 1.50.22 — 2026-12-01 (Personal high-end profile film modules 4/5 review and V0.3 candidate)
+
+### Sources read
+- Read the two original Library documents in full: "匠心Talk高端个人名片视频策划.docx" (1–2 minute version) and "匠心Talk高端个人名片视频策划(1).docx" (3 minute version).
+- Read the full original "野马 个人宣传片 视频文案.docx".
+- Read the full "匠心Talk_野马林镇周_样片过程包_20261023.docx" and its Markdown extraction.
+- Re-read the current personal profile V0.2 candidate and the overall three-product method V0.1.
+
+### Source-grounded findings
+- Both original personal profile plans list five core modules.
+- Both originals explicitly identify Module 4, "我能给别人提供什么服务", as the core of the video. It covers target customers, their problems and the specific value provided.
+- Module 5, "我需要什么样的资源链接", covers development needs, resource types, ideal partner profiles, contact methods and business cooperation.
+- The originals do not state whether Module 5 must be spoken explicitly in every finished film, and do not explicitly authorize deleting it from the planning framework.
+- Wildhorse's original script demonstrates value creation through work with artisans, product planning/development and commercial outcomes, but contains no explicit request for external resources or partner recruitment.
+- The line "你的故事，也值得被看见" is not itself a Module 5 resource request. In this case it belongs to Wildhorse's co-founder / Jiangcang-owned column context; it must not become a universal external-guest ending.
+- The Wildhorse process package records the sample as a no-interview personal high-end story short, V1–V5 stopped, and not approved READY_FOR_EDIT. This is not proof of a finished-film success or a validated repeatable method.
+
+### Professional proposal added in V0.3
+- Module 4 is the customer/audience-facing value proposition: who is served, what problem is solved, how, what value is created, and what evidence proves it.
+- Module 5 is the resource-partner-facing cooperation request: whom the person wants to connect with, what they want to build together, the partner's role, the person's reciprocal contribution, and an approved contact path.
+- The target groups may overlap, but customer and partner roles must be distinguished by their actual purpose and action.
+- Module 5 should be supported by Module 4's proven value; it must not be a one-sided request for resources.
+- V0.3 proposes that all five modules be researched and recorded, while Module 5 appears explicitly in the public film only when the need is real, current, specific, public, confirmed and mutually valuable. This is a PROPOSED editorial interpretation, not original source wording; it remains subject to column approval.
+- Added candidate states INCLUDE, OMIT_NO_CURRENT_NEED, HOLD_UNVERIFIED and OMIT_NOT_PUBLIC.
+- Separated personal value CTA, resource cooperation CTA and enterprise/column traffic CTA; proposed selecting one primary action and not stacking all three as consecutive spoken CTAs.
+- Added future validation using both a guest with a real public resource need and a guest with no current resource need.
+
+### Deliverables and verification
+- Created PRIVATE candidate method: 02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.3_候选.md.
+- Commit SHA: d665051aa8521b7b350afbfc634d67d8bc08e4fa.
+- Blob SHA: fc220a88cc4bebb803eb1b6591fb5a37d4183397.
+- Exact content read-back verified, including metadata table, Module 4 core designation, Module 5 original scope, proposed inclusion gate, CTA separation, Wildhorse case boundary, and PROPOSED status.
+- Created append-only Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_06_personal_profile_module4_module5_review_v0_3.md.
+- Note Commit SHA: f2fd0b8ebf583bb43ead16df0a087443ec261c74.
+- Note Blob SHA: 944c536a6a1f5fcc15760a2be88e9a9dbdaf0b93.
+- Updated PRIVATE Task README, PRIVATE repository README, Task Hub Task README, and PROJECT_REGISTRY.md with the current candidate pointer and status.
+
+### Boundaries
+- V0.3 remains PROPOSED; no column approval or freeze is claimed.
+- The proposed conditional use of Module 5 and CTA hierarchy remain subject to review.
+- Did not modify original Library files, Wildhorse's original script, JT-GUEST-LX-001 files, or any other guest task.
+- Did not modify the overall three-product method V0.1.
+- No GPT Skill was created/installed; no Project Sources deployment was performed.
+
+---
+
 ## 1.50.21 — 2026-12-01 (User-confirmed flexible duration for personal profile film)
 
 ### Decision
