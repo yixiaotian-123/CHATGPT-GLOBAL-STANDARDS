@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-01
-- 当前状态：`FORMAL_INTERVIEW_RECORDED_AUDIO_REPORTED / POST_INTERVIEW_ASSET_INTAKE_PENDING`
+- 当前状态：`INTERVIEW_MEDIA_UPLOADED / CONTENT_READ_BLOCKED_PENDING_RETRY`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -16,7 +16,8 @@
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
-- 最新拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
+- 最新拍后进度增量：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
+- 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
 - 当前拍摄筹备候选稿：[`拍摄筹备/雷旭正式采访与拍摄筹备方案_V0.1_候选执行稿.md`](../../拍摄筹备/雷旭正式采访与拍摄筹备方案_V0.1_候选执行稿.md)
 - 嘉宾拍摄前准备审阅稿：[`拍摄筹备/雷旭正式拍摄前准备_V0.1_审阅稿.md`](../../拍摄筹备/雷旭正式拍摄前准备_V0.1_审阅稿.md)
@@ -32,7 +33,7 @@
 - R08与阶段记录08已读取；V1.2专业审稿完成，但其历史审批状态仍为 `PROPOSED / 待用户审定`。
 - 个人Library中存在V1.2采访精简版（2026-11-25）及彩色采访手卡（2026-11-27）；均保留为历史候选版本。
 - **SOURCE_REPORTED：用户于2026-12-01明确告知雷旭正式采访已经拍摄完成，现有约3小时采访音频。**
-- 本轮尚未收到或读取该音频文件，也未找到正式采访逐字稿；音频实际时长、文件数量、格式、分轨及时间码均未核验。
+- 用户已上传时间码文稿Markdown（175,170 bytes）和采访MP3（462,133,490 bytes），上传记录及文件元数据已核验；但本轮运行环境未能读取正文或播放音频，内容分析状态为BLOCKED。实际音频时长、声道、采样率、逐字稿时间码覆盖及说话人标注均未核验。
 
 ### 尚未完成 / 未核验
 - 3小时采访原始音频的接收、登记、完整性检查与只读母版保护。
@@ -52,7 +53,7 @@
 
 ## 下一步优先级
 
-1. 接收雷旭约3小时采访原始音频，或完整带时间码转写稿；若分段上传，标明顺序和起止时间。
+1. 恢复对已上传时间码文稿与MP3的实际读取；不得要求用户重复上传已收到的文件。
 2. 保留原始音频只读母版，完成文件登记、完整性检查、转写和逐字稿校对。
 3. 依据真实录音拆解事件、选择、行动、代价、结果、人物变化及关键表达；与采访前研究逐项对照。
 4. 重新评估原候选故事路线A/B/C，允许推翻全部旧假设或发现新主线。
