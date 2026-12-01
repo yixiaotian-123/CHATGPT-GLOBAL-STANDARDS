@@ -1,3 +1,29 @@
+## 1.50.28 — 2026-12-01 (JT-METHOD-PRODUCT-001: personal high-end profile method V1.0 complete review draft and final script-level test)
+
+### Final application test
+- Applied the V0.7 de-AI execution protocol to the user-uploaded 《十分钟后再走.docx》.
+- Correctly scoped the source as an 85–90 second commercial story short drama, not a personal high-end profile film.
+- Completed scene-by-scene R/E/G/D source classification, practical camera/action continuity requirements, product authenticity checks, sound capture plan and risk repairs.
+- Determined that the core actors, dialogue, product, pouring action and leave-turn-return emotional action should be real footage (R); genuine-footage enhancement (E) only as needed; generated explanatory imagery (G) and reconstruction (D) are not required.
+- Product process claims (fermented vs infused; plum/raw sugar/yeast) remain to be verified against brand technical material.
+- No rendered video, generated video, audio, prompts or edit project was supplied. Silent viewing, audio-only, keyframe and actual AI generation tests were NOT RUN. Script-level application is OBSERVED_ONCE; finished-film de-AI quality remains UNVERIFIED.
+- Test report: `02_专业方法/JT-METHOD-PRODUCT-001/案例验证/十分钟后再走_去AI感实操应用测试_R0.1.md`; Commit `53f8555ef2451e09787aeb9d0c076d1eac10d986`; Blob `e45da44a42c9bfac6a472e037a8a9fd2e2d8c5c6`.
+
+### V1.0 complete method
+- Created `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V1.0_完整审阅稿.md`.
+- Commit SHA: `e223f6e164eea07eb76633d768dde3b67d587e27`.
+- Blob SHA: `af787c009d3959651540f1e854ff07b9907c44d9`.
+- Integrated product positioning and three product functions; five content modules and guest-adaptive selection; Wildhorse case boundaries; person positioning and narrative structure; six opening hook mechanisms and hook payoff; CTA/resource-linkage boundaries; user-confirmed 2–3 minute duration; high-end shot-function and director controls; R/E/G/D authenticity classification; real-footage capture; AI single-shot generation and targeted repair; editing/sound; five acceptance tests; fact, business, brand and rights review; production handoff deliverables.
+- Added the final 《十分钟后再走》 application-test boundary: useful for de-AI production design only, not for personal-profile narrative validation.
+- V0.2/V0.3/V0.4/V0.4-R1/V0.5/V0.6/V0.7 remain preserved. No historical file overwritten.
+- V1.0 status: METHOD_COMPLETE / READY_FOR_REVIEW / NOT_FROZEN. Complete review draft exists; user/column approval and real personal-profile finished-film validation remain pending.
+
+### Task Hub and indexes
+- Task Hub note: `tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_12_personal_profile_method_v1_0_complete_and_final_test.md`; Commit `731b62f9fe56131edf42db2566bb9c5aaaf604da`; Blob `002e9bb97bf8680abe122715b9b8e0951ce1e27b`.
+- Updated PRIVATE Task README, PRIVATE root README, Task Hub Task README and PROJECT_REGISTRY.
+- Overall three-product method V0.1 was not modified; no Project Sources deployment or GPT Skill creation/installation was performed.
+
+---
 ## 1.50.27 — 2026-12-01 (JT-METHOD-PRODUCT-001: personal profile de-AI execution method V0.7 candidate)
 
 ### User requirement
