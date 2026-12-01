@@ -16,7 +16,7 @@
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
         "passed": true,
-        "detail": "8 条账号脚本全部通过原话核验",
+        "detail": "3 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -66,273 +66,93 @@
     "events": [
       {
         "eventNumber": 1,
-        "clipId": "C-01",
+        "clipId": "C-01-A",
         "sourceAssetId": "SRC-001-01",
         "inTc": "02:00:39",
         "outTc": "02:01:24",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜然后最后再去调整他的骨相和骨态，但是如果有急性的一个问题的话，我"
+        "label": "瘦小女非遗传承人，如何用咏春太极“功夫骨雕”搞定200斤壮汉？｜然后最后再去调整他的骨相和骨态，但是如果有急性的一个问题的话，我"
       },
       {
         "eventNumber": 2,
-        "clipId": "C-02",
+        "clipId": "C-01-B",
         "sourceAssetId": "SRC-001-01",
         "inTc": "00:51:21",
         "outTc": "00:51:57",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜嗯，因为我们讲说功夫骨雕，嗯，它其实是呃身体的骨骼，就像一栋房子"
+        "label": "瘦小女非遗传承人，如何用咏春太极“功夫骨雕”搞定200斤壮汉？｜嗯，因为我们讲说功夫骨雕，嗯，它其实是呃身体的骨骼，就像一栋房子"
       },
       {
         "eventNumber": 3,
-        "clipId": "C-03",
+        "clipId": "C-01-C",
         "sourceAssetId": "SRC-001-01",
         "inTc": "00:54:02",
         "outTc": "00:54:49",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜那这些层面的问题的话，你就需要用到一些呃有爆发力、冲击力、刚柔并"
+        "label": "瘦小女非遗传承人，如何用咏春太极“功夫骨雕”搞定200斤壮汉？｜那这些层面的问题的话，你就需要用到一些呃有爆发力、冲击力、刚柔并"
       },
       {
         "eventNumber": 4,
-        "clipId": "C-04",
+        "clipId": "C-01-D",
         "sourceAssetId": "SRC-001-01",
-        "inTc": "02:02:57",
-        "outTc": "02:03:32",
+        "inTc": "02:01:46",
+        "outTc": "02:02:26",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜他其实讲的就是中国功夫，然后各个南北派的各种拳法，然后包括八卦掌"
+        "label": "瘦小女非遗传承人，如何用咏春太极“功夫骨雕”搞定200斤壮汉？｜我确实帮他解决了问题，就当下调整完了以后，他就可以正常去工作，就"
       },
       {
         "eventNumber": 5,
-        "clipId": "C-05",
+        "clipId": "C-02-A",
         "sourceAssetId": "SRC-001-01",
         "inTc": "03:06:37",
         "outTc": "03:07:12",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜我曾经让我在疫情期间，我们出来，呃，出来建立我们自己的这个门诊的"
+        "label": "疫情期被10年老同事骗走几十万，律师问我打不打官司，我选了放手｜我曾经让我在疫情期间，我们出来，呃，出来建立我们自己的这个门诊的"
       },
       {
         "eventNumber": 6,
-        "clipId": "C-06",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "03:08:15",
-        "outTc": "03:09:01",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜他就跟我说，他来跟官方打交道，负责就帮我们把这些办下来。然后呢，"
-      },
-      {
-        "eventNumber": 7,
-        "clipId": "C-07",
+        "clipId": "C-02-B",
         "sourceAssetId": "SRC-001-01",
         "inTc": "03:08:49",
         "outTc": "03:09:34",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜后来律师就问我，律师就问了我一句，律师也是朋友，就问了我一句话："
+        "label": "疫情期被10年老同事骗走几十万，律师问我打不打官司，我选了放手｜所以，但是我当时就跟他决裂，因为我我有很我有证据，其实我也可以跟"
       },
       {
-        "eventNumber": 8,
-        "clipId": "C-08",
+        "eventNumber": 7,
+        "clipId": "C-02-C",
         "sourceAssetId": "SRC-001-01",
         "inTc": "03:09:20",
         "outTc": "03:09:56",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜所以他就说你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带"
+        "label": "疫情期被10年老同事骗走几十万，律师问我打不打官司，我选了放手｜然后，所以他就说你有两个选择，第一个选择你跟他继续打官司缠斗，第"
       },
       {
-        "eventNumber": 9,
-        "clipId": "C-09",
+        "eventNumber": 8,
+        "clipId": "C-03-A",
         "sourceAssetId": "SRC-001-01",
         "inTc": "00:50:38",
         "outTc": "00:51:27",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜其实世界很不简单，嗯，啊，我我经常形容我自己是宫斗剧活不过两集，"
+        "label": "宫斗剧活不过两集！外人眼里嗨到爆，一个人时却掉进黑洞｜其实世界很不简单，嗯，啊，我我经常形容我自己是宫斗剧活不过两集，"
       },
       {
-        "eventNumber": 10,
-        "clipId": "C-10",
+        "eventNumber": 9,
+        "clipId": "C-03-B",
         "sourceAssetId": "SRC-001-01",
-        "inTc": "01:54:12",
-        "outTc": "01:54:56",
+        "inTc": "00:29:31",
+        "outTc": "00:30:10",
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
-        "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜就是，嗯，我经常会在，比如说我很多朋友娱乐打牌呀什么的，我现在也"
-      },
-      {
-        "eventNumber": 11,
-        "clipId": "C-11",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:54:02",
-        "outTc": "00:54:49",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜如果是有机会你可以看一下我们的这个过程，你就会发现哇，就就很有意"
-      },
-      {
-        "eventNumber": 12,
-        "clipId": "C04-01",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:14:17",
-        "outTc": "00:15:01",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
-      },
-      {
-        "eventNumber": 13,
-        "clipId": "C04-02",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:14:17",
-        "outTc": "00:15:01",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
-      },
-      {
-        "eventNumber": 14,
-        "clipId": "C04-03",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "01:25:06",
-        "outTc": "01:26:11",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜他得花多少钱？所以有的时候我们会为了疗愈一个人或一个家庭，为了拯"
-      },
-      {
-        "eventNumber": 15,
-        "clipId": "C04-04",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:14:17",
-        "outTc": "00:15:01",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "有人指着我鼻子骂我脑袋进了水：半年能赚几个小目标，干嘛守着小医馆？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
-      },
-      {
-        "eventNumber": 16,
-        "clipId": "C05-01",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "03:05:34",
-        "outTc": "03:06:14",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜对，脑连痴呆。过了，我们后来就这次，就是我们在健保公园玩了以后，"
-      },
-      {
-        "eventNumber": 17,
-        "clipId": "C05-02",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "03:04:28",
-        "outTc": "03:05:16",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜“小雷，你去哪里了？我到处找你，我一直找你。”然后我很尴尬，我在"
-      },
-      {
-        "eventNumber": 18,
-        "clipId": "C05-03",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "03:10:31",
-        "outTc": "03:11:05",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜嗯，我觉得做我们这个。事业如果没有你原始的一份爱心，你坚持不下去"
-      },
-      {
-        "eventNumber": 19,
-        "clipId": "C05-04",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "03:09:58",
-        "outTc": "03:10:34",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "90岁老人上手术台紧拽衣服哭了：人这一辈子，千万别过没有尊严的生活｜嗯，匠心宣言，忘记了，忘记想这个事儿了，太专注的聊了。嗯，那没关"
-      },
-      {
-        "eventNumber": 20,
-        "clipId": "C06-01",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "02:24:22",
-        "outTc": "02:25:09",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜对，所以这个部分其实是我们曾经有过很长时间的一个你要去纠偏，你要"
-      },
-      {
-        "eventNumber": 21,
-        "clipId": "C06-02",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "02:04:06",
-        "outTc": "02:04:48",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜一个外在的一个调养方式，它其实还还还有内在。那我们就传承了五千年"
-      },
-      {
-        "eventNumber": 22,
-        "clipId": "C06-03",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "03:10:31",
-        "outTc": "03:11:05",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜嗯，我觉得做我们这个。事业如果没有你原始的一份爱心，你坚持不下去"
-      },
-      {
-        "eventNumber": 23,
-        "clipId": "C01",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "02:13:10",
-        "outTc": "02:14:06",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "咖啡烘焙师的嗅觉奇迹：中医古法真的能创造生命奇迹吗？｜好的一些医疗的一些路径哈，然后帮他去找到好的医生给他。其实他是有"
-      },
-      {
-        "eventNumber": 24,
-        "clipId": "C02",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:45:04",
-        "outTc": "00:46:08",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "咖啡烘焙师的嗅觉奇迹：中医古法真的能创造生命奇迹吗？｜然后她找了很多人，最后找到我外公。那其实我外公就是，呃，就是为了"
-      },
-      {
-        "eventNumber": 25,
-        "clipId": "C03",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "01:13:18",
-        "outTc": "01:14:07",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "咖啡烘焙师的嗅觉奇迹：中医古法真的能创造生命奇迹吗？｜有的啊，就我们就是做这个事去营救他们，帮助他们有一整条链条，可以"
-      },
-      {
-        "eventNumber": 26,
-        "clipId": "C01",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:18:15",
-        "outTc": "00:19:08",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "我曾是拼命的职场管理者，却活成了一具行尸走肉｜嗯嗯，对。他是基于哪个点会突然间会有这种反反应，或者会会有会会这"
-      },
-      {
-        "eventNumber": 27,
-        "clipId": "C02",
-        "sourceAssetId": "SRC-001-01",
-        "inTc": "00:23:20",
-        "outTc": "00:23:50",
-        "cameraAngleHint": "A机中景",
-        "audioSource": "ON_CAMERA_SYNC",
-        "label": "我曾是拼命的职场管理者，却活成了一具行尸走肉｜无感，所以那个时候我想说，那我活着有什么意义？而且我有一个反思，"
+        "label": "宫斗剧活不过两集！外人眼里嗨到爆，一个人时却掉进黑洞｜嗯，再透过后面当我慢慢成长的时候，其实我的个性哈，你你会看到我的"
       }
     ]
   },
