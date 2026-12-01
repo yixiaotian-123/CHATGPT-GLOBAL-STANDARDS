@@ -12,7 +12,7 @@
 - Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_34_R2_GROWTH_LAYER_INTEGRATION.md (Blob 5bde74831b2977990d45cb1d84dea8416efc27f9; Commit 8339a625819bd8f56861c2ca46894cc036e2366f)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob 7ff54f96ecc9d2a16ab3ca1a9cbdd46c0b341d0f; Commit d970dc7e8e82d66e0c350b5db9a27b32e7c3a671)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
-- Latest note: notes/2026-12-01-ZMS-500ML-14.5-R2-emotional-story-test-V0.1.md (Blob 116bd404b75487039601808d9d1e81923d96292b; Commit 687576e8a244ddc1ec7735c4c45ed9371e0fe393; MANUAL_R2_METHOD_APPLICATION / EMOTIONAL_STORY_V0_1_PROPOSED / NOT_RUNTIME_VALIDATED / NOT_HUMAN_TESTED / NOT_USER_APPROVED)
+- Latest note: notes/2026-12-01-ZMS-500ML-14.5-R2-emotional-story-test-V0.1.md (Blob 89fb634a7997fd1098b633ce705ed47fa49c6256; Commit a8125d06de35c7287df5280894e295b2a51006df; MANUAL_R2_METHOD_APPLICATION / EMOTIONAL_STORY_V0_1_PROPOSED / NOT_RUNTIME_VALIDATED / NOT_HUMAN_TESTED / NOT_USER_APPROVED)
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
 ## Objective
