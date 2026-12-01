@@ -12,7 +12,7 @@
 - Latest stage: snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_34_R2_GROWTH_LAYER_INTEGRATION.md (Blob 5bde74831b2977990d45cb1d84dea8416efc27f9; Commit 8339a625819bd8f56861c2ca46894cc036e2366f)
 - Latest new-chat package: snapshots/NEW_CHAT_PACKAGE_COMMERCIAL-FILM-CONTENT-001_2026-11-28_R27.md (Blob 7ff54f96ecc9d2a16ab3ca1a9cbdd46c0b341d0f; Commit d970dc7e8e82d66e0c350b5db9a27b32e7c3a671)
 - Conversation archive protocol: notes/对话实质性增量归档协议_V1.1.md
-- Latest note: notes/2026-12-01-R2-user-rejection-reference-sample-reset.md (Blob 6a2b6879e7570a828133c9c2c2b3507253bf82f2; Commit 74504335d2dcbd93391e0e94853cfb7673116482; USER_REJECTED / RETURN_TO_REFERENCE_SAMPLE / NO_REWRITE_YET)
+- Latest note: notes/2026-12-01-R2-upgrade-status-audit-and-failed-application-root-cause.md (Blob 558c3699160f9d7a74ced8e1c5e35e4c462e853a; Commit a3d06c66ea00132570b44123cfc57cd642ac5438; R2_DOCUMENTATION_STATICALLY_INTEGRATED / NOT_RUNTIME_VALIDATED / REFERENCE_SAMPLE_P0-P6_INCOMPLETE / ZMS_V0_1_USER_REJECTED / NO_REWRITE_YET)
 - Historical handoff R18 and Stage23 were selectively copied from the preserved legacy branch; earlier task history and research remain on the legacy branch unless explicitly migrated.
 
 ## Objective
