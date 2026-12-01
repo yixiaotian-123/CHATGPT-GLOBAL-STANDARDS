@@ -1,3 +1,18 @@
+## 1.50.12 — 2026-12-01 (JT-GUEST-LX-001 story route reassessment)
+
+### Verified
+- User rejected the first proposed post-interview story routes for insufficient audience appeal; they remain historical proposals and were not promoted to scripts.
+- Re-read the transcript sections relevant to work/family conflict, public-welfare encounters, organizational funding interruption and current priorities.
+- Added the append-only note `tasks/JT-GUEST-LX-001/notes/2026-12-01_05_story_route_reassessment_v0_2.md`; updated the Task README and canonical PROJECT_REGISTRY pointer/status.
+- New story routes remain PROPOSED. No final topic approval, audio verification, third-party authorization or script production is claimed.
+
+### Boundaries
+- Original MP3 listening remains pending; transcript quotes and timecodes are not audio-verified.
+- Public Task Hub stores only non-sensitive route summaries; third-party and family details remain in the source material and are not copied into the public archive.
+- No Project Sources, original interview files or other guest Task records were changed.
+
+---
+
 ## 1.50.11 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001 Stage34 HQ curated archive verification)
 
 ### Verified
