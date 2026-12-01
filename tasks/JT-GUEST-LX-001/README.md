@@ -30,6 +30,7 @@
 ## 当前真实状态（2026-12-01）
 
 - 最新Skill覆盖与同步审计：[`2026-12-01_08_skill_coverage_and_chat_sync_audit.md`](notes/2026-12-01_08_skill_coverage_and_chat_sync_audit.md)；原三类产品定位纠偏记录仍保留：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)
+- 三类产品共用方法独立Task：`JT-METHOD-PRODUCT-001`；当前整合审查V0.1为PROPOSED，详见Task Hub `tasks/JT-METHOD-PRODUCT-001/README.md`。该关联不合并嘉宾Task。
 
 ### 已核验 / 已报告
 - GitHub 权威仓库 `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS` 的 `main` 分支可读取。
