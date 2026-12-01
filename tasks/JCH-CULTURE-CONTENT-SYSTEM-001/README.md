@@ -6,10 +6,10 @@
 - **任务名称：** 匠仓文化非遗故事化内容系统建设
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC；仅任务登记、治理与非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
-- **项目正式基线分支：** main（当前 HEAD：e790c84abbfd0bdfd20abebba18bb59e0e1e6bcd）
+- **项目正式基线分支：** main（当前 HEAD：a8e3dcc4ce49114b70024c650e21ff10f09da50b）
 - **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / INTERACTIVE_PROTOTYPE_V0.1_CREATED_NOT_APPROVED_NOT_FROZEN / LOCAL_MVP_ALPHA_PRESENT_UNCOMMITTED / INITIAL_TESTS_8_OF_8_PASS / GITHUB_APP_SOURCE_NOT_SYNCED / BROWSER_VISUAL_QA_PENDING / NO_PRODUCTION_DEPLOYMENT / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_BACKEND / NO_MVP / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / INTERACTIVE_PROTOTYPE_V0.1_CREATED_NOT_APPROVED_NOT_FROZEN / LOCAL_MVP_ALPHA_PRESENT_UNCOMMITTED / INITIAL_TESTS_8_OF_8_PASS / GITHUB_APP_SOURCE_NOT_SYNCED / BROWSER_VISUAL_QA_PENDING / NO_PRODUCTION_DEPLOYMENT / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-01
 
 ## 最终目标
@@ -53,7 +53,7 @@
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
 - 原型分支：prototype/jch-content-workbench-v0.1（prototype/index.html、prototype/README.md；待用户评审）
 - 本Task Hub最新快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
-- 本Task Hub里程碑记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-local-mvp-alpha-initial-verification.md
+- 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-mvp-alpha-browser-smoke.md
 - 最新状态补充：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-main-status-pointer-update.md
 - 新聊天接管包：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-12-01_R04.md
 - Gemini接入研究：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md
@@ -69,4 +69,4 @@
 
 ## 新对话接管指令
 
-继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取本README、最新snapshot及其后notes，再核对项目PRIVATE仓库main的当前HEAD与文件状态。不要重做阶段一研究，不要重写阶段二方法论；当前主线是用户评审交互原型V0.1。不得把方案或原型描述为已实现MVP；不得未经用户评审合并原型分支；不得弱化真实性、HC权责、AI权限和用户审批边界。
+继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取本README、最新snapshot及其后notes，再核对项目PRIVATE仓库main的当前HEAD与文件状态。不要重做阶段一研究，不要重写阶段二方法论；当前主线是由助手继续审计和完善本地MVP Alpha；保护未跟踪app/和数据库。不得把方案或原型描述为已实现MVP；不得未经用户评审合并原型分支；不得弱化真实性、HC权责、AI权限和用户审批边界。
