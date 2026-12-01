@@ -1,3 +1,34 @@
+## 1.50.27 — 2026-12-01 (JT-METHOD-PRODUCT-001: personal profile de-AI execution method V0.7 candidate)
+
+### User requirement
+- User explicitly asked for practical, problem-solving methods to remove AI feel from personal high-end profile films, rejecting generic titles or vague advice.
+
+### Professional judgment
+- AI feel is multi-causal: human authenticity, physical action, spatial/light continuity, camera motion, language/performance, and editing/sound.
+- The preferred approach for a real person's high-end profile is real person, real voice, real action and real evidence as the narrative backbone; AI is used only where it adds necessary illustrative value or assists genuine footage.
+- Do not rely on prompt adjectives, film grain, sharpening, vignette or fake imperfections to conceal core defects.
+
+### V0.7 candidate method
+- Add R/E/G/D source classification: real footage; enhanced real footage; generated explanatory imagery; reconstruction.
+- Require R/E for identity, actual speech, key actions, product/customer/result proof; G cannot serve as factual evidence.
+- Add a practical real-footage capture plan for natural interview expression, real work action, environment/medium/detail coverage, action continuity, actual product/evidence, and real room/foley sound.
+- Add a single-shot generation card covering shot purpose, subject, one primary action, action order/contact, weight/support/center of gravity, shot size/camera, focus, light direction, space, continuity and fallback.
+- Add a targeted repair matrix for plastic faces, unstable hands/props, fake contact, sliding gait, generic environments, inconsistent light, slow-motion cliché, over-smoothing, false lip-sync, irrelevant beauty shots, generic AI copy and empty sound.
+- Add editing/sound rules based on real synchronous sound, environmental sound, action sound, natural pauses, J/L cuts, action continuity and matching AI shots to real anchor shots.
+- Add five acceptance tests: silent picture, audio-only, keyframe, fact-to-shot traceability, and removal of G/D shots.
+- No fixed AI ratio; each shot must justify its narrative purpose and evidence status.
+
+### Deliverable and verification
+- PRIVATE file: `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.7_候选.md`.
+- Commit SHA: `fb38aab3e0eb311f3105f4ee992579ca06e70262`.
+- Blob SHA: `8659c7a18815dc64b57a509ea860a09a2f968477`.
+- Task Hub note: `tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_11_personal_profile_de_ai_execution_v0_7.md`.
+- Note Commit SHA: `e8d952371d16a06d6e8a2692dfec14150eadcb14`.
+- Note Blob SHA: `1823cae85aa40d8543b208a98f6a73b33ef54d2c`.
+- V0.7 remains PROPOSED; no real guest shoot/generation/final edit has yet validated the method.
+- V0.6 and all earlier versions are preserved; no source guest media was modified; Project Sources and GPT Skill were not deployed.
+
+---
 ## 1.50.26 — 2026-12-01 (JT-METHOD-PRODUCT-001: personal profile opening hook system V0.6 candidate)
 
 ### Original sources actually reviewed
