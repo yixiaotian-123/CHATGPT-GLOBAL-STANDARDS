@@ -1,3 +1,24 @@
+## 1.50.13 — 2026-12-01 (JT-GUEST-LX-001 three independent story cards V0.3)
+
+### Verified
+- Re-read the exact interview transcript passages for the elderly visit, external-support interruption, service-model changes, medical/wellness separation, current team adjustments and future priorities.
+- Re-read the canonical R08 handoff and Stage08 formal interview outline audit.
+- Applied JT story-method V0.1.2: event-led story discovery, cost-bearing choice, audience hook, evidence mapping, facts/rights gates and no-script-before-approval.
+- Added append-only story-card note `tasks/JT-GUEST-LX-001/notes/2026-12-01_06_three_story_cards_development_v0_3.md`; updated Task README and canonical PROJECT_REGISTRY pointer/status; all writes were fetched back and matched exactly.
+
+### Proposed, not approved
+- N01: public-welfare visit emotional reversal; third-party image/story authorization is a blocking gate.
+- N02: external support interruption and business restart; post-crisis actions/outcomes and current business state remain missing.
+- H01: sustaining care while keeping the team viable; service timeline, specific decisions, costs, results and current state require verification.
+- The previous "time allocation" concept is not retained as the high-end film's mainline; it may only be a closing reflection if consented and supported.
+
+### Boundaries
+- Original MP3 listening remains pending; transcript timecodes and quotations are not audio-verified.
+- No complete script, voiceover or edit handoff was created.
+- Public Task Hub note excludes sensitive third-party details; no Project Sources or original interview files were changed.
+
+---
+
 ## 1.50.12 — 2026-12-01 (JT-GUEST-LX-001 story route reassessment)
 
 ### Verified
