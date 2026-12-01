@@ -22,7 +22,7 @@
 ## 当前真实状态
 
 - V0.1整合审查稿已写入PRIVATE专业知识仓库main并完成写后回读验证。
-- Task Hub已创建本Task入口；本轮增量记录将在本目录notes/。
+- Task Hub已创建本Task入口及本轮增量纪要，均已写入并回读验证。
 - 本Task为跨嘉宾共用方法任务，与JT-GUEST-LX-001、JT-METHOD-INTERVIEW-001、JT-CAPABILITY-CASE-001、JT-METHOD-CHENGQIAN-001独立。
 - 旧共享Skill V0.9、Bot配置、Project Sources均未修改。
 - GPT Skill未创建/安装；Project Sources未部署。
