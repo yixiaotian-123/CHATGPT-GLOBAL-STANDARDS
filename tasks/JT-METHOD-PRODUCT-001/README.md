@@ -16,7 +16,7 @@
 - Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
 - 时长规则确认纪要：`notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md`；Commit `a7a699c21f7e369bf9a3d2f0d239b38475ee105e`；Blob `3d83da73f27a18427421bc1761ef8207a50d6b87`；已回读验证。
 - 个人高端名片V0.6候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.6_候选.md`；Commit `2d978eb52f3b97d1761b737594d968ab3707cd1d`；Blob `b553ce5835a75c14a9a45db10bd0ace103b3aba7`；写后回读VERIFIED。新增六类开头钩子机制、视听五要素、0–3/3–8/8–15秒节奏参考、钩子债务、野马开头复核、开头创作工作流及质量评审。
-- V0.6增量纪要：`tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_10_personal_profile_opening_hook_system_v0_6.md`；Commit `c6b2013a2f88904ca2417f386d4af25345545ff8`；Blob待回读确认。
+- V0.6增量纪要：`tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_10_personal_profile_opening_hook_system_v0_6.md`；Commit `c6b2013a2f88904ca2417f386d4af25345545ff8`；Blob `1638962b095a944b29103cf306ebb99292d8a220`；写后回读VERIFIED。
 - 个人高端名片V0.5候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.5_候选.md`；Commit `64b96bb2cb9fbc8394397f038ee1be7acc8b02b0`；Blob `00341f8aef019fbe4f56b0f9d135427b479e48fd`；写后回读VERIFIED。划清M1/M2/M3/M4/M5职责边界，明确M2/M3/M4去重规则，并区分三项产品功能与五模块。
 - V0.5增量纪要：`notes/2026-12-01_09_personal_profile_module_boundaries_v0_5.md`；Commit `5bbfdcc98bbc359a253fbb43c10662f0ba3ce545`；Blob `105861a001aeab38ea8de02cb8d5eff74b26022f`；写后回读VERIFIED。
 - 个人高端名片V0.4-R1候选修订：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4-R1_候选.md`；Commit `4a142441d107be7704c1cca100e43e4180ba6284`；Blob `2be668bb7ec6f83720785a1739528a00fbdc217d`；已写后回读验证。修正第五模块研究触发条件，不要求每期专门寻找或盘问；仅在真实材料出现相关线索时评估。
