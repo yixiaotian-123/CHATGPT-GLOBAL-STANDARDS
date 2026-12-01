@@ -1,3 +1,39 @@
+## 1.50.29 — 2026-12-01 (JT-GUEST-LX-001: Ray Xu personal high-end profile copy V0.1 draft)
+
+### User instruction and product scope
+- User explicitly asked to organize Ray Xu's copy according to the personal high-end profile film method V1.0.
+- Scope limited to the personal high-end profile film. The two network interview products remain separate and are not treated as completed.
+- Prior V0.3 story cards remain rejected for product selection and are not reused as the script basis.
+
+### Source and method basis
+- Read the current Task README, first-round research archive, second-round fact-check matrix, post-interview notes 04/07/08, R08 handoff, Stage Record 08, the timecoded transcript DOCX (62 pages / 3,086 lines / transcript timecode 00:00:00–03:12:14), and the personal high-end profile method V1.0.
+- The transcript DOCX was read in full. Original MP3 was not played or reviewed in this turn; direct quotes, speaker attribution and exact audio timecodes remain unverified.
+- Used the V1.0 distinction between opening hook, guest-adaptive five modules, value proof chain, visual direction, resource CTA and factual/rights gates.
+
+### Draft result
+- Created `tasks/JT-GUEST-LX-001/notes/2026-12-01_09_personal_profile_copy_draft_v0_1.md`.
+- Commit SHA: `32c83bc122de18b69be0b18bac2cfbceb9fb0a23`.
+- Blob SHA: `5dbfaf67e302294417e3b604f2c51866159fe7a5`.
+- Working title: 《既做经营，也做匠人》.
+- Working positioning: 雷旭｜医养与食养事业实践者 (working description, not a verified formal title).
+- Draft structure: identity contrast hook; career/management background; current medical-care and food-nourishment direction; personal technical study and martial arts practice; employee-first service philosophy; future direction and optional partner CTA.
+- Draft explicitly describes the food-nourishment system as being developed, not as a completed mature platform; no unverified customer outcome or medical efficacy claim is used.
+
+### Evidence and publication boundaries
+- Draft status: DRAFT_READY / TRANSCRIPT_BASED / AUDIO_LISTENING_PENDING / FACT_CHECK_OPEN / NOT_FINAL.
+- Current company/brand and formal title, exact service product, target customer, actual delivery process and value proof are not sufficiently verified; fourth module's value proof chain remains incomplete.
+- Do not claim physician status, non-heritage inheritor status, treatment outcomes, medical efficacy, or use unresolved technique names (功夫骨雕/功夫古雕/雷氏元熙功夫骨雕) until evidence and official wording are confirmed.
+- Do not use the private dispute section around transcript 03:06:37–03:09:58; the guest explicitly requested it not be included.
+- The phrase “被爱激励，相爱而生” is retained only as a candidate end card pending confirmation of personal/organizational ownership and public use.
+- Investor/partner CTA is optional and not in the default public version until the guest confirms the current need and permission to publish.
+
+### Task records
+- Updated Task README: `tasks/JT-GUEST-LX-001/README.md`.
+- Updated `PROJECT_REGISTRY.md` to point to the draft and preserve pending audio/fact status.
+- No raw source file, original audio, historical interview outline, prior story card or other guest Task was modified.
+- No Project Sources deployment or Skill change was performed.
+
+---
 ## 1.50.28 — 2026-12-01 (JT-METHOD-PRODUCT-001: personal high-end profile method V1.0 complete review draft and final script-level test)
 
 ### Final application test
