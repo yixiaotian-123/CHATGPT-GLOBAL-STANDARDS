@@ -1,3 +1,32 @@
+## 1.50.10 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001 R2 growth layer integration)
+
+### Verified
+- Added R2 references/18 growth and audience response method in the prior Stage33 patch; this stage connected it to the R2 main Skill, work templates and acceptance design.
+- Updated R2 `SKILL.md`: Engine 2/3/5/6 growth routing, horizontal MODE H, quality rollback rules and conditional dynamic reading of references/18.
+  - Commit: `0832083a560ffc786eeccf7862e26e44b1c48324`
+  - Blob: `400baf8a8713205a46fefeb9839a20baeb3edb5d`
+- Updated `references/05_working-templates.md` with Growth Brief, Audience Journey Map, Post-Publish Performance Review, Experiment Card and Platform Adapter Card.
+  - Commit: `36988e0a5dd6efe31b65514a6f5aacf10e75d953`
+  - Blob: `ea71710d3f38db89e159bbad9bc58df1ad6062f1`
+- Updated `references/08_skill-acceptance-tests.md` with Case K (pre-publish growth strategy), Case L (post-publish diagnosis/timecode mapping), Case M (platform Adapter/experiment design), plus a unified evidence record.
+  - Commit: `20636b54829a9123282a2ab02340de508b9a582d`
+  - Blob: `9699abb7a7909aa3aa9fccd817e61979536b7774`
+- R2 branch `feat/commercial-film-r2-human-voice-2026-11-29` final HEAD: `20636b54829a9123282a2ab02340de508b9a582d`. GitHub Compare from Stage33 baseline `c652718f3b29c2d5d69c1d589484d24b02299037` confirms ahead_by=4, behind_by=0 and exactly four commits covering references/18, SKILL.md, references/05 and references/08.
+- Static structure checks confirm references/01–18 are present, growth routing is present in Engine2/3/5/6 and MODE H, five templates exist, and Cases K/L/M plus known-case and NOT_EXECUTED boundaries are present.
+- Added Stage34 and the per-turn note; updated Task README and canonical PROJECT_REGISTRY row. Each was read back; latest main HEAD and write Commit matched.
+
+### Boundaries / Not yet validated
+- Skill Runtime has not been run; actual dynamic loading of references/18 is NOT_RUNTIME_VALIDATED.
+- Cases K/L/M are test designs only and have NOT been executed.
+- No platform-specific official Adapter research, real audience review, controlled publishing experiment or business growth outcome was completed.
+- R2 remains uninstalled and disabled; V0.1, R1, R0.2.1 and the legacy R2 branch are preserved.
+- New-product/new-SKU/cross-category creative tests remain paused.
+- Mac AUTO-MIRROR and HQ local archive were not checked after these GitHub commits; do not report them as synced.
+- Project Sources were not updated.
+- Existing reference-film gates remain unchanged: strict P1 continuous viewing NOT PASSED; manual audio listening pending; P5 PARTIAL; P3/P4/P6 pending.
+
+---
+
 ## 1.50.9 — 2026-11-28 (COMMERCIAL-FILM-CONTENT-001 HQ curated index refresh acceptance)
 
 ### Verified
