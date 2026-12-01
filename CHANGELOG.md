@@ -1,3 +1,35 @@
+## 1.50.20 — 2026-12-01 (Personal high-end profile film method V0.2 candidate)
+
+### Sources read
+- Read both Library originals in full: “匠心Talk高端个人名片视频策划” (1–2 minute version) and “匠心Talk高端个人名片视频策划(1)” (3 minute version).
+- Read the full source “野马 个人宣传片 视频文案.docx”.
+- Read the current Task method V0.1 and the Wildhorse case analysis plus its context correction addendum.
+
+### Source-grounded conclusions
+- Both original personal-card documents preserve the same five modules: who I am; what kind of work/事业 I am doing; what product I offer; what service/value I can provide; what resource connections I need.
+- Both originals identify three functions: personal brand shaping, value display, and traffic guidance to the interview program.
+- The original explicitly calls Module 4 “我能给别人提供什么服务” the core of the video.
+- The two original files conflict on duration: 1–2 minutes versus 3 minutes. Their approval/effective-version relationship remains unverified; no duration was selected or frozen.
+- Wildhorse's sample shows one way to turn personal modules into narrative copy, but its specific life events, story order, tone and enterprise/column relationship are not universal.
+- Wildhorse is Jiangcang Culture's co-founder; JiangxinTalk belongs to Jiangcang. The sample is an internal co-founder profile case. Its ending connects his personal story with the company's own column mission; it is not a standard external-guest CTA.
+- The sample does not explicitly present the fifth resource-link module; this alone does not justify deleting that module from the original framework.
+
+### Deliverable
+- Created PRIVATE candidate method: 02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md.
+- Commit SHA: 6e73ede31bbb51cb3438b5a15b2edac4c765a033.
+- Blob SHA: 267279ecca1057c9b9e645fdfc4c78c6ddf0a9e3.
+- Exact content read-back verified; status remains PROPOSED / CASE-INTEGRATED DRAFT.
+- Created append-only Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md.
+- Note Commit SHA: d54024e65be2e68037a6e2dc2a8c442b7fca9c83; Blob SHA: 9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b; read-back verified.
+- Updated private Task README and Task Hub Task README with candidate pointers and SHA evidence.
+
+### Boundaries
+- Did not modify either original Library file, Wildhorse's original script, JT-GUEST-LX-001 materials, or the V0.1 product method.
+- No GPT Skill was created/installed; no Project Sources deployment was performed.
+- Candidate method has not been approved, frozen or validated across different guest types.
+
+---
+
 ## 1.50.19 — 2026-12-01 (Wildhorse case context and column-ending correction)
 
 ### Verified / source-reported
