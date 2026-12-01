@@ -3,9 +3,9 @@
 - ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - Task ID：JT-METHOD-PRODUCT-001
 - Task名称：匠心Talk三类内容产品定义与GPT专业制作方法
-- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.4_CANDIDATE
+- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.5_CANDIDATE
 - 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
-- 当前总体方法：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md；个人高端名片专项当前候选：V0.4-R1
+- 当前总体方法：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md；个人高端名片专项当前候选：V0.5
 - 最新案例拆解：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md`；Task Hub增量记录：`notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md`。案例OBSERVED_ONCE，方法PROPOSED。
 - 最新纠偏：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_纠偏补充_2026-12-01.md`；Task Hub纪要：`notes/2026-12-01_03_wildhorse_case_context_correction.md`。明确野马为匠仓联合创始人、栏目属匠仓；“个人故事与栏目使命连接”仅是本案例的组织关系语境，不是外部嘉宾通用规则。
   - PRIVATE案例文件Commit：`de4ec3a8a977bcc2ebb827613da8766277ab23c9`；Blob：`9efafa2e54f20fb45d83abdc74fe693bc29c76d8`；已回读验证。
@@ -15,6 +15,8 @@
 - 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `f40ade9fcf1965ac02a584739c2cfdd77fca4db8`；Blob `e7fe029653e44af1a84593d6a4ab61a5fa687bdb`；已写后回读，状态PROPOSED。
 - Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
 - 时长规则确认纪要：`notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md`；Commit `a7a699c21f7e369bf9a3d2f0d239b38475ee105e`；Blob `3d83da73f27a18427421bc1761ef8207a50d6b87`；已回读验证。
+- 个人高端名片V0.5候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.5_候选.md`；Commit `64b96bb2cb9fbc8394397f038ee1be7acc8b02b0`；Blob `00341f8aef019fbe4f56b0f9d135427b479e48fd`；写后回读VERIFIED。划清M1/M2/M3/M4/M5职责边界，明确M2/M3/M4去重规则，并区分三项产品功能与五模块。
+- V0.5增量纪要：`notes/2026-12-01_09_personal_profile_module_boundaries_v0_5.md`；Commit `5bbfdcc98bbc359a253fbb43c10662f0ba3ce545`；Blob `105861a001aeab38ea8de02cb8d5eff74b26022f`；写后回读VERIFIED。
 - 个人高端名片V0.4-R1候选修订：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4-R1_候选.md`；Commit `4a142441d107be7704c1cca100e43e4180ba6284`；Blob `2be668bb7ec6f83720785a1739528a00fbdc217d`；已写后回读验证。修正第五模块研究触发条件，不要求每期专门寻找或盘问；仅在真实材料出现相关线索时评估。
 - V0.4-R1纠偏纪要：`notes/2026-12-01_08_v04_r1_module5_trigger_correction.md`；Commit `881b0807c967eb29021b9ddc29a07996fe030cd2`；Blob `b0342cf229c1fe99f26724fcd2d67c72ae0b6b3d`；已写后回读验证。
 - 个人高端名片V0.4候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4_候选.md`；Commit `fe50753f3f751c71553ff8f0072514805fea8e42`；Blob `89a3c97181aaa6189cc1e5f81351bcbb9ce097df`；已写后回读验证。五模块定位为参考信息维度，不是每位嘉宾必选清单；按真实人物材料选择、融合、调整或省略。
@@ -35,8 +37,8 @@
 ## 当前真实状态
 
 - 总体V0.1整合审查稿已写入PRIVATE专业知识仓库main并完成写后回读验证。
-- 个人高端名片专项V0.4-R1候选修订已写入PRIVATE专业知识仓库main并完成写后回读验证；五模块按嘉宾内容适配、不强制凑齐的原则已写入候选方法，且第五模块不要求每期专门寻找或盘问，仍待栏目审阅和真实项目验证，未冻结。V0.2/V0.3/V0.4历史版本保留。
-- V0.3/V0.4个人名片专项规则尚未整合回总体三类产品方法V0.1；总体V0.1保留原版本，不静默覆盖，后续经审阅后再形成新整合版本。
+- 个人高端名片专项V0.5候选已写入PRIVATE专业知识仓库main并完成写后回读验证；五模块按嘉宾内容适配原则已确认，V0.5进一步划清五模块职责边界、M2/M3/M4去重规则和三项产品功能关系，仍待栏目审阅和真实项目验证，未冻结。V0.2/V0.3/V0.4/V0.4-R1历史版本保留。
+- V0.3/V0.4/V0.4-R1/V0.5个人名片专项规则尚未整合回总体三类产品方法V0.1；总体V0.1保留原版本，不静默覆盖，后续经审阅后再形成新整合版本。
 - Task Hub已创建本Task入口及本轮增量纪要，均已写入并回读验证。
 - 本Task为跨嘉宾共用方法任务，与JT-GUEST-LX-001、JT-METHOD-INTERVIEW-001、JT-CAPABILITY-CASE-001、JT-METHOD-CHENGQIAN-001独立。
 - 旧共享Skill V0.9、Bot配置、Project Sources均未修改。
@@ -46,13 +48,13 @@
 
 - A/B两条网络内容的正式名称、目标平台、时长和商业功能。
 - 原始时长文件存在1–2分钟与3分钟的历史差异，继续保留原件；当前执行标准已由用户明确确认：通常2–3分钟，内容丰富时2分30秒–3分钟，内容精简时2–2分30秒，最低2分钟，常规控制在3分钟以内。
-- 五模块按嘉宾内容选择、融合或省略的原则已获用户明确确认；V0.4方法文本仍待栏目审阅和不同类型嘉宾验证。
+- 五模块按嘉宾内容选择、融合或省略的原则已获用户明确确认；V0.5职责边界与去重方法仍为PROPOSED，待栏目审阅和不同类型嘉宾验证。
 - 第五模块条件性呈现建议、CTA主次和具体呈现位置仍待栏目审阅。
 - 三类产品的交付规格、验收责任人与质量阈值。
 
 ## 下一步
 
-1. 用户/栏目审阅个人高端名片专项V0.4候选稿，重点检查五模块适配原则、第四模块价值表达和第五模块条件性使用；时长标准已确认。
+1. 用户/栏目审阅个人高端名片专项V0.5候选稿，重点检查M2/M3/M4职责边界、信息去重及三项产品功能与五模块的区分；时长标准已确认。
 2. 按审阅意见修订个人高端名片专项方法，保留所有历史版本；之后再整合三类产品方法总稿。
 3. 与采访方法V0.2、故事方法V0.1.2及栏目流程V0.1核对接口和状态。
 4. 经批准后再确定Skill实际文件结构与Project Sources部署清单。
