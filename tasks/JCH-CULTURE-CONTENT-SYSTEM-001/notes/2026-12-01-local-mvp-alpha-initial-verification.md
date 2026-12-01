@@ -10,7 +10,7 @@
 
 此前GitHub交接记录将阶段三描述为“无后端、无MVP”。本轮通过已授权Mac Remote检查发现，本地仓库已存在一套更进一步的MVP Alpha代码，必须以现场状态修正此前判断。
 
-- 本地仓库：`/Users/jitaji/Documents/GitHub/jiangcang-heritage-content-system`
+- 本地仓库：Mac Remote授权设备上的项目工作区（绝对路径仅记录于PRIVATE项目仓库）
 - 当前分支：`feat/jch-mvp-alpha-2026-12-01`
 - HEAD：`8580317244be1de8901c9f7e33f46d8d6f7194b2`，与当时origin/main一致。
 - Git状态：`?? app/`，整个app目录当前为未跟踪成果；没有执行add、commit、stash、reset、clean或删除。
