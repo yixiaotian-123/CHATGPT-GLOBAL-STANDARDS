@@ -12,6 +12,8 @@
   - Task Hub增量纪要Commit：`88443dc38f28e411a6cda7e2c06985e56362d699`；Blob：`79102bb56a35cfef5bdc33a0f03074980357d2e7`；已回读验证。
 - 当前交付Commit SHA：f9cd9a5abbf52feea28746f46d1a2504ef1634e7
 - 当前交付Blob SHA：6de8bccc7b081794551c0998ab8eee3069b889e3
+- 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `6e73ede31bbb51cb3438b5a15b2edac4c765a033`；Blob `267279ecca1057c9b9e645fdfc4c78c6ddf0a9e3`；已写后回读，状态PROPOSED。
+- Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob待回读后登记。
 - 当前Task README：本文件
 
 ## 目标
@@ -40,8 +42,8 @@
 
 ## 下一步
 
-1. 用户/栏目审阅V0.1。
-2. 按意见形成V0.2，保留V0.1历史版本。
+1. 用户/栏目审阅个人高端名片专项V0.2候选稿，先确认五模块、第四模块核心地位、第五模块使用边界、时长与CTA。
+2. 按审阅意见修订个人高端名片专项方法，保留所有历史版本；之后再整合三类产品方法总稿。
 3. 与采访方法V0.2、故事方法V0.1.2及栏目流程V0.1核对接口和状态。
 4. 经批准后再确定Skill实际文件结构与Project Sources部署清单。
 5. 以JT-GUEST-LX-001为第一轮应用案例（须先完成采访音频校听、事实和授权检查）。
