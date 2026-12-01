@@ -1,3 +1,29 @@
+## 1.50.16 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001 ZMS 500mL / 14.5%vol R2 creative test authorized)
+
+### Verified
+- User explicitly authorized using V0.2.0 Candidate R2 methods to develop the newly supplied ZMS 500mL / 14.5%vol product image.
+- User clarified the 500mL / 14.5%vol and previously researched 750mL / 12.5%vol sweet-type bottle are different SKUs under the same brand; their product facts must remain isolated.
+- Retrieved R2 Candidate Skill and relevant references 03, 05, 06, 09, 17 and 18 from `feat/commercial-film-r2-human-voice-2026-11-29`; this is manual application of documented methods, not Runtime validation.
+- Read the 2025 ZMS brand handbook pages covering founder/origin, product categories and dry 500mL matrix. The new bottle image shows 500mL and 14.5%vol; the brand handbook lists a dry 500mL product and dry-type 14.5–15.5° profile. SKU dry-type mapping is HIGH-CONFIDENCE INFERRED, pending this bottle's back label/current product specification.
+- Read the Fujian Provincial Department of Science and Technology 2026-08-13 article reporting the collaboration with Fujian Institute of Microbiology, high-acid-tolerant yeast screening, acid-reduction process optimization and full-fermentation green plum wine series.
+- Sampled public product communications from Meijian and CHOYA; observations are sample-specific, not a market-wide conclusion.
+- Created a proposed content concept centered on the high-acid green plum / yeast fermentation challenge; no fabricated founder quote, customer testimonial, tasting result or batch-level claim.
+- Added an independent Task note, updated Task README and canonical PROJECT_REGISTRY. GitHub write-after-readback passed for all three files.
+
+### Current evidence limits
+- Current SKU back label, full ingredient list, current batch COA, total sugar/acid, current execution standard and formal dry-type label are not verified.
+- Sensory profile of this physical SKU has not been independently tasted.
+- Founder interview voice and the reason for this specific dry SKU are not yet sourced.
+- R2 Runtime, human reading/blind review, platform adapter and actual growth outcome remain unvalidated.
+- China alcohol-advertising restrictions must be respected; do not show drinking actions or health claims.
+
+### Protection
+- The prior 750mL / 12.5%vol sweet SKU research remains read-only and must not be merged into this product's evidence.
+- Only this ZMS 500mL / 14.5%vol SKU is reauthorized. Other SKUs and cross-category tests remain paused.
+- R2 is not installed or enabled; V0.1, R1, R0.2.1, original R2 development branch, other Tasks and Project Sources remain unchanged.
+
+---
+
 ## 1.50.15 — 2026-12-01 (JT-GUEST-LX-001 Skill coverage and active-chat sync audit)
 
 ### Verified
