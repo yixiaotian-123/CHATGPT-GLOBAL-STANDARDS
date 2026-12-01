@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-01
-- 当前状态：`TRANSCRIPT_FULL_TEXT_READ_VERIFIED / STORY_CARDS_V0_3_DRAFTED / AUDIO_LISTENING_PENDING / FACT_AND_RIGHTS_GATES_OPEN / NOT_APPROVED_FOR_SCRIPT`
+- 当前状态：`PRODUCT_ROLE_CORRECTION_RECORDED / V0_3_REJECTED_FOR_PRODUCT_SELECTION / STORY_REASSESSMENT_REQUIRED / AUDIO_LISTENING_PENDING / NOT_APPROVED_FOR_SCRIPT`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -16,7 +16,7 @@
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
-- 最新拍后进度增量：[`2026-12-01_06_three_story_cards_development_v0_3.md`](notes/2026-12-01_06_three_story_cards_development_v0_3.md)；前一轮故事路线重评：[`2026-12-01_05_story_route_reassessment_v0_2.md`](notes/2026-12-01_05_story_route_reassessment_v0_2.md)；全文读取与初步复盘：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
+- 最新产品定位纠偏：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)；V0.3故事卡已被用户否定，不再作为选题方案，仅保留历史记录：[`2026-12-01_06_three_story_cards_development_v0_3.md`](notes/2026-12-01_06_three_story_cards_development_v0_3.md)；前一轮故事路线重评：[`2026-12-01_05_story_route_reassessment_v0_2.md`](notes/2026-12-01_05_story_route_reassessment_v0_2.md)；全文读取与初步复盘：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -57,7 +57,7 @@
 1. 对已上传MP3进行只读母版登记、完整性检查和关键段落回听；不得要求用户重复上传已收到的文稿。
 2. 完成说话人归属、关键专名/数字/否定词及时间码校对；保持DOCX原件不变。
 3. 依据真实录音拆解事件、选择、行动、代价、结果、人物变化及关键表达；与采访前研究逐项对照。
-4. 依据V0.3故事卡，先完成关键音频回听与事实/授权门槛；N01未获第三方授权则放弃，N02须补经营结果，H01须核准服务模式变化和当前状态。
+4. 按三类产品的独立定位重新开发：网络A人物故事向专访（理解这个人）；网络B商业思想向专访（认识其专业与事业）；个人高端名片片（身份、事业、产品/服务、目标客户价值与资源连接）。V0.3故事卡不得继续作为当前选题方案。
 5. 建立事实待核清单和定向补充素材清单，确认其他拍摄素材与授权状态。
 6. 完成阶段06/07验收后，再分别策划两条网络内容和一条高端人物视频；不平均切分3小时音频，不提前写成片脚本。
 
