@@ -1,0 +1,50 @@
+# JT-METHOD-PRODUCT-001｜匠心Talk三类内容产品定义与GPT专业制作方法
+
+- ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
+- Task ID：JT-METHOD-PRODUCT-001
+- Task名称：匠心Talk三类内容产品定义与GPT专业制作方法
+- 状态：PROPOSED / INTEGRATION_REVIEW_V0.1
+- 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
+- 当前交付：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md
+- 当前交付Blob SHA：f9cd9a5abbf52feea28746f46d1a2504ef1634e7
+- 当前Task README：本文件
+
+## 目标
+
+建立匠心Talk三类内容产品的独立定位、观看价值、制作方法、素材复用边界、GPT统一工作入口、Skill结构建议和Project Sources部署建议。
+
+三类产品：
+1. 网络视频A：人物故事向深度专访（工作性名称，待栏目确认）。
+2. 网络视频B：商业思想向深度专访（工作性名称，待栏目确认）。
+3. 高端人物视频：个人高端名片片（工作性名称，时长及最终规格待确认）。
+
+## 当前真实状态
+
+- V0.1整合审查稿已写入PRIVATE专业知识仓库main，等待写后回读。
+- Task Hub已创建本Task入口；本轮增量记录将在本目录notes/。
+- 本Task为跨嘉宾共用方法任务，与JT-GUEST-LX-001、JT-METHOD-INTERVIEW-001、JT-CAPABILITY-CASE-001、JT-METHOD-CHENGQIAN-001独立。
+- 旧共享Skill V0.9、Bot配置、Project Sources均未修改。
+- GPT Skill未创建/安装；Project Sources未部署。
+
+## 关键待确认事项
+
+- A/B两条网络内容的正式名称、目标平台、时长和商业功能。
+- 个人高端名片时长冲突：一份原件为1–2分钟，另一份为3分钟；审批状态未核实。
+- 高端名片五模块的必选/可选边界及CTA。
+- 三类产品的交付规格、验收责任人与质量阈值。
+
+## 下一步
+
+1. 用户/栏目审阅V0.1。
+2. 按意见形成V0.2，保留V0.1历史版本。
+3. 与采访方法V0.2、故事方法V0.1.2及栏目流程V0.1核对接口和状态。
+4. 经批准后再确定Skill实际文件结构与Project Sources部署清单。
+5. 以JT-GUEST-LX-001为第一轮应用案例（须先完成采访音频校听、事实和授权检查）。
+6. 再选择人物特征明显不同的真实嘉宾做跨人物验证。
+
+## 保护要求
+
+- 不覆盖或删除其他Task资料、原始嘉宾档案和历史版本。
+- 不把PROPOSED候选方法写成冻结规范。
+- 不将嘉宾个人事实迁移为栏目通用原则。
+- 不修改旧Bot Skill、Bot/Routine、权限或Project Sources，除非后续获得明确授权。
