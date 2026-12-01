@@ -54,7 +54,7 @@ COMMERCIAL-FILM-CONTENT-001、COMMERCIAL-FILM-METHOD-001与AIFILM-SKILL-001保�
 9. 视听协同：故事、人物行动、画面、声音、剪辑和产品商业任务共同组织观众注意、理解、期待和情绪。
 10. 动态路由：只调用当前任务需要的引擎；简单任务不强制输出完整拉片表。
 11. 独立判断：先检查事实、逻辑、可行性、风险和替代方案，再给明确推荐。
-12. 用户当前已暂停新产品实战测试；不得自行选择SKU、发起新品创意或执行跨品类产品测试，除非用户重新明确要求。
+12. 产品测试按用户对具体品牌/SKU/Brief的最新授权执行，不得自行选择新品或把单SKU授权泛化。当前紫梅山500mL、14.5%vol历史授权仅限该SKU；此前情感故事V0.1已被拒绝，当前主线回到参考样片研究，未获明确要求前不得续写/重写该被拒概念。
 13. 语言真实优先：文案、对白和旁白必须从真实来源、明确说话人和具体表达任务出发；不靠假口语、虚构经历或检测器规避制造真人感。
 
 ## 4. 六个协同引擎
@@ -178,7 +178,8 @@ P0—P6完成并逐项有证据，才可标记 FULL_PULL_VERIFIED。缺少完整
 
 - 参考片研究报告、案例答案和具体诊断不得写入运行时通用规则文件。
 - 盲测输入、运行时参考资料和评审答案分开保存；若Skill上下文已包含测试答案，不得称为独立盲测。
-- 本用户当前暂停新产品实战测试。只允许继续Skill架构、候选文件、静态验证、来源整理和既有参考片研究；不得自行选择新品、SKU或执行产品创意测试。
+- 本轮任务主线是用户原创投喂资产与参考片36镜头专业拉片的联合研究、映射和方法提炼；不因此自动启动新的产品创意测试。
+- 产品测试须有用户对具体品牌/SKU/Brief的明确授权。紫梅山500mL、14.5%vol历史授权仅限该SKU；此前情感故事V0.1已被拒绝，未获明确要求前不续写/重写该概念。
 - 本版本不安装、不启用、不替换正式V0.1，不修改R1、R0.2.1或其他Task。
 
 ## 14. 版本与能力状态
@@ -188,6 +189,7 @@ R0.2.1方法基线仍为CANDIDATE / NOT_FROZEN / NOT_CROSS_CATEGORY_VALIDATED。
 Candidate R2仍为CANDIDATE，静态检查通过也不等于Runtime验证或跨品类能力通过。
 2026-11-29 Additive Patch 01新增真人语言与反AI文案方法references/17，并接入Engine 3、MODE D/E、质量回退和Case J验收；文档集成不等于真人盲评或Runtime通过。
 2026-12-01 Additive Patch 02新增references/18内容增长与观众响应方法，并接入Engine 2/3/5/6、MODE H、工作模板和Case K/L/M验收设计；该文档接入不等于Skill Runtime、平台Adapter或真实增长效果通过。
+2026-12-01 Additive Patch 03接入CASE-001用户原创投喂资产与36镜头专业拉片交叉映射，新增cases/CASE-001案例档案与references/19十项候选迁移机制，并修正单SKU授权状态；该集成不等于Runtime、跨品类或真实成片验证。
 没有实际Skill Runtime、真人试读、导演交接、真实拍摄/生成和成片结果时，不得声称相关能力已通过。
 
 ## 15. 参考文件与动态读取
@@ -198,7 +200,7 @@ Candidate R2仍为CANDIDATE，静态检查通过也不等于Runtime验证或跨�
 - references/03_product-claims-and-evidence.md：产品价值、Claim/Proof、证据强度和品类风险；涉及产品主张时读取。
 - references/04_content-director-handoff.md：CONTENT_PACKAGE、导演反向理解卡、审批与职责边界；MODE G读取。
 - references/05_working-templates.md：Brief、Sequence/Scene/Shot、声音时间线、机制卡、节拍表和AV Script模板；需要结构化交付时读取。
-- references/06_user-specific-creative-defaults.md：用户创作偏好、历史纠偏和新产品测试暂停要求；涉及创作方向时读取。
+- references/06_user-specific-creative-defaults.md：用户创作偏好、历史纠偏、CASE-001原创投喂资产重点及当前产品测试授权边界；涉及创作方向时读取。
 - references/07_source-provenance.md：Task身份、来源路径、Blob SHA、版本与证据状态；接管或引用历史研究时读取。
 - references/08_skill-acceptance-tests.md：R2验收协议；仅在正式测试准备阶段读取，不把答案放入运行时。
 - references/09_story_naturalness_and_causality.md：人物动机、故事因果、对白自然度和诊断回退；故事/剧本任务读取。
@@ -211,5 +213,8 @@ Candidate R2仍为CANDIDATE，静态检查通过也不等于Runtime验证或跨�
 - references/16_pull_analysis_quality_control.md：拉片完整性、证据、声音、机制和独立复核门槛；报告验收前读取。
 - references/17_human_voice_and_anti_ai_copywriting.md：真实语言素材提取、品牌/人物声音卡、AI模板语言诊断、逐句修订、朗读与冷读者盲评；文案/对白/旁白/口播创作或AI感诊断时读取。
 - references/18_growth_and_audience_response.md：G1受众需求与内容机会、G2标题/封面/首帧/开场包装、G3观众旅程与留存设计、G4发布后数据诊断/实验/平台Adapter/账号内容组合；MODE H及任何涉及流量、点击/进入、留存、互动、分享、关注、商业转化或发布数据复盘的任务读取。
+- references/19_case-derived-candidate-mechanisms.md：从CASE-001提炼的10项跨品类候选机制及适用条件/失败边界；新产品创作需要调用样片机制时读取，不能复制案例表层表达。
 
 样片研究报告、案例诊断答案和具体测试结果存放在Task研究档案，不作为默认运行时答案。若某个案例答案已进入当前上下文，不得将该案例称为独立盲测。
+
+CASE-001路由：当用户要求分析/复核这条烧烤店与金色软管参考片，或要求继续其原始投喂资产研究时，读取cases/CASE-001_user-authored-asset_36shot-crosswalk.md。进行新产品创作时，不默认加载该案例完整剧情；只在机制相关时读取references/19，并逐项判断适用性。不得复制CASE-001的夫妻关系、旧友合影、洗脸/镜面/门帘、换装或烧烤场景等具体表达。
