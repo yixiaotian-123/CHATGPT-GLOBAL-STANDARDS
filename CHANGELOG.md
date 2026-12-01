@@ -1,3 +1,40 @@
+## 1.50.26 — 2026-12-01 (JT-METHOD-PRODUCT-001: personal profile opening hook system V0.6 candidate)
+
+### Original sources actually reviewed
+- Library original 野马 个人宣传片 视频文案.docx, including its opening: “很多人问我，你不是做导演的吗，怎么跑去卖手镯了？不是做非遗自媒体吗，怎么又干直播了？”
+- Both original 匠心Talk高端个人名片视频策划.docx files (1–2 minute and 3-minute historical versions).
+- Full 野马林镇周 sample process pack, which records V1–V5 as stopped and not finally approved; V5 personality hook is not an approved final opening.
+- PRIVATE case analysis and correction notes for the Wildhorse sample.
+- Existing 人物故事策划与编剧方法V0.1.2, including opening-question repayment and the warning against opening-hook dilution by immediate chronology.
+
+### V0.6 candidate method
+- Add opening attraction as an independent narrative design layer, separate from the five content modules and not limited to the first spoken sentence.
+- Define six reusable attention mechanisms: cognitive contrast/identity mismatch; suspense/question/information gap; result-first/counterintuitive reversal; live scene/action conflict; personality stance/sharp judgment; audience pain/value promise.
+- Treat objects, products, hands, work scenes, space and sound as audiovisual carriers of the mechanisms, not automatic standalone copy formulas.
+- Add the viewing chain: stop → understand → curiosity/expectation → first clue → enter the person’s story.
+- Add five audiovisual opening elements, initial 0–3s / 3–8s / 8–15s pacing guidance (not fixed timing), and the “hook debt” requirement: the story must repay the opening question.
+- Add a workflow for source-material discovery, evidence labeling, hook-route design, audiovisual planning, repayment, comparison, and post-shoot/edit review.
+- Add opening review dimensions and hard gates for factual accuracy, authorization, story alignment and payoff.
+- Reassess the Wildhorse original hook as identity/cognitive contrast plus an external question. The hook mechanism is useful; the double question may split focus, and the immediate chronology plus generic “不断挑战自己” line weakens the bridge. Reuse the mechanism, not the exact line or story.
+- Clearly separate the V5 personality hook and BAMPO reference from an approved Wildhorse final cut; neither is treated as such.
+
+### Deliverables and verification
+- PRIVATE candidate: `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.6_候选.md`.
+- Commit SHA: `2d978eb52f3b97d1761b737594d968ab3707cd1d`.
+- Blob SHA: `b553ce5835a75c14a9a45db10bd0ace103b3aba7`.
+- Task Hub note: `tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_10_personal_profile_opening_hook_system_v0_6.md`.
+- Note Commit SHA: `c6b2013a2f88904ca2417f386d4af25345545ff8`.
+- Note Blob SHA: `1638962b095a944b29103cf306ebb99292d8a220`.
+- Updated PRIVATE Task README and repository README; updated Task Hub Task README and PROJECT_REGISTRY.
+- V0.6 remains PROPOSED pending column review, different-guest application and real platform retention data; no virality guarantee is claimed.
+
+### Protection boundaries
+- No original Library source, Wildhorse case file, guest dossier, story-method V0.1.2 or interview method file was modified.
+- V0.5 and earlier method versions remain preserved.
+- Overall three-product method V0.1 remains unchanged.
+- No Skill installation or Project Sources deployment was performed.
+
+---
 ## 1.50.25 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001: user-authored product-story asset crosswalk and R2 candidate integration)
 
 ### User asset research
