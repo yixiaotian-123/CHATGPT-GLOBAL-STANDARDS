@@ -1,7 +1,7 @@
 {
   "gate": {
     "readyForEdit": false,
-    "passedCount": 2,
+    "passedCount": 3,
     "totalCount": 7,
     "factDisciplineHardFailed": false,
     "conditions": [
@@ -15,8 +15,8 @@
       {
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
-        "passed": false,
-        "detail": "当前仅 0 条（至少需要 2 条）",
+        "passed": true,
+        "detail": "3 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -63,7 +63,118 @@
     "guestName": "雷旭",
     "track": "TRACK_A",
     "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
-    "events": []
+    "events": [
+      {
+        "eventNumber": 1,
+        "clipId": "C-01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:00:39",
+        "outTc": "02:01:24",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜然后最后再去调整他的骨相和骨态，但是如果有急性的一个问题的话，我"
+      },
+      {
+        "eventNumber": 2,
+        "clipId": "C-02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:51:21",
+        "outTc": "00:51:57",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜嗯，因为我们讲说功夫骨雕，嗯，它其实是呃身体的骨骼，就像一栋房子"
+      },
+      {
+        "eventNumber": 3,
+        "clipId": "C-03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:54:02",
+        "outTc": "00:54:49",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜那这些层面的问题的话，你就需要用到一些呃有爆发力、冲击力、刚柔并"
+      },
+      {
+        "eventNumber": 4,
+        "clipId": "C-04",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:02:57",
+        "outTc": "02:03:32",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "身高娇小的女匠人，凭什么用咏春寸劲搞定200斤大汉？揭秘非遗“功夫骨雕”｜他其实讲的就是中国功夫，然后各个南北派的各种拳法，然后包括八卦掌"
+      },
+      {
+        "eventNumber": 5,
+        "clipId": "C-05",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:06:37",
+        "outTc": "03:07:12",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜我曾经让我在疫情期间，我们出来，呃，出来建立我们自己的这个门诊的"
+      },
+      {
+        "eventNumber": 6,
+        "clipId": "C-06",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:08:15",
+        "outTc": "03:09:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜他就跟我说，他来跟官方打交道，负责就帮我们把这些办下来。然后呢，"
+      },
+      {
+        "eventNumber": 7,
+        "clipId": "C-07",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:08:49",
+        "outTc": "03:09:34",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜后来律师就问我，律师就问了我一句，律师也是朋友，就问了我一句话："
+      },
+      {
+        "eventNumber": 8,
+        "clipId": "C-08",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:09:20",
+        "outTc": "03:09:56",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "合伙人骗走几十万、基金会一夜断粮，她为什么不打官司？｜所以他就说你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带"
+      },
+      {
+        "eventNumber": 9,
+        "clipId": "C-09",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:50:38",
+        "outTc": "00:51:27",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜其实世界很不简单，嗯，啊，我我经常形容我自己是宫斗剧活不过两集，"
+      },
+      {
+        "eventNumber": 10,
+        "clipId": "C-10",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:54:12",
+        "outTc": "01:54:56",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜就是，嗯，我经常会在，比如说我很多朋友娱乐打牌呀什么的，我现在也"
+      },
+      {
+        "eventNumber": 11,
+        "clipId": "C-11",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:54:02",
+        "outTc": "00:54:49",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "宫斗剧活不过两集、打掼蛋被队友嫌弃，却在工作台上像在练舞｜如果是有机会你可以看一下我们的这个过程，你就会发现哇，就就很有意"
+      }
+    ]
   },
   "trackBTimeline": {
     "schemaVersion": "jxt-timeline-1.0",
