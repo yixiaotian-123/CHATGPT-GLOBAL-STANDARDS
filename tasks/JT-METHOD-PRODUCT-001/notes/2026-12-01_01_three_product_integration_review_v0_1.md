@@ -19,7 +19,7 @@
 
 - Project-backed：栏目专业方法与嘉宾制作流程V0.1（PROPOSED）、Project Sources索引V0.1（PROPOSED）、JT_Master_Config V0.1.1、人物故事方法V0.1.2及变更说明、程前研究V1.2及来源索引、程前候选方法V0.1、程前任务HANDOFF与阶段记录、JT-METHOD-INTERVIEW-001 V0.2。
 - Library：高端个人名片策划两份原件；一份时长写1–2分钟，另一份写3分钟；两份均记录品牌塑造、价值展示、访谈引流及五个内容模块，审批状态未核实。
-- GitHub private repo：完整读取JT-CAPABILITY-CASE-001人物故事方法V0.1.2、JT_Master_Config V0.1.1、历史共享Skill V0.9、原知识仓库README与资料地图。
+- GitHub private repo：完整读取JT-CAPABILITY-CASE-001人物故事方法V0.1.2和历史共享Skill V0.9；检查JT_Master_Config V0.1.1完整目录结构及相关章节索引；读取原知识仓库README与资料地图。
 - GitHub Task Hub：读取当前main治理文件、PROJECT_REGISTRY、JT-METHOD-INTERVIEW-001 README/R03/V0.2、JT-GUEST-LX-001 README和2026-12-01产品纠偏及Skill覆盖审计记录。
 
 ## 3. 主要审查判断
