@@ -1,15 +1,15 @@
 {
   "gate": {
     "readyForEdit": false,
-    "passedCount": 1,
+    "passedCount": 2,
     "totalCount": 7,
     "factDisciplineHardFailed": false,
     "conditions": [
       {
         "id": "gate-1",
         "label": "原始逐字稿与秒级时间码锚定",
-        "passed": false,
-        "detail": "缺少带 HH:MM:SS 时间码的逐字稿",
+        "passed": true,
+        "detail": "已锚定 333 段采访时间码",
         "isHardBlocker": true
       },
       {
