@@ -17,7 +17,7 @@
 ## 系统边界
 
 - A系统：当前Project Instructions及现有专业方法，保持原样。
-- B系统：PRIVATE仓库`06_挑战者系统/JT-SYSTEM-CHALLENGER-001/`中的独立系统建设包V0.2（系统蓝图、主控Skill、六模块、数据合同、三产品方法、运行手册、Project Instructions、Sources索引、建设验收和视觉导演规程）。
+- B系统：PRIVATE仓库`06_挑战者系统/JT-SYSTEM-CHALLENGER-001/`中的独立系统建设包V0.2（系统蓝图、主控Skill、六模块、数据合同、三产品方法、运行手册、Project Instructions、Sources索引、建设验收、视觉导演规程、采访执行补充和历史Bot迁移矩阵）。
 - 两套系统都由GPT执行；不同工作视角不代表多个独立模型。
 - 本Task不修改旧Bot、Routine、权限、共享Skill V0.9、冻结规范、嘉宾原始档案或其他专业方法Task。
 - 本Task不代表已创建独立软件、已安装自定义GPT/Skill、已部署Project Sources或已具备自动剪辑/发布能力。
@@ -32,11 +32,13 @@ PRIVATE仓库当前建设包：
 - 04_三类内容产品方法模块_V0.2-R1.md
 - 05_系统运行手册与标准模板_V0.1-R1.md
 - 06_ProjectInstructions_挑战者独立项目_V0.1.md
-- 07_ProjectSources来源索引与部署验收_V0.1-R1.md
+- 07_ProjectSources来源索引与部署验收_V0.1-R2.md
 - 08_系统建设验收清单_V0.1.md
 - 09_视觉导演与AI去AI感执行规程_V0.1.md
+- 10_采访策划与现场采集执行补充_V0.1.md
+- 11_历史Bot专业规范向GPT模块迁移矩阵_V0.1.md
 
-PRIVATE挑战者分支HEAD：d10296db03cb9d1db25321845cfd02f4397bef62。Task README Blob：0bfc329b6ef9f94bd827bdb829b29a2678e04c66。系统建设文件、Task README、根README和资料地图均已通过精确路径写后回读；Blob SHA及证据见本Task最新阶段记录。
+PRIVATE挑战者分支HEAD：5b604ce347e718a2171eff0cb242270e220f45e4。PRIVATE Task README Blob：dfaa1df1f23fd9aad7223961979a329e3e7d1d11。系统建设文件、Task README、根README和资料地图均已通过精确路径写后回读；Blob SHA及证据见本Task最新阶段记录。
 
 ## 来源与适用边界
 
@@ -45,17 +47,20 @@ PRIVATE挑战者分支HEAD：d10296db03cb9d1db25321845cfd02f4397bef62。Task REA
 - 栏目采访方法V0.2、程前研究及人物内容结构候选方法仍按PROPOSED使用。
 - 三类内容产品按当前Project要求分别创作；A/B名称为工作性定义，未批准的时长、平台和商业规格不自行补齐。
 - 个人高端名片片方法V1.0为READY_FOR_REVIEW / NOT_FROZEN；用户已确认的2–3分钟弹性时长规则可按其来源使用，其他未确认细节仍需保留状态。
-- 首轮拟用`JT-GUEST-LX-001`现有文字稿作基准；原始MP3尚未逐段回听，测试只代表文字稿条件下的创作对照，不代表可直接公开的最终内容。
+- 当前尚未选择测试嘉宾，未冻结同输入测试包，未执行A/B对照。按用户最新要求，先完成独立Project部署与系统建设验收，再选择测试样本。
 
 ## 最新指针
 
-- 最新增量记录：`notes/2026-12-01_04_private_task_readme_final_readback.md`
+- 最新增量记录：`notes/2026-12-01_05_interview_and_legacy_migration_modules.md`
+- 前序增量记录：`notes/2026-12-01_04_private_task_readme_final_readback.md`
 - 系统建设包记录：`notes/2026-12-01_03_system_build_package_v0.2.md`
 - 前序增量记录：`notes/2026-12-01_02_private_index_and_registry_readback.md`
 - 初始来源审查与创建记录：`notes/2026-12-01_01_challenger_system_mvp_bootstrap.md`
-- 最新阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_02_SYSTEM_PACKAGE_V0.2_BUILD.md`
+- 最新阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_03_INTERVIEW_AND_LEGACY_MIGRATION.md`
+- 前序阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_02_SYSTEM_PACKAGE_V0.2_BUILD.md`
 - 历史阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_01_MVP_BOOTSTRAP.md`
-- 最新交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R02.md`
+- 最新交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R03.md`
+- 前序交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R02.md`
 - 历史交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R01.md`
 
 ## 下一步
