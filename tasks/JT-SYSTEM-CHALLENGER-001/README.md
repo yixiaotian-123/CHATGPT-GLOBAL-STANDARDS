@@ -30,7 +30,7 @@ PRIVATE仓库：
 - `06_挑战者系统/JT-SYSTEM-CHALLENGER-001/02_六大专业模块_V0.1.md`
 - `06_挑战者系统/JT-SYSTEM-CHALLENGER-001/03_AB对决测试协议_V0.1.md`
 
-PRIVATE分支最后提交：`7a6d8893d34a412bb3d45377a2655fd161b9cb31`。四份文件已通过GitHub写后回读，具体Blob SHA见本Task阶段记录。
+PRIVATE挑战者分支当前HEAD：`1431c2d6b55f54d1a4e1c23b4ec30427448bd6d0`。四份核心文件、根README和资料地图均已通过GitHub写后回读；核心文件Blob SHA见本Task阶段记录，导航索引Blob SHA见`notes/2026-12-01_02_private_index_and_registry_readback.md`。
 
 ## 来源与适用边界
 
@@ -43,7 +43,8 @@ PRIVATE分支最后提交：`7a6d8893d34a412bb3d45377a2655fd161b9cb31`。四份�
 
 ## 最新指针
 
-- 增量记录：`notes/2026-12-01_01_challenger_system_mvp_bootstrap.md`
+- 最新增量记录：`notes/2026-12-01_02_private_index_and_registry_readback.md`
+- 初始来源审查与创建记录：`notes/2026-12-01_01_challenger_system_mvp_bootstrap.md`
 - 阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_01_MVP_BOOTSTRAP.md`
 - 交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R01.md`
 
