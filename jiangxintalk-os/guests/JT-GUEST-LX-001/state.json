@@ -4,7 +4,7 @@
   "roleTitle": "非遗骨雕技艺传承人 / 创作者",
   "companyOrBrand": "雷旭骨雕非遗工作室（26 份主分支资产）",
   "industry": "非遗骨雕与传统工艺传承",
-  "workflowStatus": "TRANSCRIPT_ANCHORED",
+  "workflowStatus": "READY_FOR_HANDOFF",
   "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
   "governanceNote": "主分支已沉淀 R01–R08 / Stage 01–08 共 26 份文件；核心锚点锁定为「骨雕 · 非遗 · 传承」，所有具体事实与金句以正式采访逐字稿为准。",
   "updatedAt": "2026-12-01",
@@ -3575,18 +3575,490 @@
       }
     ],
     "soulAnchor": {
-      "trueIdentity": "非遗骨雕技艺传承人",
+      "trueIdentity": "非遗功夫骨雕技艺传承人",
       "coreCraftCarrier": "手工骨雕技艺与非遗器物创作",
-      "heritageOrAuthority": "非物质文化遗产骨雕技艺与手工微雕不可替代门槛",
-      "inheritanceLine": "守住古法骨雕非遗血脉，让老手艺走进当代生活与年轻一代",
-      "memoryPointSentence": "待导入正式采访逐字稿后由阶段 07 实拍定魂引擎自动提炼",
+      "heritageOrAuthority": "基于中医古法与五千年经络智慧，通过非遗骨雕维养人体核心架构的行业稀缺门槛",
+      "inheritanceLine": "外公传授中医医理与草药心法 → 结合现代运动医学与武术发力 → 旨在守护当下人的生命尊严与健康体态",
+      "memoryPointSentence": "功夫骨雕不是粗暴的正骨，它是四两拨千斤的行云流水，是在塑造一个人的健康底色。",
       "mustKeepKeywords": [
         "骨雕",
         "非遗",
-        "传承"
+        "传承",
+        "功夫",
+        "中医",
+        "匠心"
       ]
     },
-    "trackA": [],
+    "trackA": [
+      {
+        "id": "TA-01",
+        "dimensionTag": "技艺核心",
+        "topicDirection": "功夫骨雕：不是简单的正骨，是中医骨相美学",
+        "durationTier": "深度高完播型（120秒）",
+        "title": "功夫骨雕：不是简单的正骨，是中医骨相美学",
+        "platforms": [
+          "WeChatChannels",
+          "Douyin"
+        ],
+        "hookType": "认知反差",
+        "hook3s": "很多人以为骨雕是粗暴的掰骨头，我做的功夫骨雕，其实像练武术一样，是四两拨千斤的行云流水。",
+        "openingBurstQuote": "很多人以为骨雕是粗暴的掰骨头，我做的功夫骨雕，其实像练武术一样，是四两拨千斤的行云流水。",
+        "viralFormulaNote": "通过“粗暴”与“行云流水”的反差建立认知门槛，由浅入深解析中医骨相美学，最终落脚于匠心传承的硬核价值。",
+        "contentIncrement": "展示传统整骨与功夫骨雕在力量运用、经络美学上的本质差异。",
+        "targetDurationSec": 101,
+        "coverText": "正骨还是功夫？非遗骨雕的隐秘真相",
+        "coverVisualGuide": "雷旭进行功夫骨雕技艺展示时的特写，强调手部动作的刚柔并济。",
+        "platformTitles": {
+          "wechatChannels": "功夫骨雕：不是简单的掰骨头，是中医骨相美学",
+          "douyin": "非遗传承人揭秘：为何我用咏春打骨雕？"
+        },
+        "firstHourCommentSop": [
+          "这一套技法里融合了咏春的寸劲吗？",
+          "真正的非遗骨雕，不是靠蛮力，而是靠智慧。",
+          "中医骨相美学，值得更多人看到。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "C01",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:51:21",
+            "outTc": "00:51:57",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "嗯，因为我们讲说功夫骨雕，嗯，它其实是呃身体的骨骼，就像一栋房子的钢筋水泥。它是一个很重要的支架，而我们的内脏，我们的组织是托付在这样的一个框架上的，所以它其实是身体很重要的一个核心。那么在五脉功教给我比较多的运用就是内在，比如说脏腑，嗯啊这一类的这一个就是理念，包括呃思维和方式。",
+            "contextProtectionNote": "需精准截取体现对比的黄金段落，保留真实语感。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C02",
+            "beatRole": "03_真事与技艺展开",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:54:02",
+            "outTc": "00:54:49",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "那这些层面的问题的话，你就需要用到一些呃有爆发力、冲击力、刚柔并济的一些方式。所以后来我就给他融合了中国武术。嗯，对，我们其实用到比较多的部分，比如说咏春，比如说太极。",
+            "contextProtectionNote": "展示技术细节与武术融合的逻辑。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C03",
+            "beatRole": "04_认知反转升维",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "01:55:23",
+            "outTc": "01:56:10",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "所以其实我们做功夫骨雕呢，它有一个部分是有参照到传统的整骨或者正骨技术，但是我们又跟他们不一样的部分是什么？就是我们其实它是一个对骨骼的一个维护，呃，一个维养。好，那就是你看到很多传统的一些整骨和正骨师傅，他其实都是体格很高大的、很壮的，他比较多是力量，就是他用他的力量行。那为什么我们会叫做功夫骨雕？我们比较多的是用的是巧劲。功夫，功夫其实我有讲到说四两拨千斤。",
+            "contextProtectionNote": "明确界定差异化核心价值。",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "01:55:23 - 01:56:10"
+      },
+      {
+        "id": "TA-02",
+        "dimensionTag": "人生抉择",
+        "topicDirection": "被骗几十万、团队解散，我为什么还要坚持？",
+        "durationTier": "中短故事型（90秒）",
+        "title": "被骗几十万、团队解散，我为什么还要坚持？",
+        "platforms": [
+          "WeChatChannels",
+          "Douyin"
+        ],
+        "hookType": "认知反差",
+        "hook3s": "当时信任的朋友为了利益骗走几十万，律师问我：要打官司还是带团队活下去？我选了后者。",
+        "openingBurstQuote": "当时信任的朋友为了利益骗走几十万，律师问我：要打官司还是带团队活下去？我选了后者。",
+        "viralFormulaNote": "通过职场背叛的真实切片，展现创业者在艰难时刻的理性抉择与大局观。",
+        "contentIncrement": "复盘疫情期间的商业危机，以及如何处理信任崩塌后的职业路径选择。",
+        "targetDurationSec": 98,
+        "coverText": "被信任的人骗走几十万，我竟然选了这条路？",
+        "coverVisualGuide": "雷旭沉思时的近景，色调偏冷，展现人物沉稳的状态。",
+        "platformTitles": {
+          "wechatChannels": "创业最难的时刻：朋友骗走几十万，我放弃了报复",
+          "douyin": "被最信任的人背刺，如何绝地求生？"
+        },
+        "firstHourCommentSop": [
+          "心胸决定了未来的路能走多远。",
+          "带团队活下去才是最重要的，官司只会内耗。",
+          "这就是真正的成长，释怀即力量。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "C04",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "03:08:15",
+            "outTc": "03:09:01",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "然后就是我们因为我已经很久不出来社交，比如说我们的门诊要办一些资质啊什么的，我都不大会跟官方打交道。到，然后他就跟我说，他来跟官方打交道，负责就帮我们把这些办下来。然后呢，就经常叫跟跟我们说这个不合格，这个不合格，那个不合格。然后他觉得他他说他要拿钱去打理，他说我跟你要多少钱你就给多少钱。然后呢，不要问我钱花在哪里，就几十万几十万的那种。后来我才发现，他在，嗯，对。",
+            "contextProtectionNote": "此处为精炼复述，确保事实准确，避开具体金额纠纷细节以保护个人隐私。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C05",
+            "beatRole": "03_真事与技艺展开",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "03:08:49",
+            "outTc": "03:09:34",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "所以，但是我当时就跟他决裂，因为我我有很我有证据，其实我也可以跟他扯啊什么什么的。后来律师就问我，律师就问了我一句，律师也是朋友，就问了我一句话：“你要你要确定要打官司吗？对吧？”然后我赚你这笔律师费也没问题啊，他说：“那我当然乐意。”但是他说：“我要告诉你，因为我是朋友，这个就一拖二赖三解决的事儿，你会耗进去很多的心力。”他说没没有钱你怎么办？拿得到吗？",
+            "contextProtectionNote": "突出律师给出的两难选择，增加剧情张力。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C06",
+            "beatRole": "05_金句锤击留口",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "03:09:20",
+            "outTc": "03:09:56",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带着团队往前走。我选择了后者。",
+            "contextProtectionNote": "总结性陈述，升华主题。",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "03:06:37 - 03:07:12"
+      },
+      {
+        "id": "TA-03",
+        "dimensionTag": "性格哲学",
+        "topicDirection": "狮子座的孤独：外表绽放，内心黑洞",
+        "durationTier": "短爆快节奏（50秒）",
+        "title": "狮子座的孤独：外表绽放，内心黑洞",
+        "platforms": [
+          "WeChatChannels",
+          "Douyin"
+        ],
+        "hookType": "认知反差",
+        "hook3s": "大家都以为我很自信活跃，其实我一个人待着的时候，极其孤独，甚至会掉进自我的黑洞。",
+        "openingBurstQuote": "大家都以为我很自信活跃，其实我一个人待着的时候，极其孤独，甚至会掉进自我的黑洞。",
+        "viralFormulaNote": "通过展现创业者光鲜外表下的脆弱与孤独，引发都市人群的深度情感共鸣。",
+        "contentIncrement": "揭示个人成长过程中对自卑感的克服与对内心宁静的追求。",
+        "targetDurationSec": 57,
+        "coverText": "自信的背后，我曾掉进自我的黑洞",
+        "coverVisualGuide": "雷旭在窗边独处时的侧影，光线打在脸上，体现孤独感。",
+        "platformTitles": {
+          "wechatChannels": "外表自信，内心孤独：狮子座的脆弱瞬间",
+          "douyin": "你以为我很强？其实我也emo过。"
+        },
+        "firstHourCommentSop": [
+          "太真实了，真正的强大是接纳自己的孤独。",
+          "每个人都有外人看不到的一面。",
+          "能够从黑洞中走出来的人，才是真正的修行者。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "C07",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:29:31",
+            "outTc": "00:30:10",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "嗯，再透过后面当我慢慢成长的时候，其实我的个性哈，你你会看到我的个性，我其实是一个两极分化。嗯，比如说我在呃跟大家在一块儿的时候，我是很嗨、很放开这样子；但是我一个人的时候，我是极其孤独，就非常非常的孤独。然后我会经常呃会进到黑洞，就自我的黑洞里面。就会有无力感，会有自我否定，呃，就很多这样的时刻，在以往更多。",
+            "contextProtectionNote": "精准截取核心冲突点，展现真实人格。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C08",
+            "beatRole": "04_认知反转升维",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:35:09",
+            "outTc": "00:35:50",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "这个部分其实是让我的身心灵有一个成长，就脱离你原来讲的说那个自卑，啊，那个自我否定，会好很多。我现在也会有时候有宕机的时候，但是我非常迅速我就起来。",
+            "contextProtectionNote": "阐述从自卑到自洽的转化过程。",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "00:29:31 - 00:30:10"
+      },
+      {
+        "id": "TA-04",
+        "dimensionTag": "商业现实与破局认知",
+        "topicDirection": "反驳守旧质疑的商业底色",
+        "durationTier": "中短故事型",
+        "title": "赚快钱还是留住尊严？",
+        "platforms": [
+          "wechatChannels",
+          "douyin"
+        ],
+        "hookType": "认知反差",
+        "hook3s": "有人指着鼻子骂我：守着这家小医馆是不是脑袋进水了？半年就能做成几个小目标，为什么非要在这磨洋工？",
+        "openingBurstQuote": "有人指着鼻子骂我：守着这家小医馆是不是脑袋进水了？",
+        "viralFormulaNote": "采用痛点定锚后直接呈现商业博弈的价值观冲突，通过对所谓“小目标”的否定，展示非遗传承者的冷静抉择。",
+        "contentIncrement": "展示从追求功利到坚持匠心本质的价值沉淀，明确拒绝为了逐利而牺牲品质的商业逻辑。",
+        "targetDurationSec": 123,
+        "coverText": "守着小医馆就是脑袋进水？",
+        "coverVisualGuide": "雷旭在工作室安静雕琢骨雕的近景特写，眼神坚定。",
+        "platformTitles": {
+          "wechatChannels": "雷旭：半年做成几个小目标？我不干。",
+          "douyin": "被嘲笑“脑袋进水”的非遗传承人，雷旭的回应扎心了。"
+        },
+        "firstHourCommentSop": [
+          "做有意义的事，本来就是在这个浮躁社会的一种修行。",
+          "认同，不是所有钱都值得赚。",
+          "慢工出细活，现在的社会太缺这种定力了。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "Clip_04_01",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "01:57:46",
+            "outTc": "01:58:25",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "是，是不是你在这个过程中是不是有一些能看到一些可能来钱更快的一些路？是啊，我就有很多选择，因为我曾经就被人就是指着我的鼻子，就是呃那时候我就是跟他讲说我们可能半年一年我们就可以完成呃。几个小目标，嗯，你为什么要守在这里？你守着这里，你的这样一个小小的一个小医馆，你是不是脑袋进了水？这是真的，有人就指着我的鼻子。",
+            "contextProtectionNote": "直接还原采访原话，不做任何润色。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "Clip_04_02",
+            "beatRole": "03_真事与技艺展开",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:10:49",
+            "outTc": "00:11:27",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "嗯，所以有时候你真的去追求我们讲说匠心，嗯嗯嗯，你想要更快还是你想要更踏实？对，就是这个部分其实它还是会有一些的碰撞和嗯纠结的部分。对，所以所以我们其实是嗯，比如说今年今年我们要再去构建我们呃要做的。要是从源这些部分的一些供应链啊，这些部分它其实需要有一些人，呃来合作的人，它不是我是完全为以逐利为主。",
+            "contextProtectionNote": "呈现追求匠心与供应链构建的现实困难。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "Clip_04_03",
+            "beatRole": "04_认知反转升维",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:12:00",
+            "outTc": "00:12:46",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "对，所以我觉得说我我是想要做一些有意义的事情，比如说我们可以祝福到更多的人，赋予给他们啊，你刚刚讲说。诶，他们可能可以发现这个世界的美，他们可以变得更健康，他们可以嗯就是更加热爱生活。我们想要做这些有意义的事情，但是我们在等待一个志同道合的一个就是呃一些伙伴来参与在这其中。这个是我当时想要当下要去做，对，然后我们也在构建，因为我们我们仍然期待说两三年之后中国的环境。",
+            "contextProtectionNote": "明确商业愿景与合作逻辑。",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "01:57:46 - 01:58:25"
+      },
+      {
+        "id": "TA-05",
+        "dimensionTag": "传承观与人生金句",
+        "topicDirection": "摒弃功利崇拜回归自身",
+        "durationTier": "短爆快节奏",
+        "title": "自己，才是自己最大的贵人",
+        "platforms": [
+          "wechatChannels",
+          "douyin"
+        ],
+        "hookType": "认知反差",
+        "hook3s": "现在的人太想找贵人了，其实说实话，你自己，才是这辈子最大的贵人。",
+        "openingBurstQuote": "现在的人太想找贵人了，其实说实话，你自己，才是这辈子最大的贵人。",
+        "viralFormulaNote": "快节奏切入，直接否定“贵人论”，通过金句引导观众关注个体奋斗的价值。",
+        "contentIncrement": "通过对风水、运气等外部迷信的冷思考，强调对自身、对未知应有的敬畏之心。",
+        "targetDurationSec": 86,
+        "coverText": "你不需要贵人",
+        "coverVisualGuide": "雷旭在工作室安静雕琢的特写，背景虚化。",
+        "platformTitles": {
+          "wechatChannels": "非遗传承人雷旭：别再找贵人了。",
+          "douyin": "雷旭：你是自己这辈子最大的贵人。"
+        },
+        "firstHourCommentSop": [
+          "说得太对了，靠人不如靠己。",
+          "这是我最近听过最清醒的话。",
+          "敬畏之心很重要，脚踏实地才是真。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "Clip_05_01",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:38:10",
+            "outTc": "00:39:03",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "他现在呃走了二十多年，然后他的本业也做得非常好，所以我觉得这句话成了他的一个激励。其实我我听到这里也是很感动。其实我一直认可一句话哦，这句话是什么？就是自己才是自己最大的贵人。嗯，啊，因为我是一直以来都是比较坚定这个信念的。那包括虽然说现在有很多一些呃大师啊之类的东西，但其实啊讲风看什么看什么风水嘛，其实我不是说我去否定这些东西，我不相信这些，不是我对这个世界也好啊，对这个呃对这一切未未知的东西，其实我都是有敬畏之心的。",
+            "contextProtectionNote": "金句输出，不做任何删改。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "Clip_05_02",
+            "beatRole": "05_金句锤击留口",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:40:13",
+            "outTc": "00:40:48",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "国度里面，我们还有很多的可能可以去体会，这个其实很重要，很重要。嗯，不然你看现在很多国外的居士他们都很很那个，对他们想好好的活着啊，好好的吃顿饭、上个班、上个学都是一种奢求。是，对对对对。对我们来讲，其实无非就是怎么活着。啊，怎么更好地活着而已。我们思考的是这个点。对对，嗯。",
+            "contextProtectionNote": "升华人生观。",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "00:38:10 - 00:39:03"
+      },
+      {
+        "id": "TA-06",
+        "dimensionTag": "外行误区与行业打假",
+        "topicDirection": "揭秘中医骨雕的底层原理",
+        "durationTier": "短爆快节奏",
+        "title": "中医是玄学？雷旭揭秘底层原理",
+        "platforms": [
+          "wechatChannels",
+          "douyin"
+        ],
+        "hookType": "真实锐度",
+        "hook3s": "很多人问我，中医骨雕是不是骗人的玄学？其实它就是人体自带的防御修复逻辑，比你想象的科学得多。",
+        "openingBurstQuote": "中医骨雕是不是骗人的玄学？",
+        "viralFormulaNote": "以大众最反感的“骗局”标签为钩子，通过中医与细胞生物学的逻辑论证，实现降维打击式的认知重塑。",
+        "contentIncrement": "通过人体干细胞防御机制解释中医物理刺激的原理，破除“中医即玄学”的无知偏见。",
+        "targetDurationSec": 100,
+        "coverText": "骨雕：骗局还是科学？",
+        "coverVisualGuide": "雷旭演示手法时严谨专注的特写，侧重于肌肉与骨骼原理呈现。",
+        "platformTitles": {
+          "wechatChannels": "雷旭：中医骨雕是不是骗人？",
+          "douyin": "别再说中医是玄学，看雷旭如何拆解身体修复底层逻辑。"
+        },
+        "firstHourCommentSop": [
+          "终于有人讲清楚原理了。",
+          "这就是降维打击。",
+          "科学不仅在于西医的实验室，更在于中医对生命的宏观调控。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "Clip_06_01",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:55:12",
+            "outTc": "00:56:04",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "嗯，那这些东西它有没有什么共同之处？或者它基于是基于什么样的一个原理呢？啊，原理哈，这个很有意思哈，我其实要跟你分享这个。我在讲这个部分的时候非常通俗易懂。我觉得这个也是有一天我突然之间好像一个灵光一闪，我的客人也在问我这个问题说。诶，为什么比如说针灸也好，或者你你刮痧拔罐，为什么你通过这样的方式它会产生功效呢？其实我们就简单来讲，比如说我们通过针灸或者刮痧拔罐在这个部分进行一个刺激，或者你甚至点按穴位好不好？",
+            "contextProtectionNote": "由大众质疑切入，逻辑引出。",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "Clip_06_02",
+            "beatRole": "04_认知反转升维",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:56:49",
+            "outTc": "00:57:39",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "性的一个一个印被印记了，就是你被攻击了，它有一个印记性的一个反应的时候呢，我们人体里面还有储存的干细胞，它就会分裂，它就会快速分裂。哎呀，我要造就新的军队，赶紧要去防御，这个是一个对抗。那还有同时你的细胞里面你会存在有一些是哎老老的细胞，它已经是老弱病残，哎淘汰掉。好，然后还有一些是它想沉睡的懒洋洋不想干活的，哎起来干活。他就开始带动这个军队全身做一次循环，就是为了来对抗这个地方的入侵，很神奇。",
+            "contextProtectionNote": "以专业视角进行通俗降维解读。",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "00:54:38 - 00:55:20"
+      },
+      {
+        "id": "TA-07",
+        "dimensionTag": "conflict",
+        "topicDirection": "面对背叛与纠缠的商业抉择",
+        "durationTier": "中短故事型",
+        "title": "雷旭｜面对至交好友的欺诈与背叛，我为何选择放手？",
+        "platforms": [
+          "wechatChannels",
+          "douyin"
+        ],
+        "hookType": "真实锐度",
+        "hook3s": "我最信任的朋友，利用十几年的同事关系，从我这里骗走了几十万。",
+        "openingBurstQuote": "我最信任的朋友，利用十几年的同事关系，从我这里骗走了几十万。",
+        "viralFormulaNote": "采用叙事倒装法：以“被熟人背叛的几十万代价”作为切入，揭示作为匠人面对商业阴暗面的生存法则——不是每一次伤害都必须以牙还牙，清醒的止损有时是最高级的修行。",
+        "contentIncrement": "揭示创业者面对商业欺诈时的真实心理与决策过程，对比“法律诉讼的纠缠消耗”与“团队前行的核心目标”，展示雷旭超越情绪的理性边界。",
+        "targetDurationSec": 106,
+        "coverText": "被信任的合伙人骗走几十万，我为何没打官司？",
+        "coverVisualGuide": "雷旭坐在工作台前的近景，眼神笃定，左侧叠加暗色调的文字排版，强调“止损”与“修行”的字样。",
+        "platformTitles": {
+          "wechatChannels": "创业避坑：当最信任的人用信任作为筹码，你该报复还是止损？",
+          "douyin": "创业十年踩过的最大坑：信任是如何被消耗殆尽的。"
+        },
+        "firstHourCommentSop": [
+          "你会为了争一口气，去消耗自己核心的团队时间吗？",
+          "止损是一种比赚钱更难习得的商业能力。",
+          "被骗后选择释怀，这是懦弱还是格局？"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "C7-01",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "03:06:37",
+            "outTc": "03:07:12",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "我曾经让我在疫情期间，我们出来，呃，出来建立我们自己的这个门诊的时候，我也被人骗了。我最好的也不叫最好的，就是，嗯，当时我最信任的朋友，十几年的老同事，可能他基于他自己的需求吧，就我也我也被伤害。但是后面就是我面临一个选择，我要。我要继续跟他去纠纠纠缠呢，还是我要带着团队往前走？",
+            "contextProtectionNote": "直接从核心冲突切入，不拖泥带水",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C7-02",
+            "beatRole": "03_真事与技艺展开",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "03:08:15",
+            "outTc": "03:09:01",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "然后就是我们因为我已经很久不出来社交，比如说我们的门诊要办一些资质啊什么的，我都不大会跟官方打交道。到，然后他就跟我说，他来跟官方打交道，负责就帮我们把这些办下来。然后呢，就经常叫跟跟我们说这个不合格，这个不合格，那个不合格。然后他觉得他他说他要拿钱去打理，他说我跟你要多少钱你就给多少钱。然后呢，不要问我钱花在哪里，就几十万几十万的那种。后来我才发现，他在，嗯，对。",
+            "contextProtectionNote": "描述欺诈过程的具体方式，体现行业信息差导致的核心风险",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C7-03",
+            "beatRole": "04_认知反转升维",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "03:09:20",
+            "outTc": "03:09:56",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "然后，所以他就说你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带着团队往前走。我选择了后者，就是这样。就疫情呢，就是最嗯那个时候蛮难的时候，你还就经历了这些，然后又又面临。基金会的撤离，所以我当时踩了好几个坑。",
+            "contextProtectionNote": "给出决定性的商业选择，不卖惨，突出选择的果断",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "03:06:37 - 03:07:12"
+      },
+      {
+        "id": "TA-08",
+        "dimensionTag": "mindset",
+        "topicDirection": "关于匠人与功利的犀利反思",
+        "durationTier": "短爆快节奏",
+        "title": "雷旭｜为什么说在这个时代，想要赚快钱的人最痛苦？",
+        "platforms": [
+          "wechatChannels",
+          "douyin"
+        ],
+        "hookType": "认知反差",
+        "hook3s": "一个人如果把所有的精力都放在赚钱上，他注定会活在巨大的焦虑里。",
+        "openingBurstQuote": "一个人如果把所有的精力都放在赚钱上，他注定会活在巨大的焦虑里。",
+        "viralFormulaNote": "利用“赚快钱 vs 价值沉淀”的反差观点，直接戳中当下中年职场人群的焦虑痛点。通过对“赚钱目的”的本质追问，实现认知升维。",
+        "contentIncrement": "打破追求名利的创业幻象，强调在时代洪流中，沉淀下的一份匠心与对身体规律的遵循，才是成年人的长久之道。",
+        "targetDurationSec": 77,
+        "coverText": "为什么说越想赚钱的人，活得越痛苦？",
+        "coverVisualGuide": "雷旭专注雕刻技艺的特写画面，结合冷暖色调对比，暗示匠人内心的平静与外界浮躁的对抗。",
+        "platformTitles": {
+          "wechatChannels": "关于赚钱的真相：当你把欲望作为终点，你已经输了。",
+          "douyin": "不要为了赚快钱，透支你的生命底线。"
+        },
+        "firstHourCommentSop": [
+          "道理都懂，但生存压力下该如何平衡？",
+          "“被爱激励”听起来鸡汤，但在极致的混乱中确实是唯一的锚点。",
+          "认可这种极简的生活价值观。"
+        ],
+        "clips": [
+          {
+            "clipCandidateId": "C8-01",
+            "beatRole": "01_爆点倒装开场",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "01:09:12",
+            "outTc": "01:10:00",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "我觉得赚钱，特别是我们七零八零的人。比较深的被这个执念所捆绑也好，或者怎么样，就是大大多数人都觉得说我们的目的就是赚钱，呃你要有更好的生活，那多好算好。所以觉得那你为什么不把所有的精力放到赚钱上？嗯嗯，然后还有人会跟我讲说你能做多少，这个世界有那么多人在苦难当中，你能做多少，你能救多少人？",
+            "contextProtectionNote": "将赚钱与人生目标挂钩，引发观众共鸣与争议",
+            "decision": "KEEP"
+          },
+          {
+            "clipCandidateId": "C8-02",
+            "beatRole": "05_金句锤击留口",
+            "sourceAssetId": "SRC-001-01",
+            "inTc": "00:14:17",
+            "outTc": "00:15:01",
+            "cameraAngleHint": "A机中景",
+            "verbatimQuote": "我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不要做了。嗯，就是可能对于我们手艺人来说，我们当下可能我们只是自给自足，我们也能够过得就是很自洽。嗯，当然你就不要有太大的想法嘛，想法对。但如果你想要做，那么我们为什么不把它做得更有价值一些呢？对，这个就是我的想法，这样。嗯，要的越多越痛苦。是，我我还是想想说踏实一点哈。",
+            "contextProtectionNote": "最终回归个人匠心原则，收束全片，给观众留下深思空间",
+            "decision": "KEEP"
+          }
+        ],
+        "openingBurstTc": "01:09:12 - 01:10:00"
+      }
+    ],
     "trackB": {
       "archetype": "CRAFTSMAN_SPIRIT",
       "outroMode": "FLAGSHIP_CHANNEL",
@@ -3613,7 +4085,685 @@
       "factDisciplineScore": 4,
       "riskClearance": "PENDING_REDLINES",
       "decisionNote": "需先将筹备包对齐至 V1.2 再进场拍摄。"
-    }
+    },
+    "postReviewNotes": {
+      "hypothesisVsReality": "拍前预设其为纯粹的骨雕技术类传承人，实拍发现其职业跨度极大，曾经历民营医疗管理、家庭疗愈、公益组织营救及疫情期间团队崩塌的极度动荡，其实质核心驱动力为“被爱激励”的生命救赎观。",
+      "declarationShiftNote": "从最初试图隐藏商业化纠葛与人际冲突，转变为坦诚面对被骗经历与团队优化阵痛，更加强调作为女性传承人在刚柔并济下的生存智慧。",
+      "targetedFollowupAssets": [
+        "早期整理外公留下的医书与古籍特写",
+        "实拍功夫骨雕过程中的咏春/太极发力细节（手部特写）",
+        "公益Logo来源的82岁老人照片复刻翻拍",
+        "目前骨雕工作室内整理有序的器械与静谧空间环境"
+      ]
+    },
+    "trackARoadmap": [
+      {
+        "slotIndex": 1,
+        "dimensionTag": "核心技艺与非遗真相",
+        "durationTier": "深度高完播型（120秒）",
+        "title": "功夫骨雕：不是简单的正骨，是中医骨相美学",
+        "topicDirection": "阐述功夫骨雕如何融合咏春寸劲与中医经络，展示非遗技艺的硬核门槛。",
+        "hookType": "结果前置/反常识反转",
+        "coldOpenBurstIdea": "很多人以为骨雕是粗暴的掰骨头，我做的功夫骨雕，其实像练武术一样，是四两拨千斤的行云流水。",
+        "targetSegmentRangeHint": "SEG-090-098"
+      },
+      {
+        "slotIndex": 2,
+        "dimensionTag": "人生转折与代价抉择",
+        "durationTier": "中短故事型（90秒）",
+        "title": "被骗几十万、团队解散，我为什么还要坚持？",
+        "topicDirection": "讲述创业低谷期的惨痛遭遇及在职业道德与商业利益间的抉择。",
+        "hookType": "现场切入/动作冲突",
+        "coldOpenBurstIdea": "当时信任的朋友为了利益骗走几十万，律师问我：要打官司还是带团队活下去？我选了后者。",
+        "targetSegmentRangeHint": "SEG-326-328"
+      },
+      {
+        "slotIndex": 3,
+        "dimensionTag": "反差人格与生活哲学",
+        "durationTier": "短爆快节奏（50秒）",
+        "title": "狮子座的孤独：外表绽放，内心黑洞",
+        "topicDirection": "展现雷旭在外人眼中的自信与独处时的孤独，探讨真实生命状态。",
+        "hookType": "认知反差/身份错位",
+        "coldOpenBurstIdea": "大家都以为我很自信活跃，其实我一个人待着的时候，极其孤独，甚至会掉进自我的黑洞。",
+        "targetSegmentRangeHint": "SEG-054-060"
+      },
+      {
+        "slotIndex": 4,
+        "dimensionTag": "商业现实与破局认知",
+        "durationTier": "中短故事型（80秒）",
+        "title": "赚快钱还是留住尊严？",
+        "topicDirection": "反驳那些指责她守着小店是“脑袋进水”的商业逻辑。",
+        "hookType": "结果前置/反常识反转",
+        "coldOpenBurstIdea": "有人指着鼻子骂我：守着这家小医馆是不是脑袋进水了？半年就能做成几个小目标，为什么非要在这磨洋工？",
+        "targetSegmentRangeHint": "SEG-205-208"
+      },
+      {
+        "slotIndex": 5,
+        "dimensionTag": "传承观与人生金句",
+        "durationTier": "短爆快节奏（45秒）",
+        "title": "自己，才是自己最大的贵人",
+        "topicDirection": "升华人生观，强调无论外界风雨，唯有脚踏实地才是传承的核心。",
+        "hookType": "人格立场/锋利判断",
+        "coldOpenBurstIdea": "现在的人太想找贵人了，其实说实话，你自己，才是自己这辈子最大的贵人。",
+        "targetSegmentRangeHint": "SEG-069-072"
+      },
+      {
+        "slotIndex": 6,
+        "dimensionTag": "维度6｜外行误区与行业打假",
+        "durationTier": "短爆快节奏（40–60秒）",
+        "title": "雷旭｜外行误区与行业打假",
+        "topicDirection": "直接戳破大众对这个行业最大的偏见或消费误区，40秒一击即中",
+        "hookType": "真实锐度",
+        "coldOpenBurstIdea": "直接把最有冲突感的一句真话倒装放在前5秒",
+        "targetSegmentRangeHint": "全篇未重复区段"
+      },
+      {
+        "slotIndex": 7,
+        "dimensionTag": "维度7｜客户或徒弟的真实冲突故事",
+        "durationTier": "中短故事型（60–110秒）",
+        "title": "雷旭｜客户或徒弟的真实冲突故事",
+        "topicDirection": "围绕一个具体人物交锋细节，讲透做人做事的边界与标准",
+        "hookType": "真实锐度",
+        "coldOpenBurstIdea": "直接把最有冲突感的一句真话倒装放在前5秒",
+        "targetSegmentRangeHint": "全篇未重复区段"
+      },
+      {
+        "slotIndex": 8,
+        "dimensionTag": "维度8｜犀利反常识快问金句",
+        "durationTier": "短爆快节奏（40–60秒）",
+        "title": "雷旭｜犀利反常识快问金句",
+        "topicDirection": "提炼嘉宾最具棱角的反常识观点，短平快引爆评论区讨论",
+        "hookType": "真实锐度",
+        "coldOpenBurstIdea": "直接把最有冲突感的一句真话倒装放在前5秒",
+        "targetSegmentRangeHint": "全篇未重复区段"
+      }
+    ],
+    "generationHistory": [
+      {
+        "id": "HIST-1796124623935-new",
+        "createdAt": "2026-12-01 11:30:23",
+        "scope": "TRACK_A",
+        "label": "第 1 版 · 轨道A 账号片（8条）",
+        "summary": "账号流量片 8 条：《功夫骨雕：不是简单的正骨，是中医骨相美学》 / 《被骗几十万、团队解散，我为什么还要坚持？》 / 《狮子座的孤独：外表绽放，内心黑洞》 等",
+        "soulAnchor": {
+          "trueIdentity": "非遗功夫骨雕技艺传承人",
+          "coreCraftCarrier": "手工骨雕技艺与非遗器物创作",
+          "heritageOrAuthority": "基于中医古法与五千年经络智慧，通过非遗骨雕维养人体核心架构的行业稀缺门槛",
+          "inheritanceLine": "外公传授中医医理与草药心法 → 结合现代运动医学与武术发力 → 旨在守护当下人的生命尊严与健康体态",
+          "memoryPointSentence": "功夫骨雕不是粗暴的正骨，它是四两拨千斤的行云流水，是在塑造一个人的健康底色。",
+          "mustKeepKeywords": [
+            "骨雕",
+            "非遗",
+            "传承",
+            "功夫",
+            "中医",
+            "匠心"
+          ]
+        },
+        "postReviewNotes": {
+          "hypothesisVsReality": "拍前预设其为纯粹的骨雕技术类传承人，实拍发现其职业跨度极大，曾经历民营医疗管理、家庭疗愈、公益组织营救及疫情期间团队崩塌的极度动荡，其实质核心驱动力为“被爱激励”的生命救赎观。",
+          "declarationShiftNote": "从最初试图隐藏商业化纠葛与人际冲突，转变为坦诚面对被骗经历与团队优化阵痛，更加强调作为女性传承人在刚柔并济下的生存智慧。",
+          "targetedFollowupAssets": [
+            "早期整理外公留下的医书与古籍特写",
+            "实拍功夫骨雕过程中的咏春/太极发力细节（手部特写）",
+            "公益Logo来源的82岁老人照片复刻翻拍",
+            "目前骨雕工作室内整理有序的器械与静谧空间环境"
+          ]
+        },
+        "trackA": [
+          {
+            "id": "TA-01",
+            "dimensionTag": "技艺核心",
+            "topicDirection": "功夫骨雕：不是简单的正骨，是中医骨相美学",
+            "durationTier": "深度高完播型（120秒）",
+            "title": "功夫骨雕：不是简单的正骨，是中医骨相美学",
+            "platforms": [
+              "WeChatChannels",
+              "Douyin"
+            ],
+            "hookType": "认知反差",
+            "hook3s": "很多人以为骨雕是粗暴的掰骨头，我做的功夫骨雕，其实像练武术一样，是四两拨千斤的行云流水。",
+            "openingBurstQuote": "很多人以为骨雕是粗暴的掰骨头，我做的功夫骨雕，其实像练武术一样，是四两拨千斤的行云流水。",
+            "viralFormulaNote": "通过“粗暴”与“行云流水”的反差建立认知门槛，由浅入深解析中医骨相美学，最终落脚于匠心传承的硬核价值。",
+            "contentIncrement": "展示传统整骨与功夫骨雕在力量运用、经络美学上的本质差异。",
+            "targetDurationSec": 101,
+            "coverText": "正骨还是功夫？非遗骨雕的隐秘真相",
+            "coverVisualGuide": "雷旭进行功夫骨雕技艺展示时的特写，强调手部动作的刚柔并济。",
+            "platformTitles": {
+              "wechatChannels": "功夫骨雕：不是简单的掰骨头，是中医骨相美学",
+              "douyin": "非遗传承人揭秘：为何我用咏春打骨雕？"
+            },
+            "firstHourCommentSop": [
+              "这一套技法里融合了咏春的寸劲吗？",
+              "真正的非遗骨雕，不是靠蛮力，而是靠智慧。",
+              "中医骨相美学，值得更多人看到。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "C01",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:51:21",
+                "outTc": "00:51:57",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "嗯，因为我们讲说功夫骨雕，嗯，它其实是呃身体的骨骼，就像一栋房子的钢筋水泥。它是一个很重要的支架，而我们的内脏，我们的组织是托付在这样的一个框架上的，所以它其实是身体很重要的一个核心。那么在五脉功教给我比较多的运用就是内在，比如说脏腑，嗯啊这一类的这一个就是理念，包括呃思维和方式。",
+                "contextProtectionNote": "需精准截取体现对比的黄金段落，保留真实语感。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C02",
+                "beatRole": "03_真事与技艺展开",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:54:02",
+                "outTc": "00:54:49",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "那这些层面的问题的话，你就需要用到一些呃有爆发力、冲击力、刚柔并济的一些方式。所以后来我就给他融合了中国武术。嗯，对，我们其实用到比较多的部分，比如说咏春，比如说太极。",
+                "contextProtectionNote": "展示技术细节与武术融合的逻辑。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C03",
+                "beatRole": "04_认知反转升维",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "01:55:23",
+                "outTc": "01:56:10",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "所以其实我们做功夫骨雕呢，它有一个部分是有参照到传统的整骨或者正骨技术，但是我们又跟他们不一样的部分是什么？就是我们其实它是一个对骨骼的一个维护，呃，一个维养。好，那就是你看到很多传统的一些整骨和正骨师傅，他其实都是体格很高大的、很壮的，他比较多是力量，就是他用他的力量行。那为什么我们会叫做功夫骨雕？我们比较多的是用的是巧劲。功夫，功夫其实我有讲到说四两拨千斤。",
+                "contextProtectionNote": "明确界定差异化核心价值。",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "01:55:23 - 01:56:10"
+          },
+          {
+            "id": "TA-02",
+            "dimensionTag": "人生抉择",
+            "topicDirection": "被骗几十万、团队解散，我为什么还要坚持？",
+            "durationTier": "中短故事型（90秒）",
+            "title": "被骗几十万、团队解散，我为什么还要坚持？",
+            "platforms": [
+              "WeChatChannels",
+              "Douyin"
+            ],
+            "hookType": "认知反差",
+            "hook3s": "当时信任的朋友为了利益骗走几十万，律师问我：要打官司还是带团队活下去？我选了后者。",
+            "openingBurstQuote": "当时信任的朋友为了利益骗走几十万，律师问我：要打官司还是带团队活下去？我选了后者。",
+            "viralFormulaNote": "通过职场背叛的真实切片，展现创业者在艰难时刻的理性抉择与大局观。",
+            "contentIncrement": "复盘疫情期间的商业危机，以及如何处理信任崩塌后的职业路径选择。",
+            "targetDurationSec": 98,
+            "coverText": "被信任的人骗走几十万，我竟然选了这条路？",
+            "coverVisualGuide": "雷旭沉思时的近景，色调偏冷，展现人物沉稳的状态。",
+            "platformTitles": {
+              "wechatChannels": "创业最难的时刻：朋友骗走几十万，我放弃了报复",
+              "douyin": "被最信任的人背刺，如何绝地求生？"
+            },
+            "firstHourCommentSop": [
+              "心胸决定了未来的路能走多远。",
+              "带团队活下去才是最重要的，官司只会内耗。",
+              "这就是真正的成长，释怀即力量。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "C04",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "03:08:15",
+                "outTc": "03:09:01",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "然后就是我们因为我已经很久不出来社交，比如说我们的门诊要办一些资质啊什么的，我都不大会跟官方打交道。到，然后他就跟我说，他来跟官方打交道，负责就帮我们把这些办下来。然后呢，就经常叫跟跟我们说这个不合格，这个不合格，那个不合格。然后他觉得他他说他要拿钱去打理，他说我跟你要多少钱你就给多少钱。然后呢，不要问我钱花在哪里，就几十万几十万的那种。后来我才发现，他在，嗯，对。",
+                "contextProtectionNote": "此处为精炼复述，确保事实准确，避开具体金额纠纷细节以保护个人隐私。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C05",
+                "beatRole": "03_真事与技艺展开",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "03:08:49",
+                "outTc": "03:09:34",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "所以，但是我当时就跟他决裂，因为我我有很我有证据，其实我也可以跟他扯啊什么什么的。后来律师就问我，律师就问了我一句，律师也是朋友，就问了我一句话：“你要你要确定要打官司吗？对吧？”然后我赚你这笔律师费也没问题啊，他说：“那我当然乐意。”但是他说：“我要告诉你，因为我是朋友，这个就一拖二赖三解决的事儿，你会耗进去很多的心力。”他说没没有钱你怎么办？拿得到吗？",
+                "contextProtectionNote": "突出律师给出的两难选择，增加剧情张力。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C06",
+                "beatRole": "05_金句锤击留口",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "03:09:20",
+                "outTc": "03:09:56",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带着团队往前走。我选择了后者。",
+                "contextProtectionNote": "总结性陈述，升华主题。",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "03:06:37 - 03:07:12"
+          },
+          {
+            "id": "TA-03",
+            "dimensionTag": "性格哲学",
+            "topicDirection": "狮子座的孤独：外表绽放，内心黑洞",
+            "durationTier": "短爆快节奏（50秒）",
+            "title": "狮子座的孤独：外表绽放，内心黑洞",
+            "platforms": [
+              "WeChatChannels",
+              "Douyin"
+            ],
+            "hookType": "认知反差",
+            "hook3s": "大家都以为我很自信活跃，其实我一个人待着的时候，极其孤独，甚至会掉进自我的黑洞。",
+            "openingBurstQuote": "大家都以为我很自信活跃，其实我一个人待着的时候，极其孤独，甚至会掉进自我的黑洞。",
+            "viralFormulaNote": "通过展现创业者光鲜外表下的脆弱与孤独，引发都市人群的深度情感共鸣。",
+            "contentIncrement": "揭示个人成长过程中对自卑感的克服与对内心宁静的追求。",
+            "targetDurationSec": 57,
+            "coverText": "自信的背后，我曾掉进自我的黑洞",
+            "coverVisualGuide": "雷旭在窗边独处时的侧影，光线打在脸上，体现孤独感。",
+            "platformTitles": {
+              "wechatChannels": "外表自信，内心孤独：狮子座的脆弱瞬间",
+              "douyin": "你以为我很强？其实我也emo过。"
+            },
+            "firstHourCommentSop": [
+              "太真实了，真正的强大是接纳自己的孤独。",
+              "每个人都有外人看不到的一面。",
+              "能够从黑洞中走出来的人，才是真正的修行者。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "C07",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:29:31",
+                "outTc": "00:30:10",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "嗯，再透过后面当我慢慢成长的时候，其实我的个性哈，你你会看到我的个性，我其实是一个两极分化。嗯，比如说我在呃跟大家在一块儿的时候，我是很嗨、很放开这样子；但是我一个人的时候，我是极其孤独，就非常非常的孤独。然后我会经常呃会进到黑洞，就自我的黑洞里面。就会有无力感，会有自我否定，呃，就很多这样的时刻，在以往更多。",
+                "contextProtectionNote": "精准截取核心冲突点，展现真实人格。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C08",
+                "beatRole": "04_认知反转升维",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:35:09",
+                "outTc": "00:35:50",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "这个部分其实是让我的身心灵有一个成长，就脱离你原来讲的说那个自卑，啊，那个自我否定，会好很多。我现在也会有时候有宕机的时候，但是我非常迅速我就起来。",
+                "contextProtectionNote": "阐述从自卑到自洽的转化过程。",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "00:29:31 - 00:30:10"
+          },
+          {
+            "id": "TA-04",
+            "dimensionTag": "商业现实与破局认知",
+            "topicDirection": "反驳守旧质疑的商业底色",
+            "durationTier": "中短故事型",
+            "title": "赚快钱还是留住尊严？",
+            "platforms": [
+              "wechatChannels",
+              "douyin"
+            ],
+            "hookType": "认知反差",
+            "hook3s": "有人指着鼻子骂我：守着这家小医馆是不是脑袋进水了？半年就能做成几个小目标，为什么非要在这磨洋工？",
+            "openingBurstQuote": "有人指着鼻子骂我：守着这家小医馆是不是脑袋进水了？",
+            "viralFormulaNote": "采用痛点定锚后直接呈现商业博弈的价值观冲突，通过对所谓“小目标”的否定，展示非遗传承者的冷静抉择。",
+            "contentIncrement": "展示从追求功利到坚持匠心本质的价值沉淀，明确拒绝为了逐利而牺牲品质的商业逻辑。",
+            "targetDurationSec": 123,
+            "coverText": "守着小医馆就是脑袋进水？",
+            "coverVisualGuide": "雷旭在工作室安静雕琢骨雕的近景特写，眼神坚定。",
+            "platformTitles": {
+              "wechatChannels": "雷旭：半年做成几个小目标？我不干。",
+              "douyin": "被嘲笑“脑袋进水”的非遗传承人，雷旭的回应扎心了。"
+            },
+            "firstHourCommentSop": [
+              "做有意义的事，本来就是在这个浮躁社会的一种修行。",
+              "认同，不是所有钱都值得赚。",
+              "慢工出细活，现在的社会太缺这种定力了。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "Clip_04_01",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "01:57:46",
+                "outTc": "01:58:25",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "是，是不是你在这个过程中是不是有一些能看到一些可能来钱更快的一些路？是啊，我就有很多选择，因为我曾经就被人就是指着我的鼻子，就是呃那时候我就是跟他讲说我们可能半年一年我们就可以完成呃。几个小目标，嗯，你为什么要守在这里？你守着这里，你的这样一个小小的一个小医馆，你是不是脑袋进了水？这是真的，有人就指着我的鼻子。",
+                "contextProtectionNote": "直接还原采访原话，不做任何润色。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "Clip_04_02",
+                "beatRole": "03_真事与技艺展开",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:10:49",
+                "outTc": "00:11:27",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "嗯，所以有时候你真的去追求我们讲说匠心，嗯嗯嗯，你想要更快还是你想要更踏实？对，就是这个部分其实它还是会有一些的碰撞和嗯纠结的部分。对，所以所以我们其实是嗯，比如说今年今年我们要再去构建我们呃要做的。要是从源这些部分的一些供应链啊，这些部分它其实需要有一些人，呃来合作的人，它不是我是完全为以逐利为主。",
+                "contextProtectionNote": "呈现追求匠心与供应链构建的现实困难。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "Clip_04_03",
+                "beatRole": "04_认知反转升维",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:12:00",
+                "outTc": "00:12:46",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "对，所以我觉得说我我是想要做一些有意义的事情，比如说我们可以祝福到更多的人，赋予给他们啊，你刚刚讲说。诶，他们可能可以发现这个世界的美，他们可以变得更健康，他们可以嗯就是更加热爱生活。我们想要做这些有意义的事情，但是我们在等待一个志同道合的一个就是呃一些伙伴来参与在这其中。这个是我当时想要当下要去做，对，然后我们也在构建，因为我们我们仍然期待说两三年之后中国的环境。",
+                "contextProtectionNote": "明确商业愿景与合作逻辑。",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "01:57:46 - 01:58:25"
+          },
+          {
+            "id": "TA-05",
+            "dimensionTag": "传承观与人生金句",
+            "topicDirection": "摒弃功利崇拜回归自身",
+            "durationTier": "短爆快节奏",
+            "title": "自己，才是自己最大的贵人",
+            "platforms": [
+              "wechatChannels",
+              "douyin"
+            ],
+            "hookType": "认知反差",
+            "hook3s": "现在的人太想找贵人了，其实说实话，你自己，才是这辈子最大的贵人。",
+            "openingBurstQuote": "现在的人太想找贵人了，其实说实话，你自己，才是这辈子最大的贵人。",
+            "viralFormulaNote": "快节奏切入，直接否定“贵人论”，通过金句引导观众关注个体奋斗的价值。",
+            "contentIncrement": "通过对风水、运气等外部迷信的冷思考，强调对自身、对未知应有的敬畏之心。",
+            "targetDurationSec": 86,
+            "coverText": "你不需要贵人",
+            "coverVisualGuide": "雷旭在工作室安静雕琢的特写，背景虚化。",
+            "platformTitles": {
+              "wechatChannels": "非遗传承人雷旭：别再找贵人了。",
+              "douyin": "雷旭：你是自己这辈子最大的贵人。"
+            },
+            "firstHourCommentSop": [
+              "说得太对了，靠人不如靠己。",
+              "这是我最近听过最清醒的话。",
+              "敬畏之心很重要，脚踏实地才是真。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "Clip_05_01",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:38:10",
+                "outTc": "00:39:03",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "他现在呃走了二十多年，然后他的本业也做得非常好，所以我觉得这句话成了他的一个激励。其实我我听到这里也是很感动。其实我一直认可一句话哦，这句话是什么？就是自己才是自己最大的贵人。嗯，啊，因为我是一直以来都是比较坚定这个信念的。那包括虽然说现在有很多一些呃大师啊之类的东西，但其实啊讲风看什么看什么风水嘛，其实我不是说我去否定这些东西，我不相信这些，不是我对这个世界也好啊，对这个呃对这一切未未知的东西，其实我都是有敬畏之心的。",
+                "contextProtectionNote": "金句输出，不做任何删改。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "Clip_05_02",
+                "beatRole": "05_金句锤击留口",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:40:13",
+                "outTc": "00:40:48",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "国度里面，我们还有很多的可能可以去体会，这个其实很重要，很重要。嗯，不然你看现在很多国外的居士他们都很很那个，对他们想好好的活着啊，好好的吃顿饭、上个班、上个学都是一种奢求。是，对对对对。对我们来讲，其实无非就是怎么活着。啊，怎么更好地活着而已。我们思考的是这个点。对对，嗯。",
+                "contextProtectionNote": "升华人生观。",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "00:38:10 - 00:39:03"
+          },
+          {
+            "id": "TA-06",
+            "dimensionTag": "外行误区与行业打假",
+            "topicDirection": "揭秘中医骨雕的底层原理",
+            "durationTier": "短爆快节奏",
+            "title": "中医是玄学？雷旭揭秘底层原理",
+            "platforms": [
+              "wechatChannels",
+              "douyin"
+            ],
+            "hookType": "真实锐度",
+            "hook3s": "很多人问我，中医骨雕是不是骗人的玄学？其实它就是人体自带的防御修复逻辑，比你想象的科学得多。",
+            "openingBurstQuote": "中医骨雕是不是骗人的玄学？",
+            "viralFormulaNote": "以大众最反感的“骗局”标签为钩子，通过中医与细胞生物学的逻辑论证，实现降维打击式的认知重塑。",
+            "contentIncrement": "通过人体干细胞防御机制解释中医物理刺激的原理，破除“中医即玄学”的无知偏见。",
+            "targetDurationSec": 100,
+            "coverText": "骨雕：骗局还是科学？",
+            "coverVisualGuide": "雷旭演示手法时严谨专注的特写，侧重于肌肉与骨骼原理呈现。",
+            "platformTitles": {
+              "wechatChannels": "雷旭：中医骨雕是不是骗人？",
+              "douyin": "别再说中医是玄学，看雷旭如何拆解身体修复底层逻辑。"
+            },
+            "firstHourCommentSop": [
+              "终于有人讲清楚原理了。",
+              "这就是降维打击。",
+              "科学不仅在于西医的实验室，更在于中医对生命的宏观调控。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "Clip_06_01",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:55:12",
+                "outTc": "00:56:04",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "嗯，那这些东西它有没有什么共同之处？或者它基于是基于什么样的一个原理呢？啊，原理哈，这个很有意思哈，我其实要跟你分享这个。我在讲这个部分的时候非常通俗易懂。我觉得这个也是有一天我突然之间好像一个灵光一闪，我的客人也在问我这个问题说。诶，为什么比如说针灸也好，或者你你刮痧拔罐，为什么你通过这样的方式它会产生功效呢？其实我们就简单来讲，比如说我们通过针灸或者刮痧拔罐在这个部分进行一个刺激，或者你甚至点按穴位好不好？",
+                "contextProtectionNote": "由大众质疑切入，逻辑引出。",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "Clip_06_02",
+                "beatRole": "04_认知反转升维",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:56:49",
+                "outTc": "00:57:39",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "性的一个一个印被印记了，就是你被攻击了，它有一个印记性的一个反应的时候呢，我们人体里面还有储存的干细胞，它就会分裂，它就会快速分裂。哎呀，我要造就新的军队，赶紧要去防御，这个是一个对抗。那还有同时你的细胞里面你会存在有一些是哎老老的细胞，它已经是老弱病残，哎淘汰掉。好，然后还有一些是它想沉睡的懒洋洋不想干活的，哎起来干活。他就开始带动这个军队全身做一次循环，就是为了来对抗这个地方的入侵，很神奇。",
+                "contextProtectionNote": "以专业视角进行通俗降维解读。",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "00:54:38 - 00:55:20"
+          },
+          {
+            "id": "TA-07",
+            "dimensionTag": "conflict",
+            "topicDirection": "面对背叛与纠缠的商业抉择",
+            "durationTier": "中短故事型",
+            "title": "雷旭｜面对至交好友的欺诈与背叛，我为何选择放手？",
+            "platforms": [
+              "wechatChannels",
+              "douyin"
+            ],
+            "hookType": "真实锐度",
+            "hook3s": "我最信任的朋友，利用十几年的同事关系，从我这里骗走了几十万。",
+            "openingBurstQuote": "我最信任的朋友，利用十几年的同事关系，从我这里骗走了几十万。",
+            "viralFormulaNote": "采用叙事倒装法：以“被熟人背叛的几十万代价”作为切入，揭示作为匠人面对商业阴暗面的生存法则——不是每一次伤害都必须以牙还牙，清醒的止损有时是最高级的修行。",
+            "contentIncrement": "揭示创业者面对商业欺诈时的真实心理与决策过程，对比“法律诉讼的纠缠消耗”与“团队前行的核心目标”，展示雷旭超越情绪的理性边界。",
+            "targetDurationSec": 106,
+            "coverText": "被信任的合伙人骗走几十万，我为何没打官司？",
+            "coverVisualGuide": "雷旭坐在工作台前的近景，眼神笃定，左侧叠加暗色调的文字排版，强调“止损”与“修行”的字样。",
+            "platformTitles": {
+              "wechatChannels": "创业避坑：当最信任的人用信任作为筹码，你该报复还是止损？",
+              "douyin": "创业十年踩过的最大坑：信任是如何被消耗殆尽的。"
+            },
+            "firstHourCommentSop": [
+              "你会为了争一口气，去消耗自己核心的团队时间吗？",
+              "止损是一种比赚钱更难习得的商业能力。",
+              "被骗后选择释怀，这是懦弱还是格局？"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "C7-01",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "03:06:37",
+                "outTc": "03:07:12",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "我曾经让我在疫情期间，我们出来，呃，出来建立我们自己的这个门诊的时候，我也被人骗了。我最好的也不叫最好的，就是，嗯，当时我最信任的朋友，十几年的老同事，可能他基于他自己的需求吧，就我也我也被伤害。但是后面就是我面临一个选择，我要。我要继续跟他去纠纠纠缠呢，还是我要带着团队往前走？",
+                "contextProtectionNote": "直接从核心冲突切入，不拖泥带水",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C7-02",
+                "beatRole": "03_真事与技艺展开",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "03:08:15",
+                "outTc": "03:09:01",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "然后就是我们因为我已经很久不出来社交，比如说我们的门诊要办一些资质啊什么的，我都不大会跟官方打交道。到，然后他就跟我说，他来跟官方打交道，负责就帮我们把这些办下来。然后呢，就经常叫跟跟我们说这个不合格，这个不合格，那个不合格。然后他觉得他他说他要拿钱去打理，他说我跟你要多少钱你就给多少钱。然后呢，不要问我钱花在哪里，就几十万几十万的那种。后来我才发现，他在，嗯，对。",
+                "contextProtectionNote": "描述欺诈过程的具体方式，体现行业信息差导致的核心风险",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C7-03",
+                "beatRole": "04_认知反转升维",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "03:09:20",
+                "outTc": "03:09:56",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "然后，所以他就说你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带着团队往前走。我选择了后者，就是这样。就疫情呢，就是最嗯那个时候蛮难的时候，你还就经历了这些，然后又又面临。基金会的撤离，所以我当时踩了好几个坑。",
+                "contextProtectionNote": "给出决定性的商业选择，不卖惨，突出选择的果断",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "03:06:37 - 03:07:12"
+          },
+          {
+            "id": "TA-08",
+            "dimensionTag": "mindset",
+            "topicDirection": "关于匠人与功利的犀利反思",
+            "durationTier": "短爆快节奏",
+            "title": "雷旭｜为什么说在这个时代，想要赚快钱的人最痛苦？",
+            "platforms": [
+              "wechatChannels",
+              "douyin"
+            ],
+            "hookType": "认知反差",
+            "hook3s": "一个人如果把所有的精力都放在赚钱上，他注定会活在巨大的焦虑里。",
+            "openingBurstQuote": "一个人如果把所有的精力都放在赚钱上，他注定会活在巨大的焦虑里。",
+            "viralFormulaNote": "利用“赚快钱 vs 价值沉淀”的反差观点，直接戳中当下中年职场人群的焦虑痛点。通过对“赚钱目的”的本质追问，实现认知升维。",
+            "contentIncrement": "打破追求名利的创业幻象，强调在时代洪流中，沉淀下的一份匠心与对身体规律的遵循，才是成年人的长久之道。",
+            "targetDurationSec": 77,
+            "coverText": "为什么说越想赚钱的人，活得越痛苦？",
+            "coverVisualGuide": "雷旭专注雕刻技艺的特写画面，结合冷暖色调对比，暗示匠人内心的平静与外界浮躁的对抗。",
+            "platformTitles": {
+              "wechatChannels": "关于赚钱的真相：当你把欲望作为终点，你已经输了。",
+              "douyin": "不要为了赚快钱，透支你的生命底线。"
+            },
+            "firstHourCommentSop": [
+              "道理都懂，但生存压力下该如何平衡？",
+              "“被爱激励”听起来鸡汤，但在极致的混乱中确实是唯一的锚点。",
+              "认可这种极简的生活价值观。"
+            ],
+            "clips": [
+              {
+                "clipCandidateId": "C8-01",
+                "beatRole": "01_爆点倒装开场",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "01:09:12",
+                "outTc": "01:10:00",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "我觉得赚钱，特别是我们七零八零的人。比较深的被这个执念所捆绑也好，或者怎么样，就是大大多数人都觉得说我们的目的就是赚钱，呃你要有更好的生活，那多好算好。所以觉得那你为什么不把所有的精力放到赚钱上？嗯嗯，然后还有人会跟我讲说你能做多少，这个世界有那么多人在苦难当中，你能做多少，你能救多少人？",
+                "contextProtectionNote": "将赚钱与人生目标挂钩，引发观众共鸣与争议",
+                "decision": "KEEP"
+              },
+              {
+                "clipCandidateId": "C8-02",
+                "beatRole": "05_金句锤击留口",
+                "sourceAssetId": "SRC-001-01",
+                "inTc": "00:14:17",
+                "outTc": "00:15:01",
+                "cameraAngleHint": "A机中景",
+                "verbatimQuote": "我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不要做了。嗯，就是可能对于我们手艺人来说，我们当下可能我们只是自给自足，我们也能够过得就是很自洽。嗯，当然你就不要有太大的想法嘛，想法对。但如果你想要做，那么我们为什么不把它做得更有价值一些呢？对，这个就是我的想法，这样。嗯，要的越多越痛苦。是，我我还是想想说踏实一点哈。",
+                "contextProtectionNote": "最终回归个人匠心原则，收束全片，给观众留下深思空间",
+                "decision": "KEEP"
+              }
+            ],
+            "openingBurstTc": "01:09:12 - 01:10:00"
+          }
+        ],
+        "trackARoadmap": [
+          {
+            "slotIndex": 1,
+            "dimensionTag": "核心技艺与非遗真相",
+            "durationTier": "深度高完播型（120秒）",
+            "title": "功夫骨雕：不是简单的正骨，是中医骨相美学",
+            "topicDirection": "阐述功夫骨雕如何融合咏春寸劲与中医经络，展示非遗技艺的硬核门槛。",
+            "hookType": "结果前置/反常识反转",
+            "coldOpenBurstIdea": "很多人以为骨雕是粗暴的掰骨头，我做的功夫骨雕，其实像练武术一样，是四两拨千斤的行云流水。",
+            "targetSegmentRangeHint": "SEG-090-098"
+          },
+          {
+            "slotIndex": 2,
+            "dimensionTag": "人生转折与代价抉择",
+            "durationTier": "中短故事型（90秒）",
+            "title": "被骗几十万、团队解散，我为什么还要坚持？",
+            "topicDirection": "讲述创业低谷期的惨痛遭遇及在职业道德与商业利益间的抉择。",
+            "hookType": "现场切入/动作冲突",
+            "coldOpenBurstIdea": "当时信任的朋友为了利益骗走几十万，律师问我：要打官司还是带团队活下去？我选了后者。",
+            "targetSegmentRangeHint": "SEG-326-328"
+          },
+          {
+            "slotIndex": 3,
+            "dimensionTag": "反差人格与生活哲学",
+            "durationTier": "短爆快节奏（50秒）",
+            "title": "狮子座的孤独：外表绽放，内心黑洞",
+            "topicDirection": "展现雷旭在外人眼中的自信与独处时的孤独，探讨真实生命状态。",
+            "hookType": "认知反差/身份错位",
+            "coldOpenBurstIdea": "大家都以为我很自信活跃，其实我一个人待着的时候，极其孤独，甚至会掉进自我的黑洞。",
+            "targetSegmentRangeHint": "SEG-054-060"
+          },
+          {
+            "slotIndex": 4,
+            "dimensionTag": "商业现实与破局认知",
+            "durationTier": "中短故事型（80秒）",
+            "title": "赚快钱还是留住尊严？",
+            "topicDirection": "反驳那些指责她守着小店是“脑袋进水”的商业逻辑。",
+            "hookType": "结果前置/反常识反转",
+            "coldOpenBurstIdea": "有人指着鼻子骂我：守着这家小医馆是不是脑袋进水了？半年就能做成几个小目标，为什么非要在这磨洋工？",
+            "targetSegmentRangeHint": "SEG-205-208"
+          },
+          {
+            "slotIndex": 5,
+            "dimensionTag": "传承观与人生金句",
+            "durationTier": "短爆快节奏（45秒）",
+            "title": "自己，才是自己最大的贵人",
+            "topicDirection": "升华人生观，强调无论外界风雨，唯有脚踏实地才是传承的核心。",
+            "hookType": "人格立场/锋利判断",
+            "coldOpenBurstIdea": "现在的人太想找贵人了，其实说实话，你自己，才是自己这辈子最大的贵人。",
+            "targetSegmentRangeHint": "SEG-069-072"
+          },
+          {
+            "slotIndex": 6,
+            "dimensionTag": "维度6｜外行误区与行业打假",
+            "durationTier": "短爆快节奏（40–60秒）",
+            "title": "雷旭｜外行误区与行业打假",
+            "topicDirection": "直接戳破大众对这个行业最大的偏见或消费误区，40秒一击即中",
+            "hookType": "真实锐度",
+            "coldOpenBurstIdea": "直接把最有冲突感的一句真话倒装放在前5秒",
+            "targetSegmentRangeHint": "全篇未重复区段"
+          },
+          {
+            "slotIndex": 7,
+            "dimensionTag": "维度7｜客户或徒弟的真实冲突故事",
+            "durationTier": "中短故事型（60–110秒）",
+            "title": "雷旭｜客户或徒弟的真实冲突故事",
+            "topicDirection": "围绕一个具体人物交锋细节，讲透做人做事的边界与标准",
+            "hookType": "真实锐度",
+            "coldOpenBurstIdea": "直接把最有冲突感的一句真话倒装放在前5秒",
+            "targetSegmentRangeHint": "全篇未重复区段"
+          },
+          {
+            "slotIndex": 8,
+            "dimensionTag": "维度8｜犀利反常识快问金句",
+            "durationTier": "短爆快节奏（40–60秒）",
+            "title": "雷旭｜犀利反常识快问金句",
+            "topicDirection": "提炼嘉宾最具棱角的反常识观点，短平快引爆评论区讨论",
+            "hookType": "真实锐度",
+            "coldOpenBurstIdea": "直接把最有冲突感的一句真话倒装放在前5秒",
+            "targetSegmentRangeHint": "全篇未重复区段"
+          }
+        ]
+      }
+    ]
   },
   "finalReview": {
     "status": "PENDING",

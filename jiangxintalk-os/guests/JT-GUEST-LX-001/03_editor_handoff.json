@@ -1,7 +1,7 @@
 {
   "gate": {
     "readyForEdit": false,
-    "passedCount": 2,
+    "passedCount": 3,
     "totalCount": 7,
     "factDisciplineHardFailed": false,
     "conditions": [
@@ -15,8 +15,8 @@
       {
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
-        "passed": false,
-        "detail": "当前仅 0 条（至少需要 2 条）",
+        "passed": true,
+        "detail": "8 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -63,7 +63,208 @@
     "guestName": "雷旭",
     "track": "TRACK_A",
     "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
-    "events": []
+    "events": [
+      {
+        "eventNumber": 1,
+        "clipId": "C01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:51:21",
+        "outTc": "00:51:57",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "功夫骨雕：不是简单的正骨，是中医骨相美学｜嗯，因为我们讲说功夫骨雕，嗯，它其实是呃身体的骨骼，就像一栋房子"
+      },
+      {
+        "eventNumber": 2,
+        "clipId": "C02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:54:02",
+        "outTc": "00:54:49",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "功夫骨雕：不是简单的正骨，是中医骨相美学｜那这些层面的问题的话，你就需要用到一些呃有爆发力、冲击力、刚柔并"
+      },
+      {
+        "eventNumber": 3,
+        "clipId": "C03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:55:23",
+        "outTc": "01:56:10",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "功夫骨雕：不是简单的正骨，是中医骨相美学｜所以其实我们做功夫骨雕呢，它有一个部分是有参照到传统的整骨或者正"
+      },
+      {
+        "eventNumber": 4,
+        "clipId": "C04",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:08:15",
+        "outTc": "03:09:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "被骗几十万、团队解散，我为什么还要坚持？｜然后就是我们因为我已经很久不出来社交，比如说我们的门诊要办一些资"
+      },
+      {
+        "eventNumber": 5,
+        "clipId": "C05",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:08:49",
+        "outTc": "03:09:34",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "被骗几十万、团队解散，我为什么还要坚持？｜所以，但是我当时就跟他决裂，因为我我有很我有证据，其实我也可以跟"
+      },
+      {
+        "eventNumber": 6,
+        "clipId": "C06",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:09:20",
+        "outTc": "03:09:56",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "被骗几十万、团队解散，我为什么还要坚持？｜你有两个选择，第一个选择你跟他继续打官司缠斗，第二个带着团队往前"
+      },
+      {
+        "eventNumber": 7,
+        "clipId": "C07",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:29:31",
+        "outTc": "00:30:10",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "狮子座的孤独：外表绽放，内心黑洞｜嗯，再透过后面当我慢慢成长的时候，其实我的个性哈，你你会看到我的"
+      },
+      {
+        "eventNumber": 8,
+        "clipId": "C08",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:35:09",
+        "outTc": "00:35:50",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "狮子座的孤独：外表绽放，内心黑洞｜这个部分其实是让我的身心灵有一个成长，就脱离你原来讲的说那个自卑"
+      },
+      {
+        "eventNumber": 9,
+        "clipId": "Clip_04_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:57:46",
+        "outTc": "01:58:25",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "赚快钱还是留住尊严？｜是，是不是你在这个过程中是不是有一些能看到一些可能来钱更快的一些"
+      },
+      {
+        "eventNumber": 10,
+        "clipId": "Clip_04_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:10:49",
+        "outTc": "00:11:27",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "赚快钱还是留住尊严？｜嗯，所以有时候你真的去追求我们讲说匠心，嗯嗯嗯，你想要更快还是你"
+      },
+      {
+        "eventNumber": 11,
+        "clipId": "Clip_04_03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:12:00",
+        "outTc": "00:12:46",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "赚快钱还是留住尊严？｜对，所以我觉得说我我是想要做一些有意义的事情，比如说我们可以祝福"
+      },
+      {
+        "eventNumber": 12,
+        "clipId": "Clip_05_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:38:10",
+        "outTc": "00:39:03",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "自己，才是自己最大的贵人｜他现在呃走了二十多年，然后他的本业也做得非常好，所以我觉得这句话"
+      },
+      {
+        "eventNumber": 13,
+        "clipId": "Clip_05_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:40:13",
+        "outTc": "00:40:48",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "自己，才是自己最大的贵人｜国度里面，我们还有很多的可能可以去体会，这个其实很重要，很重要。"
+      },
+      {
+        "eventNumber": 14,
+        "clipId": "Clip_06_01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:55:12",
+        "outTc": "00:56:04",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "中医是玄学？雷旭揭秘底层原理｜嗯，那这些东西它有没有什么共同之处？或者它基于是基于什么样的一个"
+      },
+      {
+        "eventNumber": 15,
+        "clipId": "Clip_06_02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:56:49",
+        "outTc": "00:57:39",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "中医是玄学？雷旭揭秘底层原理｜性的一个一个印被印记了，就是你被攻击了，它有一个印记性的一个反应"
+      },
+      {
+        "eventNumber": 16,
+        "clipId": "C7-01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:06:37",
+        "outTc": "03:07:12",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "雷旭｜面对至交好友的欺诈与背叛，我为何选择放手？｜我曾经让我在疫情期间，我们出来，呃，出来建立我们自己的这个门诊的"
+      },
+      {
+        "eventNumber": 17,
+        "clipId": "C7-02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:08:15",
+        "outTc": "03:09:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "雷旭｜面对至交好友的欺诈与背叛，我为何选择放手？｜然后就是我们因为我已经很久不出来社交，比如说我们的门诊要办一些资"
+      },
+      {
+        "eventNumber": 18,
+        "clipId": "C7-03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:09:20",
+        "outTc": "03:09:56",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "雷旭｜面对至交好友的欺诈与背叛，我为何选择放手？｜然后，所以他就说你有两个选择，第一个选择你跟他继续打官司缠斗，第"
+      },
+      {
+        "eventNumber": 19,
+        "clipId": "C8-01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:09:12",
+        "outTc": "01:10:00",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "雷旭｜为什么说在这个时代，想要赚快钱的人最痛苦？｜我觉得赚钱，特别是我们七零八零的人。比较深的被这个执念所捆绑也好"
+      },
+      {
+        "eventNumber": 20,
+        "clipId": "C8-02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:14:17",
+        "outTc": "00:15:01",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "雷旭｜为什么说在这个时代，想要赚快钱的人最痛苦？｜我觉得这个东西是很有意义的，我我盼望是能够做到这样，要不然我就不"
+      }
+    ]
   },
   "trackBTimeline": {
     "schemaVersion": "jxt-timeline-1.0",
