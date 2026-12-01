@@ -1,3 +1,25 @@
+## 1.50.11 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001 Stage34 HQ curated archive verification)
+
+### Verified
+- Created dated pre-write backup: `历史版本保留/2026-12-01_before-COMMERCIAL-FILM-CONTENT-001-Stage34-HQ-refresh` for the five existing root/Task canonical and derived index files.
+- Copied Stage34 and the R2 growth-layer integration note into the local Task snapshots/notes directories; local read-back text and Git Blob SHA checks passed.
+- Copied Task README, root PROJECT_REGISTRY and root CHANGELOG from GitHub main. Initial text-write copies did not match Git Blob SHA; replaced them using the exact GitHub base64 blob bytes, then local Git object SHA checks matched:
+  - Task README Blob: `2cfad78327cb5873bc4fc8b35f9a0d61e43fd177`
+  - PROJECT_REGISTRY Blob: `71c5ef22f200d01746851f9bbaa9af104cf819b4`
+  - CHANGELOG Blob: `6f5c03eb07e52f00452dc556d4d4c2d1bffb3532`
+  - Stage34 Blob: `5bde74831b2977990d45cb1d84dea8416efc27f9`
+  - Stage34 integration note Blob: `42135e86324dcf331d9c6b7fd54408bd59522a2d`
+- Updated Task local index and root task index; both were read back exactly. The customized HQ root README was preserved.
+- Added a separate append-only Task note recording the local copy and its evidence. Updated Task README and canonical PROJECT_REGISTRY pointers/status.
+
+### Boundaries
+- Mac AUTO-MIRROR LaunchAgent pickup after the latest GitHub main commits was NOT checked. The explicit HQ curated archive copy is a separate channel and does not prove AUTO-MIRROR status.
+- Project Sources were not changed.
+- Existing strict P1 continuous viewing remains NOT PASSED; manual audio listening remains pending; P5 is PARTIAL; P3/P4/P6 remain pending.
+- R2 remains uninstalled/disabled; Case K/L/M and Runtime are not executed/validated; new-product tests remain paused.
+
+---
+
 ## 1.50.10 — 2026-12-01 (COMMERCIAL-FILM-CONTENT-001 R2 growth layer integration)
 
 ### Verified
