@@ -4,9 +4,9 @@
 - Created a distinct cross-guest method Task JT-METHOD-PRODUCT-001 after checking the canonical Task registry and recursive trees of both the Task Hub and private JiangxinTalk knowledge repository; no duplicate Task ID or same-purpose method task was found.
 - Read current Project-backed source candidates, the two high-end personal-card Library originals, JT-METHOD-INTERVIEW-001 V0.2/R03, JT-GUEST-LX-001 current README and product-role correction note, JT-CAPABILITY-CASE-001 V0.1.2, Chengqian V1.2/candidate V0.1, JT_Master_Config V0.1.1 and the historical shared Skill V0.9.
 - Confirmed the high-end personal-card originals conflict on duration (1–2 minutes vs 3 minutes); approval/current-version status is not verified. No duration was frozen.
-- Created the proposed integration review in the PRIVATE knowledge repository: 02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md (commit f9cd9a5abbf52feea28746f46d1a2504ef1634e7).
+- Created the proposed integration review in the PRIVATE knowledge repository: 02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md (commit f9cd9a5abbf52feea28746f46d1a2504ef1634e7; Blob 6de8bccc7b081794551c0998ab8eee3069b889e3); exact content read-back verified.
 - Created the private Task README and updated the private repository README and source map.
-- Created Task Hub Task README and append-only note; registered the Task in canonical PROJECT_REGISTRY and linked JT-GUEST-LX-001 to the shared method Task without merging their scopes.
+- Created Task Hub Task README and append-only note; registered the Task in canonical PROJECT_REGISTRY and linked JT-GUEST-LX-001 to the shared method Task without merging their scopes. Task README, note, registry and guest README were fetched after writes; Task ID and pointers read-back verified.
 - The review proposes one GPT unified content-production entry, three independently callable product methods, and shared fact/interview/story/visual/edit checks. This is a PROPOSED logical architecture, not an installed Skill.
 
 ### Boundaries
