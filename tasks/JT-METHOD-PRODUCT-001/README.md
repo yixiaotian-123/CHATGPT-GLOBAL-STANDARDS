@@ -15,8 +15,8 @@
 - 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `f40ade9fcf1965ac02a584739c2cfdd77fca4db8`；Blob `e7fe029653e44af1a84593d6a4ab61a5fa687bdb`；已写后回读，状态PROPOSED。
 - Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
 - 时长规则确认纪要：`notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md`；Commit `a7a699c21f7e369bf9a3d2f0d239b38475ee105e`；Blob `3d83da73f27a18427421bc1761ef8207a50d6b87`；已回读验证。
-- 个人高端名片V0.4-R1候选修订：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4-R1_候选.md`；Commit `4a142441d107be7704c1cca100e43e4180ba6284`；写后回读后补充Blob SHA。修正第五模块研究触发条件，不要求每期专门寻找或盘问；仅在真实材料出现相关线索时评估。
-- V0.4-R1纠偏纪要：`notes/2026-12-01_08_v04_r1_module5_trigger_correction.md`；Commit `881b0807c967eb29021b9ddc29a07996fe030cd2`；写后回读后补充Blob SHA。
+- 个人高端名片V0.4-R1候选修订：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4-R1_候选.md`；Commit `4a142441d107be7704c1cca100e43e4180ba6284`；Blob `2be668bb7ec6f83720785a1739528a00fbdc217d`；已写后回读验证。修正第五模块研究触发条件，不要求每期专门寻找或盘问；仅在真实材料出现相关线索时评估。
+- V0.4-R1纠偏纪要：`notes/2026-12-01_08_v04_r1_module5_trigger_correction.md`；Commit `881b0807c967eb29021b9ddc29a07996fe030cd2`；Blob `b0342cf229c1fe99f26724fcd2d67c72ae0b6b3d`；已写后回读验证。
 - 个人高端名片V0.4候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4_候选.md`；Commit `fe50753f3f751c71553ff8f0072514805fea8e42`；Blob `89a3c97181aaa6189cc1e5f81351bcbb9ce097df`；已写后回读验证。五模块定位为参考信息维度，不是每位嘉宾必选清单；按真实人物材料选择、融合、调整或省略。
 - 五模块适配原则增量纪要：`notes/2026-12-01_07_guest_adaptive_modules_v0_4.md`；Commit `932c46158b627dfbf88cda6f6514b1bd02d6930c`；Blob `3599d388d77585e76242254a5f0e1d2493f74423`；已写后回读验证。
 - 个人高端名片V0.3候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.3_候选.md`；Commit `d665051aa8521b7b350afbfc634d67d8bc08e4fa`；Blob `fc220a88cc4bebb803eb1b6591fb5a37d4183397`；已写后回读验证。
