@@ -1,3 +1,19 @@
+## 1.50.15 — 2026-12-01 (JT-GUEST-LX-001 Skill coverage and active-chat sync audit)
+
+### Verified
+- Confirmed prior product-role correction note `2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md` already existed on Task Hub main before this turn (Blob `032fb286a668b4df528d3d4fc4cbf751833c1765`).
+- Read the legacy private-repository shared Skill V0.9 in full (Blob `56f85dc122005396d945ea7b8c327eaae4822355`); it covers interview-content screening, narrative architecture and editing handoff, and contains no dedicated P06/P08/P09 or three-product definitions.
+- The legacy Skill itself states frozen, not deployed and not runtime-tested. This does not establish the absence of those methods from other Task sources.
+- Confirmed related methods remain in separate Tasks: JT-CAPABILITY-CASE-001 V0.1.2, JT-METHOD-CHENGQIAN-001 V1.2 / candidate V0.1, and JT-METHOD-INTERVIEW-001 V0.2. Their approval and validation states remain distinct.
+- Added append-only note `tasks/JT-GUEST-LX-001/notes/2026-12-01_08_skill_coverage_and_chat_sync_audit.md`; read-back verified. Updated Task README and PROJECT_REGISTRY pointers.
+
+### Boundaries
+- This is a concise task note, not a full transcript archive.
+- No legacy Skill, Bot configuration, Project Sources or private source files were modified.
+- A new GPT-facing product-method standard and any Skill/Project Sources deployment remain proposals pending review and approval.
+
+---
+
 ## 1.50.14 — 2026-12-01 (JT-GUEST-LX-001 product-role correction; V0.3 selection retracted)
 
 ### Verified
