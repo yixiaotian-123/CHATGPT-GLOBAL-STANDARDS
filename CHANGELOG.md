@@ -1,3 +1,45 @@
+## 1.50.25 — 2026-12-01 (Personal profile V0.5 module-role boundaries and de-duplication)
+
+### Sources actually read
+- Full Library original: 匠心Talk高端个人名片视频策划.docx (1–2 minute version).
+- Full Library original: 匠心Talk高端个人名片视频策划(1).docx (3 minute version).
+- Full Library original: 野马 个人宣传片 视频文案.docx.
+- Full Library original: 匠心Talk_野马林镇周_样片过程包_20261023.docx.
+- Current PRIVATE personal profile method V0.4-R1 and overall three-product method V0.1.
+
+### Source-grounded findings
+- Both original plans define five information modules and three product functions: brand shaping, value display and traffic guidance.
+- Original Module 4 is explicitly called the core of the video; Module 3 covers concrete product/service, selling points, differentiation and typical customers; Module 4 covers target customers, problems solved and specific value. Their source definitions overlap in places.
+- Wildhorse's original copy contains identity, a non-heritage/craft recording mission, product/business examples and a value proposition about helping artisans; it contains no explicit resource-partner request.
+- Wildhorse is an internal co-founder case with a specific relationship to the producing organization and column; that context is not a universal external-guest template.
+
+### Professional interpretation added in V0.5 (PROPOSED)
+- M1: identity recognition and minimum necessary credibility context.
+- M2: venture/mission context — what the person is pursuing over time and why.
+- M3: concrete offering/carrier — product, service, work, project, technical result or business form.
+- M4: value and proof — for whom, what problem, how it is addressed, what actual value/result and evidence exist. Preserve the source's core-module designation without forcing a separate segment or commercial sales pitch.
+- M5: conditional cooperation connection — only where a real, specific and publicly usable need exists.
+- Clarify M2/M3/M4 overlap: M2 is long-term direction; M3 is the concrete offering; M4 is the beneficiary/problem/value/evidence. Keep the original source points, but distinguish their expression depth.
+- Clarify M1/M2, M1/M4 and M4/M5 boundaries; allow merging, embedding and omission rather than forcing five blocks.
+- The three product functions are overall film outcomes, not three additional content modules. In particular, traffic guidance is not the same as Module 5 resource cooperation.
+- Add a Wildhorse mapping table while preserving case-specific facts and marking claims/results as requiring verification.
+
+### Deliverables and verification
+- PRIVATE candidate: 02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.5_候选.md.
+- Commit SHA: 64b96bb2cb9fbc8394397f038ee1be7acc8b02b0.
+- Blob SHA: 00341f8aef019fbe4f56b0f9d135427b479e48fd.
+- Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_09_personal_profile_module_boundaries_v0_5.md.
+- Note Commit SHA: 5bbfdcc98bbc359a253fbb43c10662f0ba3ce545.
+- Note Blob SHA: 105861a001aeab38ea8de02cb8d5eff74b26022f.
+- Updated PRIVATE Task README, PRIVATE repository README, Task Hub Task README and PROJECT_REGISTRY.md to point to V0.5.
+- V0.5 remains PROPOSED pending column review and real guest validation; V0.4-R1 and earlier versions are preserved.
+
+### Boundaries
+- No original Library source, Wildhorse script/process pack or individual guest Task was modified.
+- Overall three-product method V0.1 was not modified or silently merged.
+- No GPT Skill was created/installed; no Project Sources deployment was performed.
+
+---
 ## 1.50.24 — 2026-12-01 (V0.4-R1 correction: Module 5 research is not mandatory)
 
 ### Correction identified during read-back
