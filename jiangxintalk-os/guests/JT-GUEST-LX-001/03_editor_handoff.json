@@ -16,7 +16,7 @@
         "id": "gate-2",
         "label": "轨道 A 账号内容 ≥2 条且原话 100% 匹配逐字稿",
         "passed": true,
-        "detail": "6 条账号脚本全部通过原话核验",
+        "detail": "8 条账号脚本全部通过原话核验",
         "isHardBlocker": true
       },
       {
@@ -283,6 +283,56 @@
         "cameraAngleHint": "A机中景",
         "audioSource": "ON_CAMERA_SYNC",
         "label": "AI能替代很多工作，但绝对替代不了手艺人的这两样东西｜嗯，我觉得做我们这个。事业如果没有你原始的一份爱心，你坚持不下去"
+      },
+      {
+        "eventNumber": 23,
+        "clipId": "C01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "02:13:10",
+        "outTc": "02:14:06",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "咖啡烘焙师的嗅觉奇迹：中医古法真的能创造生命奇迹吗？｜好的一些医疗的一些路径哈，然后帮他去找到好的医生给他。其实他是有"
+      },
+      {
+        "eventNumber": 24,
+        "clipId": "C02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:45:04",
+        "outTc": "00:46:08",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "咖啡烘焙师的嗅觉奇迹：中医古法真的能创造生命奇迹吗？｜然后她找了很多人，最后找到我外公。那其实我外公就是，呃，就是为了"
+      },
+      {
+        "eventNumber": 25,
+        "clipId": "C03",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:13:18",
+        "outTc": "01:14:07",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "咖啡烘焙师的嗅觉奇迹：中医古法真的能创造生命奇迹吗？｜有的啊，就我们就是做这个事去营救他们，帮助他们有一整条链条，可以"
+      },
+      {
+        "eventNumber": 26,
+        "clipId": "C01",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:18:15",
+        "outTc": "00:19:08",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "我曾是拼命的职场管理者，却活成了一具行尸走肉｜嗯嗯，对。他是基于哪个点会突然间会有这种反反应，或者会会有会会这"
+      },
+      {
+        "eventNumber": 27,
+        "clipId": "C02",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:23:20",
+        "outTc": "00:23:50",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "我曾是拼命的职场管理者，却活成了一具行尸走肉｜无感，所以那个时候我想说，那我活着有什么意义？而且我有一个反思，"
       }
     ]
   },
