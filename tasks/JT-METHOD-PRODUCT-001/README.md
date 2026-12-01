@@ -13,7 +13,7 @@
 - 当前交付Commit SHA：f9cd9a5abbf52feea28746f46d1a2504ef1634e7
 - 当前交付Blob SHA：6de8bccc7b081794551c0998ab8eee3069b889e3
 - 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `6e73ede31bbb51cb3438b5a15b2edac4c765a033`；Blob `267279ecca1057c9b9e645fdfc4c78c6ddf0a9e3`；已写后回读，状态PROPOSED。
-- Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob待回读后登记。
+- Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
 - 当前Task README：本文件
 
 ## 目标
