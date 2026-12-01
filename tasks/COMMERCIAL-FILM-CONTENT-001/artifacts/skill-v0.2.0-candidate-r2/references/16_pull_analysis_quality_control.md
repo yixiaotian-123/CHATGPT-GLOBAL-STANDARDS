@@ -37,6 +37,16 @@ P0—P6任一重要层级未完成时，不得标记FULL_PULL_VERIFIED。可标�
 - 自动场景检测是否被误当成最终镜头表；
 - 镜头时长统计是否被错误当作质量评分。
 
+### 4.1 P3边界/转场验收门
+
+- 先声明本次P3覆盖范围、Shot数量及连续性；N个连续Shot通常对应N-1条相邻边界记录。未覆盖的边界必须列出，不得用“逐镜头表已完成”掩盖缺口。
+- 每条边界至少记录前后Shot、转场类型、时间/源帧区间、前一画面最后稳定帧、后一画面首次可见帧及稳定帧、精确切点或UNKNOWN、置信度、证据状态。
+- HARD_CUT须有切点前后相邻源帧依据；DISSOLVE/FADE/WIPE/FOREGROUND_OCCLUSION须记录区间。遮挡导致精确切点不可见时，允许切点为UNKNOWN，但必须保留区间与原因。
+- 摄影机运动、主体运动、焦点/曝光变化等镜内变化不得误记为剪辑边界。
+- 源帧号须对应原始视频流；CFR按帧率换算，VFR记录PTS/timebase。自动场景检测只能定位候选，不能作为最终边界证据。
+- 单次局部帧序列观察标OBSERVED_ONCE；只有声明范围内边界逐项回到原始素材复核、证据与时间/帧号可回读时，才可标P3_BOUNDARY_REVIEW_VERIFIED。未覆盖完整范围标P3_BOUNDARY_REVIEW_PARTIAL。
+- 产品首次可见、首次可识别、首次使用和稳定Hero展示须分别记录；人物台词或剧情内反馈不得替代客观产品Proof。
+
 ## 5. 声音门
 - 原声是否实际听审；
 - ASR、字幕、剧本和人工听校是否分开；
@@ -64,6 +74,9 @@ P0—P6任一重要层级未完成时，不得标记FULL_PULL_VERIFIED。可标�
 - SOURCE_INVENTORY_VERIFIED
 - FULL_VIEW_OBSERVED
 - VISUAL_REVIEW_OBSERVED_ONCE
+- P3_BOUNDARY_REVIEW_PARTIAL
+- P3_BOUNDARY_REVIEW_OBSERVED_ONCE
+- P3_BOUNDARY_REVIEW_VERIFIED
 - SUBTITLE_REVIEW_OBSERVED_ONCE
 - AUDIO_REVIEW_NOT_COMPLETED
 - PARTIAL_PULL_REVIEW
