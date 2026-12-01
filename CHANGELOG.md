@@ -1,3 +1,30 @@
+## 1.50.24 — 2026-12-01 (V0.4-R1 correction: Module 5 research is not mandatory)
+
+### Correction identified during read-back
+- V0.4 initially retained a sentence saying every issue must research and record Module 5. This conflicted with the user-confirmed principle that the five modules are not a mandatory checklist and should be selected according to each guest's content.
+- V0.4 was preserved as written; a new V0.4-R1 candidate revision was created rather than overwriting it.
+
+### V0.4-R1 correction
+- No requirement to specially search for, interrogate or record Module 5 for every guest.
+- Only assess a resource/cooperation need when the guest's real materials, current business stage or film objective show a relevant signal.
+- If there is no relevant need or the module is not applicable, omit it; do not manufacture a request to complete a framework.
+- Existing truth, specificity, reciprocal value, publicity and authorization checks remain in force when a real request is identified.
+
+### Deliverables and verification
+- PRIVATE candidate: 02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4-R1_候选.md.
+- Commit SHA: 4a142441d107be7704c1cca100e43e4180ba6284.
+- Blob SHA: 2be668bb7ec6f83720785a1739528a00fbdc217d.
+- Task Hub note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_08_v04_r1_module5_trigger_correction.md.
+- Note Commit SHA: 881b0807c967eb29021b9ddc29a07996fe030cd2.
+- Note Blob SHA: b0342cf229c1fe99f26724fcd2d67c72ae0b6b3d.
+- Updated PRIVATE Task README, PRIVATE repository README, Task Hub Task README and PROJECT_REGISTRY.md to point to V0.4-R1.
+- V0.4 and earlier versions remain preserved.
+
+### Boundaries
+- No original Library source, Wildhorse script, JT-GUEST-LX-001 guest file or other guest task was modified.
+- No GPT Skill installation or Project Sources deployment was performed.
+
+---
 ## 1.50.23 — 2026-12-01 (Guest-adaptive personal profile modules and V0.4 candidate)
 
 ### User-confirmed editorial principle
