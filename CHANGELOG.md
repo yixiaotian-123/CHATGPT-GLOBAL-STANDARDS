@@ -1,3 +1,36 @@
+## 1.50.23 — 2026-12-01 (Guest-adaptive personal profile modules and V0.4 candidate)
+
+### User-confirmed editorial principle
+- The user clarified that not every guest necessarily has all five original personal-profile modules; actual module selection must depend on the guest's content.
+- The five modules remain preserved as source-defined information dimensions, but must not be treated as a mandatory five-part template or a requirement to force missing content.
+
+### Method interpretation added in V0.4 (PROPOSED)
+- Use the original five modules as optional research and editorial reference dimensions.
+- Select, combine, reorder, distribute or omit dimensions according to the guest's real experiences, business, professional ability, products/services, works, contribution, audience value and the current film's objective.
+- Record relevant editorial status and reasons (adopt, integrate, omit/not applicable, hold for verification) without requiring every dimension to have content.
+- Allow important guest-specific information outside the original five module labels to become part of the story.
+- Preserve the original source statement that Module 4 is the core of the video, while clarifying that 'service' should not be narrowly interpreted as every guest needing to sell a commercial service. For non-service-oriented guests, assess real expertise, works, problem-solving, industry contribution or social value; never invent a service.
+- Module 5 is not mandatory for every guest. Only consider it when there is a real, specific, confirmed and publicly usable resource/cooperation need.
+- The Wildhorse script is an example of a guest whose narrative naturally contains some dimensions but not all five; it is not a template for all guests.
+
+### Sources and status
+- Re-read the original personal profile plan documents and Wildhorse original script / process package from Library.
+- V0.3 remains preserved as historical candidate; no overwriting.
+- Created PRIVATE candidate: 02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4_候选.md.
+- V0.4 Commit SHA: fe50753f3f751c71553ff8f0072514805fea8e42.
+- V0.4 Blob SHA: 89a3c97181aaa6189cc1e5f81351bcbb9ce097df.
+- Created Task Hub append-only note: tasks/JT-METHOD-PRODUCT-001/notes/2026-12-01_07_guest_adaptive_modules_v0_4.md.
+- Note Commit SHA: 932c46158b627dfbf88cda6f6514b1bd02d6930c.
+- Note Blob SHA: 3599d388d77585e76242254a5f0e1d2493f74423.
+- Updated PRIVATE Task README, PRIVATE repository README, Task Hub Task README and PROJECT_REGISTRY.md with the V0.4 pointer.
+- This principle is user-confirmed as a direction; the V0.4 method wording remains PROPOSED pending column review and validation on different real guest types.
+
+### Boundaries
+- Did not modify the original Library files, Wildhorse original script, JT-GUEST-LX-001 guest files or any other guest task.
+- Did not modify the overall three-product method V0.1.
+- No GPT Skill was created/installed; no Project Sources deployment was performed.
+
+---
 ## 1.50.22 — 2026-12-01 (Personal high-end profile film modules 4/5 review and V0.3 candidate)
 
 ### Sources read
