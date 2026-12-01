@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-01
-- 当前状态：`PERSONAL_PROFILE_COPY_V0.1_DRAFT_READY / V0_3_REJECTED_FOR_PRODUCT_SELECTION / AUDIO_LISTENING_PENDING / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`PERSONAL_PROFILE_COPY_V0.1_DRAFT_READY / SERVICE_MODEL_PRECHECK_COMPLETE / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / AUDIO_LISTENING_PENDING / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -18,6 +18,7 @@
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
 - 最新产品定位纠偏：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)；V0.3故事卡已被用户否定，不再作为选题方案，仅保留历史记录：[`2026-12-01_06_three_story_cards_development_v0_3.md`](notes/2026-12-01_06_three_story_cards_development_v0_3.md)；前一轮故事路线重评：[`2026-12-01_05_story_route_reassessment_v0_2.md`](notes/2026-12-01_05_story_route_reassessment_v0_2.md)；全文读取与初步复盘：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
 - 当前个人高端名片片文案初稿：[`2026-12-01_09_personal_profile_copy_draft_v0_1.md`](notes/2026-12-01_09_personal_profile_copy_draft_v0_1.md)；Commit `32c83bc122de18b69be0b18bac2cfbceb9fb0a23`；Blob `5dbfaf67e302294417e3b604f2c51866159fe7a5`；写后回读VERIFIED。按《个人高端名片片创作方法V1.0》形成V0.1初稿；基于时间码文稿，非音频校听稿；机构/产品/价值证明、事实和授权仍待核。
+- 最新服务模型核验预审：[`2026-12-01_10_service_model_verification_precheck.md`](notes/2026-12-01_10_service_model_verification_precheck.md)；Commit `80375efcb2cffc829b20f16142eaffe310c20bc5`；Blob `6735a8dbb3a7e044eef921dfcfb99ad22cd04e4a`；写后回读VERIFIED。当前采访中更具体的业务线索指向家庭医养/康养服务；食养师体系仍为建设中方向；当前运营与价值证明待核。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -52,15 +53,15 @@
 
 ### 阶段状态
 - 正式采访录音：用户报告已完成（`SOURCE_REPORTED`）。
-- 拍后素材接收与分析：待开始。
+- 拍后素材接收与分析：时间码文稿已读取并完成初步复盘；原始MP3校听、说话人归属、事实核验及当前服务模型确认仍待完成。
 - 个人高端名片片文案V0.1：已形成可审阅初稿；音频校听、事实核验、价值证明链与授权尚未完成。
-- 阶段06：正式采访素材整理与分析，当前主线。
+- 阶段06：正式采访素材整理与分析，已完成时间码文稿初读/初步复盘；音频校听、事实核验和业务服务模型确认仍在本阶段。
 - 阶段07：拍后故事复盘与定向素材补充，待阶段06形成可靠分析后进入。
 - 不据此推断工作纪实、武术训练纪实、补拍或所有拍摄均已完成。
 
 ## 下一步优先级
 
-1. 用户审阅个人高端名片片V0.1的定位、片名和整体表达；补齐当前机构/品牌、准确职务、实际服务产品、目标客户及可公开价值证明。
+1. 先补齐当前实际服务清单和至少一个获授权、去标识化的真实交付案例；重点确认家庭医养/康养服务是否仍在运营、具体交付流程是什么，以及食养产品/课程是否已有实际交付。依据核验结果再定向修订个人高端名片片V0.1。
 2. 对已上传MP3进行只读母版登记、完整性检查和关键段落回听；不得要求用户重复上传已收到的文稿。
 2. 完成说话人归属、关键专名/数字/否定词及时间码校对；保持DOCX原件不变。
 3. 依据真实录音拆解事件、选择、行动、代价、结果、人物变化及关键表达；与采访前研究逐项对照。
