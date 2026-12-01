@@ -3,7 +3,7 @@
 - ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - Task ID：JT-METHOD-PRODUCT-001
 - Task名称：匠心Talk三类内容产品定义与GPT专业制作方法
-- 状态：PROPOSED / INTEGRATION_REVIEW_V0.1
+- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.2_CANDIDATE
 - 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
 - 当前交付：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md
 - 最新案例拆解：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md`；Task Hub增量记录：`notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md`。案例OBSERVED_ONCE，方法PROPOSED。
@@ -27,7 +27,8 @@
 
 ## 当前真实状态
 
-- V0.1整合审查稿已写入PRIVATE专业知识仓库main并完成写后回读验证。
+- 总体V0.1整合审查稿已写入PRIVATE专业知识仓库main并完成写后回读验证。
+- 个人高端名片专项V0.2候选稿已写入PRIVATE专业知识仓库main并完成写后回读验证；仍待栏目审阅，未冻结。
 - Task Hub已创建本Task入口及本轮增量纪要，均已写入并回读验证。
 - 本Task为跨嘉宾共用方法任务，与JT-GUEST-LX-001、JT-METHOD-INTERVIEW-001、JT-CAPABILITY-CASE-001、JT-METHOD-CHENGQIAN-001独立。
 - 旧共享Skill V0.9、Bot配置、Project Sources均未修改。
