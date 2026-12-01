@@ -3,7 +3,7 @@
 - ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - Task ID：JT-METHOD-PRODUCT-001
 - Task名称：匠心Talk三类内容产品定义与GPT专业制作方法
-- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.3_CANDIDATE
+- 状态：PROPOSED / OVERALL_PRODUCT_METHOD_V0.1 + PERSONAL_PROFILE_METHOD_V0.4_CANDIDATE
 - 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
 - 当前交付：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md
 - 最新案例拆解：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md`；Task Hub增量记录：`notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md`。案例OBSERVED_ONCE，方法PROPOSED。
@@ -15,6 +15,8 @@
 - 个人高端名片专项候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md`；Commit `f40ade9fcf1965ac02a584739c2cfdd77fca4db8`；Blob `e7fe029653e44af1a84593d6a4ab61a5fa687bdb`；已写后回读，状态PROPOSED。
 - Task Hub增量纪要：`notes/2026-12-01_04_personal_profile_method_v0_2_candidate.md`；Commit `d54024e65be2e68037a6e2dc2a8c442b7fca9c83`；Blob `9ae2b8ce513cd38e11f3f59e1c05545392f4cb2b`；已回读验证。
 - 时长规则确认纪要：`notes/2026-12-01_05_personal_profile_film_duration_rule_confirmed.md`；Commit `a7a699c21f7e369bf9a3d2f0d239b38475ee105e`；Blob `3d83da73f27a18427421bc1761ef8207a50d6b87`；已回读验证。
+- 个人高端名片V0.4候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4_候选.md`；Commit `fe50753f3f751c71553ff8f0072514805fea8e42`；Blob `89a3c97181aaa6189cc1e5f81351bcbb9ce097df`；已写后回读验证。五模块定位为参考信息维度，不是每位嘉宾必选清单；按真实人物材料选择、融合、调整或省略。
+- 五模块适配原则增量纪要：`notes/2026-12-01_07_guest_adaptive_modules_v0_4.md`；Commit `932c46158b627dfbf88cda6f6514b1bd02d6930c`；Blob `3599d388d77585e76242254a5f0e1d2493f74423`；已写后回读验证。
 - 个人高端名片V0.3候选：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.3_候选.md`；Commit `d665051aa8521b7b350afbfc634d67d8bc08e4fa`；Blob `fc220a88cc4bebb803eb1b6591fb5a37d4183397`；已写后回读验证。
 - 第四/第五模块审查纪要：`notes/2026-12-01_06_personal_profile_module4_module5_review_v0_3.md`；Commit `f2fd0b8ebf583bb43ead16df0a087443ec261c74`；Blob `944c536a6a1f5fcc15760a2be88e9a9dbdaf0b93`；已回读验证。
 - 当前Task README：本文件
@@ -31,8 +33,8 @@
 ## 当前真实状态
 
 - 总体V0.1整合审查稿已写入PRIVATE专业知识仓库main并完成写后回读验证。
-- 个人高端名片专项V0.3候选稿已写入PRIVATE专业知识仓库main并完成写后回读验证；第四/第五模块职责边界和资源连接门槛已细化，仍待栏目审阅，未冻结。V0.2历史版本保留。
-- V0.3个人名片专项的时长与第四/第五模块规则尚未整合回总体三类产品方法V0.1；总体V0.1保留原版本，不静默覆盖，后续经审阅后再形成新整合版本。
+- 个人高端名片专项V0.4候选稿已写入PRIVATE专业知识仓库main并完成写后回读验证；五模块按嘉宾内容适配、不强制凑齐的原则已写入候选方法，仍待栏目审阅和真实项目验证，未冻结。V0.2/V0.3历史版本保留。
+- V0.3/V0.4个人名片专项规则尚未整合回总体三类产品方法V0.1；总体V0.1保留原版本，不静默覆盖，后续经审阅后再形成新整合版本。
 - Task Hub已创建本Task入口及本轮增量纪要，均已写入并回读验证。
 - 本Task为跨嘉宾共用方法任务，与JT-GUEST-LX-001、JT-METHOD-INTERVIEW-001、JT-CAPABILITY-CASE-001、JT-METHOD-CHENGQIAN-001独立。
 - 旧共享Skill V0.9、Bot配置、Project Sources均未修改。
@@ -42,12 +44,13 @@
 
 - A/B两条网络内容的正式名称、目标平台、时长和商业功能。
 - 原始时长文件存在1–2分钟与3分钟的历史差异，继续保留原件；当前执行标准已由用户明确确认：通常2–3分钟，内容丰富时2分30秒–3分钟，内容精简时2–2分30秒，最低2分钟，常规控制在3分钟以内。
-- 第五模块“前期必评估、成片条件性呈现”是否批准，以及CTA主次和具体呈现位置。
+- 五模块按嘉宾内容选择、融合或省略的原则已获用户明确确认；V0.4方法文本仍待栏目审阅和不同类型嘉宾验证。
+- 第五模块条件性呈现建议、CTA主次和具体呈现位置仍待栏目审阅。
 - 三类产品的交付规格、验收责任人与质量阈值。
 
 ## 下一步
 
-1. 用户/栏目审阅个人高端名片专项V0.3候选稿，重点确认第四/第五模块职责区分、第五模块成片使用门槛和CTA主次；时长标准已确认。
+1. 用户/栏目审阅个人高端名片专项V0.4候选稿，重点检查五模块适配原则、第四模块价值表达和第五模块条件性使用；时长标准已确认。
 2. 按审阅意见修订个人高端名片专项方法，保留所有历史版本；之后再整合三类产品方法总稿。
 3. 与采访方法V0.2、故事方法V0.1.2及栏目流程V0.1核对接口和状态。
 4. 经批准后再确定Skill实际文件结构与Project Sources部署清单。
