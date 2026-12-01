@@ -1,7 +1,7 @@
 {
   "gate": {
     "readyForEdit": false,
-    "passedCount": 3,
+    "passedCount": 5,
     "totalCount": 7,
     "factDisciplineHardFailed": false,
     "conditions": [
@@ -22,8 +22,8 @@
       {
         "id": "gate-3",
         "label": "轨道 B 个人高端片脚本、AV分镜与配音提词单齐备",
-        "passed": false,
-        "detail": "高端片脚本、AV分镜或嘉宾配音提词单尚不完整",
+        "passed": true,
+        "detail": "分镜 8 镜 · 配音提词 8 条",
         "isHardBlocker": true
       },
       {
@@ -50,8 +50,8 @@
       {
         "id": "gate-7",
         "label": "去 AI 感代码级质检 0 阻断项",
-        "passed": false,
-        "detail": "尚未生成个人高端片文案，待拍后生产后自动执行去AI感体检",
+        "passed": true,
+        "detail": "文案人味分 100/100 · 分镜 0 空洞套话",
         "isHardBlocker": true
       }
     ]
@@ -273,6 +273,87 @@
     "guestName": "雷旭",
     "track": "TRACK_B",
     "sourceVersion": "正式采访大纲 V1.2（PROPOSED）/ 实拍定魂 V2.0",
-    "events": []
+    "events": [
+      {
+        "eventNumber": 1,
+        "clipId": "1",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:55:23",
+        "outTc": "01:56:10",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "钩子开场｜很多人以为中医骨雕就是力量对决，其实，这行最狠的功夫叫四两拨千斤"
+      },
+      {
+        "eventNumber": 2,
+        "clipId": "2",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:42:06",
+        "outTc": "00:42:45",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "VO",
+        "label": "核心技艺展示｜我叫雷旭，是一名非遗功夫骨雕传承人。小时候体质弱，是外公教给我中"
+      },
+      {
+        "eventNumber": 3,
+        "clipId": "3",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:51:21",
+        "outTc": "00:51:57",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "VO",
+        "label": "方法揭示｜如果骨骼是一栋房子的框架，功夫骨雕就是确保这框架稳固的前提。很多"
+      },
+      {
+        "eventNumber": 4,
+        "clipId": "4",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:55:23",
+        "outTc": "01:56:10",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "VO",
+        "label": "价值证明｜我将中国功夫的巧劲融入骨雕，重点不在于粗暴的正骨，而是对筋膜和骨"
+      },
+      {
+        "eventNumber": 5,
+        "clipId": "5",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:08:29",
+        "outTc": "00:09:18",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "BLACK_SILENCE",
+        "label": "情绪转场｜（静默3秒，展现城市远景或窗外光影）"
+      },
+      {
+        "eventNumber": 6,
+        "clipId": "6",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "01:41:38",
+        "outTc": "01:42:23",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "VO",
+        "label": "核心升维｜当你的骨态正了，气息顺了，你的心才能真的静下来。这不仅是技艺的传"
+      },
+      {
+        "eventNumber": 7,
+        "clipId": "7",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "03:10:31",
+        "outTc": "03:11:05",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "ON_CAMERA_SYNC",
+        "label": "人物立场｜我最敬佩胖东来这样的企业家，不为逐利而生。我是，我的功夫骨雕，是"
+      },
+      {
+        "eventNumber": 8,
+        "clipId": "8",
+        "sourceAssetId": "SRC-001-01",
+        "inTc": "00:15:54",
+        "outTc": "00:16:31",
+        "cameraAngleHint": "A机中景",
+        "audioSource": "VO",
+        "label": "落版｜我是雷旭，守住这一门传承，就是守护当下人的生命尊严。"
+      }
+    ]
   }
 }
