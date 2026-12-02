@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-02
-- 当前状态：`M3_TEXT_ANALYSIS_DRAFT / AUDIO_QC_PENDING / PERSONAL_PROFILE_COPY_V0.1_DRAFT_READY / SERVICE_MODEL_PRECHECK_COMPLETE / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_TEXT_ASSET_MAP_DRAFT / AUDIO_QC_PENDING / USER_CONFIRMED_KUNGFU_BONE_SCULPTURE_AS_MAIN_BUSINESS / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -18,8 +18,9 @@
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
 - 最新产品定位纠偏：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)；V0.3故事卡已被用户否定，不再作为选题方案，仅保留历史记录：[`2026-12-01_06_three_story_cards_development_v0_3.md`](notes/2026-12-01_06_three_story_cards_development_v0_3.md)；前一轮故事路线重评：[`2026-12-01_05_story_route_reassessment_v0_2.md`](notes/2026-12-01_05_story_route_reassessment_v0_2.md)；全文读取与初步复盘：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
 - 当前个人高端名片片文案初稿：[`2026-12-01_09_personal_profile_copy_draft_v0_1.md`](notes/2026-12-01_09_personal_profile_copy_draft_v0_1.md)；Commit `32c83bc122de18b69be0b18bac2cfbceb9fb0a23`；Blob `5dbfaf67e302294417e3b604f2c51866159fe7a5`；写后回读VERIFIED。按《个人高端名片片创作方法V1.0》形成V0.1初稿；基于时间码文稿，非音频校听稿；机构/产品/价值证明、事实和授权仍待核。
-- 最新服务模型核验预审：[`2026-12-01_10_service_model_verification_precheck.md`](notes/2026-12-01_10_service_model_verification_precheck.md)；Commit `80375efcb2cffc829b20f16142eaffe310c20bc5`；Blob `6735a8dbb3a7e044eef921dfcfb99ad22cd04e4a`；写后回读VERIFIED。当前采访中更具体的业务线索指向家庭医养/康养服务；食养师体系仍为建设中方向；当前运营与价值证明待核。
-- 本轮M3文本级内容地图：[`2026-12-02_11_m3_docx_reintake_and_text_only_map.md`](notes/2026-12-02_11_m3_docx_reintake_and_text_only_map.md)；DOCX全文读取再次确认；本轮仅完成文本级素材地图，音频校听、说话人归属、精确时间码及事实/授权复核仍待完成。
+- 最新服务模型核验预审（历史记录）：[`2026-12-01_10_service_model_verification_precheck.md`](notes/2026-12-01_10_service_model_verification_precheck.md)；Commit `80375efcb2cffc829b20f16142eaffe310c20bc5`；Blob `6735a8dbb3a7e044eef921dfcfb99ad22cd04e4a`。该预审曾将家庭医养/康养视为更具体的业务线索；2026-12-02用户明确纠正：功夫骨雕是雷旭目前主营项目。旧预审保留为历史，不再作为主营项目结论；家庭医养/康养与食养体系的当前状态及其与主营项目关系仍待核。
+- 本轮M3文稿接收记录：[`2026-12-02_11_m3_docx_reintake_and_text_only_map.md`](notes/2026-12-02_11_m3_docx_reintake_and_text_only_map.md)；DOCX全文读取VERIFIED，音频校听未完成。
+- 本轮M3内容资产地图V1.0文本级草案：[`2026-12-02_12_m3_content_asset_map_v1_text_only.md`](notes/2026-12-02_12_m3_content_asset_map_v1_text_only.md)；覆盖人物生活、职业成长、家庭影响、公益、功夫骨雕、商业经营、客户服务及未来食养等多领域；用户已确认功夫骨雕为当前主营项目；故事路线未批准，M4未启动。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -30,7 +31,7 @@
 
 以上链接指向原有档案；历史文件仍保留在原路径。
 
-## 当前真实状态（2026-12-01）
+## 当前真实状态（2026-12-02）
 
 - 最新Skill覆盖与同步审计：[`2026-12-01_08_skill_coverage_and_chat_sync_audit.md`](notes/2026-12-01_08_skill_coverage_and_chat_sync_audit.md)；原三类产品定位纠偏记录仍保留：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)
 - 三类产品共用方法独立Task：`JT-METHOD-PRODUCT-001`；当前整合审查V0.1为PROPOSED，详见Task Hub `tasks/JT-METHOD-PRODUCT-001/README.md`。该关联不合并嘉宾Task。
@@ -40,7 +41,8 @@
 - R08与阶段记录08已读取；V1.2专业审稿完成，但其历史审批状态仍为 `PROPOSED / 待用户审定`。
 - 个人Library中存在V1.2采访精简版（2026-11-25）及彩色采访手卡（2026-11-27）；均保留为历史候选版本。
 - **SOURCE_REPORTED：用户于2026-12-01明确告知雷旭正式采访已经拍摄完成，现有约3小时采访音频。**
-- **VERIFIED：2026-12-02再次读取本轮上传的《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图，详见2026-12-02_11记录。**
+- **VERIFIED：2026-12-02读取《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图及资产地图草案，详见2026-12-02_11与_12记录。**
+- **SOURCE_REPORTED（用户本轮明确确认）：功夫骨雕是雷旭目前主营项目，且采访对其有较大篇幅；个人高端名片片须包含真实功夫相关画面（如太极、站桩/练桩）。此确认用于当前策划口径；正式名称、音频转写原词和具体技术/资质边界仍需核验。
 - 用户已上传时间码文稿DOCX（219,235 bytes）；本轮已全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3此前上传记录与元数据见前序纪要（462,133,490 bytes），本轮未播放或逐段回听，音频校听仍待完成。
 
 ### 尚未完成 / 未核验
@@ -63,7 +65,7 @@
 
 ## 下一步优先级
 
-1. 先补齐当前实际服务清单和至少一个获授权、去标识化的真实交付案例；重点确认家庭医养/康养服务是否仍在运营、具体交付流程是什么，以及食养产品/课程是否已有实际交付。依据核验结果再定向修订个人高端名片片V0.1。
+1. 以用户确认的功夫骨雕主营项目为当前业务主线，核实其正式名称、当前经营主体、服务对象、交付流程和可公开价值证明；同时厘清家庭医养/康养与食养体系是否仍在运营、是否属于同一业务体系，以及哪些仍处于建设阶段。
 2. 对已上传MP3进行只读母版登记、完整性检查和关键段落回听；不得要求用户重复上传已收到的文稿。
 2. 完成说话人归属、关键专名/数字/否定词及时间码校对；保持DOCX原件不变。
 3. 依据真实录音拆解事件、选择、行动、代价、结果、人物变化及关键表达；与采访前研究逐项对照。
