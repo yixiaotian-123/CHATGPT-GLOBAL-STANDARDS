@@ -3,7 +3,7 @@
 - Task ID：`JT-SYSTEM-CHALLENGER-001`
 - ChatGPT Project：匠心Talk｜AI内容生产系统·挑战者版
 - Task name：挑战者系统建设与运行验收
-- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / R1_CANDIDATES_USER_APPROVED / PROJECT_SOURCES_UPDATE_BLOCKED / NOT_DEPLOYED
+- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / R1_SOURCES_PRESENT_AND_READABLE / INDEPENDENT_NEW_CHAT_TEST_PENDING / INSTRUCTIONS_SAVE_UNVERIFIED
 - Last checked：2026-12-02
 - Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅保存非敏感任务登记、状态和交接；专业原件以当前Project Sources及其权威来源为准）
 
@@ -23,8 +23,8 @@
 ## 3. 当前已核验状态（2026-12-02）
 
 ### VERIFIED
-- 当前Project Sources文件列表返回20个来源条目。
-- `00_系统架构与部署蓝图_V0.2.md`、`01_挑战者系统主控Skill_V0.2.md`、`02_六大专业模块执行规范_V0.2.md`、`03_统一数据合同与质量门禁_V0.2.md`、`08_系统建设验收清单_V0.1.md`已在当前聊天中完整读取。
+- 当前Project Sources文件列表返回22个来源条目（source_kind=project）；00/02两份R1已在列表中并成功读取正文。
+- `00_系统架构与部署蓝图_V0.2-R1_审查稿.md`、`02_六大专业模块执行规范_V0.2-R1_审查稿.md`已进入Sources并在当前聊天中完整读取；原00/02 V0.2仍保留。01/03/04/06/07/08/09/10及相关P1来源也已读取用于验收映射。
 - `00`、`01`、`02`、`03`核心文件仍保持各自原有PROPOSED / BUILD_PACKAGE_DRAFT等状态；没有因上传或读取而冻结。\n- 00和02的V0.2-R1审查稿已创建并在本Task专属分支回读验证；原V0.2保留，未修改Project Sources。
 - `08`验收清单明确区分BUILD_PACKAGE_COMPLETE、DEPLOYMENT_VERIFIED和真实任务运行/内容能力测试。
 
@@ -34,10 +34,10 @@
 
 ### UNVERIFIED / NOT YET DONE
 - 当前Project的Project Instructions是否已保存为`06_ProjectInstructions_挑战者独立项目_V0.1.md`正文，尚无设置页回读证据。
-- 新建独立聊天后能否按正确版本读取Sources，尚未执行独立验收。
+- 当前聊天已核对07的十项验收问题均有来源依据；新建独立聊天后能否按正确版本读取Sources，仍未执行独立验收。
 - `08`清单第1–4部分已完成逐项审计：26 PASS / 2 PARTIAL / 0 FAIL；两项PARTIAL尚未修复，不能判BUILD_PACKAGE_COMPLETE。
 - 尚未完成任何挑战者版端到端真实任务运行；不能宣称内容生产能力通过。
-- `07_ProjectSources来源索引与部署验收_V0.1-R2.md`仍记录NOT_DEPLOYED，与当前Project Sources可读状态存在记录滞后；待受控核对，不静默改写。
+- `07_ProjectSources来源索引与部署验收_V0.1-R2.md`仍记录NOT_DEPLOYED，已与R1 Sources实际存在状态不符；需制作R3候选，经用户确认后添加，不静默改写R2。
 
 ## 4. 当前关键判断
 
