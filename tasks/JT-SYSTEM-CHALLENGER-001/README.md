@@ -3,7 +3,7 @@
 - Task ID：`JT-SYSTEM-CHALLENGER-001`
 - ChatGPT Project：匠心Talk｜AI内容生产系统·挑战者版
 - Task name：挑战者系统建设与运行验收
-- Current status：ACTIVE / BUILD_PACKAGE_DRAFT / BUILD_ACCEPTANCE_PENDING
+- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / FIXES_PENDING_USER_CONFIRMATION
 - Last checked：2026-12-02
 - Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅保存非敏感任务登记、状态和交接；专业原件以当前Project Sources及其权威来源为准）
 
@@ -35,7 +35,7 @@
 ### UNVERIFIED / NOT YET DONE
 - 当前Project的Project Instructions是否已保存为`06_ProjectInstructions_挑战者独立项目_V0.1.md`正文，尚无设置页回读证据。
 - 新建独立聊天后能否按正确版本读取Sources，尚未执行独立验收。
-- `08`清单第1–4部分尚未逐项完成证据审计，不能判BUILD_PACKAGE_COMPLETE。
+- `08`清单第1–4部分已完成逐项审计：26 PASS / 2 PARTIAL / 0 FAIL；两项PARTIAL尚未修复，不能判BUILD_PACKAGE_COMPLETE。
 - 尚未完成任何挑战者版端到端真实任务运行；不能宣称内容生产能力通过。
 - `07_ProjectSources来源索引与部署验收_V0.1-R2.md`仍记录NOT_DEPLOYED，与当前Project Sources可读状态存在记录滞后；待受控核对，不静默改写。
 
@@ -43,15 +43,15 @@
 
 下一步不是重做部署包、重复添加文件或继续扩充文档；应先依据`08_系统建设验收清单_V0.1.md`逐项完成系统建设验收，明确每一项的PASS / PARTIAL / FAIL / BLOCKED及证据。仅修复会阻断真实运行的实质缺口。
 
-已发现的待核点：M2/M4/M5/M6是否需要补齐字段级输入合同，应在逐项验收中结合`01`、`02`、`03`原文确认后再决定，不预先扩大文档。
+已确认两项PARTIAL：①00蓝图文件头所属Project元数据与当前挑战者Project不一致；②02六模块未逐项完整定义输入、输出、停止/退回和交接责任。建议只修订00元数据与02接口矩阵，不重做架构。
 
 ## 5. 下一阶段优先级
 
-1. 对照`08`第1–4部分逐项审计架构、知识继承、数据门禁、三类产品与导演能力；引用准确来源和段落，形成验收矩阵。
-2. 对所有PARTIAL / FAIL项判断是否真正阻断运行；只提出最小必要修正，保留原文件与版本。
+1. 用户确认后，分别为00和02制作新修订版：修正Project元数据；补齐六模块输入/输出/停止/交接矩阵；原件保留。
+2. 对P1/P2修订内容做定向复核，关闭两项PARTIAL后重新核算第1–4部分。
 3. 在ChatGPT Project界面核验Project Instructions实际保存状态；随后用独立新聊天做Sources读取验收。
-4. 满足`08`第1–4部分后，方可提出BUILD_PACKAGE_COMPLETE；满足第5部分后，方可提出DEPLOYMENT_VERIFIED。
-5. 部署验收通过后，选择经授权且资料可访问的代表性嘉宾任务，开展端到端运行测试；真实运行结果与文档审查分开记录，并与现有A系统/既有流程作适当比较。
+4. 满足第1–4部分后，方可提出BUILD_PACKAGE_COMPLETE；满足第5部分后，方可提出DEPLOYMENT_VERIFIED。
+5. 部署验收通过后，选择经授权且资料可访问的代表性嘉宾任务，开展端到端运行测试；真实运行结果与文档审查分开记录。
 
 ## 6. 文件与变更保护
 
