@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `PROJECT_SOURCES_READ_VERIFIED_7_OF_7 / PRIVATE_REPO_CREATED_VERIFIED / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / DECISION_RECORDS_MIRRORED_8_OF_8_EXACT_READBACK / CURRENT_SCOPE_IP_CONTENT_KNOWLEDGE_BASE_ONLY / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `SOURCE_INVENTORY_VERIFIED_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_FIRST_BATCH_WRITTEN / SEMANTIC_REVIEW_29_CURRENT_50_PRIOR_340_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_10_OF_10_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
@@ -18,10 +18,11 @@
 - 岩上是合作品牌，用户团队不是品牌方，也不代表岩上。
 - 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
 - 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
-- PUBLIC Task Hub中的八份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，8/8逐字回读一致。
-- PRIVATE仓库当前main HEAD（2026-12-02核验）：`ee96f3e769b758b42e3c736a0466ef3d1a74ecf2`。
+- PUBLIC Task Hub中的十份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，10/10逐字回读一致。
+- PRIVATE仓库当前main HEAD（2026-12-02核验）：`443295bbf77d5126faf920facada6f2221abebb5`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R10：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R11.md`。
+- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md`。
+- 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
 - Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
@@ -32,13 +33,13 @@
 
 第一阶段定位为**知识驱动的专业内容工作台**，不是全自动视频生成、自动剪辑或自动发布软件。
 
-## Scope and architecture — current minimal scope
+## Scope and architecture — current approved scope
 
-1. **共享IP内容专业方法库：** 姜胡说默认轻量生产底盘、安先生按需专业增强，以及定位、受众、内容战略、选题、创意、叙事、脚本、人物表达、导演制作、质量审核和发布反馈。
+1. **共享IP内容专业知识库：** 以674份本地原始课程文件为来源，建立可追溯的专业知识索引、方法归纳、融合规则和调用导航。
 2. **独立IP档案：** 每个IP独立记录主体事实、目标、受众、证据、表达、资源、授权和边界。
-3. **实战案例与反馈：** 仅将用户确认、获准使用且有真实反馈支持的经验沉淀为可复用方法。
+3. **真实任务验证：** 用真实IP验证知识检索、定位、选题、创意、脚本、导演和质量审核；只有经用户确认或真实反馈验证的规律，才升级为正式方法。
 
-不建设庞大知识库，不把某一IP的特殊服务需求变成所有IP的默认能力。直播、抖音店铺等仅在具体IP确有需求时另行记录。
+用户最新指令已正式启动674份原始资料到知识库V1.0的整理，取代此前“只做MVP、不整理完整来源知识”的阶段性限制；但仍不扩展直播、店铺、自动发布或大型工作台等业务线。也不要求为每个文件机械生成摘要。
 
 ## Task boundaries
 - 本Task是多IP共用的专业内容系统，不替代任何单一IP运营任务。
@@ -59,15 +60,32 @@
 
 - **VERIFIED:** 专属PRIVATE知识库仓库已创建：`yixiaotian-123/ip-shortvideo-content-system`，默认分支`main`；GitHub CLI与Connector均已核验可访问。
 - **VERIFIED:** 当前Project Sources七份文件已写入PRIVATE仓库`sources/`，逐份重新读取并与当前Project文件逐字比较，7/7 EXACT MATCH。
-- **VERIFIED:** PUBLIC Task Hub中的七份非敏感决策/验收/交接记录已镜像至PRIVATE仓库`records/`，逐份回读比较，7/7 EXACT MATCH。
+- **VERIFIED:** PUBLIC Task Hub中的十份非敏感决策/验收/交接记录已镜像至PRIVATE仓库`records/`，逐份回读比较，10/10 EXACT MATCH。
+- **VERIFIED:** PRIVATE仓库已建立provenance来源清单、419组唯一内容索引、674条审阅台账、379份Markdown结构目录和来源—知识映射。
+- **VERIFIED:** PRIVATE仓库已写入专业知识库V1.0首批十份导航、方法与融合文件；尚未通过真实IP端到端验证。
 - **VERIFIED:** PRIVATE仓库已建立`README.md`、`PROJECT_STATUS.md`、`SOURCE_INDEX.md`。
 - **PUBLIC Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`，只保存非敏感Task登记、状态、索引和交接，不存详细专业方法或客户机密。
 - **NOT IMPLEMENTED:** GitHub与ChatGPT Project Sources自动双向同步。Project Sources是静态快照，GitHub更新后需单独部署并回读验证。
 - **NOT CREATED:** Codex Skill；先验证知识库结构和实际方法调用，再决定是否工程化。
-- 原始课程包未整包上传；仅同步当前Project实际部署的七份Sources和非敏感项目记录。
+- 原始课程包未整包上传；仅保存来源元数据、哈希与结构索引、审阅台账、当前Project七份Sources、原创知识归纳和非敏感项目记录。
 - 每次GitHub写入后继续执行回读，核验正文、路径、Task ID、Commit SHA和Blob SHA。
 
-## Local source intake status
+## Current V1.0 source and knowledge status — verified 2026-12-02
+
+- 本地有效课程文件：674；SHA-256唯一内容：419；唯一Markdown：379；额外重复副本：255。
+- 元数据排除：812个AppleDouble + 22个Finder/DS_Store，共834；旧统计823+11为分类口径差异，排除总数不变。
+- 唯一内容审阅状态：READ_CURRENT_SESSION 29；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 340。
+- 50份历史审阅依据本地来源覆盖登记和Task Hub阶段记录，未在本会话全部逐份重读；340份尚无逐文件语义审阅证据。
+- 首批知识库V1.0已写入PRIVATE仓库：IP定位、受众、选题、内容供给、母题内核33项、开头、脚本表达、导演视听、营销承接、发布诊断与方法融合。
+- 来源清单、唯一内容索引、审阅台账、Markdown结构目录、来源—知识映射均已写入并回读。
+- 原始课程文件保持本地只读，未上传GitHub；原始资料对外再分发许可尚未完整核验。
+- 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
+- PRIVATE仓库main HEAD：`443295bbf77d5126faf920facada6f2221abebb5`。
+- 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
+- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md`。
+
+## Historical source intake and earlier review notes (retained; current status is above)
+
 - **VERIFIED:** 用户指定的全新来源目录 `吉他吉素材/吉他吉AI资料/IP课程资料` 已在本地外接素材卷中定位；绝对路径仅保留在当前受限Remote配置中，不写入公开Task Hub。
 - **VERIFIED:** Remote `allowedDirectories` 已收窄为仅允许访问该目标目录，并已回读确认。
 - **VERIFIED:** 精确复核后共674个内容文件（582 Markdown、46 JSON、22 YAML、22 Python、2 HTML）；另排除834个系统/元数据文件（823个AppleDouble项及11个DS_Store副本项）。先前685的统计包含11个DS_Store副本，已更正。
@@ -119,16 +137,17 @@
 
 ## Outstanding
 
-1. 设计最小可用IP内容知识库索引与检索规则，不扩展到直播/店铺等非当前重点。
-2. 等待用户指定首个真实茶相关IP或提供该IP资料。
-3. 对应IP建档后，按知识库方法完成定位、选题、创意、脚本、导演指导和质量审核。
-4. 根据真实实战缺口更新PRIVATE知识库；需要时手动更新Project Sources并回读。
-5. 真实发布与长期内容效果尚未验证。
+1. 按P1_CORE优先级继续审阅尚未读取的唯一内容，避免重复已审阅来源。
+2. 补齐脚本、定位、开头、导演与视频分析的关键参考文件，并更新来源—知识映射。
+3. 对首批知识文档继续做来源引用与适用边界检查。
+4. 等待用户指定首个真实茶相关IP；不预先选择有茶或岩上。
+5. 通过真实IP任务验证知识检索、定位、选题、脚本、导演与质量审核。
+6. 根据真实任务缺口继续增量整理知识；Codex Skill和自动同步仍未部署。
 
 ## Next actions
 
-1. 以PRIVATE仓库`ip-shortvideo-content-system`为详细知识资产主仓库，读取并维护其中的Sources与项目记录。
-2. 设计轻量的专业知识索引与方法调用约定；不先开发大型Skill或工作台。
-3. 等待用户指定第一个真实IP对象，不预先选择有茶或岩上。
-4. 通过一个真实IP任务验证知识库方法的实际调用、创作质量与可拍摄性。
-5. 只针对实战暴露的知识缺口做增量补充。
+1. 以PRIVATE仓库`ip-shortvideo-content-system`为详细知识资产主仓库。
+2. 继续读取并归纳剩余高优先级来源，不为每份文件机械生成摘要。
+3. 保留姜胡说轻量默认底盘、安先生按需专业增强的融合方式。
+4. 等待用户指定第一个真实IP对象，不导入其他Project资料。
+5. 完成真实IP端到端验证后，再决定是否将稳定流程固化为Codex Skill。
