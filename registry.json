@@ -120,17 +120,17 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：yixiaotian-123/ip-shortvideo-content-system（PRIVATE）；Task Hub：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅非敏感登记/交接）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "ACTIVE_SOURCE_INVENTORY_VERIFIED_674_UNIQUE_CONTENTS_419_MARKDOWN_379_KNOWLEDGE_BASE_V1_FIRST_BATCH_WRITTEN_REVIEW_29_CURRENT_50_PRIOR_340_PENDING_PROJECT_SOURCES_SYNCED_7_OF_7_TASK_RECORDS_MIRRORED_10_OF_10_FIRST_REAL_IP_PENDING_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
+      "status": "ACTIVE_SOURCE_REHASH_VERIFIED_674_OF_674_SEMANTIC_REVIEW_41_CURRENT_50_PRIOR_328_UNREVIEWED_KNOWLEDGE_V1_BATCH_2_WRITTEN_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md",
-      "notes": "User formally started the 674-original-course-files to professional knowledge base V1.0 work. Local source inventory verified: 674 valid files, 419 SHA-256 unique contents, 379 unique Markdown, 255 extra duplicate copies; 834 metadata items excluded. Review status across unique contents: 29 read in current session, 50 prior review reported (not all reread), 340 without file-level semantic review evidence. PRIVATE repository: yixiaotian-123/ip-shortvideo-content-system, main HEAD 8cd61facd2f9c46a67f2458c27fde49792126d64. Provenance manifest, unique-content index, 674-row review ledger, 379-row Markdown structure catalog, source inventory, review summary and source-to-knowledge map are stored under provenance/. First batch of ten knowledge/navigation/method-fusion docs is stored under knowledge/ and is source-derived/proposed, not validated on a real IP. Seven current Project Sources files are synced and exact-readback verified 7/7. Ten non-sensitive Task Hub records are mirrored to PRIVATE records/ and exact-readback verified 10/10. Raw course package not uploaded; source redistribution rights not fully verified. Tea-related IP is the current application domain; 岩上 is a partner brand and user team is not the brand owner or representative. 有茶 remains a candidate with exact entity/cooperation/account ownership unverified. First real IP pending user selection. Codex Skill not created. Automatic GitHub ↔ Project Sources sync not implemented. No IP files from other Projects imported.",
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md",
+      "notes": "674 local source files rehashed against provenance manifest: 674/674 present, 0 size mismatch, 0 SHA-256 mismatch. 419 unique contents, 255 duplicates. Semantic review: 41 READ_CURRENT_SESSION, 50 PRIOR_REVIEW_REPORTED, 328 NOT_SEMANTICALLY_REVIEWED. Second batch read 12 JH references and added knowledge/08 minimum loop/versioned iteration and knowledge/09 first-hand material/natural expression/trust review. Originals remain read-only and not uploaded. Knowledge remains SOURCE_DERIVED/PROPOSED/NOT_REAL_IP_VALIDATED. First real tea-related IP pending user selection.",
       "knowledge_repository": "yixiaotian-123/ip-shortvideo-content-system",
       "knowledge_repository_visibility": "PRIVATE",
       "knowledge_repository_branch": "main",
       "knowledge_repository_head": "8cd61facd2f9c46a67f2458c27fde49792126d64",
-      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md"
+      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-002.md"
     }
   ]
 }
