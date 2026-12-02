@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `PROJECT_SOURCES_READ_VERIFIED_7_OF_7 / PRIVATE_REPO_CREATED_VERIFIED / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / DECISION_RECORDS_MIRRORED_7_OF_7_EXACT_READBACK / CURRENT_SCOPE_IP_CONTENT_KNOWLEDGE_BASE_ONLY / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `PROJECT_SOURCES_READ_VERIFIED_7_OF_7 / PRIVATE_REPO_CREATED_VERIFIED / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / DECISION_RECORDS_MIRRORED_8_OF_8_EXACT_READBACK / CURRENT_SCOPE_IP_CONTENT_KNOWLEDGE_BASE_ONLY / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
@@ -18,9 +18,11 @@
 - 岩上是合作品牌，用户团队不是品牌方，也不代表岩上。
 - 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
 - 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
-- PUBLIC Task Hub中的七份非敏感启动/决策/交接记录已镜像至PRIVATE仓库`records/`，7/7逐字回读一致。
-- PRIVATE仓库当前main HEAD：`31a1a5287a76d45310d5809f74afd5b76f957cd6`（此HEAD对应初始Sources与基础文档；随后新增记录镜像的HEAD以GitHub最新main为准）。
+- PUBLIC Task Hub中的八份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，8/8逐字回读一致。
+- PRIVATE仓库当前main HEAD（2026-12-02核验）：`38aa5e09757f0d9a6834f78025f5f18243830555`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
+- 最新交接快照R10：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R10.md`。
+- 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
 - 首个真实IP：PENDING；不预先指定有茶或岩上，不导入其他Project的IP档案。
 
