@@ -44,7 +44,7 @@
 
 ## Local source intake status
 - **VERIFIED:** Desktop Commander设备在线，macOS。
-- **VERIFIED:** 当前Remote配置的`allowedDirectories`为空列表。
+- **VERIFIED:** 当前Remote配置为`allowedDirectories=[]`，这代表文件系统全盘可访问。为保护隐私，不默认使用全盘范围；用户指定资料目录后，优先将访问范围收窄到该目录再读取。
 - **BLOCKED:** 用户尚未指定IP资料所在目录；尚未读取本地原始资料。不得全盘扫描。
 - 下一步先由用户指定并授权一个资料根目录，再做只读目录清单和文件优先级盘点。
 
