@@ -19,7 +19,7 @@
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
 | AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
-- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | BOOTSTRAP_IN_PROGRESS; native Project/private repo pending; new IP-course source folder identified and restricted; initial read-only inventory verified; source review in progress
+- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | BOOTSTRAP_IN_PROGRESS; current container Project=全领域专家; future dedicated Project not created; local IP-course source folder restricted; 2nd-pass source/hash/link audit verified; external research initial; architecture proposed not frozen; private repo and Project Sources pending
 Unregistered candidates: DOUYIN-AUTO-001 and GPT-CODEX-WORKBENCH-001 (PROVISIONAL_CONTEXT_ONLY).
 
 Unassigned project row: 匠心Talk｜Bot与n8n团队建设与能力升级 appears in PROJECT_REGISTRY without Task ID.
