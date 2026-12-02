@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-02",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -115,6 +115,17 @@
       "latest_snapshot": "tasks/JT-METHOD-INTERVIEW-001/snapshots/GLOBAL_HANDOFF_JT-METHOD-INTERVIEW-001_2026-11-27_R03.md",
       "latest_stage": "tasks/JT-METHOD-INTERVIEW-001/snapshots/STAGE_RECORD_JT-METHOD-INTERVIEW-001_2026-11-27_03_V02_FULL_DOCUMENT_SYNC.md",
       "notes": "V0.2完整正文已同步至GitHub main并精确回读VERIFIED（720 lines / 16,330 chars; blob 36a8a83c594ad744036e940bc7f1f9854651bd88）。Task Hub与Library回读已验证。用户审阅待进行。Project Sources未部署；旧统一采访框架原件未找到；跨嘉宾真实验证未完成。"
+    },
+    {
+      "task_id": "IP-CONTENT-SYSTEM-001",
+      "project": "个人IP与企业IP短视频内容中枢",
+      "task_name": "个人IP与企业IP短视频内容系统建设",
+      "status": "BOOTSTRAP_IN_PROGRESS",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/IP-CONTENT-SYSTEM-001/",
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R01.md",
+      "notes": "Native ChatGPT Project not yet created; private knowledge repository not yet created; local source directory not identified; Project Sources not deployed. PROJECT_REGISTRY.md remains authoritative."
     }
   ]
 }
