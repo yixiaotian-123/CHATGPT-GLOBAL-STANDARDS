@@ -12,7 +12,7 @@
 ## Latest knowledge-base batch — 2026-12-02
 
 - 前一阶段已对本地674份manifest路径、文件大小与SHA-256完成复核：674/674通过，0 mismatch；本轮未重复全量哈希检查。
-- 本会话实际语义读取：116份唯一内容；历史报告50份；未审阅253份；P1_CORE尚有57份待审阅。
+- 本会话实际语义读取：133份唯一内容；历史报告50份；未审阅236份；P1_CORE尚有40份待审阅。
 - 第五批新增精读30份唯一内容，更新知识06《营销与商业承接》、12《知识资产双库与检索补洞飞轮》、13《选题发现内容供给与差异化强化》、15《脚本结构人物声音与内容升华》，并将姜胡说/安先生融合规则更新至V1.0.2。
 - 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-006.md`。
 - 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
@@ -29,7 +29,7 @@
 - PUBLIC Task Hub中的十八份非敏感启动/决策/交接/阶段记录已镜像至PRIVATE仓库`records/`，18/18逐字回读一致。
 - PRIVATE仓库当前main HEAD（2026-12-02核验）：`476ffa4ec6866bb6c9ba82d3920e499e1383cb66`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R16：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R16.md`。
+- 最新交接快照R16：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
 - 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
@@ -90,7 +90,7 @@
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
 - PRIVATE仓库main HEAD：`476ffa4ec6866bb6c9ba82d3920e499e1383cb66`。
 - 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md`。
-- 最新交接快照R16：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R16.md`。
+- 最新交接快照R16：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
 
 ## Historical source intake and earlier review notes (retained; current status is above)
 
