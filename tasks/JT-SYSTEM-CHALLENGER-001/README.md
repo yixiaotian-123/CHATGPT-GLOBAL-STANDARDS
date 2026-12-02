@@ -3,7 +3,7 @@
 - **ChatGPT Project**：匠心Talk｜Grok Bot团队建设与能力升级
 - **Task ID**：JT-SYSTEM-CHALLENGER-001
 - **任务名称**：匠心Talk AI内容生产系统·挑战者版
-- **状态**：BUILD_PACKAGE_V0.2_CREATED / PROPOSED / PRIVATE_GITHUB_READBACK_VERIFIED / NOT_DEPLOYED / NOT_RUNTIME_VALIDATED / AB_TEST_NOT_RUN
+- **状态**：BUILD_PACKAGE_V0.2_CREATED / PROJECT_CREATED_SOURCE_REPORTED / INSTRUCTIONS_UNVERIFIED / SOURCES_UNVERIFIED / DEPLOYMENT_NOT_VERIFIED / RUNTIME_NOT_VALIDATED / AB_TEST_NOT_RUN
 - **日期**：2026-12-01
 - **权威Task Hub**：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
 - **专业方法原件**：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
@@ -51,24 +51,36 @@ PRIVATE挑战者分支HEAD：5b604ce347e718a2171eff0cb242270e220f45e4。PRIVATE 
 
 ## 最新指针
 
-- 最新增量记录：`notes/2026-12-01_05_interview_and_legacy_migration_modules.md`
+- 最新增量记录：`notes/2026-12-02_01_project_created_settings_sources_pending.md`
+- 前序增量记录：`notes/2026-12-01_05_interview_and_legacy_migration_modules.md`
 - 前序增量记录：`notes/2026-12-01_04_private_task_readme_final_readback.md`
 - 系统建设包记录：`notes/2026-12-01_03_system_build_package_v0.2.md`
 - 前序增量记录：`notes/2026-12-01_02_private_index_and_registry_readback.md`
 - 初始来源审查与创建记录：`notes/2026-12-01_01_challenger_system_mvp_bootstrap.md`
-- 最新阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_03_INTERVIEW_AND_LEGACY_MIGRATION.md`
+- 最新阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-02_04_PROJECT_SETUP_AND_SOURCES_PENDING.md`
+- 前序阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_03_INTERVIEW_AND_LEGACY_MIGRATION.md`
 - 前序阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_02_SYSTEM_PACKAGE_V0.2_BUILD.md`
 - 历史阶段记录：`snapshots/STAGE_RECORD_JT-SYSTEM-CHALLENGER-001_2026-12-01_01_MVP_BOOTSTRAP.md`
-- 最新交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R03.md`
+- 最新交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-02_R04.md`
+- 前序交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R03.md`
 - 前序交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R02.md`
 - 历史交接快照：`snapshots/GLOBAL_HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-01_R01.md`
 
+## 当前部署状态（2026-12-02）
+
+- 用户报告：独立挑战者Project已建立（SOURCE_REPORTED）。
+- Project Instructions保存与回读：UNVERIFIED。
+- P0/P1 Project Sources添加与回读：UNVERIFIED。
+- Project部署验收：NOT_VERIFIED。
+- 新Project运行验收与A/B测试：NOT_RUN。
+
 ## 下一步
 
-1. 用户审阅V0.2系统建设包。
-2. 用户创建独立挑战者Project，粘贴Project Instructions并添加Project Sources。
-3. 完成新Project新对话读取和系统建设验收。
-4. 只有独立部署和建设验收通过后，才选择真实嘉宾样本并开始A/B实战测试。
+1. 在新Project设置中保存06_ProjectInstructions_挑战者独立项目_V0.1.md全文。
+2. 按07_ProjectSources来源索引R2添加P0全部11份和P1全部8份来源。
+3. 核对Instructions保存状态与Sources列表；P2候选来源可选，必须保留PROPOSED标签。
+4. 在新Project新对话执行来源读取验收和08_系统建设验收清单。
+5. 只有独立部署和建设验收通过后，才选择真实嘉宾样本并开始A/B实战测试。
 5. 真实成片、音频校听和授权核验完成后，再补充制作级验证。
 6. 只有经真实项目和对照复测验证的改进，才提出进入栏目共用方法的候选变更。
 
