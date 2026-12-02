@@ -118,14 +118,14 @@
     },
     {
       "task_id": "IP-CONTENT-SYSTEM-001",
-      "project": "当前所属ChatGPT Project：全领域专家；未来拟创建的独立Project：个人IP与企业IP短视频内容中枢（NOT CREATED）",
+      "project": "独立ChatGPT Project：用户明确报告已创建（SOURCE_REPORTED；名称待UI核验）；Project Instructions/Sources/第一条消息待配置。所属治理Project：全领域专家",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "SOURCE_EFFECTIVE_COVERAGE_VERIFIED_METHOD_FUSION_V0_1_LOCAL_VERIFIED_MVP_FIRST_FULL_KB_NOT_A_PREREQUISITE_DEDICATED_PROJECT_NOT_CREATED_PROJECT_SOURCES_NOT_DEPLOYED_PRIVATE_REPO_NOT_CREATED",
+      "status": "SOURCE_EFFECTIVE_COVERAGE_VERIFIED_METHOD_FUSION_V0_1_LOCAL_VERIFIED_DEDICATED_PROJECT_SOURCE_REPORTED_CREATED_INSTRUCTIONS_PENDING_SOURCES_PENDING_FIRST_MESSAGE_PENDING_PRIVATE_REPO_NOT_CREATED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R06.md",
-      "notes": "User authorized internal analysis of the designated local IP course materials and requested MVP-first, no large KB prerequisite. File inventory verified: 674 substantive files, 419 unique by SHA-256, 209 duplicate groups, 255 extra copies. JH 02 content creation 42 unique files read; JH toolkit 8 Skill entries and core Super Skills read; An 11 professional modules and core methods reviewed (not every unique file word-for-word). Two local deliverables created outside the source root and read back: IP内容系统_专业方法融合底稿_V0.1.md (284 lines; SHA-256 df3835ee63874f8e0cb5bd7dab21242b7cb3c571474782e3f4cc9038b62ce2b0) and 来源覆盖登记_V0.1.md (132 lines; SHA-256 8028079a6f5a3336894652cf712858cd03471827b02c3c7292def89c8cc5c78e). Detailed synthesis remains local; public Task Hub stores status only. Original source files untouched. Dedicated Project, Project Sources and PRIVATE repo not created. Latest R06: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R06.md."
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R07.md",
+      "notes": "User explicitly corrected the previous status: the dedicated ChatGPT Project has already been created. This is SOURCE_REPORTED; current tool channel cannot inspect Project UI, so exact name and existence are not independently verified. Project Instructions, Project Sources and first startup message are pending. Local source coverage and method-fusion baseline remain verified per R06. PRIVATE GitHub knowledge repository remains NOT CREATED. Correction note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-dedicated-project-existence-correction.md. Latest R07: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R07.md."
     }
   ]
 }
