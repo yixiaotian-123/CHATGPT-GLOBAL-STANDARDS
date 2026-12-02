@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `全领域专家`。
 - **未来拟创建的独立 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（用户尚未创建；本轮尚不进入Project部署）
-- **Status:** `MVP_FIRST / LOCAL_SOURCE_INTERNAL_ANALYSIS_AUTHORIZED / RAPID_WORKFLOW_SYNTHESIS_IN_PROGRESS / FIRST_REAL_IP_PILOT_PENDING_USER_SELECTION / FULL_KB_NOT_A_PREREQUISITE`
+- **Status:** `SOURCE_EFFECTIVE_COVERAGE_VERIFIED / METHOD_FUSION_V0.1_LOCAL_VERIFIED / MVP_FIRST / FULL_KB_NOT_A_PREREQUISITE / DEDICATED_PROJECT_NOT_CREATED / PROJECT_SOURCES_NOT_DEPLOYED / PRIVATE_REPO_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** NOT CREATED。建议仓库名：`ip-shortvideo-content-system`；应设为 PRIVATE。当前连接未暴露创建 GitHub repository 的操作，需用户创建后授权。
 - **Last verified:** 2026-12-02
@@ -50,6 +50,10 @@
 - **VERIFIED:** 首轮及第二轮核心资料审查已完成：JH包210个内容文件且无完全重复；安先生包464个内容文件、209份唯一内容、255个额外重复副本。详细链接、哈希清单、版本异常、方法冲突和外部研究见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - **VERIFIED:** Remote访问范围仅允许指定的IP课程资料目录；本地原始文件未修改。
 - **用户授权（2026-12-02）：** 用户明确允许将指定电脑资料用于本项目内部读取、比较、整理、归纳和总结；不再把逐份授权审查作为内部分析前置条件。第三方原文/课程/Skill包的对外转载、公开分发和再销售权仍未确认，因此不上传原始包或大段衍生内容至PUBLIC Task Hub。
+- **VERIFIED｜全量文件清单与去重：** 指定目录674个实质性内容文件，SHA-256去重后419份唯一内容，209组完全重复、255个额外副本；唯一类型为379 Markdown、23 JSON、11 YAML、5 Python、1 HTML。原始副本均保留。
+- **VERIFIED｜有效方法覆盖：** 姜胡说02-内容创作42份唯一内容已逐项读取；工具包8个Skill入口已读取；Super Skill核心模块及安先生11个专业模块的核心方法已纳入有效审阅。非核心外围文件不冒称逐字全文阅读，详见本地《来源覆盖登记_V0.1.md》。
+- **VERIFIED｜本地方法融合底稿：** 已在原始来源目录外新建`IP内容系统工作底稿`，含`IP内容系统_专业方法融合底稿_V0.1.md`（284行，SHA-256 `df3835ee63874f8e0cb5bd7dab21242b7cb3c571474782e3f4cc9038b62ce2b0`）和`来源覆盖登记_V0.1.md`（132行，SHA-256 `8028079a6f5a3336894652cf712858cd03471827b02c3c7292def89c8cc5c78e`）；写入后已Remote回读核验。
+- **融合状态：** 姜胡说轻量内容生产闭环作为默认底盘，安先生深度定位、差异化、叙事、开头、营销和导演方法作为按需增强；V0.1是PROPOSED工作基线，尚未真实IP端到端验证或冻结。
 - **范围限制:** 本Task只以该全新IP课程资料为初始来源；此前独立IP项目资料不自动导入或混用。
 - **最新初始盘点记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 - **最新第二轮审查记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
@@ -60,9 +64,14 @@
 - **第三阶段来源/企业IP/抖音研究:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md`。
 - **架构增量提案V0.2:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-delta-proposal-v0.2.md`（PROPOSED / NOT APPROVED / NOT FROZEN）。
 - **MVP优先决策记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-first-user-decision-and-source-synthesis.md`。
-- **最新交接快照R05:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R05.md`。
+- **历史交接快照R05:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R05.md`。
+- **有效来源覆盖与方法融合阶段记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-effective-source-coverage-and-method-fusion.md`。
+- **最新交接快照R06:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R06.md`。
 
 ## Completed
+- 2026-12-02：完成指定IP课程目录的全量文件盘点与SHA-256去重，核验674个内容文件、419份唯一内容及255个额外重复副本；原始文件未修改。
+- 2026-12-02：完成有效方法覆盖与融合底稿V0.1，姜胡说02-内容创作42份唯一文件逐项读取；姜胡说工具包8个Skill入口、核心Super Skill及安先生11个专业模块核心方法已审阅。非核心文件未冒称全文学习。
+- 2026-12-02：在本地原始来源目录之外创建两份精简工作成果，已写入并回读核验；详细衍生方法未上传PUBLIC Task Hub。
 - 2026-12-02：用户明确授权内部使用指定本地资料进行读取、比较、归纳和总结，并要求MVP优先、不先建设完整知识库。已调整为快速工作流优先，原始资料继续只读。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-first-user-decision-and-source-synthesis.md`。
 - 2026-12-02：读取姜胡说内容创作操作系统、创作信任系统、选题、创作、诊断、复利、IP差异化、素材选题、信任变现等核心文件；读取安先生深度定位、IP七站、内容供给、差异化、完整初稿、营销与开头等核心文件。仅完成选定文件的只读抽样，不代表全包完成或宿主运行通过。
 - 2026-12-02：完成来源权属初审，确认未发现整包再分发许可；原始资料保持本地只读，未经授权不上传或公开分发。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md`。
@@ -79,15 +88,14 @@
 - 2026-12-02：定位用户指定的全新IP课程资料目录，Remote访问范围收窄至该目录；完成685个文件的只读清单及首轮抽样分析，记录见 `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 
 ## Outstanding
-1. 用户指定首个真实IP实战样本；当前不擅自导入其他Task的IP资料。
-2. 用首个样本完成一页IP简报、内容支柱、5–10个选题、一条完整脚本、拍摄指导及复盘指标。
-3. 根据首轮真实使用反馈修正MVP工作流，识别确实影响质量的缺口。
-4. 再准备精简Project Instructions和精选来源包；独立Project及Project Sources由用户UI创建/部署后验收。
-5. 是否建立独立PRIVATE知识库仓库，留到MVP真实运行后再决定。
+1. 准备独立ChatGPT Project的精简Instructions与精选Sources部署包。
+2. 用户在ChatGPT UI创建独立Project并添加来源；之后核验Project Sources实际可读。
+3. PRIVATE GitHub知识库仓库尚未创建；当前GitHub连接未提供创建repository操作，需确认可用创建通道或由用户创建后授权。
+4. 完成一个真实个人IP或企业/创始人IP的端到端试运行，评估内容质量并根据真实缺口迭代。
 
 ## Next actions
-1. 用户选择首个个人IP或企业/创始人IP实战样本。
-2. 直接执行MVP：IP简报 → 内容支柱 → 选题 → 完整短视频脚本 → 拍摄指导 → 发布/复盘指标。
-3. 只对真实任务暴露的能力缺口定向读取本地资料、补充研究和修正流程。
-4. 首轮案例跑通后再整合最小Project Instructions与精选来源。
-5. 用真实发布/业务反馈验证后再决定是否建设PRIVATE知识库及冻结V1.0。
+1. 基于本地方法融合底稿准备独立Project的精简Instructions、IP简报模板和精选Sources包。
+2. 用户创建独立Project并添加精选来源，完成实际读取验收。
+3. 处理PRIVATE GitHub知识库仓库创建与连接，确保详细方法资料有私有版本化存储。
+4. 进入真实IP端到端试运行：定位 → 内容支柱 → 选题 → 创意评审 → 脚本 → 导演制作 → 发布指标。
+5. 通过真实评审和发布反馈修正V0.1，达标后再冻结。
