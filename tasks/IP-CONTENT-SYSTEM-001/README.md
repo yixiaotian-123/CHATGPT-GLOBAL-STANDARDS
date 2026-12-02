@@ -3,8 +3,8 @@
 ## Task identity
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `全领域专家`。
-- **未来拟创建的独立 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（用户尚未创建；本轮尚不进入Project部署）
-- **Status:** `SOURCE_EFFECTIVE_COVERAGE_VERIFIED / METHOD_FUSION_V0.1_LOCAL_VERIFIED / MVP_FIRST / FULL_KB_NOT_A_PREREQUISITE / DEDICATED_PROJECT_NOT_CREATED / PROJECT_SOURCES_NOT_DEPLOYED / PRIVATE_REPO_NOT_CREATED`
+- **独立 ChatGPT Project:** 用户明确报告已创建（SOURCE_REPORTED）；暂按计划名称`个人IP与企业IP短视频内容中枢`登记，准确名称尚未由工具/UI独立核验。当前待完成Project Instructions、Project Sources和第一条启动消息。
+- **Status:** `SOURCE_EFFECTIVE_COVERAGE_VERIFIED / METHOD_FUSION_V0.1_LOCAL_VERIFIED / MVP_FIRST / DEDICATED_PROJECT_SOURCE_REPORTED_CREATED / INSTRUCTIONS_PENDING / PROJECT_SOURCES_PENDING / FIRST_MESSAGE_PENDING / PRIVATE_REPO_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** NOT CREATED。建议仓库名：`ip-shortvideo-content-system`；应设为 PRIVATE。当前连接未暴露创建 GitHub repository 的操作，需用户创建后授权。
 - **Last verified:** 2026-12-02
@@ -67,8 +67,11 @@
 - **历史交接快照R05:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R05.md`。
 - **有效来源覆盖与方法融合阶段记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-effective-source-coverage-and-method-fusion.md`。
 - **最新交接快照R06:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R06.md`。
+- **独立Project已创建状态纠正记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-dedicated-project-existence-correction.md`（SOURCE_REPORTED）。
+- **最新交接快照R07:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R07.md`。
 
 ## Completed
+- 2026-12-02：用户明确确认独立ChatGPT Project已经创建；纠正此前“未创建”的过时状态。当前仅待配置Instructions、添加Sources并发送第一条启动消息；项目准确名称及UI状态尚未由工具独立核验。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-dedicated-project-existence-correction.md`。
 - 2026-12-02：完成指定IP课程目录的全量文件盘点与SHA-256去重，核验674个内容文件、419份唯一内容及255个额外重复副本；原始文件未修改。
 - 2026-12-02：完成有效方法覆盖与融合底稿V0.1，姜胡说02-内容创作42份唯一文件逐项读取；姜胡说工具包8个Skill入口、核心Super Skill及安先生11个专业模块核心方法已审阅。非核心文件未冒称全文学习。
 - 2026-12-02：在本地原始来源目录之外创建两份精简工作成果，已写入并回读核验；详细衍生方法未上传PUBLIC Task Hub。
