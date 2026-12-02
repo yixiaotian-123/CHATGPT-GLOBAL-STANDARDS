@@ -55,7 +55,8 @@
 - **最新第二轮审查记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - **最新交接快照R02:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R02.md`。
 - **最新架构草案V0.1:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-draft-v0.1.md`（PROPOSED / NOT FROZEN）。
-- **最新交接快照R03:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R03.md`。
+- **历史交接快照R03:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R03.md`。
+- **最新交接快照R04:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R04.md`。
 - **第三阶段来源/企业IP/抖音研究:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md`。
 - **架构增量提案V0.2:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-delta-proposal-v0.2.md`（PROPOSED / NOT APPROVED / NOT FROZEN）。
 
