@@ -3,7 +3,7 @@
 - Task ID：`JT-SYSTEM-CHALLENGER-001`
 - ChatGPT Project：匠心Talk｜AI内容生产系统·挑战者版
 - Task name：挑战者系统建设与运行验收
-- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / P1_P2_REVISION_DRAFTS_READY / USER_REVIEW_PENDING
+- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / R1_CANDIDATES_USER_APPROVED / PROJECT_SOURCES_UPDATE_BLOCKED / NOT_DEPLOYED
 - Last checked：2026-12-02
 - Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅保存非敏感任务登记、状态和交接；专业原件以当前Project Sources及其权威来源为准）
 
@@ -41,23 +41,23 @@
 
 ## 4. 当前关键判断
 
-下一步不是重做部署包、重复添加文件或继续扩充文档；应先依据`08_系统建设验收清单_V0.1.md`逐项完成系统建设验收，明确每一项的PASS / PARTIAL / FAIL / BLOCKED及证据。仅修复会阻断真实运行的实质缺口。
+下一步不重做部署包或扩充架构。00/02 R1已获用户批准为Sources更新候选；需由Project界面将两份R1文件添加到当前Sources并保留原V0.2。添加后重新读取Sources列表，更新07索引，再完成08第1–4项定向复核、06 Instructions设置回读及07十项独立新聊天读取验收。
 
-已制作P1/P2审查稿：00仅修正所属Project元数据；02新增六模块输入、输出、停止/退回和交接责任矩阵。审查稿仍是候选版本，未替换Sources。
+已制作并获用户确认的P1/P2候选稿：00仅修正所属Project元数据；02新增六模块输入、输出、停止/退回和交接责任矩阵。R1尚未替换/加入Sources。
 
 ## 5. 下一阶段优先级
 
-1. 用户确认后，分别为00和02制作新修订版：修正Project元数据；补齐六模块输入/输出/停止/交接矩阵；原件保留。
-2. 对P1/P2修订内容做定向复核，关闭两项PARTIAL后重新核算第1–4部分。
-3. 在ChatGPT Project界面核验Project Instructions实际保存状态；随后用独立新聊天做Sources读取验收。
-4. 满足第1–4部分后，方可提出BUILD_PACKAGE_COMPLETE；满足第5部分后，方可提出DEPLOYMENT_VERIFIED。
-5. 部署验收通过后，选择经授权且资料可访问的代表性嘉宾任务，开展端到端运行测试；真实运行结果与文档审查分开记录。
+1. 用户已确认00/02 V0.2-R1为Sources更新候选；在Project Sources界面添加两份R1文件，保留原V0.2。
+2. Sources更新后，回读Sources列表与文件正文，受控更新07来源索引；关闭08第1–4部分两项PARTIAL并重新核算。
+3. 在Project界面核验06 Project Instructions实际保存状态；随后按07十项清单完成独立新聊天读取验收。
+4. 满足08第1–4部分后，方可提出BUILD_PACKAGE_COMPLETE；满足第5部分后，方可提出DEPLOYMENT_VERIFIED。
+5. 部署验收通过后，选择经授权且资料可访问的代表性嘉宾Task开展端到端运行测试；真实运行结果与文档审查分开记录。
 
 ## 6. 文件与变更保护
 
 - 不重新添加已存在的Sources文件。
 - 不重做部署ZIP，不覆盖原始文件、历史版本、冻结规范或其他Task资料。
-- 未经用户确认，不修改Project Instructions、Project Sources、原始专业规范或其他Project设置。
+- 用户已确认00/02 R1作为Sources更新候选；但本轮Project Sources写入接口不可用，未执行上传/替换。其他Project设置及原始专业规范仍受保护，未经单独授权不得修改。
 - 未经明确授权，不启动嘉宾公开内容制作、采访联系、发布或其他外部行动。
 - GitHub Task Hub只存非敏感状态与交接，不存嘉宾隐私、未公开商业资料、原始音视频或凭证。
 
