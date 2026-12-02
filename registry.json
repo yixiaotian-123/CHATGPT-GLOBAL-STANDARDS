@@ -120,12 +120,12 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "个人IP与企业IP短视频内容中枢",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "BOOTSTRAP_IN_PROGRESS_SOURCE_DIRECTORY_IDENTIFIED_INITIAL_INVENTORY_VERIFIED",
+      "status": "BOOTSTRAP_IN_PROGRESS_SOURCE_AUDIT_STAGE_2_VERIFIED_EXTERNAL_RESEARCH_INITIAL_ARCHITECTURE_PROPOSED_NOT_FROZEN",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R01.md",
-      "notes": "Native ChatGPT Project not yet created; private knowledge repository not yet created. User-designated new IP-course source folder has been identified and Remote access restricted to that folder. Initial read-only inventory: 685 ordinary files; selected source indexes, Skill entry files and validation notes sampled. No raw materials uploaded; no local source files modified; Project Sources not deployed. Detailed note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md."
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R02.md",
+      "notes": "Current container Project=全领域专家; future dedicated Project 个人IP与企业IP短视频内容中枢 has NOT been created. Local user-designated source folder is restricted. Precise inventory: 674 content files; JH pack 210 unique Markdown files; An pack 464 files / 209 unique contents / 255 extra copies; 31 broken relative-link occurrences across 23 unique targets; 10 manifests / 210 targets with 143 path-valid, 65 relocated by exact hash, 2 hash mismatches, 0 truly missing by hash. Initial external research captured. No raw source files modified or uploaded; no private repo or Project Sources deployed. Latest note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md."
     }
   ]
 }
