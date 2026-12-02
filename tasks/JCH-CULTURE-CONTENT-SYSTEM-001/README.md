@@ -6,10 +6,11 @@
 - **任务名称：** 匠仓文化非遗故事化内容系统建设
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC；仅任务登记、治理与非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
-- **项目正式基线分支：** main（当前 HEAD：f9a322ef828e2526b676088b29348743b494110b；2026-12-01本轮核验）
+- **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
+- **项目正式基线分支：** main（当前 HEAD：516dbb9355303344c4402d3d423b49693478efb4；仅包含项目文档与任务状态更新，不含MVP Alpha应用源码）
 - **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PROTOTYPE_V0.1_NOT_APPROVED_NOT_FROZEN / LOCAL_MVP_ALPHA_PRESENT_UNCOMMITTED / SECURITY_REGRESSION_14_OF_14_PASS_LOCAL_VERIFIED / FIRST_ADMIN_CREATED_VERIFIED_SETUP_REQUIRED_FALSE / ACTIVE_USERS_1 / ACTIVE_SESSIONS_1 / PROJECTS_0 / DB_VERSION_2 / FIRST_LOCAL_SECURITY_REMEDIATION_ACCEPTED_F1_F2_F3A_F3B_HTTP / HTTPS_PROXY_DEPLOYMENT_BLOCKED / BROWSER_E2E_PENDING / REMAINING_SECURITY_AUDIT_PENDING / GITHUB_APP_SOURCE_NOT_SYNCED / BROWSER_E2E_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / MAC_REMOTE_LOCAL_STATE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PROTOTYPE_V0.1_NOT_APPROVED_NOT_FROZEN / MVP_ALPHA_0.1_SOURCE_SYNCED_TO_PRIVATE_FEATURE_BRANCH_NOT_MERGED_MAIN / SOURCE_SYNC_COMMIT_2957da183077919640fd2bacb582cb174c6a5805 / LOCAL_BRANCH_TRACKING_REMOTE_CLEAN / SECURITY_REGRESSION_14_OF_14_PASS_LOCAL_VERIFIED / FIRST_LOCAL_SECURITY_REMEDIATION_ACCEPTED_F1_F2_F3A_F3B_HTTP / HTTPS_PROXY_DEPLOYMENT_BLOCKED / BROWSER_E2E_PENDING / REMAINING_SECURITY_AUDIT_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / MAC_REMOTE_LOCAL_STATE_VERIFIED / GEMINI_ACCESS_UNVERIFIED
 - **最后核验：** 2026-12-02
 
 ## 最终目标
@@ -35,26 +36,34 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；V1.0、V1.1和勘误均已归档；原片直看及部分一手资料缺口保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；不再因非关键文档细节启动全面修订。
 - **阶段三：** 总体架构与人机协作蓝图 V1.0-DRAFT、MVP范围与验收标准 V0.1-DRAFT均未批准、未冻结；五工作区交互原型V0.1已在独立原型分支创建，待用户评审。原型不是MVP。
-- **本地MVP Alpha：** Mac现场已重新核验：未跟踪/未提交/未同步代码；Node.js + SQLite；自动测试9/9通过、语法检查通过、健康接口HTTP 200。正式数据库只读状态：完整性ok、版本2、用户1、活动会话1、项目0；首次管理员已创建，setupRequired=false。AI未接入、未生产部署、浏览器完整端到端验收未完成。安全审计发现F1、F2、F3-A、F3-B四项问题，尚未修复。
+- **MVP Alpha 0.1：** Node.js + SQLite应用源码已同步至PRIVATE仓库独立功能分支`feat/jch-mvp-alpha-source-sync-2026-12-02`，源码提交`2957da183077919640fd2bacb582cb174c6a5805`；16个应用文件逐项回读Blob SHA匹配，正式SQLite/WAL/SHM、真实环境文件和凭证未上传。Mac本地分支已跟踪远端，HEAD与origin一致，工作区clean。同步前本地独立回归14/14通过，语法检查通过。F1/F2/F3-A及F3-B本地HTTP策略通过当前测试范围；HTTPS可信代理仍为部署前阻断，真实Chrome E2E未验证。AI未接入、未生产部署、真实案例生产未开始。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
 
 - 仓库：https://github.com/yixiaotian-123/jiangcang-heritage-content-system
-- Private / main；本轮已通过ChatGPT GitHub Connector读取、写入和逐文件回读验证。
+- Private / main HEAD：`516dbb9355303344c4402d3d423b49693478efb4`；main保留项目治理基线，MVP Alpha应用源码不直接写入main。
+- MVP Alpha源码分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`；最新HEAD：`f52f18130319ca2cf6182bf79ef8949cb5f7746c`；源码提交：`2957da183077919640fd2bacb582cb174c6a5805`；同步文档提交：`d1aaf76c17f3f4825a42415d8d185c8df7de460b`。
+- 本机Mac工作区已跟踪该远端分支，HEAD与origin一致，工作区clean；app/共16个文件已跟踪。
+- 正式SQLite数据库、WAL/SHM、真实.env及凭证未上传。
+- ChatGPT GitHub Connector：PRIVATE仓库读取、写入及逐文件回读已验证。
+- Mac Remote：本地分支、HEAD、upstream、clean状态及数据库忽略规则已验证。
 - Gemini / Google AI Studio对私有仓库的读取权限仍为UNVERIFIED。
-- Mac Remote：本轮现场读取、Git状态、服务健康与正式数据库只读计数已核验；本地Alpha仍未同步GitHub。Project Sources本轮未检查、未部署。
-- 完整阶段成果、架构草案和未来源码只放项目PRIVATE仓库；本PUBLIC Task Hub不存放完整内部架构或敏感业务资料。
+- ChatGPT Project Sources本轮未部署或验证。
+- 完整阶段成果、架构草案和应用源码只存项目PRIVATE仓库；本PUBLIC Task Hub仅保留非敏感状态与指针。
 
 ## 关键交接文件
 
 - 私有仓库任务入口：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md
-- 私有仓库最新快照R05：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R05.md
+- 私有仓库最新快照R07（功能分支）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R07.md
+- 私有仓库源码同步记录（功能分支）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-alpha-source-sync.md
+- 私有仓库上一快照R06（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R06.md
 - 私有仓库上一快照R04（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
 - 私有仓库最新现场核验与安全审计：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-live-takeover-and-security-audit.md
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
 - 原型分支：prototype/jch-content-workbench-v0.1（prototype/index.html、prototype/README.md；待用户评审）
-- 本Task Hub最新快照R06：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R06.md
+- 本Task Hub最新快照R07：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R07.md
+- 本Task Hub上一快照R06（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R06.md
 - 本Task Hub上一快照R05（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R05.md
 - 本Task Hub最新增量交接（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-new-chat-takeover-and-mvp-v1.0-test-handoff.md
 - 本Task Hub最新测试复核状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-v1.0-first-round-review.md（详细安全与业务缺陷复核保存在项目 PRIVATE 仓库）
@@ -66,6 +75,7 @@
 - 本Task Hub最新本地工作区位置状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-local-workspace-location-status.md
 - 本Task Hub第一批安全修复独立审核R1（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-first-batch-independent-review-status.md（12/12复测后发现F1更新路径缺口）
 - 本Task Hub最新第一批安全修复最终审核状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-first-batch-security-repair-final-review-status.md（14/14独立复测；本地修复接受；HTTPS代理部署阻断）
+- 本Task Hub最新MVP Alpha源码同步状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-alpha-source-sync-status.md
 - 本Task Hub上一快照R04（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
 - 本Task Hub最新现场核验与安全审计：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-live-takeover-and-security-audit.md
 - 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-first-admin-setup-login-diagnosis.md
@@ -76,11 +86,12 @@
 
 ## 下一步优先级
 
-1. 第一批本地安全修复验收通过：14/14回归；F1/F2/F3-A及F3-B本地HTTP策略通过。
-2. 用户确认后进入第二批核心业务功能开发。
+1. MVP Alpha 0.1源码已同步到PRIVATE仓库独立功能分支，16个应用文件及根README共17/17回读Blob SHA匹配；Mac本地分支已对齐且clean。
+2. 用户确认后进入第二批核心业务功能差距盘点与开发，不重复已通过的四项安全修复。
 3. HTTPS可信反向代理策略及真实Chrome浏览器E2E保留为发布前安全门禁。
 4. 其余XSS、输入边界、备份恢复、迁移、审计原子性和完整业务E2E仍待验证。
+5. 不直接合并main或原型分支，不生产部署。
 
 ## 新对话接管指令
 
-继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取R06 snapshot及其后notes，再核对PRIVATE仓库main当前HEAD与Mac现场。不要重做阶段一研究，不要重写阶段二方法论，不要把V1.0-R1.1.1描述为已批准或冻结。第一批本地安全修复已通过14/14独立回归；经用户确认后进入第二批核心业务功能开发；正式数据库首次管理员已经创建，项目数为0。保护未跟踪app/和正式SQLite数据库；测试只用隔离内存数据库。先处理F3-A、F3-B，再处理F1、F2。每个修改阶段执行测试、检查并等待用户确认；不得擅自提交/同步本地Alpha，不得合并原型分支，不得弱化真实性、HC权责、AI权限和用户审批边界。
+继续使用Task ID `JCH-CULTURE-CONTENT-SYSTEM-001`。先读取R07 snapshot、最新源码同步状态note、Task README及其后notes，再核对PRIVATE仓库main与功能分支、Mac本地工作区。当前MVP Alpha源码分支`feat/jch-mvp-alpha-source-sync-2026-12-02`，HEAD`f52f18130319ca2cf6182bf79ef8949cb5f7746c`，源码提交`2957da183077919640fd2bacb582cb174c6a5805`；Mac本机已跟踪远端、工作区clean、app 16个文件已跟踪，正式数据库/WAL/SHM未上传。第一批本地回归14/14通过；F1/F2/F3-A及F3-B本地HTTP策略接受；HTTPS可信代理BLOCKED、Chrome E2E pending。4310旧PID 55688仍运行，不要重启或部署。经用户确认后进入第二批核心业务功能。不得合并原型分支、修改正式数据库或弱化真实性、HC权责、AI权限及用户审批边界。
