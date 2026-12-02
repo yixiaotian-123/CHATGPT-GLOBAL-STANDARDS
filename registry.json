@@ -120,12 +120,12 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "当前所属ChatGPT Project：全领域专家；未来拟创建的独立Project：个人IP与企业IP短视频内容中枢（NOT CREATED）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "BOOTSTRAP_IN_PROGRESS_SOURCE_AUDIT_STAGE_2_VERIFIED_EXTERNAL_RESEARCH_INITIAL_ARCHITECTURE_PROPOSED_NOT_FROZEN",
+      "status": "BOOTSTRAP_IN_PROGRESS_SOURCE_AUDIT_STAGE_2_VERIFIED_ARCHITECTURE_DRAFT_V0_1_PROPOSED_NOT_FROZEN",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R02.md",
-      "notes": "Current container Project=全领域专家; future dedicated Project 个人IP与企业IP短视频内容中枢 has NOT been created. Local user-designated source folder is restricted. Precise inventory: 674 content files; JH pack 210 unique Markdown files; An pack 464 files / 209 unique contents / 255 extra copies; 31 broken relative-link occurrences across 23 unique targets; 10 manifests / 210 targets with 143 path-valid, 65 relocated by exact hash, 2 hash mismatches, 0 truly missing by hash. Initial external research captured. No raw source files modified or uploaded; no private repo or Project Sources deployed. Latest note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md."
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R03.md",
+      "notes": "Current ChatGPT Project=全领域专家; dedicated Project 个人IP与企业IP短视频内容中枢 NOT CREATED. Source audit stage 2 verified; external research initial. Architecture draft V0.1 is PROPOSED / NOT FROZEN: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-draft-v0.1.md. Detailed source audit: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md. Local originals untouched; private repo and Project Sources not deployed."
     }
   ]
 }
