@@ -68,7 +68,7 @@
 
 - **VERIFIED:** 专属PRIVATE知识库仓库已创建：`yixiaotian-123/ip-shortvideo-content-system`，默认分支`main`；GitHub CLI与Connector均已核验可访问。
 - **VERIFIED:** 当前Project Sources七份文件已写入PRIVATE仓库`sources/`，逐份重新读取并与当前Project文件逐字比较，7/7 EXACT MATCH。
-- **VERIFIED:** PUBLIC Task Hub中的十四份非敏感决策/验收/交接/阶段记录已镜像至PRIVATE仓库`records/`，逐份回读比较，16/16 EXACT MATCH。
+- **VERIFIED:** PUBLIC Task Hub中的十六份非敏感决策/验收/交接/阶段记录已镜像至PRIVATE仓库`records/`，逐份回读比较，16/16 EXACT MATCH。
 - **VERIFIED:** PRIVATE仓库已建立provenance来源清单、419组唯一内容索引、674条审阅台账、379份Markdown结构目录和来源—知识映射。
 - **VERIFIED:** PRIVATE仓库已写入专业知识库V1.0的核心方法、深度定位、定位咨询与知识资产管理文档；尚未通过真实IP端到端验证。
 - **VERIFIED:** PRIVATE仓库已建立`README.md`、`PROJECT_STATUS.md`、`SOURCE_INDEX.md`。
@@ -82,15 +82,15 @@
 
 - 本地有效课程文件：674；SHA-256唯一内容：419；唯一Markdown：379；额外重复副本：255。
 - 元数据排除：812个AppleDouble + 22个Finder/DS_Store，共834；旧统计823+11为分类口径差异，排除总数不变。
-- 唯一内容审阅状态：READ_CURRENT_SESSION 56；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 313；P1_CORE待审阅117。
+- 唯一内容审阅状态：READ_CURRENT_SESSION 86；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 283；P1_CORE待审阅87。
 - 50份历史审阅依据本地来源覆盖登记和Task Hub阶段记录，未在本会话全部逐份重读；340份尚无逐文件语义审阅证据。
 - V1.0知识库当前已写入：IP定位、受众、选题、内容供给、母题内核33项、开头、脚本表达、导演视听、营销承接、发布诊断、最小闭环、自然表达与信任审查、深度IP定位、定位咨询与档案维护、知识资产双库与检索补洞、方法融合。
 - 来源清单、唯一内容索引、审阅台账、Markdown结构目录、来源—知识映射均已写入并回读。
 - 原始课程文件保持本地只读，未上传GitHub；原始资料对外再分发许可尚未完整核验。
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
 - PRIVATE仓库main HEAD：`ff03e7be3fd42dcdd49c006797ed3d9efbe01b0b`。
-- 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-003.md`。
-- 最新交接快照R14：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R14.md`。
+- 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-004.md`。
+- 最新交接快照R14：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R15.md`。
 
 ## Historical source intake and earlier review notes (retained; current status is above)
 
