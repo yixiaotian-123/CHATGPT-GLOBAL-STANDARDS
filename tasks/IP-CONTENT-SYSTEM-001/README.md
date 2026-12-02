@@ -43,16 +43,22 @@
 - 每次GitHub写入后必须回读并核验正文、Task ID、路径、Commit SHA和Blob SHA。
 
 ## Local source intake status
-- **VERIFIED:** Desktop Commander设备在线，macOS。
-- **VERIFIED:** 当前Remote配置为`allowedDirectories=[]`，这代表文件系统全盘可访问。为保护隐私，不默认使用全盘范围；用户指定资料目录后，优先将访问范围收窄到该目录再读取。
-- **BLOCKED:** 用户尚未指定IP资料所在目录；尚未读取本地原始资料。不得全盘扫描。
-- 下一步先由用户指定并授权一个资料根目录，再做只读目录清单和文件优先级盘点。
+- **VERIFIED:** 用户指定的全新来源目录 `吉他吉素材/吉他吉AI资料/IP课程资料` 已在本地外接素材卷中定位；绝对路径仅保留在当前受限Remote配置中，不写入公开Task Hub。
+- **VERIFIED:** Remote `allowedDirectories` 已收窄为仅允许访问该目标目录，并已回读确认。
+- **VERIFIED:** 只读清单共685个普通文件（12,676,350 bytes）；582 Markdown、46 JSON、22 YAML、22 Python、2 HTML、11 DS_Store类文件；另有823个系统元数据项及243个潜在重复命名线索。
+- **VERIFIED:** 首轮读取了两套资料包的索引、部分Skill入口、来源索引及验证说明；原始文件未修改。
+- **UNVERIFIED:** 文件权属/再分发许可、重复文件实际相同性、Skill方法有效性及ChatGPT宿主运行效果。
+- **范围限制:** 本Task只以该全新IP课程资料为初始来源；此前独立IP项目资料不自动导入或混用。
+- **最新盘点记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 
 ## Completed
 - 2026-12-02：读取Task Hub当前main治理资料，包括`GLOBAL_STANDARDS.md`、`PROJECT_REGISTRY.md`、`README.md`、`CHANGELOG.md`、`AGENTS.md`、`CHATGPT_HANDOFF_POLICY.md`、`PROJECTS.md`、`registry.json`。
 - 2026-12-02：读取当前main Commit `5d7bb1b9d99e0dfbae206ca8cf1a6746588604fc`。
 - 2026-12-02：确认本Task在当前权威注册表中未见重复Task ID。
 - 2026-12-02：读取官方Project与GitHub连接说明，确认Project Sources和GitHub不是自动双向同步关系。
+
+
+- 2026-12-02：定位用户指定的全新IP课程资料目录，Remote访问范围收窄至该目录；完成685个文件的只读清单及首轮抽样分析，记录见 `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 
 ## Outstanding
 1. 用户在ChatGPT UI创建原生Project并部署Project Instructions。
