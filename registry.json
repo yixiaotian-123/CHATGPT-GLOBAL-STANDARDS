@@ -126,6 +126,18 @@
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
       "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R01.md",
       "notes": "Native ChatGPT Project not yet created; private knowledge repository not yet created. User-designated new IP-course source folder has been identified and Remote access restricted to that folder. Initial read-only inventory: 685 ordinary files; selected source indexes, Skill entry files and validation notes sampled. No raw materials uploaded; no local source files modified; Project Sources not deployed. Detailed note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md."
+    },
+    {
+      "task_id": "JT-SYSTEM-CHALLENGER-001",
+      "project": "匠心Talk｜AI内容生产系统·挑战者版",
+      "task_name": "挑战者系统建设与运行验收",
+      "status": "ACTIVE / BUILD_PACKAGE_DRAFT / BUILD_ACCEPTANCE_PENDING",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "directory": "tasks/JT-SYSTEM-CHALLENGER-001/",
+      "latest_note": "tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_01_system_acceptance_next_step.md",
+      "archive_branch": "feat/jt-system-challenger-001-handoff-2026-12-02",
+      "notes": "Task ID已在当前Project核心Sources文档中定义；Project Sources列表20项且核心00/01/02/03/08完整读取。Project Instructions设置回读、独立新聊天验收及真实任务运行尚未完成。PROJECT_REGISTRY.md为权威索引；registry.json仍为shadow。"
     }
   ]
 }
