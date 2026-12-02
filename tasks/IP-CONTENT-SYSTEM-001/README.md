@@ -9,6 +9,14 @@
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
 
+## Latest knowledge-base batch — 2026-12-02
+
+- 本地674份manifest路径、文件大小与SHA-256复核：674/674通过，0 mismatch。
+- 本会话实际语义读取：41份唯一内容；历史报告50份；未审阅328份。
+- 新增知识08《最小闭环与版本化迭代》、09《一手素材自然表达与信任审查》；第二批12份来源已在台账登记并回读。
+- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-002.md`。
+- 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md`。
+
 ## Current approved scope and verified sync — 2026-12-02
 
 **当前优先事项：建立可复用的IP内容专业知识库，并将其应用于茶相关IP。** 当前不扩展直播、抖音店铺或其他业务系统；具体IP有特殊需求时再单独记录，不作为所有IP的默认能力。
@@ -21,7 +29,7 @@
 - PUBLIC Task Hub中的十份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，10/10逐字回读一致。
 - PRIVATE仓库当前main HEAD（2026-12-02核验）：`8cd61facd2f9c46a67f2458c27fde49792126d64`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md`。
+- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md`。
 - 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
@@ -82,7 +90,7 @@
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
 - PRIVATE仓库main HEAD：`8cd61facd2f9c46a67f2458c27fde49792126d64`。
 - 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
-- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md`。
+- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md`。
 
 ## Historical source intake and earlier review notes (retained; current status is above)
 
