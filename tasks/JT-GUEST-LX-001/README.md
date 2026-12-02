@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-02
-- 当前状态：`M3_REVIEW_PACK_PREPARED_P1_MICROCLIPS_READY_HUMAN_LISTEN_PENDING / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_BONE_SCULPTURE_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_BONE_SCULPTURE / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_PARTIAL_HUMAN_LISTEN_RESULTS_RECEIVED_REMAINING_REVIEW_PENDING / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_BACKGROUND_DETAILS_UNVERIFIED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -23,9 +23,10 @@
 - 本轮M3内容资产地图V1.0文本级草案：[`2026-12-02_12_m3_content_asset_map_v1_text_only.md`](notes/2026-12-02_12_m3_content_asset_map_v1_text_only.md)；覆盖人物生活、职业成长、家庭影响、公益、功夫骨雕、商业经营、客户服务及未来食养等多领域；用户已确认功夫骨雕为当前主营项目；故事路线未批准，M4未启动。
 - 本轮M3音频接收与校听队列（历史接收记录）：[`2026-12-02_13_m3_audio_qc_intake_and_review_queue.md`](notes/2026-12-02_13_m3_audio_qc_intake_and_review_queue.md)；当时记录本地文件尚未到位，后续已完成接收与核验。
 - 本轮M3音频完整性与ASR对照：[`2026-12-02_14_m3_audio_integrity_and_asr_comparison_v0_1.md`](notes/2026-12-02_14_m3_audio_integrity_and_asr_comparison_v0_1.md)；原始MP3已在Mac本地授权目录完成ffprobe、全文件解码和SHA-256复核；4段重点片段已生成本地Whisper ASR初稿；人工听音、逐句时间码、专名与医疗/第三方事实核验仍未完成。
-- 本轮M3正式名称确认增量：[`2026-12-02_15_official_name_spelling_user_confirmation.md`](notes/2026-12-02_15_official_name_spelling_user_confirmation.md)；用户于2026-12-02明确确认正式名称为“功夫骨雕”；此后制作统一使用该名称。02:03:32附近原声的逐字措辞仍待人工听音，但不再影响项目正式名称。
-- 本轮M3重点音频复核包准备记录：[`2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md`](notes/2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md)；已在Mac本地生成6段核听复核音频，并完成DOCX/ASR文本差异矩阵；GPT未完成人工听音，P1四段仍待人工核听；第三方客户案例保持HOLD，详细内容未上传GitHub。
-- 本轮P1争议词微片段与核听表：[`2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md`](notes/2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md)；Mac本地新增8段P1微片段（总计5分32秒）及逐段人工核听记录表，8段SHA-256校验全部通过；GPT未完成人工听音，准确原词、说话人和人工时间码仍待回填。
+- 本轮M3正式名称确认增量（历史，已被更正）：[`2026-12-02_15_official_name_spelling_user_confirmation.md`](notes/2026-12-02_15_official_name_spelling_user_confirmation.md)；该记录曾按当时误听将正式名称写为“功夫骨雕”，现由2026-12-02_18更正为“功夫古雕”，保留本记录不覆盖。
+- 本轮M3重点音频复核包准备记录：[`2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md`](notes/2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md)；已在Mac本地生成6段核听复核音频，并完成DOCX/ASR文本差异矩阵；GPT未直接听音；用户后续已提供部分P1听音回填，仍有完整句、说话人和精确时间码待核；第三方客户案例保持HOLD，详细内容未上传GitHub。
+- 本轮P1争议词微片段与核听表：[`2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md`](notes/2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md)；Mac本地新增8段P1微片段（总计5分32秒）及逐段人工核听记录表，8段SHA-256校验全部通过；后续用户已提供部分听音结果，详见2026-12-02_18及本地P1人工核听结果回填V0.2。
+- 本轮M3功夫古雕名称与P1人工核听更正记录：[`2026-12-02_18_official_name_and_p1_user_listening_correction_v0_1.md`](notes/2026-12-02_18_official_name_and_p1_user_listening_correction_v0_1.md)；用户依据实际播放音频纠正正式名称为“功夫古雕”，并回填部分P1词句；另新增本地P1人工核听结果回填V0.2及README V0.6。P1其余完整句、说话人、精确时间码和职业经历细节仍待核。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -47,10 +48,11 @@
 - 个人Library中存在V1.2采访精简版（2026-11-25）及彩色采访手卡（2026-11-27）；均保留为历史候选版本。
 - **SOURCE_REPORTED：用户于2026-12-01明确告知雷旭正式采访已经拍摄完成，现有约3小时采访音频。**
 - **VERIFIED：2026-12-02读取《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图及资产地图草案，详见2026-12-02_11与_12记录。**
-- **SOURCE_REPORTED（用户明确确认）：功夫骨雕是雷旭目前主营项目，且采访对其有较大篇幅；个人高端名片片须包含真实功夫相关画面（如太极、站桩/练桩）。**
+- **SOURCE_REPORTED（用户明确确认并于2026-12-02依据音频纠正正式名称）：功夫古雕是雷旭目前主营项目，且采访对其有较大篇幅；个人高端名片片须包含真实功夫相关画面（如太极、站桩/练桩）。**
 - **VERIFIED（2026-12-02）：原始MP3已在Mac本地工作目录完成媒体完整性基础核验：MP3、48kHz、双声道、320kbps、时长03:12:33.336、462,133,490 bytes；ffmpeg全文件解码退出码0、错误0行；SHA-256：`856c5df4b345f887e4f3c98acf17ac88979cdd82757e2095b0483770e4051966`。详见2026-12-02_14记录。**
-- **USER_CONFIRMED（2026-12-02）：用户明确确认雷旭项目正式名称为“功夫骨雕”。后续人物研究、采访整理、M4故事策划、三类产品Brief、导演方案、字幕与剪辑交接统一使用“功夫骨雕”；不再将“功夫古雕”作为并列正式名称或候选名称。**
-- **HUMAN_LISTEN_REVIEW_PENDING：时间码文稿02:03:32附近的原声具体措辞仍需人工听音，以准确还原嘉宾当时说法；该核听不再用于重新决定项目统一名称。原始DOCX及ASR初稿保留原貌，不回写覆盖。**
+- **USER_CONFIRMED（2026-12-02，后续听音纠正）：用户确认正式名称为“功夫古雕”（古代的古）；此前“功夫骨雕”是误听，已由2026-12-02_18更正记录取代。当前制作统一使用“功夫古雕”。**
+- **USER_LISTENED_REPORT（2026-12-02）：用户听音确认“外公教给我”“所谓中医讲的是上医之未病”“咏春”“寸劲”“中国功夫用的是巧劲”“古代的古，古雕”等；另提供“2018年那时候研究骨雕”及“我在外科也待过很多年”的经历线索。详见2026-12-02_18。GPT未直接听到音频，未将整段标记为GPT独立听觉验证。**
+- **职业经历限制：用户补充雷旭此前在医院担任医生并在外科工作多年；医院、科室正式名称、岗位、工作年份和执业资质仍未核验，不得扩写职称。**
 - 用户已上传时间码文稿DOCX（219,235 bytes）；全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3实际时长03:12:33.336，比文稿末尾长19.336秒；差异原因未确认。
 
 ### 尚未完成 / 未核验
@@ -73,11 +75,11 @@
 
 ## 下一步优先级
 
-1. 正式名称已由用户确认为“功夫骨雕”，不再列为待决项；后续人工听音仅核对02:03:32附近嘉宾的原声措辞，不改变项目统一书写名称。
+1. 正式名称已由用户依据实际听音纠正为“功夫古雕”，统一使用“古代的古”；此前“功夫骨雕”作为正式名称的记录由2026-12-02_18更正，不覆盖历史文件。
 2. 人工听音核对00:50:30–00:55:00中的“五脉功、脏腑、上医之未病、肌筋膜、项目名称”等。
 3. 人工听音核对01:47:30–01:52:30中的2018年份、咏春/太极/八段锦、寸劲及自我能力边界。
 4. 人工听音核对01:55:15–01:57:30中的“不一样”否定词、巧劲、四两拨千斤、咏春拳。
-5. 人工听音核对02:03:00–02:04:45中嘉宾关于名称的原声解释，准确记录原话；项目统一名称仍使用已确认的“功夫骨雕”。
+5. 用户已回填名称原声关键字为“古代的古，古雕”；完整上下文及精确时间码仍待核，项目统一名称使用“功夫古雕”。
 6. 重新选择可靠的本地处理方式，核对02:10:51–02:14:27客户健康个案及02:14:27–02:16:41老人故事；无法可靠识别时保留待核，不猜写。
 7. 再处理团队管理、未来食养目标等片段；03:06:37–03:09:58私人话题保持排除。
 8. 按本地`03_P1争议词微片段_2026-12-02/P1人工核听记录表_V0.1.md`人工核听8段微片段，填写准确原词、说话人、否定词和真实音频入/出点；P0/P2客户个案继续HOLD。完成M3事实/上下文/风险表后，再进入M4故事路线；不提前写完整脚本。
