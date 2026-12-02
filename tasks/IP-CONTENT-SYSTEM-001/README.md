@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `全领域专家`。
 - **未来拟创建的独立 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（用户尚未创建；本轮尚不进入Project部署）
-- **Status:** `BOOTSTRAP_IN_PROGRESS`
+- **Status:** `BOOTSTRAP_IN_PROGRESS / SOURCE_AUDIT_STAGE_2_VERIFIED / ARCHITECTURE_DRAFT_V0.1_PROPOSED_NOT_FROZEN`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** NOT CREATED。建议仓库名：`ip-shortvideo-content-system`；应设为 PRIVATE。当前连接未暴露创建 GitHub repository 的操作，需用户创建后授权。
 - **Last verified:** 2026-12-02
@@ -54,8 +54,11 @@
 - **最新初始盘点记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 - **最新第二轮审查记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - **最新交接快照R02:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R02.md`。
+- **最新架构草案V0.1:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-draft-v0.1.md`（PROPOSED / NOT FROZEN）。
+- **最新交接快照R03:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R03.md`。
 
 ## Completed
+- 2026-12-02：形成统一IP主体/内容模式/商业目标/平台四维路由的专业架构草案V0.1，含主体档案、战略层、内容生产、平台适配、效果评估和证据治理；仅为PROPOSED，不是冻结架构。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-draft-v0.1.md`。
 - 2026-12-02：完成两套资料的核心方法审查、精确去重、manifest哈希核验、相对链接检查和宿主兼容性检查；完成首轮企业/创始人IP外部研究。证据与限制见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - 2026-12-02：读取Task Hub当前main治理资料，包括`GLOBAL_STANDARDS.md`、`PROJECT_REGISTRY.md`、`README.md`、`CHANGELOG.md`、`AGENTS.md`、`CHATGPT_HANDOFF_POLICY.md`、`PROJECTS.md`、`registry.json`。
 - 2026-12-02：读取当前main Commit `5d7bb1b9d99e0dfbae206ca8cf1a6746588604fc`。
