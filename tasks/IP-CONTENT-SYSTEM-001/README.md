@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_FOURTH_BATCH_WRITTEN / SEMANTIC_REVIEW_86_CURRENT_50_PRIOR_283_PENDING / P1_CORE_87_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_16_OF_16_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_FIFTH_BATCH_WRITTEN / SEMANTIC_REVIEW_116_CURRENT_50_PRIOR_253_PENDING / P1_CORE_57_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_18_OF_18_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
@@ -12,10 +12,10 @@
 ## Latest knowledge-base batch — 2026-12-02
 
 - 前一阶段已对本地674份manifest路径、文件大小与SHA-256完成复核：674/674通过，0 mismatch；本轮未重复全量哈希检查。
-- 本会话实际语义读取：86份唯一内容；历史报告50份；未审阅283份；P1_CORE尚有87份待审阅。
-- 第四批新增精读30份唯一内容，新增知识13《选题发现内容供给与差异化强化》、14《开头设计观看期待与正文兑现》、15《脚本结构人物声音与内容升华》、16《情境道具影像表达与Vlog导演》，并更新姜胡说/安先生融合规则V1.0.1。
-- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-004.md`。
-- 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R15.md`。
+- 本会话实际语义读取：116份唯一内容；历史报告50份；未审阅253份；P1_CORE尚有57份待审阅。
+- 第五批新增精读30份唯一内容，更新知识06《营销与商业承接》、12《知识资产双库与检索补洞飞轮》、13《选题发现内容供给与差异化强化》、15《脚本结构人物声音与内容升华》，并将姜胡说/安先生融合规则更新至V1.0.2。
+- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md`。
+- 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R16.md`。
 
 ## Current approved scope and verified sync — 2026-12-02
 
@@ -26,7 +26,7 @@
 - 岩上是合作品牌，用户团队不是品牌方，也不代表岩上。
 - 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
 - 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
-- PUBLIC Task Hub中的十六份非敏感启动/决策/交接/阶段记录已镜像至PRIVATE仓库`records/`，16/16逐字回读一致。
+- PUBLIC Task Hub中的十八份非敏感启动/决策/交接/阶段记录已镜像至PRIVATE仓库`records/`，18/18逐字回读一致。
 - PRIVATE仓库当前main HEAD（2026-12-02核验）：`292c490deef0eda52622691a75cba78ecf982be6`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
 - 最新交接快照R15：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R15.md`。
@@ -68,7 +68,7 @@
 
 - **VERIFIED:** 专属PRIVATE知识库仓库已创建：`yixiaotian-123/ip-shortvideo-content-system`，默认分支`main`；GitHub CLI与Connector均已核验可访问。
 - **VERIFIED:** 当前Project Sources七份文件已写入PRIVATE仓库`sources/`，逐份重新读取并与当前Project文件逐字比较，7/7 EXACT MATCH。
-- **VERIFIED:** PUBLIC Task Hub中的十六份非敏感决策/验收/交接/阶段记录已镜像至PRIVATE仓库`records/`，逐份回读比较，16/16 EXACT MATCH。
+- **VERIFIED:** PUBLIC Task Hub中的十八份非敏感决策/验收/交接/阶段记录已镜像至PRIVATE仓库`records/`，逐份回读比较，18/18 EXACT MATCH。
 - **VERIFIED:** PRIVATE仓库已建立provenance来源清单、419组唯一内容索引、674条审阅台账、379份Markdown结构目录和来源—知识映射。
 - **VERIFIED:** PRIVATE仓库已写入专业知识库V1.0的核心方法、深度定位、定位咨询与知识资产管理文档；尚未通过真实IP端到端验证。
 - **VERIFIED:** PRIVATE仓库已建立`README.md`、`PROJECT_STATUS.md`、`SOURCE_INDEX.md`。
@@ -82,13 +82,13 @@
 
 - 本地有效课程文件：674；SHA-256唯一内容：419；唯一Markdown：379；额外重复副本：255。
 - 元数据排除：812个AppleDouble + 22个Finder/DS_Store，共834；旧统计823+11为分类口径差异，排除总数不变。
-- 唯一内容审阅状态：READ_CURRENT_SESSION 86；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 283；P1_CORE待审阅87。
+- 唯一内容审阅状态：READ_CURRENT_SESSION 116；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 253；P1_CORE待审阅57。
 - 50份历史审阅依据本地来源覆盖登记和Task Hub阶段记录，未在本会话全部逐份重读；340份尚无逐文件语义审阅证据。
 - V1.0知识库当前已写入：IP定位、受众、选题、内容供给、母题内核33项、开头、脚本表达、导演视听、营销承接、发布诊断、最小闭环、自然表达与信任审查、深度IP定位、定位咨询与档案维护、知识资产双库与检索补洞、方法融合。
 - 来源清单、唯一内容索引、审阅台账、Markdown结构目录、来源—知识映射均已写入并回读。
 - 原始课程文件保持本地只读，未上传GitHub；原始资料对外再分发许可尚未完整核验。
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
-- PRIVATE仓库main HEAD：`ff03e7be3fd42dcdd49c006797ed3d9efbe01b0b`。
+- PRIVATE仓库main HEAD：`476ffa4ec6866bb6c9ba82d3920e499e1383cb66`。
 - 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-004.md`。
 - 最新交接快照R15：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R15.md`。
 
