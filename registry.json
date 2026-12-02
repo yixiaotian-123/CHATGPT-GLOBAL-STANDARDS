@@ -120,12 +120,12 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "个人IP与企业IP短视频内容中枢",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "BOOTSTRAP_IN_PROGRESS",
+      "status": "BOOTSTRAP_IN_PROGRESS_SOURCE_DIRECTORY_IDENTIFIED_INITIAL_INVENTORY_VERIFIED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
       "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R01.md",
-      "notes": "Native ChatGPT Project not yet created; private knowledge repository not yet created; local source directory not identified; Project Sources not deployed. PROJECT_REGISTRY.md remains authoritative."
+      "notes": "Native ChatGPT Project not yet created; private knowledge repository not yet created. User-designated new IP-course source folder has been identified and Remote access restricted to that folder. Initial read-only inventory: 685 ordinary files; selected source indexes, Skill entry files and validation notes sampled. No raw materials uploaded; no local source files modified; Project Sources not deployed. Detailed note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md."
     }
   ]
 }
