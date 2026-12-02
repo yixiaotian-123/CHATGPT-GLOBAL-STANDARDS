@@ -3,7 +3,7 @@
 - Task ID：`JT-SYSTEM-CHALLENGER-001`
 - ChatGPT Project：匠心Talk｜AI内容生产系统·挑战者版
 - Task name：挑战者系统建设与运行验收
-- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / FIXES_PENDING_USER_CONFIRMATION
+- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / P1_P2_REVISION_DRAFTS_READY / USER_REVIEW_PENDING
 - Last checked：2026-12-02
 - Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅保存非敏感任务登记、状态和交接；专业原件以当前Project Sources及其权威来源为准）
 
@@ -25,7 +25,7 @@
 ### VERIFIED
 - 当前Project Sources文件列表返回20个来源条目。
 - `00_系统架构与部署蓝图_V0.2.md`、`01_挑战者系统主控Skill_V0.2.md`、`02_六大专业模块执行规范_V0.2.md`、`03_统一数据合同与质量门禁_V0.2.md`、`08_系统建设验收清单_V0.1.md`已在当前聊天中完整读取。
-- `00`、`01`、`02`、`03`核心文件仍保持各自原有PROPOSED / BUILD_PACKAGE_DRAFT等状态；没有因上传或读取而冻结。
+- `00`、`01`、`02`、`03`核心文件仍保持各自原有PROPOSED / BUILD_PACKAGE_DRAFT等状态；没有因上传或读取而冻结。\n- 00和02的V0.2-R1审查稿已创建并在本Task专属分支回读验证；原V0.2保留，未修改Project Sources。
 - `08`验收清单明确区分BUILD_PACKAGE_COMPLETE、DEPLOYMENT_VERIFIED和真实任务运行/内容能力测试。
 
 ### SOURCE_REPORTED / 尚未在本Task独立复核
@@ -43,7 +43,7 @@
 
 下一步不是重做部署包、重复添加文件或继续扩充文档；应先依据`08_系统建设验收清单_V0.1.md`逐项完成系统建设验收，明确每一项的PASS / PARTIAL / FAIL / BLOCKED及证据。仅修复会阻断真实运行的实质缺口。
 
-已确认两项PARTIAL：①00蓝图文件头所属Project元数据与当前挑战者Project不一致；②02六模块未逐项完整定义输入、输出、停止/退回和交接责任。建议只修订00元数据与02接口矩阵，不重做架构。
+已制作P1/P2审查稿：00仅修正所属Project元数据；02新增六模块输入、输出、停止/退回和交接责任矩阵。审查稿仍是候选版本，未替换Sources。
 
 ## 5. 下一阶段优先级
 
