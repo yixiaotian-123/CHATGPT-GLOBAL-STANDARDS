@@ -3,7 +3,7 @@
 - Task ID：`JT-SYSTEM-CHALLENGER-001`
 - ChatGPT Project：匠心Talk｜AI内容生产系统·挑战者版
 - Task name：挑战者系统建设与运行验收
-- Current status：ACTIVE / BUILD_PACKAGE_PARTIAL / AUDIT_01_04_26_OF_28_PASS_2_PARTIAL / R1_SOURCES_PRESENT_AND_READABLE / INDEPENDENT_NEW_CHAT_TEST_PENDING / INSTRUCTIONS_SAVE_UNVERIFIED
+- Current status：ACTIVE / BUILD_PACKAGE_COMPLETE / AUDIT_01_04_28_OF_28_PASS / R1_SOURCES_PRESENT_AND_READABLE / INDEPENDENT_NEW_CHAT_TEST_PENDING / INSTRUCTIONS_SAVE_UNVERIFIED / DEPLOYMENT_NOT_VERIFIED
 - Last checked：2026-12-02
 - Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅保存非敏感任务登记、状态和交接；专业原件以当前Project Sources及其权威来源为准）
 
@@ -34,21 +34,23 @@
 
 ### UNVERIFIED / NOT YET DONE
 - 当前Project的Project Instructions是否已保存为`06_ProjectInstructions_挑战者独立项目_V0.1.md`正文，尚无设置页回读证据。
-- 当前聊天已核对07的十项验收问题均有来源依据；新建独立聊天后能否按正确版本读取Sources，仍未执行独立验收。
+- 当前聊天已核对07的十项验收问题均有来源依据；独立新聊天能否读取正确版本仍未测试。
 - `08`清单第1–4部分已完成逐项审计：26 PASS / 2 PARTIAL / 0 FAIL；两项PARTIAL尚未修复，不能判BUILD_PACKAGE_COMPLETE。
 - 尚未完成任何挑战者版端到端真实任务运行；不能宣称内容生产能力通过。
 - `07_ProjectSources来源索引与部署验收_V0.1-R2.md`仍记录NOT_DEPLOYED，已与R1 Sources实际存在状态不符；需制作R3候选，经用户确认后添加，不静默改写R2。
 
 ## 4. 当前关键判断
 
-下一步不重做部署包或扩充架构。00/02 R1已获用户批准为Sources更新候选；需由Project界面将两份R1文件添加到当前Sources并保留原V0.2。添加后重新读取Sources列表，更新07索引，再完成08第1–4项定向复核、06 Instructions设置回读及07十项独立新聊天读取验收。
+系统文档/运行规则建设已达到BUILD_PACKAGE_COMPLETE（08第1–4部分28/28 PASS）。当前主线转为部署验收：确认06 Instructions已保存、完成07十项独立新聊天读取测试、更新07来源索引；完成08第5部分后方可判DEPLOYMENT_VERIFIED。
 
 已制作并获用户确认的P1/P2候选稿：00仅修正所属Project元数据；02新增六模块输入、输出、停止/退回和交接责任矩阵。R1尚未替换/加入Sources。
 
 ## 5. 下一阶段优先级
 
-1. 用户已确认00/02 V0.2-R1为Sources更新候选；在Project Sources界面添加两份R1文件，保留原V0.2。
-2. Sources更新后，回读Sources列表与文件正文，受控更新07来源索引；关闭08第1–4部分两项PARTIAL并重新核算。
+1. 00/02 V0.2-R1已在Sources列表出现并成功读取；原V0.2保留。
+2. 08第1–4部分定向复核已关闭两项PARTIAL，28/28 PASS，BUILD_PACKAGE_COMPLETE。
+3. 用户在同一Project新建聊天，执行07十项读取验收；带回完整答复复核。
+4. 制作07 R3来源索引候选；核验06 Instructions保存状态；完成08第5部分后再判部署。
 3. 在Project界面核验06 Project Instructions实际保存状态；随后按07十项清单完成独立新聊天读取验收。
 4. 满足08第1–4部分后，方可提出BUILD_PACKAGE_COMPLETE；满足第5部分后，方可提出DEPLOYMENT_VERIFIED。
 5. 部署验收通过后，选择经授权且资料可访问的代表性嘉宾Task开展端到端运行测试；真实运行结果与文档审查分开记录。
