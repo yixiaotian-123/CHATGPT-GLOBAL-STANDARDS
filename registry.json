@@ -124,13 +124,13 @@
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R10.md",
-      "notes": "Current priority is a reusable IP-content professional knowledge base applied to tea-related IPs; do not expand live-streaming/shop operations as default services. Dedicated PRIVATE repository created and verified: yixiaotian-123/ip-shortvideo-content-system (main HEAD 38aa5e09757f0d9a6834f78025f5f18243830555). Seven current Project Sources files synced under sources/ and read back with exact content match (7/7). Eight non-sensitive Task Hub decision/acceptance/handoff records mirrored under records/ and read back with exact content match (8/8). Current tea scope can include tea, tea spaces, teaware/accessories, tea culture and intangible heritage. 岩上 is a partner brand; user team is not the brand owner and does not represent it. 有茶 remains a candidate object with exact entity/relationship unverified. First real IP pending user selection. Codex Skill not created. Automatic GitHub ↔ Project Sources sync not implemented. No IP files from other Projects imported.",
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R11.md",
+      "notes": "Current priority is a reusable IP-content professional knowledge base applied to tea-related IPs; do not expand live-streaming/shop operations as default services. Dedicated PRIVATE repository created and verified: yixiaotian-123/ip-shortvideo-content-system (main HEAD 38aa5e09757f0d9a6834f78025f5f18243830555). Seven current Project Sources files synced under sources/ and read back with exact content match (7/7). Eight non-sensitive Task Hub decision/acceptance/handoff records mirrored under records/ and read back with exact content match (8/8). Current tea scope can include tea, tea spaces, teaware/accessories, tea culture and intangible heritage. 岩上 is a partner brand; user team is not the brand owner and does not represent it. 有茶 remains a candidate object with exact entity/relationship unverified. First real IP pending user selection. Codex Skill not created. Automatic GitHub ↔ Project Sources sync not implemented. No IP files from other Projects imported. Latest Task Hub registry refresh note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md.",
       "knowledge_repository": "yixiaotian-123/ip-shortvideo-content-system",
       "knowledge_repository_visibility": "PRIVATE",
       "knowledge_repository_branch": "main",
       "knowledge_repository_head": "38aa5e09757f0d9a6834f78025f5f18243830555",
-      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md"
+      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md"
     }
   ]
 }
