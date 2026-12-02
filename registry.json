@@ -120,17 +120,17 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：yixiaotian-123/ip-shortvideo-content-system（PRIVATE）；Task Hub：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅非敏感登记/交接）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "ACTIVE_SOURCE_REHASH_VERIFIED_674_OF_674_SEMANTIC_REVIEW_56_CURRENT_50_PRIOR_313_UNREVIEWED_P1_CORE_117_PENDING_KNOWLEDGE_V1_BATCH_3_WRITTEN_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
+      "status": "ACTIVE_SOURCE_REHASH_VERIFIED_674_OF_674_SEMANTIC_REVIEW_86_CURRENT_50_PRIOR_283_UNREVIEWED_P1_CORE_87_PENDING_KNOWLEDGE_V1_BATCH_4_WRITTEN_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R14.md",
-      "notes": "674 local source files were rehashed in the prior stage: 674/674 present, 0 size mismatch, 0 SHA-256 mismatch. Current semantic review: 56 READ_CURRENT_SESSION, 50 PRIOR_REVIEW_REPORTED, 313 NOT_SEMANTICALLY_REVIEWED; P1_CORE remaining 117. Third batch read 15 unique sources (14 P1_CORE, 1 P2) and added knowledge/10 deep IP positioning, knowledge/11 consultation/report/profile maintenance, knowledge/12 knowledge asset dual pools and retrieval flywheel. New documents and indexes read back. Originals remain read-only and not uploaded. Knowledge remains SOURCE_DERIVED/PROPOSED/NOT_REAL_IP_VALIDATED. First real tea-related IP pending user selection. Codex Skill NOT CREATED; automatic GitHub↔Project Sources sync NOT IMPLEMENTED.",
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R15.md",
+      "notes": "674 local source files were rehashed in a prior stage: 674/674 present, 0 size mismatch, 0 SHA-256 mismatch. Current semantic review: 86 READ_CURRENT_SESSION, 50 PRIOR_REVIEW_REPORTED, 283 NOT_SEMANTICALLY_REVIEWED; P1_CORE remaining 87. Fourth batch read 30 unique P1_CORE sources and added knowledge units 13–16: topic discovery/content supply/differentiation, opening mechanisms and promise fulfillment, script/natural speech/person voice/content uplift, situation/props/imaging/Vlog directing. Fusion rules updated to V1.0.1. New documents, indexes and ledger read back. Originals remain read-only and not uploaded. Knowledge remains SOURCE_DERIVED/PROPOSED/NOT_REAL_IP_VALIDATED. First real tea-related IP pending user selection. Codex Skill NOT CREATED; automatic GitHub↔Project Sources sync NOT IMPLEMENTED.",
       "knowledge_repository": "yixiaotian-123/ip-shortvideo-content-system",
       "knowledge_repository_visibility": "PRIVATE",
       "knowledge_repository_branch": "main",
-      "knowledge_repository_head": "ff03e7be3fd42dcdd49c006797ed3d9efbe01b0b",
-      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-003.md"
+      "knowledge_repository_head": "292c490deef0eda52622691a75cba78ecf982be6",
+      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-004.md"
     }
   ]
 }
