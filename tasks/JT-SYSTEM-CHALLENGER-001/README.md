@@ -67,3 +67,7 @@
 - Archive branch：`feat/jt-system-challenger-001-handoff-2026-12-02`
 - Main baseline at branch creation：`31ea8d1c49b58bf34affd9ed2a6ff0e73de6932c`
 - 本分支为本Task的受控登记/交接分支；尚未合并main，不代表正式main已更新。
+## 8. Latest active-chat notes
+
+- 2026-12-02 R1 candidate approval and Project Sources write blocker: `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_05_user_approved_r1_sources_deployment_blocked.md`.
+- 2026-12-02 deployment readiness decision: `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_04_deployment_readiness_decision.md`.
