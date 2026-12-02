@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_SEVENTH_BATCH_WRITTEN / SEMANTIC_REVIEW_151_CURRENT_50_PRIOR_218_PENDING / P1_CORE_22_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_18_OF_18_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_EIGHTH_BATCH_WRITTEN / SEMANTIC_REVIEW_154_CURRENT_50_PRIOR_215_PENDING / P1_CORE_19_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_18_OF_18_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
@@ -12,9 +12,9 @@
 ## Latest knowledge-base batch — 2026-12-02
 
 - 前一阶段已对本地674份manifest路径、文件大小与SHA-256完成复核：674/674通过，0 mismatch；本轮未重复全量哈希检查。
-- 本会话实际语义读取：151份唯一内容；历史报告50份；未审阅218份；P1_CORE尚有22份待审阅。
+- 本会话实际语义读取：154份唯一内容；历史报告50份；未审阅215份；P1_CORE尚有19份待审阅。
 - 第五批新增精读30份唯一内容，更新知识06《营销与商业承接》、12《知识资产双库与检索补洞飞轮》、13《选题发现内容供给与差异化强化》、15《脚本结构人物声音与内容升华》，并将姜胡说/安先生融合规则更新至V1.0.2。
-- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-007.md`。
+- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-008.md`。
 - 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
 
 ## Current approved scope and verified sync — 2026-12-02
@@ -27,10 +27,10 @@
 - 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
 - 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
 - PUBLIC Task Hub中的十八份非敏感启动/决策/交接/阶段记录已镜像至PRIVATE仓库`records/`，18/18逐字回读一致。
-- PRIVATE仓库当前main HEAD（2026-12-02核验）：`476ffa4ec6866bb6c9ba82d3920e499e1383cb66`。
+- PRIVATE仓库当前main HEAD（2026-12-02核验）：`abe36de8733e9e2b6d192260af593e533d1c2ef2`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R18：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R18.md`。
-- 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md`。
+- 最新交接快照R18：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R19.md`。
+- 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-008.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
 - Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
@@ -147,10 +147,12 @@
 
 - 2026-12-02：第七批18份P1_CORE精读完成，8份个人IP定位/创作支持、10份视频分析专业方法；18/18 SHA-256匹配。个人IP与视频分析两个P1_CORE模块已完成，剩余22份集中于营销、情境设计、选题推荐与Vlog。详见tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-007.md。
 
+- 2026-12-02：第八批3份选题推荐P1_CORE完整精读，创作保真、编辑姿态、定位交接；3/3 SHA-256匹配。选题推荐P1_CORE来源审阅完成；剩余19份：Vlog 8、营销9、情境设计2。详见tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-008.md。
+
 ## Outstanding
 
-1. 按P1_CORE优先级继续审阅尚未读取的唯一内容，避免重复已审阅来源。
-2. 补齐脚本、定位、开头、导演与视频分析的关键参考文件，并更新来源—知识映射。
+1. 按既定顺序继续审阅Vlog设计模块8份P1_CORE来源，避免重复已审阅来源。
+2. 随后完成情境设计2份、营销9份P1_CORE来源，并更新来源—知识映射。
 3. 对首批知识文档继续做来源引用与适用边界检查。
 4. 等待用户指定首个真实茶相关IP；不预先选择有茶或岩上。
 5. 通过真实IP任务验证知识检索、定位、选题、脚本、导演与质量审核。
