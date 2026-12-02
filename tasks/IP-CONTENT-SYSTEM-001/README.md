@@ -21,8 +21,9 @@
 - PUBLIC Task Hub中的八份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，8/8逐字回读一致。
 - PRIVATE仓库当前main HEAD（2026-12-02核验）：`38aa5e09757f0d9a6834f78025f5f18243830555`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R10：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R10.md`。
+- 最新交接快照R10：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R11.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
+- 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
 - Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
 - 首个真实IP：PENDING；不预先指定有茶或岩上，不导入其他Project的IP档案。
 
