@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-02
-- 当前状态：`M3_REVIEW_PACK_PREPARED_HUMAN_LISTEN_PENDING / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_BONE_SCULPTURE_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_BONE_SCULPTURE / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_REVIEW_PACK_PREPARED_P1_MICROCLIPS_READY_HUMAN_LISTEN_PENDING / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_BONE_SCULPTURE_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_BONE_SCULPTURE / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -25,6 +25,7 @@
 - 本轮M3音频完整性与ASR对照：[`2026-12-02_14_m3_audio_integrity_and_asr_comparison_v0_1.md`](notes/2026-12-02_14_m3_audio_integrity_and_asr_comparison_v0_1.md)；原始MP3已在Mac本地授权目录完成ffprobe、全文件解码和SHA-256复核；4段重点片段已生成本地Whisper ASR初稿；人工听音、逐句时间码、专名与医疗/第三方事实核验仍未完成。
 - 本轮M3正式名称确认增量：[`2026-12-02_15_official_name_spelling_user_confirmation.md`](notes/2026-12-02_15_official_name_spelling_user_confirmation.md)；用户于2026-12-02明确确认正式名称为“功夫骨雕”；此后制作统一使用该名称。02:03:32附近原声的逐字措辞仍待人工听音，但不再影响项目正式名称。
 - 本轮M3重点音频复核包准备记录：[`2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md`](notes/2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md)；已在Mac本地生成6段核听复核音频，并完成DOCX/ASR文本差异矩阵；GPT未完成人工听音，P1四段仍待人工核听；第三方客户案例保持HOLD，详细内容未上传GitHub。
+- 本轮P1争议词微片段与核听表：[`2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md`](notes/2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md)；Mac本地新增8段P1微片段（总计5分32秒）及逐段人工核听记录表，8段SHA-256校验全部通过；GPT未完成人工听音，准确原词、说话人和人工时间码仍待回填。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -64,7 +65,7 @@
 
 ### 阶段状态
 - 正式采访录音：用户报告已完成（`SOURCE_REPORTED`）；原始MP3本地母版存在，媒体元数据、全文件解码和SHA-256已核验（`VERIFIED`）。
-- 拍后素材接收与分析：时间码文稿文本级内容地图已完成；原始MP3媒体完整性已核验；4段ASR初稿已生成；DOCX/ASR差异矩阵与6段本地核听复核音频已准备；人工逐句听音、医疗/第三方事实核验和时间码校准仍待完成。
+- 拍后素材接收与分析：时间码文稿文本级内容地图已完成；原始MP3媒体完整性已核验；4段ASR初稿、6段长复核音频、8段P1争议词微片段及人工核听记录表已准备并完成文件/哈希检查；人工逐句听音、医疗/第三方事实核验和时间码校准仍待完成。
 - 个人高端名片片文案V0.1：已形成可审阅初稿；音频校听、事实核验、价值证明链与授权尚未完成。
 - 阶段06：正式采访素材整理与分析，已完成时间码文稿初读/初步复盘；音频校听、事实核验和业务服务模型确认仍在本阶段。
 - 阶段07：拍后故事复盘与定向素材补充，待阶段06形成可靠分析后进入。
@@ -79,7 +80,7 @@
 5. 人工听音核对02:03:00–02:04:45中嘉宾关于名称的原声解释，准确记录原话；项目统一名称仍使用已确认的“功夫骨雕”。
 6. 重新选择可靠的本地处理方式，核对02:10:51–02:14:27客户健康个案及02:14:27–02:16:41老人故事；无法可靠识别时保留待核，不猜写。
 7. 再处理团队管理、未来食养目标等片段；03:06:37–03:09:58私人话题保持排除。
-8. 对本地复核包中的P1四段进行人工核听，填写准确原词、说话人、否定词和真实音频入/出点；P0/P2客户个案继续HOLD。完成M3事实/上下文/风险表后，再进入M4故事路线；不提前写完整脚本。
+8. 按本地`03_P1争议词微片段_2026-12-02/P1人工核听记录表_V0.1.md`人工核听8段微片段，填写准确原词、说话人、否定词和真实音频入/出点；P0/P2客户个案继续HOLD。完成M3事实/上下文/风险表后，再进入M4故事路线；不提前写完整脚本。
 
 ## 版本与保护
 
