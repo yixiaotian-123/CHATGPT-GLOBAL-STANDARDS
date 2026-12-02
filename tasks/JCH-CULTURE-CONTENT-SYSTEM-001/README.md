@@ -9,8 +9,8 @@
 - **项目正式基线分支：** main（当前 HEAD：f9a322ef828e2526b676088b29348743b494110b；2026-12-01本轮核验）
 - **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PROTOTYPE_V0.1_NOT_APPROVED_NOT_FROZEN / LOCAL_MVP_ALPHA_PRESENT_UNCOMMITTED / INITIAL_TESTS_9_OF_9_PASS_LOCAL_VERIFIED / FIRST_ADMIN_CREATED_VERIFIED_SETUP_REQUIRED_FALSE / ACTIVE_USERS_1 / ACTIVE_SESSIONS_1 / PROJECTS_0 / DB_VERSION_2 / SECURITY_AUDIT_F1_F2_F3A_F3B_IN_PROGRESS / GITHUB_APP_SOURCE_NOT_SYNCED / BROWSER_E2E_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / MAC_REMOTE_LOCAL_STATE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CASE_PRODUCTION
-- **最后核验：** 2026-12-01
+- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PROTOTYPE_V0.1_NOT_APPROVED_NOT_FROZEN / LOCAL_MVP_ALPHA_PRESENT_UNCOMMITTED / SECURITY_REGRESSION_14_OF_14_PASS_LOCAL_VERIFIED / FIRST_ADMIN_CREATED_VERIFIED_SETUP_REQUIRED_FALSE / ACTIVE_USERS_1 / ACTIVE_SESSIONS_1 / PROJECTS_0 / DB_VERSION_2 / FIRST_LOCAL_SECURITY_REMEDIATION_ACCEPTED_F1_F2_F3A_F3B_HTTP / HTTPS_PROXY_DEPLOYMENT_BLOCKED / BROWSER_E2E_PENDING / REMAINING_SECURITY_AUDIT_PENDING / GITHUB_APP_SOURCE_NOT_SYNCED / BROWSER_E2E_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / MAC_REMOTE_LOCAL_STATE_VERIFIED / GEMINI_ACCESS_UNVERIFIED / NO_CASE_PRODUCTION
+- **最后核验：** 2026-12-02
 
 ## 最终目标
 
@@ -54,7 +54,8 @@
 - 私有仓库最新现场核验与安全审计：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-live-takeover-and-security-audit.md
 - 私有仓库阶段三架构：docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md
 - 原型分支：prototype/jch-content-workbench-v0.1（prototype/index.html、prototype/README.md；待用户评审）
-- 本Task Hub最新快照R05：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R05.md
+- 本Task Hub最新快照R06：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R06.md
+- 本Task Hub上一快照R05（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R05.md
 - 本Task Hub最新增量交接（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-new-chat-takeover-and-mvp-v1.0-test-handoff.md
 - 本Task Hub最新测试复核状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-v1.0-first-round-review.md（详细安全与业务缺陷复核保存在项目 PRIVATE 仓库）
 - 本Task Hub最新修复前源码盘点状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-v1.0-pre-repair-source-inventory.md
@@ -63,7 +64,8 @@
 - 本Task Hub最新本地工作副本状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-v1.0-local-workcopy-status.md
 - 本Task Hub最新AI Studio优先开发路线（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-v1.0-ai-studio-first-route-status.md
 - 本Task Hub最新本地工作区位置状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-local-workspace-location-status.md
-- 本Task Hub最新第一批安全修复独立审核状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-first-batch-independent-review-status.md（12/12自动测试复测通过；F1仍有PATCH跨项目缺口）
+- 本Task Hub第一批安全修复独立审核R1（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-first-batch-independent-review-status.md（12/12复测后发现F1更新路径缺口）
+- 本Task Hub最新第一批安全修复最终审核状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-first-batch-security-repair-final-review-status.md（14/14独立复测；本地修复接受；HTTPS代理部署阻断）
 - 本Task Hub上一快照R04（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
 - 本Task Hub最新现场核验与安全审计：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-live-takeover-and-security-audit.md
 - 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-first-admin-setup-login-diagnosis.md
@@ -74,13 +76,11 @@
 
 ## 下一步优先级
 
-1. F3-A：原子化首次管理员初始化并增加并发setup回归测试；只使用`:memory:`。
-2. F3-B：严格化状态变更请求来源校验，补充缺失Origin/Referer/Fetch Metadata测试，保留Chrome loopback兼容。
-3. F1：补齐Sources/Dossiers、Claims/Dossiers、CastAssignments/ScriptVersions三类同项目校验与拒绝测试。
-4. F2：实现冻结后目标不可变策略，禁止已冻结ProductionPlan与Shots原地PATCH。
-5. 完成XSS、输入边界、备份恢复、迁移、审计日志原子性及浏览器端到端验收。
-6. 审计通过并经用户确认后，再讨论受控同步本地Alpha到项目专属开发分支。
+1. 第一批本地安全修复验收通过：14/14回归；F1/F2/F3-A及F3-B本地HTTP策略通过。
+2. 用户确认后进入第二批核心业务功能开发。
+3. HTTPS可信反向代理策略及真实Chrome浏览器E2E保留为发布前安全门禁。
+4. 其余XSS、输入边界、备份恢复、迁移、审计原子性和完整业务E2E仍待验证。
 
 ## 新对话接管指令
 
-继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取R05 snapshot及其后notes，再核对PRIVATE仓库main当前HEAD与Mac现场。不要重做阶段一研究，不要重写阶段二方法论，不要把V1.0-R1.1.1描述为已批准或冻结。当前主线是本地MVP Alpha安全审计与小步修复；正式数据库首次管理员已经创建，项目数为0。保护未跟踪app/和正式SQLite数据库；测试只用隔离内存数据库。先处理F3-A、F3-B，再处理F1、F2。每个修改阶段执行测试、检查并等待用户确认；不得擅自提交/同步本地Alpha，不得合并原型分支，不得弱化真实性、HC权责、AI权限和用户审批边界。
+继续使用Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取R06 snapshot及其后notes，再核对PRIVATE仓库main当前HEAD与Mac现场。不要重做阶段一研究，不要重写阶段二方法论，不要把V1.0-R1.1.1描述为已批准或冻结。第一批本地安全修复已通过14/14独立回归；经用户确认后进入第二批核心业务功能开发；正式数据库首次管理员已经创建，项目数为0。保护未跟踪app/和正式SQLite数据库；测试只用隔离内存数据库。先处理F3-A、F3-B，再处理F1、F2。每个修改阶段执行测试、检查并等待用户确认；不得擅自提交/同步本地Alpha，不得合并原型分支，不得弱化真实性、HC权责、AI权限和用户审批边界。
