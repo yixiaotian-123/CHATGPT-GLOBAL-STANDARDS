@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `全领域专家`。
 - **未来拟创建的独立 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（用户尚未创建；本轮尚不进入Project部署）
-- **Status:** `BOOTSTRAP_IN_PROGRESS / SOURCE_AUDIT_STAGE_2_VERIFIED / ARCHITECTURE_DRAFT_V0.1_PROPOSED_NOT_FROZEN`
+- **Status:** `BOOTSTRAP_IN_PROGRESS / SOURCE_AUDIT_STAGE_3_VERIFIED / SOURCE_LICENSE_UNVERIFIED / ENTERPRISE_FOUNDER_RESEARCH_STAGE_2 / DOUYIN_OFFICIAL_COURSE_CATALOG_VERIFIED_CONTENT_UNVERIFIED / ARCHITECTURE_DELTA_V0.2_PROPOSED_NOT_APPROVED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** NOT CREATED。建议仓库名：`ip-shortvideo-content-system`；应设为 PRIVATE。当前连接未暴露创建 GitHub repository 的操作，需用户创建后授权。
 - **Last verified:** 2026-12-02
@@ -49,15 +49,20 @@
 - **VERIFIED:** 精确复核后共674个内容文件（582 Markdown、46 JSON、22 YAML、22 Python、2 HTML）；另排除834个系统/元数据文件（823个AppleDouble项及11个DS_Store副本项）。先前685的统计包含11个DS_Store副本，已更正。
 - **VERIFIED:** 首轮及第二轮核心资料审查已完成：JH包210个内容文件且无完全重复；安先生包464个内容文件、209份唯一内容、255个额外重复副本。详细链接、哈希清单、版本异常、方法冲突和外部研究见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - **VERIFIED:** Remote访问范围仅允许指定的IP课程资料目录；本地原始文件未修改。
-- **UNVERIFIED:** 文件权属/再分发许可、两份An Skill manifest哈希不一致的原因、JH知识库15份文件差异、Skill方法实际效果及ChatGPT宿主运行效果。
+- **UNVERIFIED:** 两套资料的完整作者/原始出处/授权范围；两份An Skill manifest哈希不一致原因；JH知识库15份文件差异；Skill实际运行效果；巨量学视频正文；中国其他行业创始人IP研究的普遍性。原始资料不得公开分发或上传Project Sources，直至许可核验。
 - **范围限制:** 本Task只以该全新IP课程资料为初始来源；此前独立IP项目资料不自动导入或混用。
 - **最新初始盘点记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 - **最新第二轮审查记录:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - **最新交接快照R02:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R02.md`。
 - **最新架构草案V0.1:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-draft-v0.1.md`（PROPOSED / NOT FROZEN）。
 - **最新交接快照R03:** `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R03.md`。
+- **第三阶段来源/企业IP/抖音研究:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md`。
+- **架构增量提案V0.2:** `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-delta-proposal-v0.2.md`（PROPOSED / NOT APPROVED / NOT FROZEN）。
 
 ## Completed
+- 2026-12-02：完成来源权属初审，确认未发现整包再分发许可；原始资料保持本地只读，未经授权不上传或公开分发。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md`。
+- 2026-12-02：完成企业/创始人IP、B2B购买小组和巨量学官方企业号课程目录的第二轮研究；课程目录已核验，动态视频正文未读取。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md`。
+- 2026-12-02：形成架构增量提案V0.2，建议增加购买小组共识、思想领导、外部可信声音、客户生命周期和抖音企业号运营层；尚未获批或冻结。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-delta-proposal-v0.2.md`。
 - 2026-12-02：形成统一IP主体/内容模式/商业目标/平台四维路由的专业架构草案V0.1，含主体档案、战略层、内容生产、平台适配、效果评估和证据治理；仅为PROPOSED，不是冻结架构。详见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-draft-v0.1.md`。
 - 2026-12-02：完成两套资料的核心方法审查、精确去重、manifest哈希核验、相对链接检查和宿主兼容性检查；完成首轮企业/创始人IP外部研究。证据与限制见`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-source-audit-and-external-research.md`。
 - 2026-12-02：读取Task Hub当前main治理资料，包括`GLOBAL_STANDARDS.md`、`PROJECT_REGISTRY.md`、`README.md`、`CHANGELOG.md`、`AGENTS.md`、`CHATGPT_HANDOFF_POLICY.md`、`PROJECTS.md`、`registry.json`。
@@ -69,18 +74,18 @@
 - 2026-12-02：定位用户指定的全新IP课程资料目录，Remote访问范围收窄至该目录；完成685个文件的只读清单及首轮抽样分析，记录见 `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 
 ## Outstanding
-1. 完成核心来源的作者/原始出处/版本/授权范围核验；解决JH知识库15份文件差异并补齐缺失原始来源。
-2. 继续补齐企业品牌战略、创始人/CEO沟通、B2B买方小组、客户证据与声誉管理。
-3. 完成专业架构草案与方法取舍评审；当前架构仍为PROPOSED，未冻结。
-4. 用户在UI创建独立ChatGPT Project（待部署包准备好并经用户确认后）。
+1. 继续核验两套资料的原作者、原始来源、版本和授权；JH知识库15份文件差异及An两份manifest不一致仍待解释。
+2. 通过用户可访问的官方课程页面/课件或授权学习入口，核验巨量学企业号课程正文；当前只完成目录核验。
+3. 补充中国非新能源车行业、不同B2B行业的创始人/CEO IP、组织信任和企业品牌研究。
+4. 用户评审架构增量提案V0.2；V0.1和V0.2均未冻结。
 5. 用户创建并授权独立PRIVATE知识库仓库（建议：`ip-shortvideo-content-system`）。
-6. 生成精选Project Sources启动包并完成实际读取验收。
+6. 准备独立Project部署包；用户在UI创建独立ChatGPT Project后再部署Project Sources并回读验收。
 7. 以一个个人IP和一个企业/创始人IP完成真实任务验证。
 
 ## Next actions
-1. 核验核心原始资料来源、版本、授权与方法适用边界。
-2. 完成企业/创始人IP及B2B内容战略的权威研究。
-3. 形成统一专业入口、IP主体档案、内容模式路由和效果评估的完整架构草案。
-4. 按模块提炼可复用方法并修复衍生资料中的路径/版本问题；原始资料保持只读。
-5. 用户审阅架构后，再建立PRIVATE知识库与Project部署包。
+1. 继续追溯来源权属并标注不可再分发的材料；不因缺少授权而停止对公开思想进行独立研究。
+2. 核验巨量学课程正文与最新企业号产品帮助文档；无法读取时保持UNVERIFIED。
+3. 深入研究中国多行业创始人IP、企业品牌声誉和B2B购买小组共识。
+4. 整合V0.1与V0.2增量提案，形成完整架构评审版供用户审阅。
+5. 用户确认后再建立PRIVATE知识库与独立Project部署包。
 6. 真实任务验证后再冻结V1.0。
