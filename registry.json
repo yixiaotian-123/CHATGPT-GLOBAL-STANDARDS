@@ -120,17 +120,17 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：yixiaotian-123/ip-shortvideo-content-system（PRIVATE）；Task Hub：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅非敏感登记/交接）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "ACTIVE_SOURCE_REHASH_VERIFIED_674_OF_674_SEMANTIC_REVIEW_116_CURRENT_50_PRIOR_253_UNREVIEWED_P1_CORE_57_PENDING_KNOWLEDGE_V1_BATCH_5_WRITTEN_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
+      "status": "ACTIVE_SOURCE_REHASH_VERIFIED_674_OF_674_SEMANTIC_REVIEW_133_CURRENT_50_PRIOR_236_UNREVIEWED_P1_CORE_40_PENDING_KNOWLEDGE_V1_BATCH_6_WRITTEN_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R16.md",
-      "notes": "674 local source files were rehashed in a prior stage: 674/674 present, 0 size mismatch, 0 SHA-256 mismatch. Current semantic review: 116 READ_CURRENT_SESSION, 50 PRIOR_REVIEW_REPORTED, 253 NOT_SEMANTICALLY_REVIEWED; P1_CORE remaining 57. Fifth batch read 30 unique P1_CORE sources; exact SHA-256 independently recomputed and matched 30/30. Updated knowledge units 06, 12, 13, 15 and fusion rules V1.0.2. Main additions: 11+1 marketing method system only for explicit marketing; separate 19 topic-strengthening methods from 12 conversion methods; evidence-status vs priority tier; genuine demand and delivery boundaries; creative-intent fidelity; person voice sample provenance; explicit-only local atomic expansion; task-driven knowledge learning and feedback loop. Originals remain read-only and not uploaded. Knowledge remains SOURCE_DERIVED/PROPOSED/NOT_REAL_IP_VALIDATED. First real tea-related IP pending user selection. Codex Skill NOT CREATED; automatic GitHub↔Project Sources sync NOT IMPLEMENTED.",
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md",
+      "notes": "Private repository main HEAD d1676edee9b1de080e457c8869e4a0c8e3e9ac75. Sixth batch: 17 P1_CORE unique sources read in full (10 personal-IP creation, 7 video-analysis); SHA-256 17/17 matched. Current unique-content status: 133 READ_CURRENT_SESSION, 50 PRIOR_REVIEW_REPORTED, 236 NOT_SEMANTICALLY_REVIEWED; P1_CORE remaining 40. The 87 stale status mismatches between the unique index and authoritative review ledger were reconciled; 419/419 aligned. Original local sources remain READ_ONLY and were not uploaded. First real IP remains pending user selection; Codex Skill NOT CREATED; automatic GitHub↔Project Sources sync NOT IMPLEMENTED.",
       "knowledge_repository": "yixiaotian-123/ip-shortvideo-content-system",
       "knowledge_repository_visibility": "PRIVATE",
       "knowledge_repository_branch": "main",
-      "knowledge_repository_head": "476ffa4ec6866bb6c9ba82d3920e499e1383cb66",
-      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md"
+      "knowledge_repository_head": "d1676edee9b1de080e457c8869e4a0c8e3e9ac75",
+      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-006.md"
     }
   ]
 }

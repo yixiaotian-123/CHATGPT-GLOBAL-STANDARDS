@@ -19,9 +19,10 @@
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
 | AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
-- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | SOURCE_EFFECTIVE_COVERAGE_VERIFIED; METHOD_FUSION_V0.1_LOCAL_VERIFIED; deployment package V1.0 created/verified (9 Markdown files); new Project UI creation pending; Instructions/Sources/first message pending; PRIVATE repo not created; latest handoff R08
+- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | ACTIVE; KNOWLEDGE_V1_SIXTH_BATCH_WRITTEN; REVIEW_133_CURRENT_50_PRIOR_236_PENDING; P1_CORE_40_PENDING; PRIVATE main HEAD d1676edee9b1de080e457c8869e4a0c8e3e9ac75; latest handoff R17: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md; latest stage: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-006.md; first real IP pending; Codex Skill not created; automatic Project Sources sync not implemented.
 Unregistered candidates: DOUYIN-AUTO-001 and GPT-CODEX-WORKBENCH-001 (PROVISIONAL_CONTEXT_ONLY).
 
 Unassigned project row: 匠心Talk｜Bot与n8n团队建设与能力升级 appears in PROJECT_REGISTRY without Task ID.
 
 Identity conflict: AIVP-AGENT-001 is current Task ID mapped to repo AIFILM-SKILL-001; prior context also used AIFILM-SKILL-001 as a Task ID. Do not split/rename until confirmed.
+
