@@ -120,12 +120,12 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "当前所属ChatGPT Project：全领域专家；未来拟创建的独立Project：个人IP与企业IP短视频内容中枢（NOT CREATED）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "BOOTSTRAP_IN_PROGRESS_SOURCE_AUDIT_STAGE_3_VERIFIED_SOURCE_LICENSE_UNVERIFIED_ENTERPRISE_FOUNDER_RESEARCH_STAGE_2_DOUYIN_COURSE_CATALOG_VERIFIED_CONTENT_UNVERIFIED_ARCHITECTURE_DELTA_V0_2_PROPOSED_NOT_APPROVED",
+      "status": "MVP_FIRST_USER_AUTHORIZED_LOCAL_SOURCE_INTERNAL_ANALYSIS_RAPID_WORKFLOW_SYNTHESIS_IN_PROGRESS_FIRST_REAL_IP_PILOT_PENDING_USER_SELECTION_FULL_KB_NOT_A_PREREQUISITE",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R04.md",
-      "notes": "Current ChatGPT Project=全领域专家; dedicated Project NOT CREATED. Source audit stage 3 verified; no standalone whole-package redistribution license found; raw sources remain local/read-only and must not be uploaded or publicly redistributed until rights are verified. Enterprise/founder and B2B research stage 2 completed. Douyin official course catalog verified but dynamic lesson video content remains UNVERIFIED. Architecture delta V0.2 is PROPOSED/NOT APPROVED: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-architecture-delta-proposal-v0.2.md. Research note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-phase3-provenance-enterprise-douyin-research.md. Local originals untouched; private repo and Project Sources not deployed. Latest handoff R04: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R04.md."
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R05.md",
+      "notes": "Current Project=全领域专家; user explicitly authorized internal reading/comparison/synthesis of designated local materials and requested MVP-first execution. Do not spend extensive time building a full foundational KB. Use existing methods to assemble a minimal workflow, then validate on one real IP. Local raw sources remain read-only. User authorization does not imply third-party public redistribution rights. First real IP pilot pending user selection. Dedicated Project and Project Sources not created/deployed. Latest handoff R05: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R05.md."
     }
   ]
 }
