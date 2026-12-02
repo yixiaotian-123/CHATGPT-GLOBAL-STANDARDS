@@ -19,12 +19,13 @@
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
 | AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
-- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | ACTIVE; KNOWLEDGE_V1_NINTH_BATCH_WRITTEN; REVIEW_162_CURRENT_50_PRIOR_207_PENDING; P1_CORE_11_PENDING; VLOG_DESIGN_P1_COMPLETE; PRIVATE main HEAD 91e8d5d7a90fbcd84f4dbdce6a9e60070ef96bd5; latest handoff R20: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R20.md; latest stage: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-009.md; next module situation design 2, then marketing 9; first real IP pending; Codex Skill not created; automatic Project Sources sync not implemented.
+- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | ACTIVE; KNOWLEDGE_V1_TENTH_BATCH_WRITTEN; REVIEW_164_CURRENT_50_PRIOR_205_PENDING; P1_CORE_9_PENDING; SITUATION_DESIGN_P1_COMPLETE; PRIVATE main HEAD f25c4304c16df39796929573a87292ded050e7e9; latest handoff R21: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R21.md; latest stage: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-010.md; next module marketing 9; first real IP pending; Codex Skill not created; automatic Project Sources sync not implemented.
 Unregistered candidates: DOUYIN-AUTO-001 and GPT-CODEX-WORKBENCH-001 (PROVISIONAL_CONTEXT_ONLY).
 
 Unassigned project row: 匠心Talk｜Bot与n8n团队建设与能力升级 appears in PROJECT_REGISTRY without Task ID.
 
 Identity conflict: AIVP-AGENT-001 is current Task ID mapped to repo AIFILM-SKILL-001; prior context also used AIFILM-SKILL-001 as a Task ID. Do not split/rename until confirmed.
+
 
 
 
