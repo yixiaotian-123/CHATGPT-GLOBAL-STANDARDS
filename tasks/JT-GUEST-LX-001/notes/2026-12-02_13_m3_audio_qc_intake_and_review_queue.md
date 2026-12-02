@@ -24,6 +24,8 @@
   - `ffmpeg`：存在，路径`/opt/homebrew/bin/ffmpeg`。
   - `whisper`：存在，路径`/opt/anaconda3/bin/whisper`。
   - Whisper CLI可启动，版本`20250625`。
+  - PyTorch `2.10.0`；`mps_available=True`，可使用Apple Silicon MPS；`cuda_available=False`。
+  - ffprobe/ffmpeg版本均为`8.0.1`。
 - 在当前Remote授权的两个素材根目录中，未找到文件名为《雷旭采访音频.mp3》的本地副本，也未找到文件名含“雷旭”的音频文件。此搜索仅覆盖授权目录，不代表电脑其他目录不存在副本。
 - 已新建本地工作目录：
   `/Volumes/日常素材盘/吉他吉素材/吉他吉AI资料/匠心talk资料/JT-GUEST-LX-001_雷旭采访校听/`
