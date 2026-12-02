@@ -4,7 +4,7 @@
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
 - 最后核验：2026-12-02
-- 当前状态：`M3_PARTIAL_HUMAN_LISTEN_RESULTS_RECEIVED_REMAINING_REVIEW_PENDING / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_BACKGROUND_DETAILS_UNVERIFIED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_TIMELINE_AND_STORY_CLUES_REVIEWED_REMAINING_FACT_AND_AUDIO_CHECKS / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_ROLE_AND_CREDENTIALS_UNVERIFIED / P1_LISTENING_PARTIAL / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -27,6 +27,8 @@
 - 本轮M3重点音频复核包准备记录：[`2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md`](notes/2026-12-02_16_m3_audio_review_pack_prepared_v0_1.md)；已在Mac本地生成6段核听复核音频，并完成DOCX/ASR文本差异矩阵；GPT未直接听音；用户后续已提供部分P1听音回填，仍有完整句、说话人和精确时间码待核；第三方客户案例保持HOLD，详细内容未上传GitHub。
 - 本轮P1争议词微片段与核听表：[`2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md`](notes/2026-12-02_17_p1_microclip_review_sheet_prepared_v0_1.md)；Mac本地新增8段P1微片段（总计5分32秒）及逐段人工核听记录表，8段SHA-256校验全部通过；后续用户已提供部分听音结果，详见2026-12-02_18及本地P1人工核听结果回填V0.2。
 - 本轮M3功夫古雕名称与P1人工核听更正记录：[`2026-12-02_18_official_name_and_p1_user_listening_correction_v0_1.md`](notes/2026-12-02_18_official_name_and_p1_user_listening_correction_v0_1.md)；用户依据实际播放音频纠正正式名称为“功夫古雕”，并回填部分P1词句；另新增本地P1人工核听结果回填V0.2及README V0.6。P1其余完整句、说话人、精确时间码和职业经历细节仍待核。
+- 本轮M3职业经历与项目命名时间线预审：[`2026-12-02_19_m3_career_timeline_and_name_disambiguation_v0_1.md`](notes/2026-12-02_19_m3_career_timeline_and_name_disambiguation_v0_1.md)；梳理00:15:54医院管理岗位、00:40–00:42外公与传承、00:49–00:50管理路径回到匠人、01:49外科经历/2018研究项目、01:55巧劲理念、02:03古雕命名。医生执业身份仍未核验；2018研究词语保留用户听音“骨雕”与DOCX“古雕”的来源差异。
+- 本轮P1人工核听结果回填V0.3：[`2026-12-02_20_p1_listening_results_v0_3.md`](notes/2026-12-02_20_p1_listening_results_v0_3.md)；记录用户听音与DOCX差异，未将8段微片段整体标记为人工核听通过。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -52,7 +54,7 @@
 - **VERIFIED（2026-12-02）：原始MP3已在Mac本地工作目录完成媒体完整性基础核验：MP3、48kHz、双声道、320kbps、时长03:12:33.336、462,133,490 bytes；ffmpeg全文件解码退出码0、错误0行；SHA-256：`856c5df4b345f887e4f3c98acf17ac88979cdd82757e2095b0483770e4051966`。详见2026-12-02_14记录。**
 - **USER_CONFIRMED（2026-12-02，后续听音纠正）：用户确认正式名称为“功夫古雕”（古代的古）；此前“功夫骨雕”是误听，已由2026-12-02_18更正记录取代。当前制作统一使用“功夫古雕”。**
 - **USER_LISTENED_REPORT（2026-12-02）：用户听音确认“外公教给我”“所谓中医讲的是上医之未病”“咏春”“寸劲”“中国功夫用的是巧劲”“古代的古，古雕”等；另提供“2018年那时候研究骨雕”及“我在外科也待过很多年”的经历线索。详见2026-12-02_18。GPT未直接听到音频，未将整段标记为GPT独立听觉验证。**
-- **职业经历限制：用户补充雷旭此前在医院担任医生并在外科工作多年；医院、科室正式名称、岗位、工作年份和执业资质仍未核验，不得扩写职称。**
+- **职业经历限制：用户补充雷旭此前是医生；DOCX可直接支持创业前在民营医院管理岗位、在外科工作多年、曾运营民营企业及公立医院科室。DOCX尚未明确其医生执业资格、临床岗位、职称或工作年份；对外使用医生身份前仍须核验。**
 - 用户已上传时间码文稿DOCX（219,235 bytes）；全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3实际时长03:12:33.336，比文稿末尾长19.336秒；差异原因未确认。
 
 ### 尚未完成 / 未核验
@@ -76,10 +78,10 @@
 ## 下一步优先级
 
 1. 正式名称已由用户依据实际听音纠正为“功夫古雕”，统一使用“古代的古”；此前“功夫骨雕”作为正式名称的记录由2026-12-02_18更正，不覆盖历史文件。
-2. 人工听音核对00:50:30–00:55:00中的“五脉功、脏腑、上医之未病、肌筋膜、项目名称”等。
-3. 人工听音核对01:47:30–01:52:30中的2018年份、咏春/太极/八段锦、寸劲及自我能力边界。
-4. 人工听音核对01:55:15–01:57:30中的“不一样”否定词、巧劲、四两拨千斤、咏春拳。
-5. 用户已回填名称原声关键字为“古代的古，古雕”；完整上下文及精确时间码仍待核，项目统一名称使用“功夫古雕”。
+2. 已收到部分P1用户听音回填；继续补齐8段微片段的完整句、说话人和精确入/出点，保留2018年“骨雕”（用户听音）与“古雕”（DOCX文本）的差异。
+3. 核实雷旭此前医生身份、外科工作、医院管理岗位及工作时间；不能把外科经历自动写成外科医生职称。
+4. 对照采访全文补齐2018年研究项目、创业时间、医院管理经历与当前功夫古雕项目的时间顺序。
+5. 完成剩余P1原词、说话人和时间码核对；医疗服务个案与技术主张继续独立事实核验。
 6. 重新选择可靠的本地处理方式，核对02:10:51–02:14:27客户健康个案及02:14:27–02:16:41老人故事；无法可靠识别时保留待核，不猜写。
 7. 再处理团队管理、未来食养目标等片段；03:06:37–03:09:58私人话题保持排除。
 8. 按本地`03_P1争议词微片段_2026-12-02/P1人工核听记录表_V0.1.md`人工核听8段微片段，填写准确原词、说话人、否定词和真实音频入/出点；P0/P2客户个案继续HOLD。完成M3事实/上下文/风险表后，再进入M4故事路线；不提前写完整脚本。
