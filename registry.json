@@ -118,14 +118,14 @@
     },
     {
       "task_id": "IP-CONTENT-SYSTEM-001",
-      "project": "独立ChatGPT Project：用户明确报告已创建（SOURCE_REPORTED；名称待UI核验）；Project Instructions/Sources/第一条消息待配置。所属治理Project：全领域专家",
+      "project": "新独立ChatGPT Project待用户在UI重新建立：个人IP与企业IP短视频内容中枢；所属治理Project：全领域专家",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "SOURCE_EFFECTIVE_COVERAGE_VERIFIED_METHOD_FUSION_V0_1_LOCAL_VERIFIED_DEDICATED_PROJECT_SOURCE_REPORTED_CREATED_INSTRUCTIONS_PENDING_SOURCES_PENDING_FIRST_MESSAGE_PENDING_PRIVATE_REPO_NOT_CREATED",
+      "status": "SOURCE_EFFECTIVE_COVERAGE_VERIFIED_METHOD_FUSION_V0_1_LOCAL_VERIFIED_DEPLOYMENT_PACKAGE_V1_0_CREATED_AND_VERIFIED_NEW_PROJECT_UI_CREATION_PENDING_INSTRUCTIONS_PENDING_SOURCES_PENDING_FIRST_MESSAGE_PENDING_PRIVATE_REPO_NOT_CREATED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R07.md",
-      "notes": "User explicitly corrected the previous status: the dedicated ChatGPT Project has already been created. This is SOURCE_REPORTED; current tool channel cannot inspect Project UI, so exact name and existence are not independently verified. Project Instructions, Project Sources and first startup message are pending. Local source coverage and method-fusion baseline remain verified per R06. PRIVATE GitHub knowledge repository remains NOT CREATED. Correction note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-dedicated-project-existence-correction.md. Latest R07: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R07.md."
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R08.md",
+      "notes": "User cannot locate the previously reported Project and decided to create a fresh dedicated Project. A V1.0 deployment ZIP was generated and integrity-checked: 9 Markdown files (README, Project Instructions, method fusion baseline, source coverage register, IP profile template, content production/directing work order, quality rubric, GitHub sync rules, first startup message). New Project UI creation, Instructions, Sources and first message remain pending user UI action. Local source inventory and fusion baseline remain verified. PRIVATE GitHub repository not created. Deployment record: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-new-project-deployment-package-v1.md. Latest R08: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R08.md."
     }
   ]
 }
