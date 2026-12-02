@@ -19,7 +19,7 @@
 - 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
 - 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
 - PUBLIC Task Hub中的十份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，10/10逐字回读一致。
-- PRIVATE仓库当前main HEAD（2026-12-02核验）：`443295bbf77d5126faf920facada6f2221abebb5`。
+- PRIVATE仓库当前main HEAD（2026-12-02核验）：`8cd61facd2f9c46a67f2458c27fde49792126d64`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
 - 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md`。
 - 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
@@ -80,7 +80,7 @@
 - 来源清单、唯一内容索引、审阅台账、Markdown结构目录、来源—知识映射均已写入并回读。
 - 原始课程文件保持本地只读，未上传GitHub；原始资料对外再分发许可尚未完整核验。
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
-- PRIVATE仓库main HEAD：`443295bbf77d5126faf920facada6f2221abebb5`。
+- PRIVATE仓库main HEAD：`8cd61facd2f9c46a67f2458c27fde49792126d64`。
 - 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
 - 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md`。
 
