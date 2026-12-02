@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_SIXTH_BATCH_WRITTEN / SEMANTIC_REVIEW_133_CURRENT_50_PRIOR_236_PENDING / P1_CORE_40_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_18_OF_18_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_SEVENTH_BATCH_WRITTEN / SEMANTIC_REVIEW_151_CURRENT_50_PRIOR_218_PENDING / P1_CORE_22_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_18_OF_18_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
@@ -12,9 +12,9 @@
 ## Latest knowledge-base batch — 2026-12-02
 
 - 前一阶段已对本地674份manifest路径、文件大小与SHA-256完成复核：674/674通过，0 mismatch；本轮未重复全量哈希检查。
-- 本会话实际语义读取：133份唯一内容；历史报告50份；未审阅236份；P1_CORE尚有40份待审阅。
+- 本会话实际语义读取：151份唯一内容；历史报告50份；未审阅218份；P1_CORE尚有22份待审阅。
 - 第五批新增精读30份唯一内容，更新知识06《营销与商业承接》、12《知识资产双库与检索补洞飞轮》、13《选题发现内容供给与差异化强化》、15《脚本结构人物声音与内容升华》，并将姜胡说/安先生融合规则更新至V1.0.2。
-- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-006.md`。
+- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-007.md`。
 - 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
 
 ## Current approved scope and verified sync — 2026-12-02
@@ -29,7 +29,7 @@
 - PUBLIC Task Hub中的十八份非敏感启动/决策/交接/阶段记录已镜像至PRIVATE仓库`records/`，18/18逐字回读一致。
 - PRIVATE仓库当前main HEAD（2026-12-02核验）：`476ffa4ec6866bb6c9ba82d3920e499e1383cb66`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R16：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
+- 最新交接快照R18：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R18.md`。
 - 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
@@ -82,7 +82,7 @@
 
 - 本地有效课程文件：674；SHA-256唯一内容：419；唯一Markdown：379；额外重复副本：255。
 - 元数据排除：812个AppleDouble + 22个Finder/DS_Store，共834；旧统计823+11为分类口径差异，排除总数不变。
-- 唯一内容审阅状态：READ_CURRENT_SESSION 133；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 236；P1_CORE待审阅40。
+- 唯一内容审阅状态：READ_CURRENT_SESSION 151；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 218；P1_CORE待审阅22。
 - 50份历史审阅依据本地来源覆盖登记和Task Hub阶段记录，未在本会话全部逐份重读；340份尚无逐文件语义审阅证据。
 - V1.0知识库当前已写入：IP定位、受众、选题、内容供给、母题内核33项、开头、脚本表达、导演视听、营销承接、发布诊断、最小闭环、自然表达与信任审查、深度IP定位、定位咨询与档案维护、知识资产双库与检索补洞、方法融合。
 - 来源清单、唯一内容索引、审阅台账、Markdown结构目录、来源—知识映射均已写入并回读。
@@ -90,7 +90,7 @@
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
 - PRIVATE仓库main HEAD：`476ffa4ec6866bb6c9ba82d3920e499e1383cb66`。
 - 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-005.md`。
-- 最新交接快照R16：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R17.md`。
+- 最新交接快照R18：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R18.md`。
 
 ## Historical source intake and earlier review notes (retained; current status is above)
 
@@ -144,6 +144,8 @@
 - 2026-12-02：定位用户指定的全新IP课程资料目录，Remote访问范围收窄至该目录；完成685个文件的只读清单及首轮抽样分析，记录见 `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 
 - 2026-12-02：第六批17份P1_CORE唯一内容完成精读，10份个人IP创作、7份视频分析；17/17 SHA-256匹配。修复unique-content-index与source-review-ledger的87条状态差异，419/419一致。当前语义审阅状态133/50/236，P1_CORE剩余40份。详见tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-006.md。
+
+- 2026-12-02：第七批18份P1_CORE精读完成，8份个人IP定位/创作支持、10份视频分析专业方法；18/18 SHA-256匹配。个人IP与视频分析两个P1_CORE模块已完成，剩余22份集中于营销、情境设计、选题推荐与Vlog。详见tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-007.md。
 
 ## Outstanding
 
