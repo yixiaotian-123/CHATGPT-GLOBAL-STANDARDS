@@ -10,7 +10,7 @@
 - **项目正式基线分支：** main（当前 HEAD：516dbb9355303344c4402d3d423b49693478efb4；仅包含项目文档与任务状态更新，不含MVP Alpha应用源码）
 - **原型分支：** prototype/jch-content-workbench-v0.1（HEAD：f6beb52e97c614a3d17d99cbd51ff845b69d66d6；待评审，不合并）
 - **核心资料导入 Commit：** 6d6be333e2b388f8ce09d3dbdb0202944fd5cf08
-- **当前状态：** ACTIVE / STAGE1_CONDITIONAL_PASS_SOURCE_REPORTED / STAGE2_METHOD_R1.1.1_WORKING_BASELINE_NOT_APPROVED_NOT_FROZEN / STAGE3_ARCHITECTURE_DRAFT_IN_PROGRESS / PROTOTYPE_V0.1_NOT_APPROVED_NOT_FROZEN / MVP_ALPHA_0.1_SOURCE_SYNCED_TO_PRIVATE_FEATURE_BRANCH / MVP_ALPHA_SECOND_BATCH_GAP_AUDIT_VERIFIED / REGRESSION_14_OF_14_PASS / SYNTAX_8_OF_8_PASS / TARGETED_MEMORY_DB_PROBES_10 / CODE_UNCHANGED / AI_STUDIO_BUILD_SOURCE_SEPARATE / CANONICAL_TARGET_CONFIRMATION_PENDING / HTTPS_PROXY_DEPLOYMENT_BLOCKED / BROWSER_E2E_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / MAC_REMOTE_LOCAL_STATE_VERIFIED / GEMINI_ACCESS_UNVERIFIED
+- **当前状态：** ACTIVE / MVP_ALPHA_SECOND_BATCH_GAP_AUDIT_VERIFIED / FIX01_INDEPENDENT_REVIEW_PASS_PENDING_USER_CONFIRMATION / LOCAL_SOURCE_CHANGES_UNCOMMITTED / SOURCE_NOT_PUSHED / REGRESSION_15_OF_15_PASS / HTTP_422_INTEGRATION_VERIFIED / HTTPS_PROXY_DEPLOYMENT_BLOCKED / BROWSER_E2E_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION / PRIVATE_REPO_CREATED_VERIFIED / CHATGPT_CONNECTOR_READ_WRITE_VERIFIED / MAC_REMOTE_LOCAL_STATE_VERIFIED / GEMINI_ACCESS_UNVERIFIED
 - **最后核验：** 2026-12-02
 
 ## 最终目标
@@ -36,24 +36,24 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；V1.0、V1.1和勘误均已归档；原片直看及部分一手资料缺口保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；不再因非关键文档细节启动全面修订。
 - **阶段三：** 总体架构与人机协作蓝图 V1.0-DRAFT、MVP范围与验收标准 V0.1-DRAFT均未批准、未冻结；五工作区交互原型V0.1已在独立原型分支创建，待用户评审。原型不是MVP。
-- **MVP Alpha 0.1：** Mac本地Node.js + SQLite应用源码已同步到PRIVATE仓库功能分支`feat/jch-mvp-alpha-source-sync-2026-12-02`，当前HEAD`2597eaef140d0977c32f3ff4a73258e17ae684f3`；本地自动回归14/14、语法检查8/8通过。第二批核心业务功能差距审计已完成，10项内存SQLite专项探针发现冻结完整性、真实性阻断、资产元数据和OWNER成员约束缺口；本轮未修改代码或正式数据库。AI Studio Build MVP V1.0是另一套独立代码来源，尚未与Mac Alpha建立源码对应关系；开发前需确认唯一基线。
+- **MVP Alpha 0.1：** 第二批业务差距审计已完成。Fix-01独立审核通过待用户确认：15/15自动测试、两个文件语法检查、git diff检查和隔离数据库真实HTTP 422集成探针均通过。Fix-01仅在Mac本地两个未提交文件中，尚未推送到PRIVATE仓库；正式数据库未访问，未部署。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
 
-- 仓库：https://github.com/yixiaotian-123/jiangcang-heritage-content-system
-- Private / main HEAD：`516dbb9355303344c4402d3d423b49693478efb4`；应用源码不直接写入main。
-- MVP Alpha源码分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`；最新HEAD：`2597eaef140d0977c32f3ff4a73258e17ae684f3`；Mac本机与origin一致，工作区clean。
-- 14/14自动测试、8/8语法检查通过；10项专项探针结果及详细缺口保存在PRIVATE仓库。
-- 正式SQLite数据库、WAL/SHM、真实.env及凭证未上传。
-- AI Studio Build V1.0与Mac Alpha是两套独立实现，本轮只审计Mac Alpha。
-- ChatGPT GitHub Connector读写、Mac Remote本地状态已验证；Gemini私有仓库访问仍UNVERIFIED。
-- PUBLIC Task Hub只保存非敏感状态与指针；详细代码审计仅保存在PRIVATE仓库。
+- PRIVATE仓库：https://github.com/yixiaotian-123/jiangcang-heritage-content-system
+- MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`；Fix-01审核基线HEAD：`2597eaef140d0977c32f3ff4a73258e17ae684f3`。
+- Fix-01源码仍在Mac本地两个未提交文件，未推送；PRIVATE远端尚未包含该源码修改。
+- 15/15自动测试、两个文件语法检查、git diff检查和真实HTTP 422集成探针通过。
+- 正式SQLite未访问、4310旧服务未重启、未部署。
+- 完整Fix-01 Diff与技术审核仅存PRIVATE仓库；PUBLIC Task Hub仅保存非敏感状态。
 
 ## 关键交接文件
 
 - 私有仓库任务入口：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md
-- 私有仓库最新快照R08（功能分支）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R08.md
+- 私有仓库最新快照R09（功能分支）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R09.md
+- 私有仓库Fix-01独立审核记录：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-alpha-fix01-independent-review.md
+- 私有仓库上一快照R08（历史保留）：- 私有仓库最新快照R08（功能分支）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R08.md
 - 私有仓库第二批核心业务功能差距审计：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-alpha-second-batch-gap-audit.md
 - 私有仓库上一快照R07（历史保留）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-02_R07.md
 - 私有仓库源码同步记录（功能分支）：https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-alpha-source-sync.md
@@ -77,23 +77,14 @@
 - 本Task Hub最新第一批安全修复最终审核状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-first-batch-security-repair-final-review-status.md（14/14独立复测；本地修复接受；HTTPS代理部署阻断）
 - 本Task Hub最新MVP Alpha源码同步状态（2026-12-02）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-02-mvp-alpha-source-sync-status.md
 - 本Task Hub上一快照R04（历史保留）：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-01_R04.md
-- 本Task Hub最新现场核验与安全审计：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-live-takeover-and-security-audit.md
-- 本Task Hub最新记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-first-admin-setup-login-diagnosis.md
-- 最新状态补充：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-main-status-pointer-update.md
-- 新聊天接管包：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-12-01_R04.md
-- Gemini接入研究：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md
-- 原始阶段二评审记录：notes/2026-11-30-methodology-review.md
+- 本Task Hub最新现场核验与安全审计：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-01-live-takeover-and-securit## 下一步优先级
 
-## 下一步优先级
-
-1. 用户确认唯一开发源代码基线；推荐继续使用Mac Node.js + SQLite MVP Alpha功能分支，AI Studio Build V1.0保持独立来源快照。
-2. 确认后第一项只修复D风险Claim不得关联为FACTUAL_ASSERTION，并增加回归测试。
-3. 随后分批补齐Script、Character/Distribution、Final Cut冻结完整性。
-4. 修复资产依据字段持久化、任务OWNER项目成员校验。
-5. 读取HC-A1正式原件后再实现完整证据门槛；不得猜测HC-B2权限。
-6. 六工作区UI闭环和数据库迁移按依赖顺序补齐。
-7. HTTPS可信代理与真实Chrome E2E仍是发布门禁；不合并main、不生产部署。
+1. 等待用户确认Fix-01独立审核结果。
+2. 用户确认后再进入Fix-02，推荐处理Script Freeze完整性。
+3. Fix-01代码仅在Mac本地两个未提交文件中，必须保护；未推送。
+4. 不访问正式SQLite、不重启4310、不部署。
+5. HTTPS可信代理与真实Chrome E2E仍是发布门禁。
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取PRIVATE仓库R08差距审计与R08 snapshot，再核对Mac本地分支。当前推荐工程基线为`feat/jch-mvp-alpha-source-sync-2026-12-02`，HEAD`2597eaef140d0977c32f3ff4a73258e17ae684f3`，14/14自动测试与8/8语法检查通过，10项内存SQLite探针复现业务缺口。本轮没有修改代码。AI Studio Build V1.0为独立来源，未与Mac Alpha对齐；用户确认唯一开发基线后，第一项只修复D风险Claim不得进入FACTUAL_ASSERTION。不得修改正式SQLite、重启4310、部署或合并main/原型分支。
+继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取PRIVATE仓库R09独立审核记录和R09快照。Fix-01独立审核15/15通过，并已验证隔离数据库真实HTTP 422 / CLAIM_D_RISK_BLOCKED；审核结论PASS待用户确认。代码仅在Mac本地app/src/domain.mjs与app/test/domain.test.mjs两个未提交文件，未推送。用户确认前不得开始Fix-02。不得访问正式SQLite、重启4310旧PID 55688或部署。
