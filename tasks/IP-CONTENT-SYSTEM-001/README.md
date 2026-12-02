@@ -4,18 +4,18 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `SOURCE_INVENTORY_VERIFIED_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_FIRST_BATCH_WRITTEN / SEMANTIC_REVIEW_29_CURRENT_50_PRIOR_340_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_10_OF_10_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1_THIRD_BATCH_WRITTEN / SEMANTIC_REVIEW_56_CURRENT_50_PRIOR_313_PENDING / P1_CORE_117_PENDING / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_14_OF_14_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
 
 ## Latest knowledge-base batch — 2026-12-02
 
-- 本地674份manifest路径、文件大小与SHA-256复核：674/674通过，0 mismatch。
-- 本会话实际语义读取：41份唯一内容；历史报告50份；未审阅328份。
-- 新增知识08《最小闭环与版本化迭代》、09《一手素材自然表达与信任审查》；第二批12份来源已在台账登记并回读。
-- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-002.md`。
-- 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md`。
+- 前一阶段已对本地674份manifest路径、文件大小与SHA-256完成复核：674/674通过，0 mismatch；本轮未重复全量哈希检查。
+- 本会话实际语义读取：56份唯一内容；历史报告50份；未审阅313份；P1_CORE尚有117份待审阅。
+- 第三批新增精读15份唯一内容，新增知识10《深度IP定位与受众战略》、11《定位咨询报告与档案维护》、12《知识资产双库与检索补洞飞轮》。
+- 最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-003.md`。
+- 最新交接：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R14.md`。
 
 ## Current approved scope and verified sync — 2026-12-02
 
@@ -26,11 +26,11 @@
 - 岩上是合作品牌，用户团队不是品牌方，也不代表岩上。
 - 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
 - 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
-- PUBLIC Task Hub中的十份非敏感启动/决策/交接/最终验收记录已镜像至PRIVATE仓库`records/`，10/10逐字回读一致。
-- PRIVATE仓库当前main HEAD（2026-12-02核验）：`8cd61facd2f9c46a67f2458c27fde49792126d64`。
+- PUBLIC Task Hub中的十四份非敏感启动/决策/交接/阶段记录已镜像至PRIVATE仓库`records/`，14/14逐字回读一致。
+- PRIVATE仓库当前main HEAD（2026-12-02核验）：`ff03e7be3fd42dcdd49c006797ed3d9efbe01b0b`。
 - GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
-- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md`。
-- 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
+- 最新交接快照R14：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R14.md`。
+- 最新V1.0知识库阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-003.md`。
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
 - Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
@@ -68,9 +68,9 @@
 
 - **VERIFIED:** 专属PRIVATE知识库仓库已创建：`yixiaotian-123/ip-shortvideo-content-system`，默认分支`main`；GitHub CLI与Connector均已核验可访问。
 - **VERIFIED:** 当前Project Sources七份文件已写入PRIVATE仓库`sources/`，逐份重新读取并与当前Project文件逐字比较，7/7 EXACT MATCH。
-- **VERIFIED:** PUBLIC Task Hub中的十份非敏感决策/验收/交接记录已镜像至PRIVATE仓库`records/`，逐份回读比较，10/10 EXACT MATCH。
+- **VERIFIED:** PUBLIC Task Hub中的十四份非敏感决策/验收/交接/阶段记录已镜像至PRIVATE仓库`records/`，逐份回读比较，14/14 EXACT MATCH。
 - **VERIFIED:** PRIVATE仓库已建立provenance来源清单、419组唯一内容索引、674条审阅台账、379份Markdown结构目录和来源—知识映射。
-- **VERIFIED:** PRIVATE仓库已写入专业知识库V1.0首批十份导航、方法与融合文件；尚未通过真实IP端到端验证。
+- **VERIFIED:** PRIVATE仓库已写入专业知识库V1.0的核心方法、深度定位、定位咨询与知识资产管理文档；尚未通过真实IP端到端验证。
 - **VERIFIED:** PRIVATE仓库已建立`README.md`、`PROJECT_STATUS.md`、`SOURCE_INDEX.md`。
 - **PUBLIC Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`，只保存非敏感Task登记、状态、索引和交接，不存详细专业方法或客户机密。
 - **NOT IMPLEMENTED:** GitHub与ChatGPT Project Sources自动双向同步。Project Sources是静态快照，GitHub更新后需单独部署并回读验证。
@@ -82,15 +82,15 @@
 
 - 本地有效课程文件：674；SHA-256唯一内容：419；唯一Markdown：379；额外重复副本：255。
 - 元数据排除：812个AppleDouble + 22个Finder/DS_Store，共834；旧统计823+11为分类口径差异，排除总数不变。
-- 唯一内容审阅状态：READ_CURRENT_SESSION 29；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 340。
+- 唯一内容审阅状态：READ_CURRENT_SESSION 56；PRIOR_REVIEW_REPORTED 50；NOT_SEMANTICALLY_REVIEWED 313；P1_CORE待审阅117。
 - 50份历史审阅依据本地来源覆盖登记和Task Hub阶段记录，未在本会话全部逐份重读；340份尚无逐文件语义审阅证据。
-- 首批知识库V1.0已写入PRIVATE仓库：IP定位、受众、选题、内容供给、母题内核33项、开头、脚本表达、导演视听、营销承接、发布诊断与方法融合。
+- V1.0知识库当前已写入：IP定位、受众、选题、内容供给、母题内核33项、开头、脚本表达、导演视听、营销承接、发布诊断、最小闭环、自然表达与信任审查、深度IP定位、定位咨询与档案维护、知识资产双库与检索补洞、方法融合。
 - 来源清单、唯一内容索引、审阅台账、Markdown结构目录、来源—知识映射均已写入并回读。
 - 原始课程文件保持本地只读，未上传GitHub；原始资料对外再分发许可尚未完整核验。
 - 当前V1.0首批知识为SOURCE_DERIVED / INFERRED / PROPOSED / NOT_REAL_IP_VALIDATED；不能宣称419份唯一内容已全部审阅或方法已在真实账号验证。
-- PRIVATE仓库main HEAD：`8cd61facd2f9c46a67f2458c27fde49792126d64`。
-- 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md`。
-- 最新交接快照R12：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R13.md`。
+- PRIVATE仓库main HEAD：`ff03e7be3fd42dcdd49c006797ed3d9efbe01b0b`。
+- 最新Task Hub阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-batch-003.md`。
+- 最新交接快照R14：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R14.md`。
 
 ## Historical source intake and earlier review notes (retained; current status is above)
 
