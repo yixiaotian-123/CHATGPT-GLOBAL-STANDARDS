@@ -41,9 +41,9 @@
 
 ## 4. GitHub and sync boundary
 
-- **VERIFIED:** ChatGPT GitHub Connector在本轮可用；已读取 `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS` 的 `AGENTS.md`、`CHATGPT_HANDOFF_POLICY.md`、`PROJECTS.md`、`registry.json`、`PROJECT_REGISTRY.md)，以及本Task的README、R08交接快照和部署包记录。
-- **VERIFIED:** `CHATGPT-GLOBAL-STANDARDS` 是PUBLIC Task Hub；已找到main分支，当前用于非敏感Task登记与交接，不是本项目PRIVATE专业知识库。
-- **VERIFIED:** Task Hub注册记录、Task README与R08均标明建议的 `ip-shortvideo-content-system` PRIVATE仓库尚未创建；按该名称搜索已安装仓库没有结果。
+- **VERIFIED:** ChatGPT GitHub Connector在本轮可用；已读取 yixiaotian-123/CHATGPT-GLOBAL-STANDARDS 的 AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json、PROJECT_REGISTRY.md，以及本Task的README、R08交接快照和部署包记录。
+- **VERIFIED:** CHATGPT-GLOBAL-STANDARDS 是PUBLIC Task Hub；已找到main分支，当前用于非敏感Task登记与交接，不是本项目PRIVATE专业知识库。
+- **VERIFIED:** Task Hub注册记录、Task README与R08均标明建议的 ip-shortvideo-content-system PRIVATE仓库尚未创建；按该名称搜索已安装仓库没有结果。
 - **NOT CREATED:** 本项目独立PRIVATE知识库仓库。
 - **NOT IMPLEMENTED:** GitHub与ChatGPT Project Sources自动双向同步、后台监听或自动更新。
 - **VERIFIED:** 当前Project Sources为本轮实际可读的静态文件快照；未来GitHub内容变更不能推定Sources自动更新，需按产品支持流程重新部署并回读。
