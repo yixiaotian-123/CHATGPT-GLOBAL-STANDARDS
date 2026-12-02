@@ -118,14 +118,19 @@
     },
     {
       "task_id": "IP-CONTENT-SYSTEM-001",
-      "project": "新独立ChatGPT Project待用户在UI重新建立：个人IP与企业IP短视频内容中枢；所属治理Project：全领域专家",
+      "project": "ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：yixiaotian-123/ip-shortvideo-content-system（PRIVATE）；Task Hub：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅非敏感登记/交接）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "SOURCE_EFFECTIVE_COVERAGE_VERIFIED_METHOD_FUSION_V0_1_LOCAL_VERIFIED_DEPLOYMENT_PACKAGE_V1_0_CREATED_AND_VERIFIED_NEW_PROJECT_UI_CREATION_PENDING_INSTRUCTIONS_PENDING_SOURCES_PENDING_FIRST_MESSAGE_PENDING_PRIVATE_REPO_NOT_CREATED",
+      "status": "ACTIVE_PROJECT_SOURCES_READ_VERIFIED_7_OF_7_PRIVATE_REPO_CREATED_VERIFIED_SOURCES_SYNCED_7_OF_7_EXACT_READBACK_RECORDS_MIRRORED_8_OF_8_EXACT_READBACK_CURRENT_SCOPE_IP_CONTENT_KNOWLEDGE_BASE_ONLY_FIRST_REAL_IP_PENDING_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R08.md",
-      "notes": "User cannot locate the previously reported Project and decided to create a fresh dedicated Project. A V1.0 deployment ZIP was generated and integrity-checked: 9 Markdown files (README, Project Instructions, method fusion baseline, source coverage register, IP profile template, content production/directing work order, quality rubric, GitHub sync rules, first startup message). New Project UI creation, Instructions, Sources and first message remain pending user UI action. Local source inventory and fusion baseline remain verified. PRIVATE GitHub repository not created. Deployment record: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-new-project-deployment-package-v1.md. Latest R08: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R08.md."
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R10.md",
+      "notes": "Current priority is a reusable IP-content professional knowledge base applied to tea-related IPs; do not expand live-streaming/shop operations as default services. Dedicated PRIVATE repository created and verified: yixiaotian-123/ip-shortvideo-content-system (main HEAD 38aa5e09757f0d9a6834f78025f5f18243830555). Seven current Project Sources files synced under sources/ and read back with exact content match (7/7). Eight non-sensitive Task Hub decision/acceptance/handoff records mirrored under records/ and read back with exact content match (8/8). Current tea scope can include tea, tea spaces, teaware/accessories, tea culture and intangible heritage. 岩上 is a partner brand; user team is not the brand owner and does not represent it. 有茶 remains a candidate object with exact entity/relationship unverified. First real IP pending user selection. Codex Skill not created. Automatic GitHub ↔ Project Sources sync not implemented. No IP files from other Projects imported.",
+      "knowledge_repository": "yixiaotian-123/ip-shortvideo-content-system",
+      "knowledge_repository_visibility": "PRIVATE",
+      "knowledge_repository_branch": "main",
+      "knowledge_repository_head": "38aa5e09757f0d9a6834f78025f5f18243830555",
+      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md"
     }
   ]
 }
