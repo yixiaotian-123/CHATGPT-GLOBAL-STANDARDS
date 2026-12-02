@@ -120,17 +120,17 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "project": "ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：yixiaotian-123/ip-shortvideo-content-system（PRIVATE）；Task Hub：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅非敏感登记/交接）",
       "task_name": "个人IP与企业IP短视频内容系统建设",
-      "status": "ACTIVE_PROJECT_SOURCES_READ_VERIFIED_7_OF_7_PRIVATE_REPO_CREATED_VERIFIED_SOURCES_SYNCED_7_OF_7_EXACT_READBACK_RECORDS_MIRRORED_8_OF_8_EXACT_READBACK_CURRENT_SCOPE_IP_CONTENT_KNOWLEDGE_BASE_ONLY_FIRST_REAL_IP_PENDING_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
+      "status": "ACTIVE_SOURCE_INVENTORY_VERIFIED_674_UNIQUE_CONTENTS_419_MARKDOWN_379_KNOWLEDGE_BASE_V1_FIRST_BATCH_WRITTEN_REVIEW_29_CURRENT_50_PRIOR_340_PENDING_PROJECT_SOURCES_SYNCED_7_OF_7_TASK_RECORDS_MIRRORED_10_OF_10_FIRST_REAL_IP_PENDING_SKILL_NOT_CREATED_AUTO_SYNC_NOT_IMPLEMENTED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/IP-CONTENT-SYSTEM-001/",
-      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R11.md",
-      "notes": "Current priority is a reusable IP-content professional knowledge base applied to tea-related IPs; do not expand live-streaming/shop operations as default services. Dedicated PRIVATE repository created and verified: yixiaotian-123/ip-shortvideo-content-system (main HEAD 38aa5e09757f0d9a6834f78025f5f18243830555). Seven current Project Sources files synced under sources/ and read back with exact content match (7/7). Eight non-sensitive Task Hub decision/acceptance/handoff records mirrored under records/ and read back with exact content match (8/8). Current tea scope can include tea, tea spaces, teaware/accessories, tea culture and intangible heritage. 岩上 is a partner brand; user team is not the brand owner and does not represent it. 有茶 remains a candidate object with exact entity/relationship unverified. First real IP pending user selection. Codex Skill not created. Automatic GitHub ↔ Project Sources sync not implemented. No IP files from other Projects imported. Latest Task Hub registry refresh note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md.",
+      "latest_snapshot": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R12.md",
+      "notes": "User formally started the 674-original-course-files to professional knowledge base V1.0 work. Local source inventory verified: 674 valid files, 419 SHA-256 unique contents, 379 unique Markdown, 255 extra duplicate copies; 834 metadata items excluded. Review status across unique contents: 29 read in current session, 50 prior review reported (not all reread), 340 without file-level semantic review evidence. PRIVATE repository: yixiaotian-123/ip-shortvideo-content-system, main HEAD 443295bbf77d5126faf920facada6f2221abebb5. Provenance manifest, unique-content index, 674-row review ledger, 379-row Markdown structure catalog, source inventory, review summary and source-to-knowledge map are stored under provenance/. First batch of ten knowledge/navigation/method-fusion docs is stored under knowledge/ and is source-derived/proposed, not validated on a real IP. Seven current Project Sources files are synced and exact-readback verified 7/7. Ten non-sensitive Task Hub records are mirrored to PRIVATE records/ and exact-readback verified 10/10. Raw course package not uploaded; source redistribution rights not fully verified. Tea-related IP is the current application domain; 岩上 is a partner brand and user team is not the brand owner or representative. 有茶 remains a candidate with exact entity/cooperation/account ownership unverified. First real IP pending user selection. Codex Skill not created. Automatic GitHub ↔ Project Sources sync not implemented. No IP files from other Projects imported.",
       "knowledge_repository": "yixiaotian-123/ip-shortvideo-content-system",
       "knowledge_repository_visibility": "PRIVATE",
       "knowledge_repository_branch": "main",
-      "knowledge_repository_head": "ee96f3e769b758b42e3c736a0466ef3d1a74ecf2",
-      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md"
+      "knowledge_repository_head": "443295bbf77d5126faf920facada6f2221abebb5",
+      "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-base-v1-bootstrap.md"
     }
   ]
 }
