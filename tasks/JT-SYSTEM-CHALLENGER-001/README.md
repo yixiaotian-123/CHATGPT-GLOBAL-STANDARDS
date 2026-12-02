@@ -3,7 +3,7 @@
 - Task ID：`JT-SYSTEM-CHALLENGER-001`
 - ChatGPT Project：匠心Talk｜AI内容生产系统·挑战者版
 - Task name：挑战者系统建设与运行验收
-- Current status：ACTIVE / BUILD_PACKAGE_COMPLETE / AUDIT_01_04_28_OF_28_PASS / R1_SOURCES_PRESENT_AND_READABLE / INDEPENDENT_NEW_CHAT_TEST_PENDING / INSTRUCTIONS_SAVE_UNVERIFIED / DEPLOYMENT_NOT_VERIFIED
+- Current status：ACTIVE / BUILD_PACKAGE_COMPLETE / AUDIT_01_04_28_OF_28_PASS / SOURCES_22_PRESENT_AND_READABLE / NEW_CHAT_CONTENT_READ_TEST_10_OF_10_PASS_REVIEWED / INSTRUCTIONS_SAVE_UNVERIFIED / DEPLOYMENT_NOT_VERIFIED / PRODUCTION_CAPABILITY_UNVERIFIED
 - Last checked：2026-12-02
 - Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅保存非敏感任务登记、状态和交接；专业原件以当前Project Sources及其权威来源为准）
 
@@ -22,46 +22,51 @@
 
 ## 3. 当前已核验状态（2026-12-02）
 
-### VERIFIED
-- 当前Project Sources文件列表返回22个来源条目（source_kind=project）；00/02两份R1已在列表中并成功读取正文。
-- `00_系统架构与部署蓝图_V0.2-R1_审查稿.md`、`02_六大专业模块执行规范_V0.2-R1_审查稿.md`已进入Sources并在当前聊天中完整读取；原00/02 V0.2仍保留。01/03/04/06/07/08/09/10及相关P1来源也已读取用于验收映射。
-- `00`、`01`、`02`、`03`核心文件仍保持各自原有PROPOSED / BUILD_PACKAGE_DRAFT等状态；没有因上传或读取而冻结。\n- 00和02的V0.2-R1审查稿已创建并在本Task专属分支回读验证；原V0.2保留，未修改Project Sources。
-- `08`验收清单明确区分BUILD_PACKAGE_COMPLETE、DEPLOYMENT_VERIFIED和真实任务运行/内容能力测试。
+### VERIFIED：Project Sources与系统文档
 
-### SOURCE_REPORTED / 尚未在本Task独立复核
-- 用户已核对GitHub原文件与Mac ZIP实际目录，确认`02_六大专业模块执行规范_V0.2.md`存在于部署包，编号差异不构成文件缺失。
-- 用户确认相关文件已放入当前Project Sources；本轮已通过Project Sources读取进一步核验核心文件可读。
+- 当前Project文件清单返回22个`source_kind=project`条目。
+- `00_系统架构与部署蓝图_V0.2-R1_审查稿.md`与`02_六大专业模块执行规范_V0.2-R1_审查稿.md`已在Sources列表中并成功读取正文；原00/02 V0.2仍保留。
+- 01/03/04/06/07/08/09/10及相关P1原始专业来源可在当前Project Sources中读取。
+- 08第1–4部分原审计为26 PASS / 2 PARTIAL；00/02 R1进入Sources后，定向复核关闭两项PARTIAL，当前28 PASS / 0 PARTIAL / 0 FAIL，按08规则判定`BUILD_PACKAGE_COMPLETE`。
+- 00/02文件本身仍保持PROPOSED / BUILD_PACKAGE_DRAFT等来源状态；添加到Sources不代表方法冻结或Skill已安装。
 
-### UNVERIFIED / NOT YET DONE
-- 当前Project的Project Instructions是否已保存为`06_ProjectInstructions_挑战者独立项目_V0.1.md`正文，尚无设置页回读证据。
-- 当前聊天已核对07的十项验收问题均有来源依据；独立新聊天能否读取正确版本仍未测试。
-- `08`清单第1–4部分已完成逐项审计：26 PASS / 2 PARTIAL / 0 FAIL；两项PARTIAL尚未修复，不能判BUILD_PACKAGE_COMPLETE。
-- 尚未完成任何挑战者版端到端真实任务运行；不能宣称内容生产能力通过。
-- `07_ProjectSources来源索引与部署验收_V0.1-R2.md`仍记录NOT_DEPLOYED，已与R1 Sources实际存在状态不符；需制作R3候选，经用户确认后添加，不静默改写R2。
+### 独立新聊天读取验收：报告已复核
+
+- 用户提供了同一Project中新聊天的完整读取验收报告（709行）。
+- 报告结论：十项专业知识读取10/10 PASS；Sources可读取性VERIFIED；Instructions保存状态UNVERIFIED；真实内容生产能力UNVERIFIED。
+- 本聊天已重新读取/对照00/01/02/03/04/07/09/10、采访方法V0.2和人物故事方法V0.1.2等来源；十项答案无实质性错误，接受`10/10 PASS`。
+- 报告有三处轻微状态汇总遗漏：01漏写BUILD_PACKAGE_DRAFT；02漏写BUILD_PACKAGE_DRAFT；00状态汇总表漏写NOT_RUNTIME_VALIDATED（前文已正确列出）。后续07 R3应逐字校正。
+- 该结论证明用户提供的新聊天报告内容正确，并支持跨聊天Sources读取成功；不构成对新聊天运行环境的独立遥测。
+
+### SOURCE_REPORTED / UNVERIFIED
+
+- Project Instructions是否已把`06_ProjectInstructions_挑战者独立项目_V0.1.md`全文保存到当前Project设置，仍无设置页回读证据，标记UNVERIFIED。
+- 08第5部分部署完整性尚未全部验收。
+- 尚未通过真实嘉宾Task完成端到端运行；不能宣称真实内容生产能力通过。
+- `07_ProjectSources来源索引与部署验收_V0.1-R2.md`仍记录历史`NOT_DEPLOYED`状态，与当前Sources实际状态存在滞后；保留R2，待制作R3候选。
 
 ## 4. 当前关键判断
 
-系统文档/运行规则建设已达到BUILD_PACKAGE_COMPLETE（08第1–4部分28/28 PASS）。当前主线转为部署验收：确认06 Instructions已保存、完成07十项独立新聊天读取测试、更新07来源索引；完成08第5部分后方可判DEPLOYMENT_VERIFIED。
+系统文档与运行规则建设已达到`BUILD_PACKAGE_COMPLETE`（08第1–4部分28/28 PASS）。00/02 R1已加入当前Project Sources，独立新聊天十项专业知识读取报告经复核10/10 PASS。
 
-已制作并获用户确认的P1/P2候选稿：00仅修正所属Project元数据；02新增六模块输入、输出、停止/退回和交接责任矩阵。R1尚未替换/加入Sources。
+当前主线转为最后的Project部署验收：首先核验06 Project Instructions是否已完整保存；随后制作07 R3候选并按用户确认流程添加；完成08第5部分全部检查后，方可判`DEPLOYMENT_VERIFIED`。真实嘉宾内容生产能力须另行测试，不由知识读取测试代替。
 
 ## 5. 下一阶段优先级
 
-1. 00/02 V0.2-R1已在Sources列表出现并成功读取；原V0.2保留。
-2. 08第1–4部分定向复核已关闭两项PARTIAL，28/28 PASS，BUILD_PACKAGE_COMPLETE。
-3. 用户在同一Project新建聊天，执行07十项读取验收；带回完整答复复核。
-4. 制作07 R3来源索引候选；核验06 Instructions保存状态；完成08第5部分后再判部署。
-3. 在Project界面核验06 Project Instructions实际保存状态；随后按07十项清单完成独立新聊天读取验收。
-4. 满足08第1–4部分后，方可提出BUILD_PACKAGE_COMPLETE；满足第5部分后，方可提出DEPLOYMENT_VERIFIED。
-5. 部署验收通过后，选择经授权且资料可访问的代表性嘉宾Task开展端到端运行测试；真实运行结果与文档审查分开记录。
+1. 用户确认06文件全文是否已粘贴并保存到当前Project的Project Instructions设置；本助手目前没有设置页保存/回读证据。
+2. 制作07 R3来源索引与部署验收候选：准确列出22项Sources、00/02 R1、原V0.2保留情况、独立新聊天10/10读取结果、Instructions当前状态；逐字核对各文件完整状态标签。
+3. 经用户确认后，将07 R3添加到Project Sources；保留07 R2历史版本。
+4. 完成08第5部分所有部署检查后，才可判`DEPLOYMENT_VERIFIED`。
+5. 部署验收后，选择授权充分、原始资料可访问的真实嘉宾Task开展端到端内容生产测试；与文档审查分开记录。
 
 ## 6. 文件与变更保护
 
 - 不重新添加已存在的Sources文件。
-- 不重做部署ZIP，不覆盖原始文件、历史版本、冻结规范或其他Task资料。
-- 用户已确认00/02 R1作为Sources更新候选；但本轮Project Sources写入接口不可用，未执行上传/替换。其他Project设置及原始专业规范仍受保护，未经单独授权不得修改。
-- 未经明确授权，不启动嘉宾公开内容制作、采访联系、发布或其他外部行动。
+- 不覆盖或删除原始00/02 V0.2、07 R2、冻结规范、历史版本或其他Task资料。
+- 不修改原A系统Project Instructions、Bot配置、Routine、共享Skill、其他Project或生产数据。
+- 不未经授权联系嘉宾、开展采访、公开内容制作或发布。
 - GitHub Task Hub只存非敏感状态与交接，不存嘉宾隐私、未公开商业资料、原始音视频或凭证。
+- 本轮未修改Project Instructions或Project Sources；GitHub交接更新不代表Project部署已完成。
 
 ## 7. 当前GitHub归档位置
 
@@ -69,7 +74,9 @@
 - Archive branch：`feat/jt-system-challenger-001-handoff-2026-12-02`
 - Main baseline at branch creation：`31ea8d1c49b58bf34affd9ed2a6ff0e73de6932c`
 - 本分支为本Task的受控登记/交接分支；尚未合并main，不代表正式main已更新。
+
 ## 8. Latest active-chat notes
 
-- 2026-12-02 R1 candidate approval and Project Sources write blocker: `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_05_user_approved_r1_sources_deployment_blocked.md`.
-- 2026-12-02 deployment readiness decision: `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_04_deployment_readiness_decision.md`.
+- 2026-12-02 independent new-chat Sources read-test review: `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_08_independent_chat_sources_read_test_review.md`.
+- 2026-12-02 R1 acceptance recheck (28/28 PASS): `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_07_r1_acceptance_recheck_28_of_28_pass.md`.
+- 2026-12-02 R1 Sources added and readable; independent new-chat test pending at that time: `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-02_06_r1_sources_added_verified_new_chat_test_pending.md`.
