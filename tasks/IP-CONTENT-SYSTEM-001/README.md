@@ -2,24 +2,40 @@
 
 ## Task identity
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
-- **当前所属 ChatGPT Project:** `全领域专家`。
-- **新独立 ChatGPT Project:** 用户因无法定位此前Project，决定重新建立；拟命名`个人IP与企业IP短视频内容中枢`。本轮已生成部署包V1.0，新的Project尚待用户在UI创建。
-- **Status:** `SOURCE_EFFECTIVE_COVERAGE_VERIFIED / METHOD_FUSION_V0.1_LOCAL_VERIFIED / DEPLOYMENT_PACKAGE_V1.0_CREATED_AND_VERIFIED / NEW_PROJECT_UI_CREATION_PENDING / INSTRUCTIONS_PENDING / SOURCES_PENDING / FIRST_MESSAGE_PENDING / PRIVATE_REPO_NOT_CREATED`
+- **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
+- **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
+- **Status:** `PROJECT_SOURCES_READ_VERIFIED_7_OF_7 / PRIVATE_REPO_CREATED_VERIFIED / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / DECISION_RECORDS_MIRRORED_7_OF_7_EXACT_READBACK / CURRENT_SCOPE_IP_CONTENT_KNOWLEDGE_BASE_ONLY / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
-- **Private knowledge repository:** NOT CREATED。建议仓库名：`ip-shortvideo-content-system`；应设为 PRIVATE。当前连接未暴露创建 GitHub repository 的操作，需用户创建后授权。
+- **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-02
+
+## Current approved scope and verified sync — 2026-12-02
+
+**当前优先事项：建立可复用的IP内容专业知识库，并将其应用于茶相关IP。** 当前不扩展直播、抖音店铺或其他业务系统；具体IP有特殊需求时再单独记录，不作为所有IP的默认能力。
+
+- 未来可服务多个不同IP；共享专业方法，每个IP的事实、人物经历、品牌口径、产品资料、案例、数据、授权和商业模式独立隔离。
+- 当前茶相关应用领域可包括茶、茶空间、茶器与周边、茶文化、非遗及相关人物/组织。
+- 岩上是合作品牌，用户团队不是品牌方，也不代表岩上。
+- 团队参与制作的茶相关账号具有引流目标；账号权属与承接路径待对应IP建档核实。
+- 当前Project Sources七份文件已同步至PRIVATE仓库`sources/`，7/7逐字回读一致。
+- PUBLIC Task Hub中的七份非敏感启动/决策/交接记录已镜像至PRIVATE仓库`records/`，7/7逐字回读一致。
+- PRIVATE仓库当前main HEAD：`31a1a5287a76d45310d5809f74afd5b76f957cd6`（此HEAD对应初始Sources与基础文档；随后新增记录镜像的HEAD以GitHub最新main为准）。
+- GitHub与Project Sources自动双向同步：NOT IMPLEMENTED；Project Sources仍需单独更新与回读。
+- Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
+- 首个真实IP：PENDING；不预先指定有茶或岩上，不导入其他Project的IP档案。
 
 ## Goal
 建设一套可服务个人IP、创始人IP、企业IP、品牌IP、专家IP等不同类型对象的短视频内容战略与创作系统。系统通过专业方法库、独立IP档案、案例研究、来源管理和内容生产工作流，支持从商业目标、IP定位、受众洞察、内容战略、选题、脚本、导演制作指导到发布复盘的完整工作。
 
 第一阶段定位为**知识驱动的专业内容工作台**，不是全自动视频生成、自动剪辑或自动发布软件。
 
-## Scope and architecture — proposed
-1. **核心专业方法库：** IP战略与商业模型、人物/品牌定位、受众洞察、内容增长、选题与栏目、叙事与脚本、导演与视听表达、平台运营、商业转化与复盘。
-2. **独立IP档案：** 每个个人/企业/品牌/创始人分别建立档案，记录真实身份、商业目标、受众、价值主张、证据、表达风格、内容支柱、转化路径、限制和来源。
-3. **案例与研究库：** 真实作品、平台案例、行业研究、失败案例与可迁移机制；区分原始事实、观察、推断和可复用方法。
-4. **工作流与模板：** IP诊断、策略简报、内容矩阵、选题评估、脚本、拍摄/导演方案、发布包、数据复盘。
-5. **知识更新闭环：** 来源盘点 → 读取/提取 → 分类去重 → 交叉核验 → 提炼知识卡 → 真实案例验证 → 版本发布 → GitHub回读。
+## Scope and architecture — current minimal scope
+
+1. **共享IP内容专业方法库：** 姜胡说默认轻量生产底盘、安先生按需专业增强，以及定位、受众、内容战略、选题、创意、叙事、脚本、人物表达、导演制作、质量审核和发布反馈。
+2. **独立IP档案：** 每个IP独立记录主体事实、目标、受众、证据、表达、资源、授权和边界。
+3. **实战案例与反馈：** 仅将用户确认、获准使用且有真实反馈支持的经验沉淀为可复用方法。
+
+不建设庞大知识库，不把某一IP的特殊服务需求变成所有IP的默认能力。直播、抖音店铺等仅在具体IP确有需求时另行记录。
 
 ## Task boundaries
 - 本Task是多IP共用的专业内容系统，不替代任何单一IP运营任务。
@@ -37,11 +53,16 @@
 - 公开Task Hub只存非敏感元数据与交接；完整知识库应放在独立PRIVATE仓库。
 
 ## GitHub and Project Sources boundary
-- GitHub是版本化知识资产的权威存储；新私有仓库尚未创建。
-- ChatGPT Project Sources只部署精选的当前版本资料，不等于GitHub实时同步。
-- 标准ChatGPT GitHub app按需读取，不创建同步索引；当前聊天中另有GitHub文件写入工具，但必须在目标Project新聊天中单独验证可用性。
-- 不声称具备后台自动监听、自动训练或Project Sources自动跟随GitHub更新的能力。
-- 每次GitHub写入后必须回读并核验正文、Task ID、路径、Commit SHA和Blob SHA。
+
+- **VERIFIED:** 专属PRIVATE知识库仓库已创建：`yixiaotian-123/ip-shortvideo-content-system`，默认分支`main`；GitHub CLI与Connector均已核验可访问。
+- **VERIFIED:** 当前Project Sources七份文件已写入PRIVATE仓库`sources/`，逐份重新读取并与当前Project文件逐字比较，7/7 EXACT MATCH。
+- **VERIFIED:** PUBLIC Task Hub中的七份非敏感决策/验收/交接记录已镜像至PRIVATE仓库`records/`，逐份回读比较，7/7 EXACT MATCH。
+- **VERIFIED:** PRIVATE仓库已建立`README.md`、`PROJECT_STATUS.md`、`SOURCE_INDEX.md`。
+- **PUBLIC Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`，只保存非敏感Task登记、状态、索引和交接，不存详细专业方法或客户机密。
+- **NOT IMPLEMENTED:** GitHub与ChatGPT Project Sources自动双向同步。Project Sources是静态快照，GitHub更新后需单独部署并回读验证。
+- **NOT CREATED:** Codex Skill；先验证知识库结构和实际方法调用，再决定是否工程化。
+- 原始课程包未整包上传；仅同步当前Project实际部署的七份Sources和非敏感项目记录。
+- 每次GitHub写入后继续执行回读，核验正文、路径、Task ID、Commit SHA和Blob SHA。
 
 ## Local source intake status
 - **VERIFIED:** 用户指定的全新来源目录 `吉他吉素材/吉他吉AI资料/IP课程资料` 已在本地外接素材卷中定位；绝对路径仅保留在当前受限Remote配置中，不写入公开Task Hub。
@@ -94,14 +115,17 @@
 - 2026-12-02：定位用户指定的全新IP课程资料目录，Remote访问范围收窄至该目录；完成685个文件的只读清单及首轮抽样分析，记录见 `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-ip-course-source-inventory-initial.md`。
 
 ## Outstanding
-1. 用户在ChatGPT UI新建Project，并按部署包添加Instructions与精选Sources。
-2. 在新Project内发送第一条启动消息，验收Sources实际可读与专业方法理解。
-3. PRIVATE GitHub知识库仓库尚未创建；确认创建通道或由用户创建后授权。
-4. 完成一个真实个人IP或企业/创始人IP的端到端试运行，评估内容质量并根据真实缺口迭代。
+
+1. 设计最小可用IP内容知识库索引与检索规则，不扩展到直播/店铺等非当前重点。
+2. 等待用户指定首个真实茶相关IP或提供该IP资料。
+3. 对应IP建档后，按知识库方法完成定位、选题、创意、脚本、导演指导和质量审核。
+4. 根据真实实战缺口更新PRIVATE知识库；需要时手动更新Project Sources并回读。
+5. 真实发布与长期内容效果尚未验证。
 
 ## Next actions
-1. 用户下载并解压部署包V1.0，在ChatGPT Projects中新建“个人IP与企业IP短视频内容中枢”。
-2. 将文件01粘贴到Project Instructions；将文件02–07分别添加到Project Sources；发送文件08作为第一条启动消息。
-3. 新Project启动验收通过后，再处理PRIVATE GitHub知识库仓库创建与连接。
-4. 进入真实IP端到端试运行：定位 → 内容支柱 → 选题 → 创意评审 → 脚本 → 导演制作 → 发布指标。
-5. 通过真实评审和发布反馈修正V0.1，达标后再冻结。
+
+1. 以PRIVATE仓库`ip-shortvideo-content-system`为详细知识资产主仓库，读取并维护其中的Sources与项目记录。
+2. 设计轻量的专业知识索引与方法调用约定；不先开发大型Skill或工作台。
+3. 等待用户指定第一个真实IP对象，不预先选择有茶或岩上。
+4. 通过一个真实IP任务验证知识库方法的实际调用、创作质量与可拍摄性。
+5. 只针对实战暴露的知识缺口做增量补充。
