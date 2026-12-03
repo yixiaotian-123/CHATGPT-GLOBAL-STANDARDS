@@ -5,7 +5,7 @@
 - 嘉宾：雷旭（第三位嘉宾）
 - 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
 - 最后核验：2026-12-03
-- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_STORY_DISCOVERY_AND_FIVE_BRIEFS_DRAFT / WAITING_USER_DIRECTION_REVIEW / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_CREATIVE_LOGIC_CORRECTION_RECORDED / PREVIOUS_BRIEF_V0_1_NOT_APPROVED_REWORK_REQUIRED / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -15,7 +15,8 @@
 ## 当前权威指针
 
 - 当前聊天会话最新交接记录：[`2026-12-03_23_current_chat_session_handoff_v0_1.md`](notes/2026-12-03_23_current_chat_session_handoff_v0_1.md)；记录本轮目标纠正、用户确认、事实边界、现有输入、未完成项和下一阶段执行指令。该文件是任务级交接摘要，不是ChatGPT后台逐条原始聊天日志导出。
-- 本轮M4第一轮故事发现与五项产品方向提案V0.1：[`2026-12-03_24_m4_story_discovery_and_five_product_briefs_v0_1.md`](notes/2026-12-03_24_m4_story_discovery_and_five_product_briefs_v0_1.md)；Commit `d7150a1f42369de257eee7f434d744237f66e2dc`；Blob `62daf268d04e6f4a038b86015095feedbb00ac63`；写后回读VERIFIED。该文件为DRAFT，等待用户评审；M3仍为PARTIAL，不代表脚本、剪辑或成片完成。
+- 本轮M4第一轮故事发现与五项产品方向提案V0.1（历史草案）：[`2026-12-03_24_m4_story_discovery_and_five_product_briefs_v0_1.md`](notes/2026-12-03_24_m4_story_discovery_and_five_product_briefs_v0_1.md)；Commit `d7150a1f42369de257eee7f434d744237f66e2dc`；Blob `62daf268d04e6f4a038b86015095feedbb00ac63`；写后回读VERIFIED。用户随后明确纠正两类作品的创作逻辑；其中四条短视频的主题分类仅保留为候选，高端片分点结构撤回，不作为正式创作结构。
+- 最新M4两类内容产品创作逻辑分离纠偏记录：[`2026-12-03_25_m4_product_logic_separation_correction_v0_1.md`](notes/2026-12-03_25_m4_product_logic_separation_correction_v0_1.md)；记录用户明确要求、Project Sources方法回读、V0.1草案纠偏及下一阶段执行规则。
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
@@ -55,7 +56,7 @@
 - 个人Library中存在V1.2采访精简版（2026-11-25）及彩色采访手卡（2026-11-27）；均保留为历史候选版本。
 - **SOURCE_REPORTED：用户于2026-12-01明确告知雷旭正式采访已经拍摄完成，现有约3小时采访音频。**
 - **USER_CONFIRMED（2026-12-03）：正式采访已完成；当前不再安排新采访、补充采访或要求嘉宾补答。接下来只基于已完成采访和现有素材进行内容开发。**
-- **USER_CONFIRMED（2026-12-03）：当前交付目标更新为3–4条账号流量视频 + 1条独立个人高端名片片；README旧版本中的“两条不同主题网络内容+一条高端人物视频”不再是当前目标。**
+- **USER_CONFIRMED（2026-12-03）：当前交付目标更新为3–4条账号流量视频 + 1条独立个人高端名片片；README旧版本中的“两条不同主题网络内容+一条高端人物视频”不再是当前目标。两类作品创作逻辑严格分离：每条流量短视频围绕一个独立主题和传播目标；个人高端片必须全面、立体地建立人物认知，不是五模块固定分段，也不是四条短视频合集。详见2026-12-03_25。**
 - **USER_CONFIRMED（2026-12-03）：功夫古雕是雷旭目前主营项目和重要采访内容，但不能把全部内容做成功夫古雕；必须从完整采访中挖掘更多人物、经历、观点和事业内容。**
 - **USER_CONFIRMED（2026-12-03）：个人高端片纳入雷旭真实功夫相关画面方向，如太极、练桩/站桩；功夫画面服务于人物表达，不代表整条片只讲功夫。现有相关实拍素材是否存在及其可用性仍未核验。**
 - **VERIFIED：2026-12-02读取《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图及资产地图草案，详见2026-12-02_11与_12记录。**
@@ -92,9 +93,9 @@
 1. 不再安排任何新采访或补充采访，不要求嘉宾补答；以现有《雷旭采访音频_时间码文稿.docx》、原始采访MP3及已存在的实拍素材为唯一当前工作输入。
 2. 在已有M3文本级内容地图V1.0基础上，梳理完整采访中的多主题人物素材池，覆盖有真实材料支撑的人物成长、家庭影响、职业选择、外科/医院管理自述、功夫古雕专业实践、功夫练习、创业经营、团队管理、公益/助人及未来规划等；不能把全部内容收窄为功夫古雕。
 3. 故事发现至少提出3个有具体素材依据的切口，并比较至少2条驱动力互斥的故事路线；不沿用用户已否定的故事卡V0.3。
-4. 筛选3–4条彼此独立的账号流量视频方向，分别建立Brief，明确观看承诺、核心命题、真实采访素材依据、开场钩子、内容推进、传播标题/封面方向、素材需求、事实/授权风险；不得同一故事换标题充数。
-5. 独立策划1条个人高端名片片，建立独立Brief与人物价值表达；功夫古雕是重要业务内容，太极/练桩等真实功夫画面可作为视觉表达之一，但整片不得变成单一业务介绍或功夫展示片。
-6. 先提交故事切口、互斥路线和五项内容Brief供用户评审；方向未获用户确认前不写完整旁白/完整脚本。
+4. 重新筛选3–4条账号流量短视频：每条以单一主题/核心问题独立立项，按目标观众、平台、传播切口、开场钩子、观看承诺、信息增量、留存推进、结尾兑现和真实证据评估；以爆款潜力为创作目标但不承诺必然爆款，不按固定四类配额凑数。
+5. 独立策划1条个人高端名片片：先形成完整、全面、立体的人物洞察与核心定位，再设计一条整体叙事；五模块仅作信息检查维度，不得做成五段固定结构，不拼接四条流量短视频。功夫古雕及太极/练桩等真实功夫画面服务于人物表达，但整片不得变成单一业务介绍或功夫展示片。
+6. 先提交两套独立创作方案：四条短视频的单主题传播Brief，以及个人高端片的整体人物定位与叙事Brief；方向未获用户确认前不写完整旁白/完整脚本。
 7. 对入选内容针对性校对原始音频、准确原话、说话人及真实时间码；M3仍为PARTIAL，不得把ASR复核等同人工核听，也不得把文稿时间码直接当剪辑点。
 8. 医疗/第三方客户案例及健康结果继续HOLD；嘉宾明确要求排除的私人话题继续EXCLUDE。医生/外科/医院经历只按采访文稿原文，不外查医生身份或资格、不作推断。
 9. 真实功夫练习、工作纪实、生活纪实及环境画面是否存在、可用时长和授权，按实际素材目录核验；未核实前标为素材缺口，不写成已拍摄。
