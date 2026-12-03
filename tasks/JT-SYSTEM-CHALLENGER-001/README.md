@@ -1,0 +1,67 @@
+# JT-SYSTEM-CHALLENGER-001｜匠心Talk AI内容生产系统·挑战者版
+
+- **所属ChatGPT Project**：匠心Talk｜AI内容生产系统·挑战者版（B）
+- **Task ID**：JT-SYSTEM-CHALLENGER-001
+- **任务名称**：匠心Talk AI内容生产系统·挑战者版
+- **Task Hub**：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅登记与非敏感交接）
+- **专业方法来源仓库**：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
+- **状态**：ACTIVE / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / FULL_WORKFLOW_NOT_VALIDATED / NOT_USER_GLOBAL_INSTALLED / NOT_COMMITTED / AB_TEST_NOT_RUN
+
+## 1. 任务目标
+
+在不修改现有A系统的前提下，独立建设一套与A系统业务范围对等的B挑战者系统。B系统必须能接收任意嘉宾资料，识别嘉宾任务和制作阶段，调用专业方法完成十阶段内容生产，并在相同输入、相同交付要求下与A系统独立运行和盲评比较。
+
+最终比较作品质量、事实纪律、产品差异、导演可执行性、返工风险和生产效率；不是比较文档数量或Skill数量。
+
+## 2. 系统边界
+
+- **A系统**：匠心Talk原有Bot/专业生产体系，保持原样；不得修改其Project Instructions、Sources、Bot、Routine、权限、原始资料和历史冻结规范。
+- **B系统**：本Task独立建设；使用一个Master总控协调M1–M6六个专业能力模块，不把单一GPT多视角包装成六个独立Bot/模型。
+- 雷旭`JT-GUEST-LX-001`是正在执行的独立嘉宾内容生产任务，不自动视为正式A/B挑战样本。
+- 不得把A系统对同一嘉宾的生成结果作为B系统原始输入。
+
+## 3. 当前系统架构与运行目标
+
+- 一个Master Skill：统一入口、Task识别、十阶段识别、M1–M6路由、来源状态和质量门禁。
+- 六个专业模块：M1嘉宾洞察与事实研究；M2采访策划与现场采集；M3拍后素材解析与内容地图；M4故事总编与产品策划；M5编剧导演与视觉制作；M6剪辑交付、质量总编与持续学习。
+- 嘉宾十阶段：确定嘉宾、初访、深入研究、采访策划、拍摄筹备、正式采访拍摄、拍后复盘、编剧剪辑、审片验收、复盘沉淀。
+- 通用三类产品：人物故事向深度专访、商业思想向深度专访、个人高端名片片；各自独立Brief和验收。
+- 账号流量短视频等嘉宾定制交付另行独立立项，不强行套入A/B/C产品定义。
+
+## 4. 已有建设基础
+
+- 挑战者系统V0.2建设包及六模块、数据合同、产品方法、运行手册、视觉规程、采访补充和迁移矩阵。
+- P1人物故事、采访、三类产品、个人高端名片和持续学习方法来源。
+- Gemini完整知识包V1.0作为PROPOSED导航资料，原始来源优先。
+- 当前Project Sources中的00 V0.2-R1和02 V0.2-R1作为审查候选，保留原V0.2，不自动冻结。
+- 专业方法来源仓库基线分支：`feat/jt-system-challenger-001-bootstrap-2026-12-01`；基线Commit：`5b604ce347e718a2171eff0cb242270e220f45e4`。
+
+## 5. Codex Skill工程化阶段
+
+本地建立单一Master Skill `jiangxintalk-master`，包含P0/P1参考资料、Project Instructions副本、来源状态索引、Manifest和静态校验脚本。Codex CLI 0.167.0已实际发现并加载该Skill，完成一次只读启动自检，正确识别M1–M6、十阶段、产品A/B/C与采访问题层A/B/C，并遵守事实和能力边界。
+
+当前验证边界：
+- CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS；
+- FULL_WORKFLOW_NOT_VALIDATED；
+- NOT_USER_GLOBAL_INSTALLED；
+- NOT_COMMITTED；
+- Gemini CLI/Google AI Studio适配未完成；
+- A/B正式挑战未开始。
+
+本地工作分支：`feat/jt-system-challenger-codex-skill-v0.1-2026-12-03`。本地新文件未提交，不得清理或覆盖。
+
+## 6. 最新记录
+
+- 最新验证记录：`notes/2026-12-03_01_codex_skill_discovery_smoke_test_v0_1.md`。
+- Codex运行模型按实际运行头记录为`gpt-6.1-terra`；只读自检最终exit code 0。
+- 运行期间出现SessionStart Hook失败及Marketplace网络超时；虽然最终成功，仍需优化启动耗时与Token开销。
+- 本Task Hub仅保存非敏感治理与状态信息；专业来源文件和Skill完整包留在PRIVATE来源仓库/本地工作区。
+
+## 7. 下一步
+
+1. 完成Codex Skill从新嘉宾资料输入到完整阶段交付的端到端测试。
+2. 检查根目录符号链接在其他子目录中的实际发现，并优化Hook、Marketplace和Token开销。
+3. 获得授权后安装为Codex用户级Skill，使其脱离当前知识仓库也可用。
+4. 适配Gemini CLI与Google AI Studio，核心知识和质量标准保持一致。
+5. 冻结同输入A/B挑战测试包，分别运行并盲评。
+6. 只将经真实任务验证的改进升级为正式专业方法。
