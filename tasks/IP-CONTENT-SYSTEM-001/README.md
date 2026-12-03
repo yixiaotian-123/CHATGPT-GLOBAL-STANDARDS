@@ -9,6 +9,16 @@
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
 
+## Latest new-chat takeover — R57 — 2026-12-03
+
+- User requested a new conversation to read all accessible content from the current conversation and continue the next task.
+- New-chat package: tasks/IP-CONTENT-SYSTEM-001/snapshots/NEW_CHAT_PACKAGE_IP-CONTENT-SYSTEM-001_2026-12-03_R57.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R57.md
+- Incremental note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-new-chat-takeover-and-next-task.md
+- Next task: audit the existing Five Great Kilns V0.3 copy and its historical/technical facts as the leading candidate for the first knowledge-base validation sample; it remains pending user approval and fact checking. Formal Stage A must not begin before approval.
+- New-chat limitation: prior conversation messages/attachments may not all be accessible. The new chat must attempt history retrieval, disclose inaccessible material and reconstruct from verified Task Hub, PRIVATE files and actual Project Sources. Never claim full transcript access without evidence.
+- Handoff preparation only; no fact-check, script revision, generation, filming, publication or account operation occurred.
+
 ## Latest knowledge-base real-world validation plan — 2026-12-03
 
 - Note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-knowledge-base-real-world-validation-plan-v0.1.md`
