@@ -67,7 +67,11 @@ PRIVATE仓库：`yixiaotian-123/jiangxintalk-grok-knowledge`
 - A系统原始方法、Project Instructions、Sources、Bot、Routine、权限及历史冻结文件未修改。
 - PRIVATE Task README此前记录的`JT-METHOD-PERSONAL-FILM-002`索引冲突仍为`UNVERIFIED / SOURCE_CONFLICT`；本轮账号权威`PROJECT_REGISTRY.md`登记的是`JT-METHOD-PRODUCT-001`，未将未核实的另一个方法ID导入本版。
 
-## 6. 下一步
+## 6. 归档分支状态
+
+Task Hub归档分支`feat/jt-system-challenger-film-mode-2026-12-03`相对main当前ahead 11 / behind 2，处于DIVERGED；本轮仅在该Task专属分支追加记录，不合并、不rebase、不改写main。
+
+## 7. 下一步
 
 1. 由用户审阅本次产品C事业主线与商业信任修订候选。
 2. 审阅通过后，再部署Project Instructions V0.3及Project Sources P0/P1新版本并回读验收。
