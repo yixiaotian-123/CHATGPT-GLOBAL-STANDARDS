@@ -6,7 +6,7 @@
 - PRIVATE branch：feat/first-real-ip-tea-account-2026-12-03
 - PRIVATE detailed record：`实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_首批三条视频完整策划与脚本_V0.1.md`
 - PRIVATE Blob SHA：`e3f052184da11dd04392e6ff03f38de16e870470`
-- PRIVATE branch HEAD after README/status update：`60a9311339c41f202bb3dae85d46b6d9320b115a`
+- PRIVATE branch HEAD after README/status update：`b744f12716ce65903081e4397152301b454f4b8b`
 - Status：USER_SELECTED_THREE_DIRECTIONS / SCRIPT_PROPOSAL_V0.1 / NOT_FROZEN / NOT_GENERATED / NOT_SHOT / NOT_PUBLISHED
 
 ## 1. User-selected three directions
