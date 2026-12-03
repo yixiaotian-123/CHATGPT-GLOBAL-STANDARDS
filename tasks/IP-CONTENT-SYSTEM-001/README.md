@@ -4,10 +4,21 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / DUAL_ACCOUNT_BOUNDARY_USER_CONFIRMED / PERSONAL_PROFILE_SCOPE_COMPLETE_NO_EVIDENCE_ASSET_BUILD / PERSONAL_POSITIONING_PROPOSED_NOT_FROZEN / USER_SELECTED_THREE_TEA_VIDEO_DIRECTIONS / VIDEO_GENERATION_NOT_STARTED / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / DUAL_ACCOUNT_BOUNDARY_USER_CONFIRMED / PERSONAL_PROFILE_SCOPE_COMPLETE_NO_EVIDENCE_ASSET_BUILD / PERSONAL_POSITIONING_PROPOSED_NOT_FROZEN / KNOWLEDGE_BASE_VALIDATION_PLAN_V0.1_RECORDED_PROPOSED_NOT_EXECUTED / USER_SELECTED_THREE_TEA_VIDEO_DIRECTIONS / VIDEO_GENERATION_NOT_STARTED / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
+
+## Latest knowledge-base real-world validation plan — 2026-12-03
+
+- Note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-knowledge-base-real-world-validation-plan-v0.1.md`
+- Status: PROPOSED / NOT_EXECUTED / NOT_REAL_FEEDBACK_VALIDATED.
+- Validation target: the existing tea-themed multi-presenter account, not Wild Horse's future independent personal account.
+- Three stages: end-to-end real content production; actual production/publication feedback using available platform metrics and account-specific baselines; evidence-based diagnosis of retrieval, routing, application, production or audience/platform-fit issues.
+- Suggested scale: one complete end-to-end content cycle first, then three representative pieces to observe repeatability. This is a proposal, not a frozen commitment.
+- Marketing methods are conditional on an explicit commercial objective.
+- Current blockers: no validation sample formally designated; pending script approval and fact checking remain; no filming, production, publication or real feedback in this validation cycle.
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R56.md`.
 
 ## Latest scope clarification — 2026-12-03
 
