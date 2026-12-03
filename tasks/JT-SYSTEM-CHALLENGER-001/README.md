@@ -74,6 +74,7 @@
 ## 8. 2026-12-03｜产品C电影化人物肖像模式根因审查与知识库升级
 
 - 根因审查与增量升级记录：[2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md](notes/2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md)
+- Task Hub归档分支：`feat/jt-system-challenger-film-mode-2026-12-03`（未合并main）
 - 状态：`ROOT_CAUSE_AUDIT_VERIFIED / C-F_METHOD_CANDIDATE_CREATED / NOT_FROZEN / PROJECT_SOURCES_NOT_DEPLOYED / RUNTIME_NOT_VALIDATED`
 - PRIVATE专业方法仓库分支：`feat/jt-system-challenger-film-mode-2026-12-03`
 - PRIVATE最新写入Commit：`00900571b40e398a1c07604d08e81f103cc4798d`
