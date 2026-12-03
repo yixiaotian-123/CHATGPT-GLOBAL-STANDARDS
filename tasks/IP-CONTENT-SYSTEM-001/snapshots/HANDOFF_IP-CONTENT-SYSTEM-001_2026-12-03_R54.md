@@ -18,13 +18,13 @@
 
 ## 3. Personal IP profile — V1.1 created and verified
 - Stable profile ID：WY-PERSONAL-IP-001
-- PRIVATE path：`实战验证/首个真实IP_茶主题账号/野马个人IP人物研究档案_V1.1.md`
+- PRIVATE path：`实战验证/野马个人IP/野马个人IP人物研究档案_V1.1.md`
 - Previous V1.0 is preserved; no overwrite.
 - PRIVATE branch：`feat/first-real-ip-tea-account-2026-12-03`
-- Profile commit：`d99a2bdf5bfd192764ec7522810af1c508ec280c`
-- Profile Blob：`169fc67af2c36e969d3b53dcdcba47c85791c4a1`
-- PRIVATE README and PROJECT_STATUS were updated after reading current versions; both were fetched back.
-- Current PRIVATE branch HEAD after indexing updates：`3b9fc1316a34672f49416293ef6f1435c4ff66aa`
+- Profile commit：`23f25fb0e1b873d4c90e1a94bcc825c510f85348`
+- Profile Blob：`07cedac249eb92c7b1cd9a038fffb8e03f0b639c`
+- PRIVATE README and PROJECT_STATUS were updated after reading current versions; both were fetched back. The personal-IP profile is archived separately under `实战验证/野马个人IP/`; the first-write copy under the tea-account folder is retained only for history.
+- Current PRIVATE branch HEAD after indexing updates：`5f43b6f85b1005d1b37deeaaa3c8a09bed74cb58`
 - The original Project source `野马个人IP录音文稿.txt` was reopened and read for this update.
 
 ### Current positioning proposal — not frozen
