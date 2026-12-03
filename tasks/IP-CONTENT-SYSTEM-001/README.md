@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_12_READBACK_VERIFIED / TOOL12_NOT_REAL_IP_VALIDATED / NEXT_GENERIC_TOOL13 / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_12_READBACK_VERIFIED / TOOL12_NOT_REAL_IP_VALIDATED / NEXT_GENERIC_TOOL13 / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / R40_VISUAL_AUDIT_READBACK_VERIFIED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -259,7 +259,7 @@
 
 ## Latest visual design center stage and R36 handoff pointer — 2026-12-03
 
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
 - Latest visual design center stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-first-round-delivery-v0.1.md
 - PRIVATE visual design branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual design branch HEAD: f74eb4272f2037ee4916fec1a283af1bcd99784a
@@ -284,7 +284,7 @@
 
 ## Latest Wuyi rock tea topic direction correction — R38 — 2026-12-03
 
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md`
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md`
 - PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wuyi-rock-tea-topic-direction.md`
 - PRIVATE detailed research: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_岩茶方向调整与首批AI科普选题建议_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `eb0bce462fc52aea82dd930d31af62a49abdef9f`.
 - User explicitly does not want Tieguanyin as the current tea explainer topic. Wuyi rock tea is a viable direction; specific titles remain proposals.
@@ -300,6 +300,8 @@
 
 - Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
 - Latest visual audit note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-review-v0.3.md
+- Latest visual brief note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-first-ip-brief-v0.3.md
+- R41 combined handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
 - Latest visual brief note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-first-ip-brief-v0.3.md
 - PRIVATE visual branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual branch HEAD: c9220a0799b21b0f0707e86b89dee4aa2819e1d9
