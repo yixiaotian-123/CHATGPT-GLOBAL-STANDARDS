@@ -22,11 +22,11 @@
 ## PRIVATE交付
 - Repository：yixiaotian-123/ip-shortvideo-content-system
 - Branch：feat/first-real-ip-tea-account-2026-12-03
-- Profile：`实战验证/首个真实IP_茶主题账号/野马个人IP人物研究档案_V1.1.md`
+- Profile：`实战验证/野马个人IP/野马个人IP人物研究档案_V1.1.md`
 - Profile ID：`WY-PERSONAL-IP-001`
-- Profile commit：`d99a2bdf5bfd192764ec7522810af1c508ec280c`
-- Profile Blob：`169fc67af2c36e969d3b53dcdcba47c85791c4a1`
-- PRIVATE README与PROJECT_STATUS已增量更新并回读；当前分支HEAD：`3b9fc1316a34672f49416293ef6f1435c4ff66aa`。
+- Profile commit：`23f25fb0e1b873d4c90e1a94bcc825c510f85348`
+- Profile Blob：`07cedac249eb92c7b1cd9a038fffb8e03f0b639c`
+- PRIVATE README与PROJECT_STATUS已增量更新并回读；当前分支HEAD：`5f43b6f85b1005d1b37deeaaa3c8a09bed74cb58`。
 - PRIVATE main未合并；个人账号尚未创建；未发布、未拍摄、未修改现有茶账号。
 
 ## 当前个人IP定位提案
