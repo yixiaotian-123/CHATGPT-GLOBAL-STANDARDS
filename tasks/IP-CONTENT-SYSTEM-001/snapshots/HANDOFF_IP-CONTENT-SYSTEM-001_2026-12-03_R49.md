@@ -14,7 +14,7 @@
 - PRIVATE visual branch：feat/ip-visual-assets-center-v0.1-2026-12-03
   - HEAD：9fc2643de8ffa7dc7faa84c11fd66b5441f52a5f
 - PRIVATE real-IP branch：feat/first-real-ip-tea-account-2026-12-03
-  - HEAD：60a9311339c41f202bb3dae85d46b6d9320b115a
+  - HEAD：b744f12716ce65903081e4397152301b454f4b8b
 - PRIVATE research tools branch：feat/ip-research-tools-v0.1-2026-12-03
   - HEAD：8bc76507cf7e58137466e6782e646c9a68eee535
 - PRIVATE service tools branch：feat/ip-service-ops-v0.1-2026-12-03
@@ -124,7 +124,7 @@ Continue Task ID IP-CONTENT-SYSTEM-001 / VISUAL-DESIGN-CENTER. Read latest Task 
 - 详细文件：`实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_首批三条视频完整策划与脚本_V0.1.md`
 - Blob SHA：`e3f052184da11dd04392e6ff03f38de16e870470`
 - PRIVATE branch：`feat/first-real-ip-tea-account-2026-12-03`
-- PRIVATE branch HEAD：`60a9311339c41f202bb3dae85d46b6d9320b115a`
+- PRIVATE branch HEAD：`b744f12716ce65903081e4397152301b454f4b8b`
 
 ### 11.3 PUBLIC阶段记录
 - `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-three-video-script-package-v0.1.md`
