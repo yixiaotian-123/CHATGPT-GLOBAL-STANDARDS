@@ -121,3 +121,15 @@ V0.4纳入：
 3. 在用户批准题材和脚本后，再为第一条全AI解释片制作低成本视觉样机；不提前冻结账号品牌视觉。
 
 首个真实IP仍需用户确认题材和标题；当前不制作账号专属品牌化资产。
+
+
+## 8. Illustrator跨软件检查尝试（补充）
+
+- 授权Mac环境存在Adobe Illustrator 2023。
+- 已调用系统打开03B/04B两个移动端SVG，Illustrator进程启动。
+- AppleScript文档状态查询未返回；无法确认Illustrator已载入文件、文本框数量或对象可编辑状态。
+- 标记BLOCKED / NOT_VERIFIED，不把应用进程启动等同于编辑验收。
+- 未在Illustrator中保存或修改任何SVG。
+- PRIVATE QA报告已追加该限制，最新Blob SHA：3fd6731e742c7bb7cf742a88b21d0a5bba0c39dd。
+- PRIVATE视觉中心README最新Blob SHA：b75c1a875d8540d810b6cb566b84736ea0dca476。
+- PRIVATE视觉中心分支当前HEAD：f2d5371cff183213cce6c303646ba5329d1b80b1。
