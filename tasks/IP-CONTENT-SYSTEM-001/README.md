@@ -255,7 +255,7 @@
 
 ## Latest visual design center stage and R36 handoff pointer — 2026-12-03
 
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R37.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md
 - Latest visual design center stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-first-round-delivery-v0.1.md
 - PRIVATE visual design branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual design branch HEAD: f74eb4272f2037ee4916fec1a283af1bcd99784a
@@ -276,3 +276,17 @@
 - Both cards were derived using knowledge units 01, 02, 13, 03, 14, 05, 07 and the method-fusion rules; both remain PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED.
 - Next: user review; if approved, script and design AI visual production for the first candidate before proceeding to the second.
 - PRIVATE real-IP branch HEAD: `18162c0b5e7d166305c84d42dff45298933171f5`; PRIVATE main unchanged.
+
+
+## Latest Wuyi rock tea topic direction correction — R38 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md`
+- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wuyi-rock-tea-topic-direction.md`
+- PRIVATE detailed research: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_岩茶方向调整与首批AI科普选题建议_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `eb0bce462fc52aea82dd930d31af62a49abdef9f`.
+- User explicitly does not want Tieguanyin as the current tea explainer topic. Wuyi rock tea is a viable direction; specific titles remain proposals.
+- First candidate: `《岩茶的花香、果香和焙火香，究竟从哪一步来？》`.
+- Second candidate: `《同样是武夷水仙，为什么不同产区的香气不一样？》`.
+- Research basis: 2021 Food Chemistry processing aroma study; 2023 Food Control roasting study; 2022 Food Chemistry Rougui process study; 2026 Food Bioscience Shuixian regional aroma study.
+- Do not equate 岩韵 with roast aroma or a single compound. Regional results apply to study samples, not universal rules.
+- GB/T 18745-2026 takes effect 2027-04-01; as of 2026-12-03, GB/T 18745-2006 remains current.
+- V0.2 remains immutable history. No script, AI generation, publication, account operation or Project Sources update.
