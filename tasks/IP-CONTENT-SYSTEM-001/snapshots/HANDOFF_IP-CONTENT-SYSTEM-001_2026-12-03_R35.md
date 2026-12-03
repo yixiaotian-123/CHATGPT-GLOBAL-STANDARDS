@@ -216,7 +216,7 @@ Final HEAD：e796b1a2233a278172b815491868551e58b122c7
 
 ## 9. 新聊天接管指令
 
-沿用IP-CONTENT-SYSTEM-001，不创建新Task。先读取Task Hub最新AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json、PROJECT_REGISTRY.md、Task README、最新交接R34及其后的notes；核对PRIVATE main、业务作业分支、研究工具分支和首个真实IP分支的现场HEAD。
+沿用IP-CONTENT-SYSTEM-001，不创建新Task。先读取Task Hub最新AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json、PROJECT_REGISTRY.md、Task README、最新交接R35及其后的notes；核对PRIVATE main、业务作业分支、研究工具分支和首个真实IP分支的现场HEAD。
 
 通用工具07–11已交付，下一项为12《内容支柱与栏目规划表》。复用V1.0.2知识库和既有工具；不要将首个真实IP详细资料混入通用工具分支。首个真实IP实战线等待用户评审R33的两条AI知识科普提案；认可后先完成第一条脚本与AI视觉生产方案。R30/R32候选保留历史，不默认执行。未经授权不合并分支、不更新Project Sources、不操作账号、不生成、不发布、不投流、不删除或覆盖历史资料。每个实质性回合在最终回复前主动归档非敏感Task摘要，写后回读核验；GitHub归档、Mac镜像和Project Sources部署分别报告。
 
