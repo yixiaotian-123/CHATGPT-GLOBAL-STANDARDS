@@ -179,7 +179,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 三条工作线独立推进：通用研究工具07–12已交付，下一项完成13《长期选题库与评估表》；首个真实IP实战线用户已明确不希望以铁观音作为当前选题，武夷岩茶方向已研究但具体标题待确认，认可后先完成第一条完整选题卡、脚本与AI视觉方案；视觉设计中心首轮交付等待用户评审。三条工作线不混合。
+2. 三条工作线独立推进：通用研究工具07–12已交付，下一项完成13《长期选题库与评估表》；首个真实IP实战线用户已明确不希望以铁观音作为当前选题，武夷岩茶方向已研究但具体标题待确认，认可后先完成第一条完整选题卡、脚本与AI视觉方案；视觉设计中心首轮交付及V0.3视觉简报等待用户评审。三条工作线不混合。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -302,7 +302,6 @@
 - Latest visual audit note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-review-v0.3.md
 - Latest visual brief note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-first-ip-brief-v0.3.md
 - R41 combined handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
-- Latest visual brief note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-first-ip-brief-v0.3.md
 - PRIVATE visual branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual branch HEAD: c9220a0799b21b0f0707e86b89dee4aa2819e1d9
 - Current tea-account visual brief: 视觉资产与包装设计中心/00_中心治理/07_首个真实IP视觉需求简报与待确认清单_V0.3.md (Blob 9c95f9dae548e9fe9c29dc05917ac7cef79b437b).
