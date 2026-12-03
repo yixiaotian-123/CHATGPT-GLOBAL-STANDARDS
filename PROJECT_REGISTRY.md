@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.45  
+**版本：** 1.4.46  
 **更新日期：** 2026-12-03
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -20,7 +20,7 @@
 | 汝山明｜李可明创始人IP与商业增长 | ChatGPT Project：当前可读取Project-backed Sources（本轮已读取02/03/04/05核心文件；完整Sources清单未审计）；Library：`/汝山明｜李可明创始人IP与商业增长`；暂无独立项目仓库 | `RSM-FOUNDER-IP-001` | 李可明真实人物价值、汝山明品牌、客户信任与多业务商业转化研究 | 第二阶段北京市场与「汝醉」案例研究V0.1-R1已完成；创始人深度访谈提纲V0.1-R1已创建并回读，实际访谈尚未进行；当前客户购买路径与经营数据待验证。最新交接：Library `RSM-FOUNDER-IP-001_交接快照_2026-11-15_R1.md`；最新阶段报告：Library `RSM-FOUNDER-IP-001_第二阶段_北京市场与汝醉商业案例研究_V0.1-R1(1).md`；访谈提纲：Library `RSM-FOUNDER-IP-001_李可明创始人深度访谈提纲_V0.1-R1.md` 2026-11-24已完成GitHub显式增量归档（VERIFIED）：内容战略与制作兑现底线快照 `GLOBAL_HANDOFF_RSM-FOUNDER-IP-001_2026-11-24_R01.md`；阶段记录 `STAGE_RECORD_RSM-FOUNDER-IP-001_2026-11-24_01_CONTENT_STRATEGY_HANDOFF_AND_GITHUB_ARCHIVE.md`。当前优先品牌号内容差异化证据矩阵（PROPOSED/尚未完成）；2026-11-12历史交接仍保留。未验证Mac/Project Sources同步与实时后台同步。 |
 
 
-| 个人IP与企业IP短视频内容中枢 | ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：[ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main）；Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC，仅非敏感登记/交接） | `IP-CONTENT-SYSTEM-001` | 建设专业IP服务作业体系与可复用内容专业方法，并以用户指定首个真实IP进行端到端验证 | ACTIVE / KNOWLEDGE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / P1_CORE_222_OF_222_EVIDENCE_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_DRAFT_ON_PRIVATE_FEATURE_BRANCH / FIRST_BATCH_6_TOOLS_READBACK_VERIFIED / NOT_MERGED_MAIN / NOT_REAL_CLIENT_VALIDATED / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED。PRIVATE main HEAD `93db266cf179e231dd0bf4beed900621db0119a2`；功能分支 `feat/ip-service-ops-v0.1-2026-12-03` HEAD `47a94c3d0bcee26745783588f97b43ffcad220bc`；作业体系与首批工具见PRIVATE分支；最新交接R24：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R24.md`；最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-professional-ip-service-operations-v0.1.md`；Project Sources本轮未更新；原始课程资料只读；不导入其他IP资料。 |
+| 个人IP与企业IP短视频内容中枢 | ChatGPT Project：个人IP与企业IP短视频内容中枢；专属知识库仓库：[ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE；详细实战档案在独立功能分支）；Task Hub：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC，仅非敏感登记/交接） | `IP-CONTENT-SYSTEM-001` | 建设专业IP服务作业体系与可复用内容专业方法，并以用户指定首个真实IP进行端到端验证 | ACTIVE / KNOWLEDGE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_DRAFT_ON_PRIVATE_FEATURE_BRANCH / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PRIVATE_PROFILE_V0.1_READBACK_VERIFIED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED。PRIVATE main HEAD `93db266cf179e231dd0bf4beed900621db0119a2`；首个实战档案分支 `feat/first-real-ip-tea-account-2026-12-03` HEAD `165040dfa1d3eec23495f39a2736a766ab6873fc`；详细档案：`实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md`；最新交接R25：`tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R25.md`；最新阶段记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md`；Project Sources未更新；账号未修改/未发布；原始课程资料只读。 |
 
 ## Task Hub Project 部署矩阵（2026-11-28）
 
