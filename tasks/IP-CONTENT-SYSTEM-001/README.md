@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / USER_REJECTED_DAHONGPAO_MOTHERTREE_AND_JIANZHAN_RABBIT_HAIR / ROCK_TEA_BLIND_TASTING_CHALLENGE_PROPOSED_NOT_SAMPLE_VERIFIED / AI_BLACK_TEA_CREAM_EXPLAINER_PROPOSED_NOT_APPROVED / REFERENCE_VIDEO_VISUAL_MECHANISM_REVIEWED / NOT_SCRIPTED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / USER_SELECTED_THREE_VIDEO_DIRECTIONS / SCRIPT_PACKAGE_V0.1_PROPOSED_NOT_FROZEN / VIDEO1_AI_NOT_GENERATED / VIDEO2_AI_NOT_GENERATED / VIDEO3_WILD_MA_NOT_SHOT / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -401,3 +401,14 @@
 - Current tea-account visual brief is PRIVATE V0.5: 视觉资产与包装设计中心/00_中心治理/09_首个真实IP视觉需求简报与待确认清单_V0.5.md (Blob cf205968fdceecebb5e699072a46f092379318cf).
 - Current R46 candidates remain unapproved: real Wuyi rock-tea blind-tasting challenge (sample provenance not verified) and fully AI black-tea cream explainer (not scripted).
 - No customer-specific production, AI generation, filming, editing, account operation or publication occurred. PRIVATE main unchanged; no merge; Project Sources not updated.
+
+
+## Latest first three video script package — R49 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R49.md`
+- PUBLIC stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-three-video-script-package-v0.1.md` (Blob `b369868319cde03d8d3b3ea579b3b254016a9400`).
+- PRIVATE detailed package: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_首批三条视频完整策划与脚本_V0.1.md` (Blob `e3f052184da11dd04392e6ff03f38de16e870470`) on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `60a9311339c41f202bb3dae85d46b6d9320b115a`.
+- User-selected topics: six tea categories' drinking profiles; clay-to-Song Five Great Kilns; same tea in different cup shapes.
+- Recommended formats: first two fully AI knowledge/craft visualizations; third 野马 live-action with warm cinematic visual direction.
+- Scripts are V0.1 proposals, not frozen or line-approved. No generation, filming, publishing, account operation or real feedback yet.
+- The earlier R46 blind-tasting and black-tea-cream proposals are superseded for the current first-three-video package; historical notes remain preserved.
