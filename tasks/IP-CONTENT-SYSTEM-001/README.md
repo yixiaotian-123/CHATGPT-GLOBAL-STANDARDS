@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PRIVATE_PROFILE_V0.1_READBACK_VERIFIED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PROFILE_V0.1_READBACK_VERIFIED / CONTENT_PILLARS_AND_COLUMNS_V0.1_DRAFT / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / ACTIVE_CHAT_PER_TURN_ARCHIVE_POLICY_ACTIVE / BACKGROUND_CHAT_LISTENER_NOT_IMPLEMENTED / PROJECT_SOURCES_AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -13,8 +13,9 @@
 
 - First real-IP object selected: a tea-themed multi-presenter content account, using an existing account as the candidate publishing vehicle.
 - Account identity, presenter facts, account screenshot observations, user decisions and visual direction are stored only in the PRIVATE repository; this PUBLIC Task Hub intentionally contains no personal profile details.
-- PRIVATE record: `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md` on branch `feat/first-real-ip-tea-account-2026-12-03` (branch HEAD `165040dfa1d3eec23495f39a2736a766ab6873fc`).
-- Current stage: account/person dossier V0.1 written and read-back verified; positioning, audience research, content pillars, visual system, production and real feedback remain unfinished.
+- PRIVATE records: account/person dossier `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md`; latest strategy stage `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md`.
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `ea47cc6d8c34da54127cd79044566ffea22a5d64`).
+- Current stage: account/person dossier V0.1 and five content pillars / ten regular columns / one cross-pillar column architecture V0.1 are saved and read-back verified; audience research, positioning freeze, visual system, production and real feedback remain unfinished.
 - User decision: establish distinct content value first; design commercial handoff later based on real business goals.
 - User visual direction: warm cinematic, premium, comfortable and healing; detailed visual rules remain PROPOSED / NOT FROZEN.
 - No old works hidden, no account profile changes, no posts published, no Project Sources updates, and no Codex Skill created.
@@ -171,14 +172,14 @@
 1. P1_CORE来源审阅证据已覆盖222/222（172本轮实际读取、50历史报告），0份未审阅。
 2. 跨来源知识质量审查第一轮已完成：更新06、12、13、16，修复来源映射、章节编号和统计口径。
 3. 总体419组唯一内容中196份非P1_CORE仍无逐文件语义审阅证据；不自动全量精读，仅按实际知识缺口定向补读。
-4. 首个真实IP已由用户指定为茶主题多人物账号（见R25）；定位、受众、内容支柱与真实发布反馈尚未完成。
+4. 首个真实IP已由用户指定为茶主题多人物账号；五大内容支柱与栏目架构V0.1已形成但未冻结，真实受众研究、定位冻结与发布反馈尚未完成。
 5. 通过真实IP任务验证知识检索、定位、选题、脚本、导演与质量审核。
 6. 根据真实任务验证结果再决定是否固化Codex Skill；自动同步仍未部署。
 
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 先完成第三阶段工具10–13；随后将07/08/09工具应用于已指定的首个茶主题多人物账号，完成受众、账号历史、定位、内容战略与首条内容实战。
+2. 当前实战优先：基于五大支柱和首批六个栏目建立18个候选选题，筛选8—10条进入制作，并确定第一条内容；同时按独立通用工具分支继续推进工具10–13，不混合两条工作线。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -212,3 +213,14 @@
 - Research-tools branch HEAD: b35128cc9b9989d3a44df04bf4db2b1c8956e0a7.
 - All three tools are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; none is merged to PRIVATE main or deployed to Project Sources.
 - R27 handoff and the latest stage note preserve the exact branch and read-back evidence.
+
+
+## Latest active-chat archive and first-real-IP stage — R28 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R28.md`
+- Latest user sync correction note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-active-chat-per-turn-archive-correction.md`
+- Latest public strategy stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-content-pillars-and-columns-v0.1.md`
+- Latest PRIVATE detailed stage: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, branch HEAD `ea47cc6d8c34da54127cd79044566ffea22a5d64`.
+- Active-chat rule: every substantive turn in this Task should be proactively archived before the assistant's final response, without a manual sync request; casual acknowledgements are excluded. This is not a background listener for all ChatGPT chats.
+- PUBLIC Task Hub stores non-sensitive summaries; detailed IP facts and production assets remain in PRIVATE.
+- GitHub ↔ Project Sources automatic sync remains NOT IMPLEMENTED; Mac AUTO-MIRROR was not checked in this turn.
