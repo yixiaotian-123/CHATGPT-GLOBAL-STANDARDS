@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_READBACK_VERIFIED / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_12_READBACK_VERIFIED / TOOL12_NOT_REAL_IP_VALIDATED / NEXT_GENERIC_TOOL13 / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -14,7 +14,7 @@
 - First real-IP object selected: a tea-themed multi-presenter content account, using an existing account as the candidate publishing vehicle.
 - Account identity, presenter facts, account screenshot observations, user decisions and visual direction are stored only in the PRIVATE repository; this PUBLIC Task Hub intentionally contains no personal profile details.
 - PRIVATE records: account/person dossier `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md`; latest strategy stage `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md`.
-- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `f9c802c080ae0e3207f45c80d38fb0d8237ab969`).
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `215df2eb817adc1a8c6471a9d73b6c429a07b280`).
 - Current stage: tea multi-presenter account dossier, content pillars/columns V0.1 and two AI tea-explainer proposals are saved; R35 clarified separate live-action and full-AI explainer visual routes; R36 added the first-round visual design center tools and components. Visual design center first-round workflow, seven templates and ten neutral SVG components are saved on a separate PRIVATE branch and await user review. Account-specific visual system, scripts, generation, production, publication and real feedback remain unfinished.
 - User decision: establish distinct content value first; design commercial handoff later based on real business goals.
 - User visual direction for the live-action line: warm cinematic, premium, comfortable and healing. Fully AI-generated knowledge explainers use an independent visual system. Account-specific rules remain PROPOSED / NOT FROZEN.
@@ -199,13 +199,14 @@
 
 - Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-content-pillars-columns-tool-v0.1.md
 - Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-ip-diagnosis-positioning-tool-v0.1.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
 - Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md
 - PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 2ab2ef5cf2b19e8d68119d6b526c94264a2c6b15.
 - Tool 12 Blob SHA: 52f1aa5bc8de9d8a7385f210325a95cb1ab3b5c4.
 - Tool 12 status: PROPOSED / NOT_FROZEN / NOT_REAL_IP_VALIDATED; no real IP content-pillar or column plan was created in this turn.
 - Tools 07–12 are written and read-back/Blob SHA verified on the PRIVATE research-tools branch; not merged to PRIVATE main.
 - Local method baseline and source coverage register were read via Mac Remote; their SHA-256 values are recorded in the tool 12 source ledger.
+- PUBLIC R41 handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md.
 - PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; Project Sources not updated.
 - Next generic tool: 13《长期选题库与评估表 V0.1》.
 
@@ -270,7 +271,7 @@
 
 ## Latest AI tea knowledge explainer topic cards V0.2 — R37 — 2026-12-03
 
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md`
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md`
 - PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-ai-tea-topic-cards-v0.2.md`
 - PRIVATE detailed cards: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_首批两条AI茶科普选题卡与组合评估_V0.2.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `f5d9d1f01fae4447007f1923de591187ea2dd8ca`.
 - First candidate: `《同样的铁观音鲜叶，为什么能做出三种香气？》`, grounded in a 2025 Food Chemistry study of three Tieguanyin aroma types produced from the same fresh leaves under different processing parameters.
@@ -297,8 +298,9 @@
 
 ## Latest visual design center audit — R40 — 2026-12-03
 
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R40.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
 - Latest visual audit note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-review-v0.3.md
+- Latest visual brief note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-first-ip-brief-v0.3.md
 - PRIVATE visual branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual branch HEAD: c9220a0799b21b0f0707e86b89dee4aa2819e1d9
 - Current tea-account visual brief: 视觉资产与包装设计中心/00_中心治理/07_首个真实IP视觉需求简报与待确认清单_V0.3.md (Blob 9c95f9dae548e9fe9c29dc05917ac7cef79b437b).
