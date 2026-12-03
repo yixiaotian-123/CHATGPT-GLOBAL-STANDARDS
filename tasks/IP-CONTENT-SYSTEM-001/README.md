@@ -4,10 +4,20 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / P1_CORE_222_OF_222_EVIDENCE_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_DRAFT_ON_PRIVATE_FEATURE_BRANCH / FIRST_BATCH_6_TEMPLATES_READBACK_VERIFIED / NOT_MERGED_MAIN / NOT_REAL_CLIENT_VALIDATED / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PRIVATE_PROFILE_V0.1_READBACK_VERIFIED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
+
+## Latest real-IP intake — 2026-12-03
+
+- First real-IP object selected: a tea-themed multi-presenter content account, using an existing account as the candidate publishing vehicle.
+- Account identity, presenter facts, account screenshot observations, user decisions and visual direction are stored only in the PRIVATE repository; this PUBLIC Task Hub intentionally contains no personal profile details.
+- PRIVATE record: `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md` on branch `feat/first-real-ip-tea-account-2026-12-03` (branch HEAD `165040dfa1d3eec23495f39a2736a766ab6873fc`).
+- Current stage: account/person dossier V0.1 written and read-back verified; positioning, audience research, content pillars, visual system, production and real feedback remain unfinished.
+- User decision: establish distinct content value first; design commercial handoff later based on real business goals.
+- User visual direction: warm cinematic, premium, comfortable and healing; detailed visual rules remain PROPOSED / NOT FROZEN.
+- No old works hidden, no account profile changes, no posts published, no Project Sources updates, and no Codex Skill created.
 
 ## Latest knowledge-base batch — 2026-12-02
 
@@ -182,3 +192,11 @@
 - New service operations and six first-batch tools exist only on PRIVATE feature branch feat/ip-service-ops-v0.1-2026-12-03; branch head 47a94c3d0bcee26745783588f97b43ffcad220bc.
 - V0.1 is PROPOSED / NOT_FROZEN / NOT_REAL_CLIENT_VALIDATED. It has not been merged to main and has not been deployed to Project Sources.
 - Existing Project Sources 04/05/06 and all original source materials remain unchanged.
+
+
+## Latest handoff pointer — 2026-12-03
+
+- Latest stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md`
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R25.md`
+- PRIVATE detailed profile: `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`.
+- PRIVATE main remains unchanged at `93db266cf179e231dd0bf4beed900621db0119a2`; current intake work is on the dedicated feature branch and has not been merged.
