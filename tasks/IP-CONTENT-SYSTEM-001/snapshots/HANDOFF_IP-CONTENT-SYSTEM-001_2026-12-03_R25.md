@@ -30,7 +30,7 @@
 ### PUBLIC Task Hub
 - 新增阶段记录：tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md。
 - 新增本交接快照：tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R25.md。
-- Task README与权威PROJECT_REGISTRY.md待完成最新指针更新。
+- Task README与权威PROJECT_REGISTRY.md已更新并回读验证。
 - PUBLIC记录只包含非敏感项目状态，不包含人物详细资料、个人经历或账号数据。
 
 ## 4. 当前真实状态
@@ -66,7 +66,7 @@ PRIVATE：
 PUBLIC：
 - Stage note：tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md
 - Handoff：tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R25.md
-- Task README及PROJECT_REGISTRY.md最新指针待更新。
+- Task README及PROJECT_REGISTRY.md最新指针已更新并回读验证。
 
 ## 7. 尚未完成事项
 1. 完成账号定位、目标受众与核心观看价值判断。
