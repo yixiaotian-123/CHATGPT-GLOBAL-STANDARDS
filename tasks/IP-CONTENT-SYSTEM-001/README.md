@@ -422,3 +422,16 @@
 - Three selected directions: six tea categories and mouthfeel (fully AI); Song Five Great Kilns (fully AI); same tea in three cup shapes (野马 live-action comparison).
 - V0.1 scripts and production guidance delivered, not frozen or user-approved. No AI generation, filming, editing, publishing, account operation or real feedback yet.
 - Fact boundaries and actual knowledge-base method-to-decision mapping are in the detailed note. R46 candidates remain historical/superseded for this first-three-video package.
+
+
+## Latest visual center update — R51 — 2026-12-03
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R51.md
+- PRIVATE visual branch: feat/ip-visual-assets-center-v0.1-2026-12-03; HEAD 641f5df45cded9aa9d1fdd680907e9b0f5315de5.
+- PRIVATE main was verified restored to 93db266cf179e231dd0bf4beed900621db0119a2; no merge.
+- Four new template versions were created: 01/05/06/07 V0.2. Original V0.1 files remain unchanged; 02/03/04 remain V0.1.
+- V0.2 changes: 01 input provenance/client review; 05 production Gate; 06 file-level hash/repository trace; 07 three QA types and VIS-APR version-level approval.
+- Structural regression report: 视觉资产与包装设计中心/03_交付记录/2026-12-03_四份模板V0.2升级与回归检查_V0.1.md (PRIVATE Blob b8a79916bba838c701058e288e688fe8aa6e986f); 9/9 static checks PASS, real-client validation pending.
+- PUBLIC stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-center-template-v0.2-upgrade.md (Blob c0b6998e13bbb6b4924b5bf5892683e53871eb6d).
+- R50 three-video script package remains a separate workstream and supersedes R46 topic candidates for the first-three-video plan. The old visual brief V0.5 was not silently rewritten; a new visual intake should follow user approval of the script/visual scope.
+- No account operation, AI generation, filming, editing, publication or Project Sources update occurred.
