@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PRIVATE_PROFILE_V0.1_READBACK_VERIFIED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PRIVATE_PROFILE_V0.1_READBACK_VERIFIED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -45,7 +45,7 @@
 - 最新同步最终验收记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-private-repo-sync-finalization.md`。
 - 最新Task Hub注册表刷新记录：`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-task-hub-registry-refresh.md`。
 - Codex Skill：NOT CREATED；先验证知识库结构与实际方法调用，再决定是否固化。
-- 首个真实IP：PENDING；不预先指定有茶或岩上，不导入其他Project的IP档案。
+- 首个真实IP：已由用户指定为茶主题多人物账号；详细档案位于独立PRIVATE分支，不导入其他Project的IP档案。
 
 ## Goal
 建设一套可服务个人IP、创始人IP、企业IP、品牌IP、专家IP等不同类型对象的短视频内容战略与创作系统。系统通过专业方法库、独立IP档案、案例研究、来源管理和内容生产工作流，支持从商业目标、IP定位、受众洞察、内容战略、选题、脚本、导演制作指导到发布复盘的完整工作。
@@ -178,7 +178,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 先完成第三阶段工具09–13；随后将工具应用于已指定的首个茶主题多人物账号，完成受众、定位、内容战略与首条内容实战。
+2. 先完成第三阶段工具10–13；随后将07/08/09工具应用于已指定的首个茶主题多人物账号，完成受众、账号历史、定位、内容战略与首条内容实战。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -187,7 +187,7 @@
 
 - Latest stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-professional-ip-service-operations-v0.1.md
 - Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R24.md
-- Current priority: 完善专业IP服务作业体系和客户调查/交付工具；随后由用户指定首个真实IP开展端到端验证。
+- R24 priority at that time: 完善专业IP服务作业体系和客户调查/交付工具；首个真实IP后续再由用户指定。
 - PRIVATE main remains 93db266cf179e231dd0bf4beed900621db0119a2.
 - New service operations and six first-batch tools exist only on PRIVATE feature branch feat/ip-service-ops-v0.1-2026-12-03; branch head 47a94c3d0bcee26745783588f97b43ffcad220bc.
 - V0.1 is PROPOSED / NOT_FROZEN / NOT_REAL_CLIENT_VALIDATED. It has not been merged to main and has not been deployed to Project Sources.
@@ -196,18 +196,19 @@
 
 ## Latest phase-3 tool stage and handoff pointer — 2026-12-03
 
-- Latest stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-customer-interview-feedback-tool-v0.1.md`
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R26.md`
-- Latest first-real-IP intake note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md`
-- PRIVATE research-tools branch: `feat/ip-research-tools-v0.1-2026-12-03`, HEAD `f2398c916fe1e4c81406683b31ece7f2f9ad9a7f`.
-- PRIVATE detailed profile remains on `feat/first-real-ip-tea-account-2026-12-03`; it is not merged into the generic research-tools branch.
-- PRIVATE main remains unchanged at `93db266cf179e231dd0bf4beed900621db0119a2`; current intake work is on the dedicated feature branch and has not been merged.
-
+- Latest stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-historical-account-audit-tool-v0.1.md
+- Previous phase-3 stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-customer-interview-feedback-tool-v0.1.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R27.md
+- Latest first-real-IP intake note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md
+- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD b35128cc9b9989d3a44df04bf4db2b1c8956e0a7.
+- PRIVATE detailed profile remains on feat/first-real-ip-tea-account-2026-12-03; it is not merged into the generic research-tools branch.
+- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; the research-tools branch has not been merged.
 
 ## Phase 3 tools — 2026-12-03
 
 - 07《目标受众与真实客户研究表 V0.1》：PRIVATE research-tools branch, Blob SHA a186a65b4e9ce397f5f22926ab93a98c2efc95a7.
 - 08《客户访谈与反馈分析表 V0.1》：PRIVATE research-tools branch, Blob SHA bae7f1e55f7853eac26bcb12266be7cede68a9c2.
-- Research-tools branch HEAD: f2398c916fe1e4c81406683b31ece7f2f9ad9a7f.
-- Both tools are PROPOSED / NOT_FROZEN / NOT_REAL_CLIENT_VALIDATED; neither is merged to PRIVATE main or deployed to Project Sources.
-- R26 handoff and this stage note preserve the exact branch and read-back evidence.
+- 09《历史账号运营审计表 V0.1》：PRIVATE research-tools branch, Blob SHA 2e7d36adfe4b869ef7f5a6c8acd0ae13206712a3.
+- Research-tools branch HEAD: b35128cc9b9989d3a44df04bf4db2b1c8956e0a7.
+- All three tools are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; none is merged to PRIVATE main or deployed to Project Sources.
+- R27 handoff and the latest stage note preserve the exact branch and read-back evidence.
