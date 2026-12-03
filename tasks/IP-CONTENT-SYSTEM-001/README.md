@@ -4,10 +4,24 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / USER_SELECTED_THREE_VIDEO_DIRECTIONS / SCRIPT_PACKAGE_V0.1_PROPOSED_NOT_FROZEN / VIDEO1_AI_NOT_GENERATED / VIDEO2_AI_NOT_GENERATED / VIDEO3_WILD_MA_NOT_SHOT / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / DUAL_ACCOUNT_BOUNDARY_USER_CONFIRMED / PERSONAL_POSITIONING_PROPOSED_NOT_FROZEN / USER_SELECTED_THREE_TEA_VIDEO_DIRECTIONS / VIDEO_GENERATION_NOT_STARTED / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
+
+## Latest personal-IP update — 2026-12-03
+
+- User confirmed Wild Horse will have a fully independent personal-IP account in the future; influence areas include directing, tea, objects and aesthetics.
+- The current existing account remains a tea-themed multi-presenter account / tea account IP, not Wild Horse's personal account. Keep account IP and person IP separate.
+- Personal profile V1.1 is stored only in the PRIVATE repository: `实战验证/首个真实IP_茶主题账号/野马个人IP人物研究档案_V1.1.md`.
+- Profile ID: `WY-PERSONAL-IP-001`; state: WORKING PROFILE / POSITIONING PROPOSED / NOT FROZEN.
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03`; current HEAD after indexing: `3b9fc1316a34672f49416293ef6f1435c4ff66aa`.
+- Profile commit: `d99a2bdf5bfd192764ec7522810af1c508ec280c`; Blob: `169fc67af2c36e969d3b53dcdcba47c85791c4a1`.
+- The original interview transcript was reopened from current Project files. Existing answers about personal expression, values, interests and audience were reused; no repeated interview required.
+- Production forms, columns, shooting methods and schedules are to be designed by the content team; actual calendar availability remains a project scheduling matter.
+- Proposed personal-IP positioning: director-rooted creator exploring tea, objects, spaces and living aesthetics; four proposed pillars: director's eye, tea and objects, making life more beautiful, continuous exploration and growth. These are not frozen.
+- The public note and R54 handoff contain non-sensitive project state only; the personal profile and source details remain PRIVATE.
+- No personal account has been created; no existing tea-account modification or publishing occurred.
 
 ## Latest real-IP intake — 2026-12-03
 
