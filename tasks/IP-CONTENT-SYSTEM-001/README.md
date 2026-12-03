@@ -446,3 +446,14 @@
 - User requested the second video be shorter, name the Five Great Kilns within the first 3–5 sentences, use “五大名窑” in the title, explain the causes of ceramic differences, and identify 官窑/哥窑 as types of porcelain.
 - New title: `《五大名窑：同样是烧瓷，为什么烧出来各不相同？》`. Opening names 汝、官、哥、钧、定; explanation uses 胎土、釉料、窑火、冷却收缩; each kiln is “what kind of porcelain + one key feature”.
 - Script V0.2 is PROPOSED / NOT_FROZEN / NOT_USER_APPROVED. Historical/technical facts still need museum/ceramics-specialist verification. No AI generation, filming, editing, publishing or real audience feedback.
+
+## Latest second-video final copy — Five Great Kilns V0.3 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R53.md` (Blob `fd8f2e30918a522f7a6aa3e2576fad6647882162`).
+- PUBLIC note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-second-video-five-great-kilns-final-copy-v0.3.md` (Blob `216a070c898be5100fb76a57be9616c31c448d87`).
+- PRIVATE detailed copy: `实战验证/首个真实IP_茶主题账号/内容生产/2026-12-03_第二条五大名窑最终文案_V0.3.md` (Blob `6bd4f8ed86edb837b98b16f0841d3850517b1667`).
+- PRIVATE real-IP branch: `feat/first-real-ip-tea-account-2026-12-03`; HEAD `b15969e4bdbc6942d8fee69cbb2378f3b914f0fe`.
+- User uploaded DOCX and asked to use its clay/body–glaze–kiln-fire–crackle explanation as the main body, while naming Five Great Kilns up front and explaining each kiln later. V0.3 does this.
+- Title: `《五大名窑：同样是烧瓷，为什么烧出来完全不一样？》`.
+- V0.3 status: FINAL COPY DELIVERED / PENDING USER APPROVAL / FACT CHECK PENDING / NOT FROZEN. V0.1/V0.2 are preserved.
+- Historical and technical claims still require museum/ceramics-specialist fact checking. No AI assets, generated shots, filming, editing, publishing or audience feedback yet.
