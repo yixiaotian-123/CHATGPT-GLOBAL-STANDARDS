@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PROFILE_V0.1_READBACK_VERIFIED / CONTENT_PILLARS_AND_COLUMNS_V0.1_DRAFT / FIRST_TWO_LAUNCH_VIDEOS_V0.1_PROPOSED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / ACTIVE_CHAT_PER_TURN_ARCHIVE_POLICY_ACTIVE / BACKGROUND_CHAT_LISTENER_NOT_IMPLEMENTED / PROJECT_SOURCES_AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_READBACK_VERIFIED / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -15,9 +15,9 @@
 - Account identity, presenter facts, account screenshot observations, user decisions and visual direction are stored only in the PRIVATE repository; this PUBLIC Task Hub intentionally contains no personal profile details.
 - PRIVATE records: account/person dossier `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md`; latest strategy stage `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md`.
 - PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `f9c802c080ae0e3207f45c80d38fb0d8237ab969`).
-- Current stage: tea multi-presenter account dossier, content pillars/columns V0.1 and two AI tea-explainer proposals are saved; R35 clarified separate live-action and full-AI explainer visual routes. Visual design center first-round workflow, seven templates and ten neutral SVG components are saved on a separate PRIVATE branch and await user review. Account-specific visual system, scripts, generation, production, publication and real feedback remain unfinished.
+- Current stage: tea multi-presenter account dossier, content pillars/columns V0.1 and two AI tea-explainer proposals are saved; R35 clarified separate live-action and full-AI explainer visual routes; R36 added the first-round visual design center tools and components. Visual design center first-round workflow, seven templates and ten neutral SVG components are saved on a separate PRIVATE branch and await user review. Account-specific visual system, scripts, generation, production, publication and real feedback remain unfinished.
 - User decision: establish distinct content value first; design commercial handoff later based on real business goals.
-- User visual direction: warm cinematic, premium, comfortable and healing; detailed visual rules remain PROPOSED / NOT FROZEN.
+- User visual direction for the live-action line: warm cinematic, premium, comfortable and healing. Fully AI-generated knowledge explainers use an independent visual system. Account-specific rules remain PROPOSED / NOT FROZEN.
 - No old works hidden, no account profile changes, no posts published, no Project Sources updates, and no Codex Skill created.
 
 ## Latest knowledge-base batch — 2026-12-02
