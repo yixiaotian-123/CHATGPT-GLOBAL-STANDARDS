@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PROFILE_V0.1_READBACK_VERIFIED / CONTENT_PILLARS_AND_COLUMNS_V0.1_DRAFT / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / ACTIVE_CHAT_PER_TURN_ARCHIVE_POLICY_ACTIVE / BACKGROUND_CHAT_LISTENER_NOT_IMPLEMENTED / PROJECT_SOURCES_AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PROFILE_V0.1_READBACK_VERIFIED / CONTENT_PILLARS_AND_COLUMNS_V0.1_DRAFT / FIRST_TWO_LAUNCH_VIDEOS_V0.1_PROPOSED / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / ACTIVE_CHAT_PER_TURN_ARCHIVE_POLICY_ACTIVE / BACKGROUND_CHAT_LISTENER_NOT_IMPLEMENTED / PROJECT_SOURCES_AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -207,3 +207,14 @@
 - PRIVATE detailed first-real-IP archive remains on feat/first-real-ip-tea-account-2026-12-03; do not copy its facts into generic tools.
 - PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; neither service-operations nor research-tools feature branch has been merged.
 - Tools 07–10 are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; Project Sources have not been updated.
+
+
+## Latest first-two-video launch proposal — R30 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R30.md`
+- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-tea-account-launch-videos-v0.1.md`
+- PRIVATE detailed stage: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_账号开篇前两条视频策划_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `3ea8156532160638b509312a749a184d9cbf6849`.
+- Proposed sequence: video 1 `《一杯茶，只有茶叶吗？》` establishes the account content world; video 2 `《同一泡茶，换三只杯子，喝起来会一样吗？》` demonstrates concrete tea-and-teaware experience, conditional on actual tea sample and cups.
+- Status: PROPOSED / NOT FROZEN / NOT SCRIPT-APPROVED / NOT SHOT / NOT PUBLISHED.
+- Next: user review; if accepted, create the first video script/director plan before developing the second.
+- No account changes, old-content hiding, publishing, paid promotion, Project Sources update, PRIVATE main merge or Codex Skill creation.
