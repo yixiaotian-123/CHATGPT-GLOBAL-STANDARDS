@@ -457,3 +457,14 @@
 - Title: `《五大名窑：同样是烧瓷，为什么烧出来完全不一样？》`.
 - V0.3 status: FINAL COPY DELIVERED / PENDING USER APPROVAL / FACT CHECK PENDING / NOT FROZEN. V0.1/V0.2 are preserved.
 - Historical and technical claims still require museum/ceramics-specialist fact checking. No AI assets, generated shots, filming, editing, publishing or audience feedback yet.
+
+
+## Latest incremental note — 2026-12-03 野马个人IP访谈研究
+
+- Note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wild-horse-personal-ip-interview-analysis-v1.0.md
+- PRIVATE profile: [野马个人IP人物研究档案 V1.0](https://github.com/yixiaotian-123/ip-shortvideo-content-system/blob/feat/first-real-ip-tea-account-2026-12-03/%E5%AE%9E%E6%88%98%E9%AA%8C%E8%AF%81/%E9%A6%96%E4%B8%AA%E7%9C%9F%E5%AE%9EIP_%E8%8C%B6%E4%B8%BB%E9%A2%98%E8%B4%A6%E5%8F%B7/%E9%87%8E%E9%A9%AC%E4%B8%AA%E4%BA%BAIP%E4%BA%BA%E7%89%A9%E7%A0%94%E7%A9%B6%E6%A1%A3%E6%A1%88_V1.0.md)
+- PRIVATE branch: feat/first-real-ip-tea-account-2026-12-03
+- PRIVATE commit: e806bc3b44f8c2d52703f0e3d44679a1aa0e9a1a
+- PRIVATE Blob SHA: 83f930eeb40a8f33330d61f414cd16b34ded303d
+- State: V1.0 WORKING RESEARCH / PROPOSED / NOT FROZEN; personal IP and tea multi-presenter account must remain separate.
+- Raw transcript and private family details were not uploaded to the PUBLIC Task Hub.
