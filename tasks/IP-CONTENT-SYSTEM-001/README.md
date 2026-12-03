@@ -21,6 +21,8 @@
 - Production forms, columns, shooting methods and schedules are to be designed by the content team; actual calendar availability remains a project scheduling matter.
 - Proposed personal-IP positioning: director-rooted creator exploring tea, objects, spaces and living aesthetics; four proposed pillars: director's eye, tea and objects, making life more beautiful, continuous exploration and growth. These are not frozen.
 - The public note and R54 handoff contain non-sensitive project state only; the personal profile and source details remain PRIVATE.
+- Public stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wild-horse-personal-ip-profile-v1.1-and-dual-account-boundary.md`.
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R54.md`.
 - No personal account has been created; no existing tea-account modification or publishing occurred.
 
 ## Latest real-IP intake — 2026-12-03
