@@ -179,7 +179,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 两条工作线独立推进：通用研究工具07–11已交付，下一项完成12《内容支柱与栏目规划表》，再完成13《长期选题库与评估表》；首个真实IP实战线等待用户评审R33两条AI知识科普提案，认可后先完成第一条脚本与AI视觉生产方案，不混合两条工作线。
+2. 三条工作线独立推进：通用研究工具07–12已交付，下一项完成13《长期选题库与评估表》；首个真实IP实战线用户已明确不希望以铁观音作为当前选题，武夷岩茶方向已研究但具体标题待确认，认可后先完成第一条完整选题卡、脚本与AI视觉方案；视觉设计中心首轮交付等待用户评审。三条工作线不混合。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -197,14 +197,17 @@
 
 ## Latest phase-3 tool stage and handoff pointer — 2026-12-03
 
-- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-ip-diagnosis-positioning-tool-v0.1.md
-- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-tool-opening-method-alignment.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R34.md
-- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R33.md
-- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD e796b1a2233a278172b815491868551e58b122c7.
-- Tool 11 Blob SHA: 8eebf04181d8882d56b292b114bf5be1e985b593.
-- Tools 07–11 are PROPOSED / NOT_FROZEN / NOT_REAL_IP_VALIDATED; no actual IP diagnosis or formal positioning report was created in this turn.
-- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; research-tools branch not merged; Project Sources not updated.
+- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-content-pillars-columns-tool-v0.1.md
+- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-ip-diagnosis-positioning-tool-v0.1.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md
+- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md
+- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 2ab2ef5cf2b19e8d68119d6b526c94264a2c6b15.
+- Tool 12 Blob SHA: 52f1aa5bc8de9d8a7385f210325a95cb1ab3b5c4.
+- Tool 12 status: PROPOSED / NOT_FROZEN / NOT_REAL_IP_VALIDATED; no real IP content-pillar or column plan was created in this turn.
+- Tools 07–12 are written and read-back/Blob SHA verified on the PRIVATE research-tools branch; not merged to PRIVATE main.
+- Local method baseline and source coverage register were read via Mac Remote; their SHA-256 values are recorded in the tool 12 source ledger.
+- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; Project Sources not updated.
+- Next generic tool: 13《长期选题库与评估表 V0.1》.
 
 ## Latest first-two-video launch proposal — R30 — 2026-12-03
 
@@ -255,7 +258,7 @@
 
 ## Latest visual design center stage and R36 handoff pointer — 2026-12-03
 
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md
 - Latest visual design center stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-first-round-delivery-v0.1.md
 - PRIVATE visual design branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual design branch HEAD: f74eb4272f2037ee4916fec1a283af1bcd99784a
@@ -267,7 +270,7 @@
 
 ## Latest AI tea knowledge explainer topic cards V0.2 — R37 — 2026-12-03
 
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R37.md`
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md`
 - PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-ai-tea-topic-cards-v0.2.md`
 - PRIVATE detailed cards: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_首批两条AI茶科普选题卡与组合评估_V0.2.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `f5d9d1f01fae4447007f1923de591187ea2dd8ca`.
 - First candidate: `《同样的铁观音鲜叶，为什么能做出三种香气？》`, grounded in a 2025 Food Chemistry study of three Tieguanyin aroma types produced from the same fresh leaves under different processing parameters.
@@ -280,7 +283,7 @@
 
 ## Latest Wuyi rock tea topic direction correction — R38 — 2026-12-03
 
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md`
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R39.md`
 - PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wuyi-rock-tea-topic-direction.md`
 - PRIVATE detailed research: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_岩茶方向调整与首批AI科普选题建议_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `eb0bce462fc52aea82dd930d31af62a49abdef9f`.
 - User explicitly does not want Tieguanyin as the current tea explainer topic. Wuyi rock tea is a viable direction; specific titles remain proposals.
