@@ -179,7 +179,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 两条工作线独立推进：通用研究工具07–10已交付，下一项完成11《IP诊断与定位战略报告》，再完成12/13；首个真实IP实战线当前等待用户评审开篇两条视频策划V0.1，认可后先完成第一条脚本与导演方案，再推进第二条，不混合两条工作线。
+2. 两条工作线独立推进：通用研究工具07–11已交付，下一项完成12《内容支柱与栏目规划表》，再完成13《长期选题库与评估表》；首个真实IP实战线等待用户评审R33两条AI知识科普提案，认可后先完成第一条脚本与AI视觉生产方案，不混合两条工作线。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -197,14 +197,14 @@
 
 ## Latest phase-3 tool stage and handoff pointer — 2026-12-03
 
-- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-tool-opening-method-alignment.md
-- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-account-benchmarking-tool-v0.1.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R31.md
-- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R30.md
-- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 3a7be4e95e82632413d5cf020b2989670f780d2f.
-- Tool 10 Blob SHA: 1f5d00c9eed2e3026e402f16353bca3278af4f5d.
-- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; research-tools branch not merged.
-- Tools 07–10 are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; no real competitor account was audited; Project Sources not updated.
+- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-ip-diagnosis-positioning-tool-v0.1.md
+- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-tool-opening-method-alignment.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R34.md
+- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R33.md
+- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD e796b1a2233a278172b815491868551e58b122c7.
+- Tool 11 Blob SHA: 8eebf04181d8882d56b292b114bf5be1e985b593.
+- Tools 07–11 are PROPOSED / NOT_FROZEN / NOT_REAL_IP_VALIDATED; no actual IP diagnosis or formal positioning report was created in this turn.
+- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; research-tools branch not merged; Project Sources not updated.
 
 ## Latest first-two-video launch proposal — R30 — 2026-12-03
 
