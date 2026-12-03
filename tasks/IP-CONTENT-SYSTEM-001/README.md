@@ -320,3 +320,13 @@
 - Second different-topic candidate: `《一只黑色茶盏，为什么能烧出“兔毫”？》`, on Jian ware and glaze firing.
 - Both are PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED. First candidate recommended for production first; no virality guarantee.
 - No account operation, publication, Project Sources update or automatic sync.
+
+
+## Latest first-two-video decision update — R41 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md`
+- Public stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-videos-differentiated-strategy.md` (Blob `7458142282df236ca7411c7649ff650190c56a5c`).
+- PRIVATE detailed note: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_首发双视频差异化策略调整_V0.1.md` (Blob `94c99001c38f4b85be134ee1bc8d3a8507b3564c`).
+- User's chosen pair: one high-interest Wuyi rock tea video plus one fully AI-generated original film inspired by the user's reference video; the two must not both be rock tea explainers.
+- Exact reference video URL/file is currently unavailable; request the user to resend it. Do not claim completed line-by-line or shot-by-shot analysis.
+- No scripts, generation, publication or account operation yet.
