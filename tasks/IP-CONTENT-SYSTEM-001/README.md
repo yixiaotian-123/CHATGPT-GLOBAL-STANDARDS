@@ -346,3 +346,17 @@
 - R43 first and second topic candidates (Dahongpao mother-tree tea source; Jian ware rabbit-hair glaze) remain proposed and unapproved. No brand-specific visual system is frozen.
 - Local preview assets are on the authorized Mac under /Users/jitaji/Documents/匠仓文化内容生产中台/视觉设计中心_通用组件渲染测试_2026-12-03/ and are not synced to PRIVATE.
 - Cross-software editability, font substitution, platform UI safe-area and real-client production validation remain pending. Project Sources not updated; PRIVATE main unchanged; no account operation, AI generation, publication or ad spend.
+
+
+## Latest visual design center handoff — R45 — 2026-12-03
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R45.md
+- Latest visual stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-center-render-qa-and-r43-brief-v0.2.md (Blob 44316c586f5ea9c31af91b0554c9a9df62d56d9f)
+- PRIVATE visual branch: feat/ip-visual-assets-center-v0.1-2026-12-03
+- PRIVATE visual branch HEAD: f2d5371cff183213cce6c303646ba5329d1b80b1
+- Current tea-account visual brief: 视觉资产与包装设计中心/00_中心治理/08_首个真实IP视觉需求简报与待确认清单_V0.4.md (Blob f090309fd3ef983300deb941d815fb2c5a53b039).
+- 12 SVG components (10 base + 03B/04B mobile variants) render at 1080×1920 and 360×640; 12/12 PASS.
+- Illustrator 2023 exists on the authorized Mac and was launched for inspection, but AppleScript document query did not return; cross-software editability remains BLOCKED / NOT_VERIFIED. No SVG was saved or modified in Illustrator.
+- Local preview assets remain on Mac and are not synced to PRIVATE.
+- Real-client validation, seven-template end-to-end trial, platform UI safe-area, font substitution, account-specific visual system and Project Sources update remain pending.
+- R43 topic candidates remain unapproved; no account operation, AI generation, publication or ad spend.
