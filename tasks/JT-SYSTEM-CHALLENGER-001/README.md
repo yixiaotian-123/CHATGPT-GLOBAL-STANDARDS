@@ -85,3 +85,15 @@
 - 新增Project Instructions候选：`06_ProjectInstructions_挑战者独立项目_V0.2_电影化个人名片路由候选.md`；Blob SHA `604ccdc7a94058e13b403b59cd735e5947277b79`；尚未保存到Project设置。
 - 本轮只在B系统专业方法仓库新增候选文件；A系统保持不变。
 - B Project Sources、Project Instructions和Codex本地Skill均未更新；真实M4/M5端到端运行及成片验证未完成。
+
+
+## 9. 2026-12-03｜产品C事业主线与商业信任修订
+
+- 本轮修订记录：[2026-12-03_08_product_c_business_mainline_trust_revision_v0_2.md](notes/2026-12-03_08_product_c_business_mainline_trust_revision_v0_2.md)
+- 状态：`PRODUCT_C_RULES_REVISED / PRIVATE_GITHUB_READBACK_VERIFIED / NOT_FROZEN / PROJECT_SOURCES_NOT_DEPLOYED / PROJECT_INSTRUCTIONS_NOT_SAVED / RUNTIME_NOT_VALIDATED`
+- PRIVATE专业方法仓库分支：`feat/jt-system-challenger-film-mode-2026-12-03`，相对B建设基线ahead 24 / behind 0。
+- 新专项方法：`JT-C-PERSONAL-TRUST-001`，文件`13_个人高端名片片事业主线与商业信任创作方法_V0.2_修订候选.md`。
+- 核心纠偏：撤回C-F/C-V双模式；产品C统一以事业主线、专业供给、个人/组织能力、做事方式、观点与价值观建立信任；人生经历仅作辅助证明；电影化为表达手段。
+- 账号权威`PROJECT_REGISTRY.md`显示个人高端名片片V1.0所属Task为`JT-METHOD-PRODUCT-001`；V1.0状态`READY_FOR_REVIEW / NOT_FROZEN`。
+- A系统原始方法与Project配置未修改；旧候选文件保留。
+- B Project Instructions V0.3、Project Sources R4尚未部署；Codex本地Skill未更新；当前嘉宾脚本重构未开始。
