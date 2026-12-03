@@ -69,3 +69,14 @@
 4. 使用一份未被A/B输出污染的新嘉宾原始资料验证M1→M6完整生产。
 5. 适配Gemini CLI与Google AI Studio，核心知识和质量标准保持一致。
 6. 冻结同输入A/B挑战测试包，分别运行并盲评；只将经真实任务验证的改进升级为正式专业方法。
+
+
+## 8. 2026-12-03｜产品C电影化人物肖像模式根因审查与知识库升级
+
+- 根因审查与增量升级记录：[2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md](notes/2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md)
+- 状态：`ROOT_CAUSE_AUDIT_VERIFIED / C-F_METHOD_CANDIDATE_CREATED / NOT_FROZEN / PROJECT_SOURCES_NOT_DEPLOYED / RUNTIME_NOT_VALIDATED`
+- PRIVATE专业方法仓库分支：`feat/jt-system-challenger-film-mode-2026-12-03`
+- PRIVATE最新写入Commit：`00900571b40e398a1c07604d08e81f103cc4798d`
+- 新增方法：`JT-C-PERSONAL-FILM-001`，定义产品C的C-F电影化人物肖像模式；保留C-V事业价值型名片模式。
+- 本轮只在B系统专业方法仓库新增候选文件；A系统保持不变。
+- B Project Sources、Project Instructions和Codex本地Skill均未更新；真实M4/M5端到端运行及成片验证未完成。
