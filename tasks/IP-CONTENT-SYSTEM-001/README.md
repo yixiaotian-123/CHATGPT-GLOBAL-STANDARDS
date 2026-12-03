@@ -14,8 +14,8 @@
 - First real-IP object selected: a tea-themed multi-presenter content account, using an existing account as the candidate publishing vehicle.
 - Account identity, presenter facts, account screenshot observations, user decisions and visual direction are stored only in the PRIVATE repository; this PUBLIC Task Hub intentionally contains no personal profile details.
 - PRIVATE records: account/person dossier `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md`; latest strategy stage `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md`.
-- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `3ea8156532160638b509312a749a184d9cbf6849`).
-- Current stage: account/person dossier V0.1, five content pillars / ten regular columns / one cross-pillar column architecture V0.1, and first two launch-video proposals V0.1 are saved and read-back verified; audience research, positioning freeze, visual system, script approval, production and real feedback remain unfinished.
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `f9c802c080ae0e3207f45c80d38fb0d8237ab969`).
+- Current stage: tea multi-presenter account dossier, content pillars/columns V0.1 and two AI tea-explainer proposals are saved; R35 clarified separate live-action and full-AI explainer visual routes. Visual design center first-round workflow, seven templates and ten neutral SVG components are saved on a separate PRIVATE branch and await user review. Account-specific visual system, scripts, generation, production, publication and real feedback remain unfinished.
 - User decision: establish distinct content value first; design commercial handoff later based on real business goals.
 - User visual direction: warm cinematic, premium, comfortable and healing; detailed visual rules remain PROPOSED / NOT FROZEN.
 - No old works hidden, no account profile changes, no posts published, no Project Sources updates, and no Codex Skill created.
@@ -251,3 +251,15 @@
 - Second topic `《同一款茶，为什么换个水温，味道就变了？》`: do not lock yet; strengthen differentiation or replace.
 - Next step: create two concise topic cards with audience/evidence, main supply, 1–3 real differentiation methods, video stakes, opening mechanism, account fit, AI visual fact/metaphor classification and feasibility before scripting.
 - Both remain PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED.
+
+
+## Latest visual design center stage and R36 handoff pointer — 2026-12-03
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R36.md
+- Latest visual design center stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-first-round-delivery-v0.1.md
+- PRIVATE visual design branch: feat/ip-visual-assets-center-v0.1-2026-12-03
+- PRIVATE visual design branch HEAD: f74eb4272f2037ee4916fec1a283af1bcd99784a
+- First-round deliverables: five governance/workflow documents, seven visual management/production templates, ten neutral editable SVG layout components, and local PPTX/XLSX convenience attachments.
+- PPTX/XLSX binary convenience attachments are not stored in PRIVATE; Markdown templates and SVG source files are the versioned source of truth.
+- First real IP remains a tea-themed multi-presenter account. Live-action and fully AI-generated knowledge explainers use separate visual systems under one account-level identity. No account-specific visual identity has been frozen.
+- User review pending; no account changes, posting, paid promotion, or Project Sources update.
