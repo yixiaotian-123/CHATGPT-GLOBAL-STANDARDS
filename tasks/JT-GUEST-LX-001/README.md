@@ -3,8 +3,9 @@
 - Task ID：`JT-GUEST-LX-001`
 - 所属 ChatGPT Project：匠心Talk｜Grok Bot团队建设与能力升级
 - 嘉宾：雷旭（第三位嘉宾）
-- 最后核验：2026-12-02
-- 当前状态：`M3_FACT_MATRIX_DRAFT_REMAINING_VERIFICATION_REQUIRED / AUDIO_INTEGRITY_VERIFIED_ASR_PARTIAL / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_ROLE_AND_CREDENTIALS_UNVERIFIED / P1_LISTENING_PARTIAL / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
+- 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
+- 最后核验：2026-12-03
+- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCTOR_USER_REPORTED_CREDENTIALS_UNVERIFIED / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -18,7 +19,7 @@
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
 - 最新产品定位纠偏：[`2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md`](notes/2026-12-01_07_product_definition_correction_and_story_cards_v0_3_rejection.md)；V0.3故事卡已被用户否定，不再作为选题方案，仅保留历史记录：[`2026-12-01_06_three_story_cards_development_v0_3.md`](notes/2026-12-01_06_three_story_cards_development_v0_3.md)；前一轮故事路线重评：[`2026-12-01_05_story_route_reassessment_v0_2.md`](notes/2026-12-01_05_story_route_reassessment_v0_2.md)；全文读取与初步复盘：[`2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md`](notes/2026-12-01_04_transcript_full_read_and_post_interview_review_v0_1.md)
 - 当前个人高端名片片文案初稿：[`2026-12-01_09_personal_profile_copy_draft_v0_1.md`](notes/2026-12-01_09_personal_profile_copy_draft_v0_1.md)；Commit `32c83bc122de18b69be0b18bac2cfbceb9fb0a23`；Blob `5dbfaf67e302294417e3b604f2c51866159fe7a5`；写后回读VERIFIED。按《个人高端名片片创作方法V1.0》形成V0.1初稿；基于时间码文稿，非音频校听稿；机构/产品/价值证明、事实和授权仍待核。
-- 最新服务模型核验预审（历史记录）：[`2026-12-01_10_service_model_verification_precheck.md`](notes/2026-12-01_10_service_model_verification_precheck.md)；Commit `80375efcb2cffc829b20f16142eaffe310c20bc5`；Blob `6735a8dbb3a7e044eef921dfcfb99ad22cd04e4a`。该预审曾将家庭医养/康养视为更具体的业务线索；2026-12-02用户明确纠正：功夫骨雕是雷旭目前主营项目。旧预审保留为历史，不再作为主营项目结论；家庭医养/康养与食养体系的当前状态及其与主营项目关系仍待核。
+- 最新服务模型核验预审（历史记录）：[`2026-12-01_10_service_model_verification_precheck.md`](notes/2026-12-01_10_service_model_verification_precheck.md)；Commit `80375efcb2cffc829b20f16142eaffe310c20bc5`；Blob `6735a8dbb3a7e044eef921dfcfb99ad22cd04e4a`。该预审曾将家庭医养/康养视为更具体的业务线索；其后历史记录曾误写正式名称“功夫骨雕”，并已由2026-12-02_18依据用户听音更正为“功夫古雕”。旧预审保留为历史，不再作为当前正式名称或主营项目依据；家庭医养/康养与食养体系的当前状态及其与主营项目关系仍待核。
 - 本轮M3文稿接收记录：[`2026-12-02_11_m3_docx_reintake_and_text_only_map.md`](notes/2026-12-02_11_m3_docx_reintake_and_text_only_map.md)；DOCX全文读取VERIFIED，音频校听未完成。
 - 本轮M3内容资产地图V1.0文本级草案：[`2026-12-02_12_m3_content_asset_map_v1_text_only.md`](notes/2026-12-02_12_m3_content_asset_map_v1_text_only.md)；覆盖人物生活、职业成长、家庭影响、公益、功夫骨雕、商业经营、客户服务及未来食养等多领域；用户已确认功夫骨雕为当前主营项目；故事路线未批准，M4未启动。
 - 本轮M3音频接收与校听队列（历史接收记录）：[`2026-12-02_13_m3_audio_qc_intake_and_review_queue.md`](notes/2026-12-02_13_m3_audio_qc_intake_and_review_queue.md)；当时记录本地文件尚未到位，后续已完成接收与核验。
@@ -30,6 +31,7 @@
 - 本轮M3职业经历与项目命名时间线预审：[`2026-12-02_19_m3_career_timeline_and_name_disambiguation_v0_1.md`](notes/2026-12-02_19_m3_career_timeline_and_name_disambiguation_v0_1.md)；梳理00:15:54医院管理岗位、00:40–00:42外公与传承、00:49–00:50管理路径回到匠人、01:49外科经历/2018研究项目、01:55巧劲理念、02:03古雕命名。医生执业身份仍未核验；2018研究词语保留用户听音“骨雕”与DOCX“古雕”的来源差异。
 - 本轮P1人工核听结果回填V0.3：[`2026-12-02_20_p1_listening_results_v0_3.md`](notes/2026-12-02_20_p1_listening_results_v0_3.md)；记录用户听音与DOCX差异，未将8段微片段整体标记为人工核听通过。
 - 本轮M3事实与风险矩阵V0.1：[`2026-12-02_21_m3_fact_and_risk_matrix_v0_1.md`](notes/2026-12-02_21_m3_fact_and_risk_matrix_v0_1.md)；梳理正式名称、2018研究词语差异、医院/外科经历、外公传承、功法、技术主张、第三方客户个案与授权风险；当前为DRAFT，M3未通过。
+- 本轮M3职业经历核验与P1音频交叉复核V0.2：[`2026-12-03_22_m3_career_verification_and_p1_asr_recheck_v0_2.md`](notes/2026-12-03_22_m3_career_verification_and_p1_asr_recheck_v0_2.md)；重新定位原始MP3，P1八段Whisper small、P1M-01/P1M-04 medium及P1M-01扩展段完成ASR交叉检查；ASR不等于人工听音。补充职业时间线与福建卫健委同名公开名单线索，身份未绑定；M3仍未通过。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -52,14 +54,15 @@
 - **SOURCE_REPORTED：用户于2026-12-01明确告知雷旭正式采访已经拍摄完成，现有约3小时采访音频。**
 - **VERIFIED：2026-12-02读取《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图及资产地图草案，详见2026-12-02_11与_12记录。**
 - **SOURCE_REPORTED（用户明确确认并于2026-12-02依据音频纠正正式名称）：功夫古雕是雷旭目前主营项目，且采访对其有较大篇幅；个人高端名片片须包含真实功夫相关画面（如太极、站桩/练桩）。**
-- **VERIFIED（2026-12-02）：原始MP3已在Mac本地工作目录完成媒体完整性基础核验：MP3、48kHz、双声道、320kbps、时长03:12:33.336、462,133,490 bytes；ffmpeg全文件解码退出码0、错误0行；SHA-256：`856c5df4b345f887e4f3c98acf17ac88979cdd82757e2095b0483770e4051966`。详见2026-12-02_14记录。**
+- **VERIFIED（2026-12-02及2026-12-03复核）：原始MP3在Mac微信本地文件区仍可访问，原始文件只读；MP3、48kHz、双声道、320kbps、时长03:12:33.336、462,133,490 bytes；ffmpeg全文件解码退出码0、错误0行；SHA-256：`856c5df4b345f887e4f3c98acf17ac88979cdd82757e2095b0483770e4051966`，与前次登记一致。外置盘当前未挂载；本轮P1派生片段仅临时生成，未写入外置盘。详见2026-12-03_22。**
 - **USER_CONFIRMED（2026-12-02，后续听音纠正）：用户确认正式名称为“功夫古雕”（古代的古）；此前“功夫骨雕”是误听，已由2026-12-02_18更正记录取代。当前制作统一使用“功夫古雕”。**
-- **USER_LISTENED_REPORT（2026-12-02）：用户听音确认“外公教给我”“所谓中医讲的是上医之未病”“咏春”“寸劲”“中国功夫用的是巧劲”“古代的古，古雕”等；另提供“2018年那时候研究骨雕”及“我在外科也待过很多年”的经历线索。详见2026-12-02_18。GPT未直接听到音频，未将整段标记为GPT独立听觉验证。**
-- **职业经历限制：用户补充雷旭此前是医生；DOCX可直接支持创业前在民营医院管理岗位、在外科工作多年、曾运营民营企业及公立医院科室。DOCX尚未明确其医生执业资格、临床岗位、职称或工作年份；对外使用医生身份前仍须核验。详见M3事实与风险矩阵V0.1。**
+- **A系统旧镜像观察（OBSERVED_ONCE）：旧A系统本地镜像仍有旧名称、未核身份/疗效表述，以及对03:06:37–03:09:58排除话题的历史轨道引用；未修改A系统文件，B系统不导入。**
+- **USER_LISTENED_REPORT（2026-12-02）：用户听音提供“外公教给我”“所谓中医讲的是上医之未病”“咏春”“寸劲”“中国功夫用的是巧劲”“古代的古，古雕”等词句，以及“2018年那时候研究骨雕”“我在外科也待过很多年”等线索。2026-12-03的Whisper small/medium交叉检查显示P1M-01的“外公教给我”与DOCX“五脉功教给我”冲突；2018年“骨雕/古雕”是同音字差异，不能仅凭音频定字。详见2026-12-03_22。GPT未直接听音，未将整段标记为GPT独立听觉验证。**
+- **职业经历限制：用户补充雷旭此前是医生；DOCX可直接支持创业前在民营医院管理岗位（00:15:54）、曾走向企业/科室/医院管理（00:49:53）、自述在外科工作多年（01:49:08、02:17:34）、曾运营民营企业及公立医院科室（02:21:55）。DOCX尚未明确其医生执业资格、临床岗位、职称、医院名称或工作年份；对外使用医生身份前仍须核验。福建卫健委公开名单仅发现一位同名报名审核记录，未绑定嘉宾身份。详见2026-12-03_22。**
 - 用户已上传时间码文稿DOCX（219,235 bytes）；全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3实际时长03:12:33.336，比文稿末尾长19.336秒；差异原因未确认。
 
 ### 尚未完成 / 未核验
-- 人工逐段听音、说话人归属、关键专名/数字/否定词校对及逐句时间码校准仍未完成；当前ASR初稿不可替代人工核听。
+- P1音频交叉检查已完成：Whisper small 8/8，medium复核P1M-01/P1M-04及P1M-01扩展段；这只是ASR复核，不是人工听音。人工逐段听音、说话人归属、关键专名/数字/否定词校对及逐句时间码校准仍未完成。
 - 02:10:45–02:14:30客户健康个案段落未形成可用ASR；需人工听音并单独核查医疗主张、事实证据与第三方授权。02:14:27–02:16:41老人客户故事也未完成人工核听。
 - 上一轮故事路线V0.1已被用户明确认为吸引力不足，不再作为当前推荐；新路线V0.2已提出但仍为PROPOSED，待音频校听、事实核验和授权审查，不提前定稿。
 - 用户于2026-12-01明确要求按个人高端名片片创作方法V1.0整理雷旭文案；已形成《既做经营，也做匠人》V0.1初稿（基于时间码文稿），状态DRAFT_READY / NOT_FINAL。该初稿只涉及个人高端名片，不代表两条网络专访的选题已完成。
@@ -79,10 +82,11 @@
 ## 下一步优先级
 
 1. 正式名称已由用户依据实际听音纠正为“功夫古雕”，统一使用“古代的古”；此前“功夫骨雕”作为正式名称的记录由2026-12-02_18更正，不覆盖历史文件。
-2. 已收到部分P1用户听音回填；继续补齐8段微片段的完整句、说话人和精确入/出点，保留2018年“骨雕”（用户听音）与“古雕”（DOCX文本）的差异。
-3. 核实雷旭此前医生身份、外科工作、医院管理岗位及工作时间；不能把外科经历自动写成外科医生职称。
-4. 对照采访全文补齐2018年研究项目、创业时间、医院管理经历与当前功夫古雕项目的时间顺序。
-5. 完成剩余P1原词、说话人和时间码核对；医疗服务个案与技术主张继续独立事实核验。
+2. 补齐P1M-01“外公教给我”与DOCX“五脉功教给我”的差异、2018年“骨雕/古雕”同音字、P1M-03/05/06/07/08剩余完整句与时间码；不得把ASR当人工核听。
+3. 核实雷旭医生身份、外科岗位、医院管理岗位、工作年份与执业资格；福建卫健委同名报名记录仅作线索，不能绑定嘉宾身份。
+4. 请嘉宾确认2018年研究对象/项目名称及“研究起点”与“创业/正式营业”的区别；“骨雕/古雕”同音字不靠听音定字。
+5. 请嘉宾确认00:51:43附近DOCX“五脉功教给我”与用户听音/Whisper medium“外公教给我”的原词差异。
+6. 完成P1M-03、05、06、07、08的完整人工核听与精确时间码；医疗/第三方案例事实与授权继续HOLD。
 6. 重新选择可靠的本地处理方式，核对02:10:51–02:14:27客户健康个案及02:14:27–02:16:41老人故事；无法可靠识别时保留待核，不猜写。
 7. 再处理团队管理、未来食养目标等片段；03:06:37–03:09:58私人话题保持排除。
 8. 按本地`03_P1争议词微片段_2026-12-02/P1人工核听记录表_V0.1.md`人工核听8段微片段，填写准确原词、说话人、否定词和真实音频入/出点；P0/P2客户个案继续HOLD。完成M3事实/上下文/风险表后，再进入M4故事路线；不提前写完整脚本。
