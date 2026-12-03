@@ -75,6 +75,7 @@
 
 - 根因审查与增量升级记录：[2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md](notes/2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md)
 - Project Instructions候选与部署边界：[2026-12-03_05_project_instructions_film_mode_route_candidate_and_deployment_status.md](notes/2026-12-03_05_project_instructions_film_mode_route_candidate_and_deployment_status.md)
+- 最终回读与部署状态：[2026-12-03_06_film_mode_candidate_final_readback_status_v0_1.md](notes/2026-12-03_06_film_mode_candidate_final_readback_status_v0_1.md)
 - Task Hub归档分支：`feat/jt-system-challenger-film-mode-2026-12-03`（未合并main）
 - 状态：`ROOT_CAUSE_AUDIT_VERIFIED / C-F_METHOD_CANDIDATE_CREATED / NOT_FROZEN / PROJECT_SOURCES_NOT_DEPLOYED / RUNTIME_NOT_VALIDATED`
 - PRIVATE专业方法仓库分支：`feat/jt-system-challenger-film-mode-2026-12-03`
