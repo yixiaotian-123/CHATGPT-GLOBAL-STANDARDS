@@ -5,7 +5,7 @@
 - 嘉宾：雷旭（第三位嘉宾）
 - 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
 - 最后核验：2026-12-03
-- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCTOR_USER_REPORTED_CREDENTIALS_UNVERIFIED / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -31,7 +31,7 @@
 - 本轮M3职业经历与项目命名时间线预审：[`2026-12-02_19_m3_career_timeline_and_name_disambiguation_v0_1.md`](notes/2026-12-02_19_m3_career_timeline_and_name_disambiguation_v0_1.md)；梳理00:15:54医院管理岗位、00:40–00:42外公与传承、00:49–00:50管理路径回到匠人、01:49外科经历/2018研究项目、01:55巧劲理念、02:03古雕命名。医生执业身份仍未核验；2018研究词语保留用户听音“骨雕”与DOCX“古雕”的来源差异。
 - 本轮P1人工核听结果回填V0.3：[`2026-12-02_20_p1_listening_results_v0_3.md`](notes/2026-12-02_20_p1_listening_results_v0_3.md)；记录用户听音与DOCX差异，未将8段微片段整体标记为人工核听通过。
 - 本轮M3事实与风险矩阵V0.1：[`2026-12-02_21_m3_fact_and_risk_matrix_v0_1.md`](notes/2026-12-02_21_m3_fact_and_risk_matrix_v0_1.md)；梳理正式名称、2018研究词语差异、医院/外科经历、外公传承、功法、技术主张、第三方客户个案与授权风险；当前为DRAFT，M3未通过。
-- 本轮M3职业经历核验与P1音频交叉复核V0.2：[`2026-12-03_22_m3_career_verification_and_p1_asr_recheck_v0_2.md`](notes/2026-12-03_22_m3_career_verification_and_p1_asr_recheck_v0_2.md)；重新定位原始MP3，P1八段Whisper small、P1M-01/P1M-04 medium及P1M-01扩展段完成ASR交叉检查；ASR不等于人工听音。补充职业时间线与福建卫健委同名公开名单线索，身份未绑定；M3仍未通过。
+- 本轮M3职业经历核验与P1音频交叉复核V0.2：[`2026-12-03_22_m3_career_verification_and_p1_asr_recheck_v0_2.md`](notes/2026-12-03_22_m3_career_verification_and_p1_asr_recheck_v0_2.md)；重新定位原始MP3，P1八段Whisper small、P1M-01/P1M-04 medium及P1M-01扩展段完成ASR交叉检查；ASR不等于人工听音。关于医生身份只采用采访文稿：文稿未明确自述“我是医生/曾任医生”，仅记录创业前民营医院管理岗位、曾管理企业/科室/医院、自述在外科待过好几年及运营民营企业/公立医院科室。此前外部医生名单检索已标记为超出范围并排除；M3仍未通过。
 - 前一条读取阻断记录：[`2026-12-01_03_interview_media_uploaded_content_read_blocked.md`](notes/2026-12-01_03_interview_media_uploaded_content_read_blocked.md)
 - 前一条拍后进度增量：[`2026-12-01_02_interview_recorded_audio_intake_pending.md`](notes/2026-12-01_02_interview_recorded_audio_intake_pending.md)
 - 当前正式采访候选稿：[`正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md`](../../正式采访策划/雷旭正式采访大纲_V1.2_专业审稿修订候选稿.md)
@@ -58,7 +58,7 @@
 - **USER_CONFIRMED（2026-12-02，后续听音纠正）：用户确认正式名称为“功夫古雕”（古代的古）；此前“功夫骨雕”是误听，已由2026-12-02_18更正记录取代。当前制作统一使用“功夫古雕”。**
 - **A系统旧镜像观察（OBSERVED_ONCE）：旧A系统本地镜像仍有旧名称、未核身份/疗效表述，以及对03:06:37–03:09:58排除话题的历史轨道引用；未修改A系统文件，B系统不导入。**
 - **USER_LISTENED_REPORT（2026-12-02）：用户听音提供“外公教给我”“所谓中医讲的是上医之未病”“咏春”“寸劲”“中国功夫用的是巧劲”“古代的古，古雕”等词句，以及“2018年那时候研究骨雕”“我在外科也待过很多年”等线索。2026-12-03的Whisper small/medium交叉检查显示P1M-01的“外公教给我”与DOCX“五脉功教给我”冲突；2018年“骨雕/古雕”是同音字差异，不能仅凭音频定字。详见2026-12-03_22。GPT未直接听音，未将整段标记为GPT独立听觉验证。**
-- **职业经历限制：用户补充雷旭此前是医生；DOCX可直接支持创业前在民营医院管理岗位（00:15:54）、曾走向企业/科室/医院管理（00:49:53）、自述在外科工作多年（01:49:08、02:17:34）、曾运营民营企业及公立医院科室（02:21:55）。DOCX尚未明确其医生执业资格、临床岗位、职称、医院名称或工作年份；对外使用医生身份前仍须核验。福建卫健委公开名单仅发现一位同名报名审核记录，未绑定嘉宾身份。详见2026-12-03_22。**
+- **职业经历（仅据采访文稿）：00:15:54嘉宾称创业前在民营医院任管理岗位；00:49:53称曾在民营企业工作、较少亲自动手，后来走向管理企业/科室/医院；02:17:34自述“我在外科待过好几年”；02:21:55提及运营民营企业及公立医院科室。采访文稿未明确自述“我是医生/曾任医生”，未提供医生职称、执业身份、具体临床岗位、医院名称或工作年份。不得将外科经历或医院管理经历推定为医生身份；不补充外部医生资料。详见2026-12-03_22更正。**
 - 用户已上传时间码文稿DOCX（219,235 bytes）；全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3实际时长03:12:33.336，比文稿末尾长19.336秒；差异原因未确认。
 
 ### 尚未完成 / 未核验
@@ -83,7 +83,7 @@
 
 1. 正式名称已由用户依据实际听音纠正为“功夫古雕”，统一使用“古代的古”；此前“功夫骨雕”作为正式名称的记录由2026-12-02_18更正，不覆盖历史文件。
 2. 补齐P1M-01“外公教给我”与DOCX“五脉功教给我”的差异、2018年“骨雕/古雕”同音字、P1M-03/05/06/07/08剩余完整句与时间码；不得把ASR当人工核听。
-3. 核实雷旭医生身份、外科岗位、医院管理岗位、工作年份与执业资格；福建卫健委同名报名记录仅作线索，不能绑定嘉宾身份。
+3. 仅按采访文稿记录雷旭的民营医院管理岗位、外科工作经历和企业/科室运营经历；不再外查医生资格、职称或其他医生相关资料，也不推定其医生身份。
 4. 请嘉宾确认2018年研究对象/项目名称及“研究起点”与“创业/正式营业”的区别；“骨雕/古雕”同音字不靠听音定字。
 5. 请嘉宾确认00:51:43附近DOCX“五脉功教给我”与用户听音/Whisper medium“外公教给我”的原词差异。
 6. 完成P1M-03、05、06、07、08的完整人工核听与精确时间码；医疗/第三方案例事实与授权继续HOLD。
