@@ -5,7 +5,7 @@
 - **任务名称**：匠心Talk AI内容生产系统·挑战者版
 - **Task Hub**：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅登记与非敏感交接）
 - **专业方法来源仓库**：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
-- **状态**：ACTIVE / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / FULL_WORKFLOW_NOT_VALIDATED / NOT_USER_GLOBAL_INSTALLED / NOT_COMMITTED / AB_TEST_NOT_RUN
+- **状态**：ACTIVE / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / CODEX_USER_GLOBAL_INSTALL_PASS / CROSS_DIRECTORY_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / FULL_WORKFLOW_NOT_VALIDATED / NOT_COMMITTED / AB_TEST_NOT_RUN
 
 ## 1. 任务目标
 
@@ -42,8 +42,9 @@
 
 当前验证边界：
 - CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS；
+- CODEX_USER_GLOBAL_INSTALL_PASS：完整Skill已安装至用户级`~/.agents/skills/jiangxintalk-master`；
+- CROSS_DIRECTORY_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS：Codex在另一个无项目级同名Skill的工程目录实际读取用户级Skill，exit code 0；
 - FULL_WORKFLOW_NOT_VALIDATED；
-- NOT_USER_GLOBAL_INSTALLED；
 - NOT_COMMITTED；
 - Gemini CLI/Google AI Studio适配未完成；
 - A/B正式挑战未开始。
@@ -52,16 +53,17 @@
 
 ## 6. 最新记录
 
-- 最新验证记录：`notes/2026-12-03_01_codex_skill_discovery_smoke_test_v0_1.md`。
-- Codex运行模型按实际运行头记录为`gpt-6.1-terra`；只读自检最终exit code 0。
-- 运行期间出现SessionStart Hook失败及Marketplace网络超时；虽然最终成功，仍需优化启动耗时与Token开销。
+- 验证记录01：`notes/2026-12-03_01_codex_skill_discovery_smoke_test_v0_1.md`，记录项目级Skill发现与只读自检。
+- 最新验证记录02：`notes/2026-12-03_02_user_global_install_and_cross_directory_smoke_test_v0_1.md`，记录用户级安装、28/28 Manifest SHA-256校验和跨目录实际发现。
+- 跨目录运行模型按运行头记录为`gpt-6.1-terra`，Sandbox为read-only，exit code 0；Runtime约139.19秒、22,842 Tokens。
+- 运行期间出现SessionStart Hook失败、模型连接重试及WebSockets回退HTTPS；功能通过，但启动稳定性、时延与Token开销仍需优化。
 - 本Task Hub仅保存非敏感治理与状态信息；专业来源文件和Skill完整包留在PRIVATE来源仓库/本地工作区。
 
 ## 7. 下一步
 
 1. 完成Codex Skill从新嘉宾资料输入到完整阶段交付的端到端测试。
-2. 检查根目录符号链接在其他子目录中的实际发现，并优化Hook、Marketplace和Token开销。
-3. 获得授权后安装为Codex用户级Skill，使其脱离当前知识仓库也可用。
-4. 适配Gemini CLI与Google AI Studio，核心知识和质量标准保持一致。
+2. 定向诊断并优化Codex SessionStart Hook、Marketplace/网络等待和Token开销。
+3. 适配Gemini CLI与Google AI Studio，核心知识和质量标准保持一致。
+4. 完成已采访嘉宾M3→M4→M5→M6测试，以及新嘉宾M1→M6完整生产测试。
 5. 冻结同输入A/B挑战测试包，分别运行并盲评。
 6. 只将经真实任务验证的改进升级为正式专业方法。
