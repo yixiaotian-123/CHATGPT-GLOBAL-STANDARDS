@@ -229,3 +229,33 @@ Mac Remote重新读取本地方法融合底稿和来源覆盖登记，并计算S
 - R40视觉审查摘要：tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-r39-review-v0.3.md
 - 摘要Blob SHA：23db71842bf9564ea26fa24986018823658ead3f
 
+
+
+## User's latest decision: differentiate first two videos (2026-12-03)
+
+The user clarified that the first two videos should NOT both be about Wuyi rock tea. Preferred pair:
+1. One Wuyi rock tea video with strong viewing appeal, not a routine encyclopedia-style explainer. Exact concept/title remains to be developed.
+2. One fully AI-generated film inspired by the user's previously shared reference video. It need not be about rock tea or be limited to tea. Analyze the actual reference's lines, shots, narrative, pacing, visual explanation and shareability before creating an original film; do not copy distinctive expression.
+
+Both videos belong to the same tea-themed account but use different content mechanisms. Fully AI film does not need Wild Horse to appear. Wild Horse live-action retains the user's warm, cinematic, premium, comfortable visual direction.
+
+### Reference-source blocker
+The exact full-AI reference URL/file and complete breakdown are not available in the retrievable context or Project files. The only retrievable Douyin link `https://v.douyin.com/GxB11o3A1u0/` is the old silver-carving account “畲族银雕匠人”, not this reference. Do not confuse them or claim analysis has been completed. User needs to resend the exact video link or upload the video. Until then the second video's topic/title/script remain BLOCKED / NOT_DECIDED.
+
+### Knowledge-base method path
+- Professional method fusion baseline: use 11-observation reference-work analysis; reconstruct original mechanism before transfer, do not copy script/story.
+- Jiang Hushuo: real/common question, clear primary content supply, accessible natural explanation.
+- An Xiansheng as needed: differentiation, opening, narrative, information density, visual expression/directing.
+- Quality checks: viewing reason, promise fulfillment, AI visuals serving understanding, originality and factual boundaries.
+- Specific reference analysis remains BLOCKED pending source.
+
+### PRIVATE record
+`实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_首发双视频差异化策略调整_V0.1.md`
+Blob SHA `94c99001c38f4b85be134ee1bc8d3a8507b3564c`
+PRIVATE branch HEAD `580f191bfde1f3a57550e4c5d8d5301cd6cd8349`.
+
+### PUBLIC note
+`tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-videos-differentiated-strategy.md`
+Blob SHA `7458142282df236ca7411c7649ff650190c56a5c`.
+
+No scripts, prompts, generation, filming, publication, account operation or Project Sources update occurred. Next: user resends exact reference video, then perform detailed breakdown; independently develop one high-interest Wuyi rock tea video.
