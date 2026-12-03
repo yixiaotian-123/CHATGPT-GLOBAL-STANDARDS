@@ -34,6 +34,10 @@
 
 Codex明确报告已发现并加载Skill，实际读取SKILL.md、来源状态索引、采访策划补充中的A/B/C问题层级段落，并检索采访方法V0.2相关段落。正确输出M1–M6、十阶段、产品A/B/C与采访问题层A/B/C区别及方法状态；正确说明Skill安装不等于媒体核验、授权核验、采访、拍摄、剪辑、审批、导出或发布。
 
+## 可移植包
+
+本地已生成`匠心Talk_挑战者系统_jiangxintalk-master_Skill_V0.1_DRAFT.zip`，包含完整Skill目录；压缩包完整性测试`unzip -t`通过，SHA-256：`ad8ff54064d63d564b3689a45b5b4b87c47a68dd732db770bf6c55e2fc39852e`。压缩包保留在本地允许目录，未上传至PUBLIC Task Hub或PRIVATE专业来源仓库。
+
 ## 运行警告与限制
 
 - 出现`hook: SessionStart Failed`；
