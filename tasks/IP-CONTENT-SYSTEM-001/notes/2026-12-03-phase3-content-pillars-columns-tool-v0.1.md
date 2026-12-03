@@ -105,7 +105,7 @@ PRIVATE文件：
 
 Repository：yixiaotian-123/ip-shortvideo-content-system（PRIVATE）
 Branch：feat/ip-research-tools-v0.1-2026-12-03
-本轮最后核验前的研究工具分支HEAD：待本轮最终读取确认。
+本轮最终核验的研究工具分支HEAD：2ab2ef5cf2b19e8d68119d6b526c94264a2c6b15。
 
 | 文件 | 最终Blob SHA | 状态 |
 |---|---|---|
@@ -152,6 +152,17 @@ Branch：feat/ip-research-tools-v0.1-2026-12-03
 - 野马真人出镜内容与全AI知识科普采用两套视觉表现体系；不混用视觉制作标准。
 - 视觉设计中心首轮交付已在独立分支完成，PRIVATE视觉分支R36 HEAD为f74eb4272f2037ee4916fec1a283af1bcd99784a；用户评审待进行，IP专属视觉系统未冻结。
 - PPTX/XLSX便利附件为会话附件，未同步到PRIVATE GitHub；Markdown和SVG源文件为版本化源。
+
+### 7.1 首个真实IP在本轮最终核验时的最新外部状态
+
+本轮未读取或修改首个真实IP详细资料；在准备交接时只核对了独立实战分支HEAD及其新增提交说明，发现R37之后用户已明确纠正选题偏好：
+- 当前不使用铁观音作为茶科普选题；
+- 武夷岩茶为可研究方向，但具体标题仍PROPOSED / NOT_USER_APPROVED；
+- 推荐第一条《岩茶的花香、果香和焙火香，究竟从哪一步来？》；
+- 第二条候选《同样是武夷水仙，为什么不同产区的香气不一样？》；
+- PRIVATE实战分支最新HEAD：215df2eb817adc1a8c6471a9d73b6c429a07b280；
+- PUBLIC阶段摘要：tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wuyi-rock-tea-topic-direction.md。
+该偏好与研究结果只用于接管状态更新，没有导入通用工具文件，也没有改动真实IP分支。
 
 ## 8. 下一阶段优先级
 
