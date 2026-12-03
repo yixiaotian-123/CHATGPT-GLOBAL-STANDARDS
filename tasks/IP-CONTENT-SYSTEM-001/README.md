@@ -239,3 +239,15 @@
 - Sequence: first explain aroma, second explain infusion/taste. Both PROPOSED / NOT FROZEN / NOT SCRIPT APPROVED / NOT GENERATED / NOT PUBLISHED.
 - R30 and R32 previous candidate pairs remain preserved as historical proposals; do not delete or treat them as approved.
 - Project Sources not updated; account not operated; no AI generation or publishing performed.
+
+
+## Latest knowledge-base audit of AI tea topics — R35 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R35.md`
+- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-ai-tea-explainer-knowledge-base-audit.md`
+- PRIVATE audit: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_两条AI科普选题知识库调用审查_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `7c2775befc416b503ab82bffb03779829034e088`.
+- Conclusion: both proposed topics only partially align with the knowledge base; the prior wording that they had definitively been knowledge-base-driven was too broad and has been corrected.
+- First topic `《不加花，茶叶为什么也有花香？》`: retain as stronger candidate; strengthen concrete example, primary supply type, differentiation, account fit and visual fact mapping.
+- Second topic `《同一款茶，为什么换个水温，味道就变了？》`: do not lock yet; strengthen differentiation or replace.
+- Next step: create two concise topic cards with audience/evidence, main supply, 1–3 real differentiation methods, video stakes, opening mechanism, account fit, AI visual fact/metaphor classification and feasibility before scripting.
+- Both remain PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED.
