@@ -14,8 +14,8 @@
 - First real-IP object selected: a tea-themed multi-presenter content account, using an existing account as the candidate publishing vehicle.
 - Account identity, presenter facts, account screenshot observations, user decisions and visual direction are stored only in the PRIVATE repository; this PUBLIC Task Hub intentionally contains no personal profile details.
 - PRIVATE records: account/person dossier `实战验证/首个真实IP_茶主题账号/茶主题账号与核心出镜人物档案_V0.1.md`; latest strategy stage `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md`.
-- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `ea47cc6d8c34da54127cd79044566ffea22a5d64`).
-- Current stage: account/person dossier V0.1 and five content pillars / ten regular columns / one cross-pillar column architecture V0.1 are saved and read-back verified; audience research, positioning freeze, visual system, production and real feedback remain unfinished.
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03` (current HEAD `3ea8156532160638b509312a749a184d9cbf6849`).
+- Current stage: account/person dossier V0.1, five content pillars / ten regular columns / one cross-pillar column architecture V0.1, and first two launch-video proposals V0.1 are saved and read-back verified; audience research, positioning freeze, visual system, script approval, production and real feedback remain unfinished.
 - User decision: establish distinct content value first; design commercial handoff later based on real business goals.
 - User visual direction: warm cinematic, premium, comfortable and healing; detailed visual rules remain PROPOSED / NOT FROZEN.
 - No old works hidden, no account profile changes, no posts published, no Project Sources updates, and no Codex Skill created.
@@ -179,7 +179,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 两条工作线独立推进：通用研究工具07–10已交付，下一项完成11《IP诊断与定位战略报告》，再完成12/13；首个真实IP实战线按R28另行推进18个候选选题与首条内容，不混合两条工作线。
+2. 两条工作线独立推进：通用研究工具07–10已交付，下一项完成11《IP诊断与定位战略报告》，再完成12/13；首个真实IP实战线当前等待用户评审开篇两条视频策划V0.1，认可后先完成第一条脚本与导演方案，再推进第二条，不混合两条工作线。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -197,24 +197,20 @@
 
 ## Latest phase-3 tool stage and handoff pointer — 2026-12-03
 
-- Latest stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-account-benchmarking-tool-v0.1.md
-- Previous phase-3 stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-historical-account-audit-tool-v0.1.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R29.md
-- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R28.md
-- Latest first-real-IP stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-content-pillars-and-columns-v0.1.md
-- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD c3e72cb3e361f457be1d8a4554f867ee6a349b5e.
-- Tool 10 Blob SHA: c7260a31f0b48e015a4dffbeb4ab9dd50ba31e82.
-- PRIVATE detailed first-real-IP archive remains on feat/first-real-ip-tea-account-2026-12-03; do not copy its facts into generic tools.
-- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; neither service-operations nor research-tools feature branch has been merged.
-- Tools 07–10 are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; Project Sources have not been updated.
-
+- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-tool-opening-method-alignment.md
+- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-account-benchmarking-tool-v0.1.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R31.md
+- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R30.md
+- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 3a7be4e95e82632413d5cf020b2989670f780d2f.
+- Tool 10 Blob SHA: 1f5d00c9eed2e3026e402f16353bca3278af4f5d.
+- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; research-tools branch not merged.
+- Tools 07–10 are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; no real competitor account was audited; Project Sources not updated.
 
 ## Latest first-two-video launch proposal — R30 — 2026-12-03
 
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R30.md`
-- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-tea-account-launch-videos-v0.1.md`
-- PRIVATE detailed stage: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_账号开篇前两条视频策划_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `3ea8156532160638b509312a749a184d9cbf6849`.
-- Proposed sequence: video 1 `《一杯茶，只有茶叶吗？》` establishes the account content world; video 2 `《同一泡茶，换三只杯子，喝起来会一样吗？》` demonstrates concrete tea-and-teaware experience, conditional on actual tea sample and cups.
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R30.md
+- PUBLIC stage summary: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-tea-account-launch-videos-v0.1.md
+- PRIVATE detailed stage: 实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_账号开篇前两条视频策划_V0.1.md on feat/first-real-ip-tea-account-2026-12-03, HEAD 3ea8156532160638b509312a749a184d9cbf6849.
+- Proposed sequence: 《一杯茶，只有茶叶吗？》建立账号内容世界；《同一泡茶，换三只杯子，喝起来会一样吗？》展示具体专业体验。
 - Status: PROPOSED / NOT FROZEN / NOT SCRIPT-APPROVED / NOT SHOT / NOT PUBLISHED.
-- Next: user review; if accepted, create the first video script/director plan before developing the second.
-- No account changes, old-content hiding, publishing, paid promotion, Project Sources update, PRIVATE main merge or Codex Skill creation.
+- Next: user review; if accepted, create first video script/director plan before the second.
