@@ -71,7 +71,7 @@ PRIVATE仓库：`yixiaotian-123/jiangxintalk-grok-knowledge`
 
 ## 6. 归档分支状态
 
-Task Hub归档分支`feat/jt-system-challenger-film-mode-2026-12-03`相对main当前ahead 11 / behind 2，处于DIVERGED；本轮仅在该Task专属分支追加记录，不合并、不rebase、不改写main。
+Task Hub归档分支`feat/jt-system-challenger-film-mode-2026-12-03`相对main处于DIVERGED；本轮仅在该Task专属分支追加记录，不合并、不rebase、不改写main。具体ahead/behind计数以最终分支比较为准。
 
 ## 7. 下一步
 
