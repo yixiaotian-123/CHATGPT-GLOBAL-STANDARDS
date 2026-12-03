@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_12_READBACK_VERIFIED / TOOL12_NOT_REAL_IP_VALIDATED / NEXT_GENERIC_TOOL13 / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / R40_VISUAL_AUDIT_READBACK_VERIFIED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_12_13_READBACK_VERIFIED / TOOL13_PROPOSED_NOT_FROZEN_NOT_REAL_IP_VALIDATED / NEXT_AUTHORIZED_REAL_IP_VALIDATION / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / R40_VISUAL_AUDIT_READBACK_VERIFIED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -179,7 +179,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 三条工作线独立推进：通用研究工具07–12已交付，下一项完成13《长期选题库与评估表》；首个真实IP实战线用户已明确不希望以铁观音作为当前选题，武夷岩茶方向已研究但具体标题待确认，认可后先完成第一条完整选题卡、脚本与AI视觉方案；视觉设计中心首轮交付及V0.3视觉简报等待用户评审。三条工作线不混合。
+2. 三条工作线独立推进：通用研究工具07–13已交付，下一步进入授权的真实IP实战验证，不再为数量扩展通用模板；首个真实IP实战线用户已明确不希望以铁观音作为当前选题，武夷岩茶方向已研究但具体标题待确认；视觉设计中心首轮交付及V0.3视觉简报等待用户评审。三条工作线不混合。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -197,18 +197,15 @@
 
 ## Latest phase-3 tool stage and handoff pointer — 2026-12-03
 
-- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-content-pillars-columns-tool-v0.1.md
-- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-ip-diagnosis-positioning-tool-v0.1.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
-- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R38.md
-- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 2ab2ef5cf2b19e8d68119d6b526c94264a2c6b15.
-- Tool 12 Blob SHA: 52f1aa5bc8de9d8a7385f210325a95cb1ab3b5c4.
-- Tool 12 status: PROPOSED / NOT_FROZEN / NOT_REAL_IP_VALIDATED; no real IP content-pillar or column plan was created in this turn.
-- Tools 07–12 are written and read-back/Blob SHA verified on the PRIVATE research-tools branch; not merged to PRIVATE main.
-- Local method baseline and source coverage register were read via Mac Remote; their SHA-256 values are recorded in the tool 12 source ledger.
-- PUBLIC R41 handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md.
+- Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-long-term-topic-library-tool-v0.1.md
+- Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-content-pillars-columns-tool-v0.1.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R42.md
+- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
+- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 8bc76507cf7e58137466e6782e646c9a68eee535.
+- Tool 13 Blob SHA: 00c096bf128288fa7676812cc9154cbf65ca32c7.
+- Tools 07–13 are written and read-back/Blob SHA verified on the PRIVATE research-tools branch; not merged to PRIVATE main.
+- Tool 13 status: PROPOSED / NOT_FROZEN / NOT_REAL_IP_VALIDATED; no real IP topic library was created or approved in this turn.
 - PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; Project Sources not updated.
-- Next generic tool: 13《长期选题库与评估表 V0.1》.
 
 ## Latest first-two-video launch proposal — R30 — 2026-12-03
 
