@@ -255,7 +255,7 @@
 
 ## Latest visual design center stage and R36 handoff pointer — 2026-12-03
 
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R36.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R37.md
 - Latest visual design center stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-design-center-first-round-delivery-v0.1.md
 - PRIVATE visual design branch: feat/ip-visual-assets-center-v0.1-2026-12-03
 - PRIVATE visual design branch HEAD: f74eb4272f2037ee4916fec1a283af1bcd99784a
@@ -263,3 +263,16 @@
 - PPTX/XLSX binary convenience attachments are not stored in PRIVATE; Markdown templates and SVG source files are the versioned source of truth.
 - First real IP remains a tea-themed multi-presenter account. Live-action and fully AI-generated knowledge explainers use separate visual systems under one account-level identity. No account-specific visual identity has been frozen.
 - User review pending; no account changes, posting, paid promotion, or Project Sources update.
+
+
+## Latest AI tea knowledge explainer topic cards V0.2 — R37 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R37.md`
+- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-ai-tea-topic-cards-v0.2.md`
+- PRIVATE detailed cards: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_首批两条AI茶科普选题卡与组合评估_V0.2.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `f5d9d1f01fae4447007f1923de591187ea2dd8ca`.
+- First candidate: `《同样的铁观音鲜叶，为什么能做出三种香气？》`, grounded in a 2025 Food Chemistry study of three Tieguanyin aroma types produced from the same fresh leaves under different processing parameters.
+- Second candidate: `《绿茶要杀青，白茶为什么不杀青？》`, grounded in typical processing definitions and current GB/T 30766-2014 status.
+- The former water-temperature topic is retained for a later pool, not deleted; a credible comparison requires defined samples and real test/observation.
+- Both cards were derived using knowledge units 01, 02, 13, 03, 14, 05, 07 and the method-fusion rules; both remain PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED.
+- Next: user review; if approved, script and design AI visual production for the first candidate before proceeding to the second.
+- PRIVATE real-IP branch HEAD: `18162c0b5e7d166305c84d42dff45298933171f5`; PRIVATE main unchanged.
