@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PROFILE_V0.1_READBACK_VERIFIED / CONTENT_PILLARS_AND_COLUMNS_V0.1_DRAFT / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / ACTIVE_CHAT_PER_TURN_ARCHIVE_POLICY_ACTIVE / BACKGROUND_CHAT_LISTENER_NOT_IMPLEMENTED / PROJECT_SOURCES_AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_READBACK_VERIFIED / FIRST_REAL_IP_SELECTED_TEA_MULTI_PRESENTER_ACCOUNT / PROFILE_V0.1_READBACK_VERIFIED / CONTENT_PILLARS_AND_COLUMNS_V0.1_DRAFT / POSITIONING_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / ACTIVE_CHAT_PER_TURN_ARCHIVE_POLICY_ACTIVE / BACKGROUND_CHAT_LISTENER_NOT_IMPLEMENTED / PROJECT_SOURCES_AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -179,7 +179,7 @@
 ## Next actions
 
 1. 以PRIVATE仓库 `ip-shortvideo-content-system` 为详细知识资产主仓库；当前main HEAD为 `93db266cf179e231dd0bf4beed900621db0119a2`。
-2. 当前实战优先：基于五大支柱和首批六个栏目建立18个候选选题，筛选8—10条进入制作，并确定第一条内容；同时按独立通用工具分支继续推进工具10–13，不混合两条工作线。
+2. 两条工作线独立推进：通用研究工具07–10已交付，下一项完成11《IP诊断与定位战略报告》，再完成12/13；首个真实IP实战线按R28另行推进18个候选选题与首条内容，不混合两条工作线。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
 
@@ -197,40 +197,13 @@
 
 ## Latest phase-3 tool stage and handoff pointer — 2026-12-03
 
-- Latest stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-historical-account-audit-tool-v0.1.md
-- Previous phase-3 stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-customer-interview-feedback-tool-v0.1.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R27.md
-- Latest first-real-IP intake note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-tea-account-intake.md
-- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD b35128cc9b9989d3a44df04bf4db2b1c8956e0a7.
-- PRIVATE detailed profile remains on feat/first-real-ip-tea-account-2026-12-03; it is not merged into the generic research-tools branch.
-- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; the research-tools branch has not been merged.
-
-## Phase 3 tools — 2026-12-03
-
-- 07《目标受众与真实客户研究表 V0.1》：PRIVATE research-tools branch, Blob SHA a186a65b4e9ce397f5f22926ab93a98c2efc95a7.
-- 08《客户访谈与反馈分析表 V0.1》：PRIVATE research-tools branch, Blob SHA bae7f1e55f7853eac26bcb12266be7cede68a9c2.
-- 09《历史账号运营审计表 V0.1》：PRIVATE research-tools branch, Blob SHA 2e7d36adfe4b869ef7f5a6c8acd0ae13206712a3.
-- Research-tools branch HEAD: b35128cc9b9989d3a44df04bf4db2b1c8956e0a7.
-- All three tools are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; none is merged to PRIVATE main or deployed to Project Sources.
-- R27 handoff and the latest stage note preserve the exact branch and read-back evidence.
-
-
-## Latest active-chat archive and first-real-IP stage — R28 — 2026-12-03
-
-- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R28.md`
-- Latest user sync correction note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-active-chat-per-turn-archive-correction.md`
-- Latest public strategy stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-content-pillars-and-columns-v0.1.md`
-- Latest PRIVATE detailed stage: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_内容支柱与栏目架构_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, branch HEAD `ea47cc6d8c34da54127cd79044566ffea22a5d64`.
-- Active-chat rule: every substantive turn in this Task should be proactively archived before the assistant's final response, without a manual sync request; casual acknowledgements are excluded. This is not a background listener for all ChatGPT chats.
-- PUBLIC Task Hub stores non-sensitive summaries; detailed IP facts and production assets remain in PRIVATE.
-- GitHub ↔ Project Sources automatic sync remains NOT IMPLEMENTED; Mac AUTO-MIRROR was not checked in this turn.
-
-
-## Latest first-two-video launch proposal — 2026-12-03
-
-- PUBLIC summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-tea-account-launch-videos-v0.1.md`
-- PRIVATE detailed stage: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_账号开篇前两条视频策划_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`.
-- PRIVATE branch HEAD after stage record, README and status updates: `3ea8156532160638b509312a749a184d9cbf6849`.
-- Proposed sequence: video 1 `《一杯茶，只有茶叶吗？》` establishes the account's content world; video 2 `《同一泡茶，换三只杯子，喝起来会一样吗？》` demonstrates concrete tea-and-teaware value, conditional on actual sample/cup availability.
-- State: PROPOSED / NOT FROZEN / NOT SCRIPT-APPROVED / NOT SHOT / NOT PUBLISHED.
-- Next: user review; then script and direct video 1 first, video 2 second. No account operations or publishing.
+- Latest stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-competitor-account-benchmarking-tool-v0.1.md
+- Previous phase-3 stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-historical-account-audit-tool-v0.1.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R29.md
+- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R28.md
+- Latest first-real-IP stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-real-ip-content-pillars-and-columns-v0.1.md
+- PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD c3e72cb3e361f457be1d8a4554f867ee6a349b5e.
+- Tool 10 Blob SHA: c7260a31f0b48e015a4dffbeb4ab9dd50ba31e82.
+- PRIVATE detailed first-real-IP archive remains on feat/first-real-ip-tea-account-2026-12-03; do not copy its facts into generic tools.
+- PRIVATE main remains unchanged at 93db266cf179e231dd0bf4beed900621db0119a2; neither service-operations nor research-tools feature branch has been merged.
+- Tools 07–10 are PROPOSED / NOT_FROZEN / NOT_REAL_ACCOUNT_VALIDATED; Project Sources have not been updated.
