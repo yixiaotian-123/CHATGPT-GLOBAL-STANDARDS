@@ -4,10 +4,10 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / UNIQUE_CONTENTS_419 / KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SEMANTIC_REVIEW_173_CURRENT_50_PRIOR_196_PENDING / P1_CORE_222_OF_222_EVIDENCE_COMPLETE / CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / PROJECT_SOURCES_SYNCED_7_OF_7_EXACT_READBACK / TASK_RECORDS_MIRRORED_18_OF_18_EXACT_READBACK / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
+- **Status:** `SOURCE_REHASH_VERIFIED_674_OF_674 / KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / P1_CORE_222_OF_222_EVIDENCE_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_DRAFT_ON_PRIVATE_FEATURE_BRANCH / FIRST_BATCH_6_TEMPLATES_READBACK_VERIFIED / NOT_MERGED_MAIN / NOT_REAL_CLIENT_VALIDATED / FIRST_REAL_IP_PENDING / SKILL_NOT_CREATED / AUTO_SYNC_NOT_IMPLEMENTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
-- **Last verified:** 2026-12-02
+- **Last verified:** 2026-12-03
 
 ## Latest knowledge-base batch — 2026-12-02
 
@@ -171,3 +171,14 @@
 2. 下一步等待用户指定首个真实IP，执行一次定位—内容支柱—选题—脚本—导演交付—真实反馈端到端验证。
 3. 仅当真实任务暴露明确知识缺口时，定向补读196份非P1_CORE来源。
 4. 验证真实工作流后，再决定是否将稳定流程固化为Codex Skill；不宣称后台自动同步。
+
+
+## Latest service-operations stage — 2026-12-03
+
+- Latest stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-professional-ip-service-operations-v0.1.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R24.md
+- Current priority: 完善专业IP服务作业体系和客户调查/交付工具；随后由用户指定首个真实IP开展端到端验证。
+- PRIVATE main remains 93db266cf179e231dd0bf4beed900621db0119a2.
+- New service operations and six first-batch tools exist only on PRIVATE feature branch feat/ip-service-ops-v0.1-2026-12-03; branch head 47a94c3d0bcee26745783588f97b43ffcad220bc.
+- V0.1 is PROPOSED / NOT_FROZEN / NOT_REAL_CLIENT_VALIDATED. It has not been merged to main and has not been deployed to Project Sources.
+- Existing Project Sources 04/05/06 and all original source materials remain unchanged.
