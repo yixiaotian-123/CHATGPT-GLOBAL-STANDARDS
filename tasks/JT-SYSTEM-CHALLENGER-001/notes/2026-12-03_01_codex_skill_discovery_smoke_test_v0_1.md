@@ -19,7 +19,7 @@
 - Skill：`jiangxintalk-master`
 - 架构：一个Master Skill协调M1–M6；不是六个独立Bot。
 - 参考资料：P0系统规范、P1专业方法、Project Instructions副本、Gemini知识包导航稿、来源状态索引。
-- 当前Skill包Manifest共29项，包含文件SHA-256。
+- 当前Skill包Manifest共28项，包含文件SHA-256。00 V0.2-R1（175行）和02 V0.2-R1（413行）已与当前Project Sources逐字比较，文本完全一致；02 R1初始截断副本已替换为完整413行版本。macOS AppleDouble元数据副本已从Skill包中排除。
 - 静态校验脚本执行：PASS。
 - 当前Codex安装范围为知识仓库项目级；尚未安装到用户全局目录`~/.agents/skills`。
 
