@@ -407,7 +407,7 @@
 
 - Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R49.md`
 - PUBLIC stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-three-video-script-package-v0.1.md` (Blob `b369868319cde03d8d3b3ea579b3b254016a9400`).
-- PRIVATE detailed package: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_首批三条视频完整策划与脚本_V0.1.md` (Blob `e3f052184da11dd04392e6ff03f38de16e870470`) on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `60a9311339c41f202bb3dae85d46b6d9320b115a`.
+- PRIVATE detailed package: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_首批三条视频完整策划与脚本_V0.1.md` (Blob `e3f052184da11dd04392e6ff03f38de16e870470`) on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `b744f12716ce65903081e4397152301b454f4b8b`.
 - User-selected topics: six tea categories' drinking profiles; clay-to-Song Five Great Kilns; same tea in different cup shapes.
 - Recommended formats: first two fully AI knowledge/craft visualizations; third 野马 live-action with warm cinematic visual direction.
 - Scripts are V0.1 proposals, not frozen or line-approved. No generation, filming, publishing, account operation or real feedback yet.
