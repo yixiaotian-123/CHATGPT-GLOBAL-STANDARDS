@@ -200,7 +200,7 @@
 - Latest phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-long-term-topic-library-tool-v0.1.md
 - Latest real-IP readiness note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-tool13-first-real-ip-readiness-check.md
 - Previous phase-3 tool stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-phase3-content-pillars-columns-tool-v0.1.md
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R42.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R43.md
 - Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R41.md
 - PRIVATE research-tools branch: feat/ip-research-tools-v0.1-2026-12-03, HEAD 8bc76507cf7e58137466e6782e646c9a68eee535.
 - Tool 13 Blob SHA: 00c096bf128288fa7676812cc9154cbf65ca32c7.
@@ -307,3 +307,16 @@
 - Existing first-round delivery (five governance documents, seven visual templates, ten neutral editable SVG components) was re-read and audited. Templates and SVG remain PROPOSED / READY_FOR_TRIAL / NOT_REAL_CLIENT_VALIDATED.
 - PPTX/XLSX convenience binaries remain not stored in PRIVATE; Markdown/SVG are versioned sources. SVG rendering and real-client production validation remain pending.
 - Account-specific visual system remains NOT FROZEN. Project Sources not updated; PRIVATE main unchanged; no account operation, generation, publication or ad spend.
+
+
+## Latest reference AI explainer review and revised first-two-topic direction — R43 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R43.md`
+- PUBLIC stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-reference-ai-explainer-and-two-topic-direction.md`
+- PRIVATE detailed record: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_参考AI科普片机制复核与首批双题方向_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, Blob SHA `9004d64ae245848221c276e090cf018a21597f7b`.
+- User says not to make both first videos about rock tea: one rock-tea topic, one different topic; priority is one film in the style of the uploaded fully-AI explainer.
+- Reference `stodownload (3).mp4` was visually reviewed: 60.375 sec, 480×1040, 24fps; central tea-leaf object, curiosity-led title, simple diagrams, progressive transformations, final comparison. Full audio transcript not completed.
+- First candidate: `《大红袍母树停采20年了，今天我们喝的大红袍从哪里来？》`. China National Museum reports six mother trees and the 2006 protection/stop-harvest decision; Xinhua reported asexual propagation succeeded in the early 1980s. Distinguish mother-tree tea from current commercial products.
+- Second different-topic candidate: `《一只黑色茶盏，为什么能烧出“兔毫”？》`, on Jian ware and glaze firing.
+- Both are PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED. First candidate recommended for production first; no virality guarantee.
+- No account operation, publication, Project Sources update or automatic sync.
