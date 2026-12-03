@@ -13,10 +13,10 @@
 
 - User confirmed Wild Horse will have a fully independent personal-IP account in the future; influence areas include directing, tea, objects and aesthetics.
 - The current existing account remains a tea-themed multi-presenter account / tea account IP, not Wild Horse's personal account. Keep account IP and person IP separate.
-- Personal profile V1.1 is stored only in the PRIVATE repository: `实战验证/首个真实IP_茶主题账号/野马个人IP人物研究档案_V1.1.md`.
+- Personal profile V1.1 is stored only in the PRIVATE repository: `实战验证/野马个人IP/野马个人IP人物研究档案_V1.1.md`.
 - Profile ID: `WY-PERSONAL-IP-001`; state: WORKING PROFILE / POSITIONING PROPOSED / NOT FROZEN.
-- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03`; current HEAD after indexing: `3b9fc1316a34672f49416293ef6f1435c4ff66aa`.
-- Profile commit: `d99a2bdf5bfd192764ec7522810af1c508ec280c`; Blob: `169fc67af2c36e969d3b53dcdcba47c85791c4a1`.
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03`; current HEAD after indexing: `5f43b6f85b1005d1b37deeaaa3c8a09bed74cb58`.
+- Profile commit: `23f25fb0e1b873d4c90e1a94bcc825c510f85348`; Blob: `07cedac249eb92c7b1cd9a038fffb8e03f0b639c`.
 - The original interview transcript was reopened from current Project files. Existing answers about personal expression, values, interests and audience were reused; no repeated interview required.
 - Production forms, columns, shooting methods and schedules are to be designed by the content team; actual calendar availability remains a project scheduling matter.
 - Proposed personal-IP positioning: director-rooted creator exploring tea, objects, spaces and living aesthetics; four proposed pillars: director's eye, tea and objects, making life more beautiful, continuous exploration and growth. These are not frozen.
