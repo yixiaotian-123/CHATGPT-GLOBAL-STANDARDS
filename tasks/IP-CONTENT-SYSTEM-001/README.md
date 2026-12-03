@@ -4,7 +4,7 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / SERVICE_OPERATING_SYSTEM_V0.1_ON_PRIVATE_FEATURE_BRANCH / PHASE3_TOOLS_07_08_09_10_11_12_13_READBACK_VERIFIED / TOOL13_PROPOSED_NOT_FROZEN_NOT_REAL_IP_VALIDATED / NEXT_AUTHORIZED_REAL_IP_VALIDATION / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / TWO_AI_TEA_EXPLAINERS_PROPOSED_NOT_FROZEN / WILD_HORSE_LIVE_ACTION_AND_AI_EXPLAINERS_SEPARATE_VISUAL_LANES / VISUAL_DESIGN_CENTER_FIRST_ROUND_V0.1_READBACK_VERIFIED / R39_VISUAL_BRIEF_V0.3_UPDATED / R40_VISUAL_AUDIT_READBACK_VERIFIED / SEVEN_VISUAL_TEMPLATES / TEN_EDITABLE_SVG_COMPONENTS / USER_REVIEW_PENDING / IP_SPECIFIC_VISUAL_NOT_FROZEN / NOT_PUBLISHED_OR_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / FIRST_REAL_IP_TEA_MULTI_PRESENTER_ACCOUNT / USER_REJECTED_DAHONGPAO_MOTHERTREE_AND_JIANZHAN_RABBIT_HAIR / ROCK_TEA_BLIND_TASTING_CHALLENGE_PROPOSED_NOT_SAMPLE_VERIFIED / AI_BLACK_TEA_CREAM_EXPLAINER_PROPOSED_NOT_APPROVED / REFERENCE_VIDEO_VISUAL_MECHANISM_REVIEWED / NOT_SCRIPTED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
@@ -360,3 +360,16 @@
 - Local preview assets remain on Mac and are not synced to PRIVATE.
 - Real-client validation, seven-template end-to-end trial, platform UI safe-area, font substitution, account-specific visual system and Project Sources update remain pending.
 - R43 topic candidates remain unapproved; no account operation, AI generation, publication or ad spend.
+
+
+## Latest first-two-video reassessment — R46 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R46.md`
+- Public stage note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-videos-reassessed-after-user-rejection.md` (Blob `3d5333da5c20b3b1c04fa151804657d0bc84a607`).
+- PRIVATE detailed note: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_首发双题重新评估与参考片形式匹配_V0.1.md` (Blob `8595251d512e890485922287409091278dec6117`) on `feat/first-real-ip-tea-account-2026-12-03`, branch HEAD `9f34e04cc194af43192387a485770ef7c420222a`.
+- User rejected the prior Dahongpao mother-tree and Jian ware rabbit-hair topics; both are withdrawn from active recommendations and retained as historical notes.
+- New first candidate: `《牛栏坑肉桂，真的一口就能喝出来吗？》`, a real blind-tasting challenge led by 野马. Requires three or more comparable, source-verifiable samples, independent coding and controlled brewing; no fabricated results.
+- New second candidate: `《红茶放凉后，为什么会变浑？再加热又为什么变清？》`, a fully AI-generated explainer about black-tea cream formation during cooling; supported by 2005, 2024 and 2025 studies.
+- Both remain PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED. No virality guarantee.
+- Knowledge modules applied: 02, 13, 14, 05 and quality standard 06. Exact reference video re-read; full audio transcript remains NOT_DONE.
+- Next critical dependency: confirm whether three comparable and verifiably sourced rock-tea samples can be obtained for the blind-tasting concept. If not, replace it rather than simulating evidence.
