@@ -435,3 +435,14 @@
 - PUBLIC stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-center-template-v0.2-upgrade.md (Blob c0b6998e13bbb6b4924b5bf5892683e53871eb6d).
 - R50 three-video script package remains a separate workstream and supersedes R46 topic candidates for the first-three-video plan. The old visual brief V0.5 was not silently rewritten; a new visual intake should follow user approval of the script/visual scope.
 - No account operation, AI generation, filming, editing, publication or Project Sources update occurred.
+
+
+## Latest second-video revision — Five Great Kilns V0.2 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R52.md` (Blob `78f783562384b4d79143f80a25b91dbb3756be63`).
+- PUBLIC note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-second-video-five-great-kilns-v0.2.md` (Blob `811591dd5d9d137042ec2e4978c2209ffb707c87`).
+- PRIVATE detailed file: `实战验证/首个真实IP_茶主题账号/内容生产/2026-12-03_第二条五大名窑内容策划与脚本_V0.2.md` (Blob `0e3f297f37eed55b4558be11e5d218bdede820d7`).
+- PRIVATE real-IP branch: `feat/first-real-ip-tea-account-2026-12-03`; HEAD `28fce09252aaf9e9e8198a306faed81ed431f785`.
+- User requested the second video be shorter, name the Five Great Kilns within the first 3–5 sentences, use “五大名窑” in the title, explain the causes of ceramic differences, and identify 官窑/哥窑 as types of porcelain.
+- New title: `《五大名窑：同样是烧瓷，为什么烧出来各不相同？》`. Opening names 汝、官、哥、钧、定; explanation uses 胎土、釉料、窑火、冷却收缩; each kiln is “what kind of porcelain + one key feature”.
+- Script V0.2 is PROPOSED / NOT_FROZEN / NOT_USER_APPROVED. Historical/technical facts still need museum/ceramics-specialist verification. No AI generation, filming, editing, publishing or real audience feedback.
