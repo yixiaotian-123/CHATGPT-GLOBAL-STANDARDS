@@ -19,7 +19,7 @@
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
 | AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
-- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | ACTIVE; P1_CORE_222_OF_222_EVIDENCE_COMPLETE; REVIEW_173_CURRENT_50_PRIOR_196_PENDING; KNOWLEDGE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE; SOURCE_MAP_V1.0.4; PRIVATE main HEAD 93db266cf179e231dd0bf4beed900621db0119a2; latest handoff R23: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-02_R23.md; latest audit: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-02-knowledge-quality-audit-v1.md; first real IP pending; Codex Skill not created; automatic Project Sources sync not implemented.
+- IP-CONTENT-SYSTEM-001 | 个人IP与企业IP短视频内容中枢 | ACTIVE; KNOWLEDGE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE; SERVICE_OPERATING_SYSTEM_V0.1_DRAFT_ON_PRIVATE_FEATURE_BRANCH; FIRST_BATCH_6_TOOLS_READBACK_VERIFIED; NOT_MERGED_MAIN; NOT_REAL_CLIENT_VALIDATED; PRIVATE main HEAD 93db266cf179e231dd0bf4beed900621db0119a2; PRIVATE feature branch feat/ip-service-ops-v0.1-2026-12-03 HEAD 47a94c3d0bcee26745783588f97b43ffcad220bc; latest handoff R24: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R24.md; latest stage: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-professional-ip-service-operations-v0.1.md; first real IP pending; Codex Skill not created; Project Sources not updated; automatic sync not implemented.
 Unregistered candidates: DOUYIN-AUTO-001 and GPT-CODEX-WORKBENCH-001 (PROVISIONAL_CONTEXT_ONLY).
 
 Unassigned project row: 匠心Talk｜Bot与n8n团队建设与能力升级 appears in PROJECT_REGISTRY without Task ID.
