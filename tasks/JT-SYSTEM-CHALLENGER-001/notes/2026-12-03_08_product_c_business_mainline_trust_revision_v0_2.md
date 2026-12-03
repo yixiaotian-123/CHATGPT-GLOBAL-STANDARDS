@@ -41,6 +41,8 @@
 
 ## 4. B系统候选文件已创建
 
+专项方法编号：`JT-C-PERSONAL-TRUST-001`。
+
 PRIVATE仓库：`yixiaotian-123/jiangxintalk-grok-knowledge`  
 分支：`feat/jt-system-challenger-film-mode-2026-12-03`  
 与建设基线比较：`ahead 24 / behind 0`，未合并main。
