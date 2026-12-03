@@ -226,3 +226,16 @@
 - New launch candidates (PROPOSED / NOT FROZEN): `《六大茶类不是六种植物？一片鲜叶如何走出六条工艺路线》`; then `《绿茶为什么要杀青，白茶为什么不杀青？》`.
 - R30 proposal `《一杯茶，只有茶叶吗？》` + `《同一泡茶，换三只杯子，喝起来会一样吗？》` is preserved as historical record; it is no longer the preferred first-choice sequence pending user review.
 - No script, storyboard, shoot, publishing, account change, Project Sources update, PRIVATE main merge or Codex Skill creation.
+
+
+## Latest AI tea explainer pair proposal — R33 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R33.md`
+- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-ai-tea-explainer-videos-proposal.md`
+- PRIVATE detailed proposal: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_参考视频后续两条AI知识科普视频策划_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `93bd2f50a142808777a77bef7fa1a1e01ced9d65`.
+- User clarified separate visual routes: Wild Horse on-camera videos use warm cinematic live-action; AI knowledge explainers can be fully AI-generated and use an independent visual system.
+- First proposed AI explainer: `《不加花，茶叶为什么也有花香？》` — natural tea aroma formation/release.
+- Second proposed AI explainer: `《同一款茶，为什么换个水温，味道就变了？》` — temperature, extraction and sensory profile.
+- Sequence: first explain aroma, second explain infusion/taste. Both PROPOSED / NOT FROZEN / NOT SCRIPT APPROVED / NOT GENERATED / NOT PUBLISHED.
+- R30 and R32 previous candidate pairs remain preserved as historical proposals; do not delete or treat them as approved.
+- Project Sources not updated; account not operated; no AI generation or publishing performed.
