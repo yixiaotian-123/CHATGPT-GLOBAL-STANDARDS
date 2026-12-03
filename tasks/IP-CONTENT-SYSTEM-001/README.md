@@ -412,3 +412,13 @@
 - Recommended formats: first two fully AI knowledge/craft visualizations; third 野马 live-action with warm cinematic visual direction.
 - Scripts are V0.1 proposals, not frozen or line-approved. No generation, filming, publishing, account operation or real feedback yet.
 - The earlier R46 blind-tasting and black-tea-cream proposals are superseded for the current first-three-video package; historical notes remain preserved.
+
+
+## Latest detailed three-video script package — R50 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R50.md`
+- Detailed PUBLIC note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-three-video-script-package-v0.1-detailed.md` (Blob `25a319d8c1dd7dd359e938dc6034d866cb5de348`).
+- PRIVATE detailed file: `实战验证/首个真实IP_茶主题账号/内容生产/2026-12-03_首发三条视频完整内容策划与脚本_V0.1.md` (Blob `9d90b11fc17e86a894ad9f6896d1cacde034feb4`) on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `b744f12716ce65903081e4397152301b454f4b8b`.
+- Three selected directions: six tea categories and mouthfeel (fully AI); Song Five Great Kilns (fully AI); same tea in three cup shapes (野马 live-action comparison).
+- V0.1 scripts and production guidance delivered, not frozen or user-approved. No AI generation, filming, editing, publishing, account operation or real feedback yet.
+- Fact boundaries and actual knowledge-base method-to-decision mapping are in the detailed note. R46 candidates remain historical/superseded for this first-three-video package.
