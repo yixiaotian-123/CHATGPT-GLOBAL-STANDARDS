@@ -224,3 +224,13 @@
 - Active-chat rule: every substantive turn in this Task should be proactively archived before the assistant's final response, without a manual sync request; casual acknowledgements are excluded. This is not a background listener for all ChatGPT chats.
 - PUBLIC Task Hub stores non-sensitive summaries; detailed IP facts and production assets remain in PRIVATE.
 - GitHub ↔ Project Sources automatic sync remains NOT IMPLEMENTED; Mac AUTO-MIRROR was not checked in this turn.
+
+
+## Latest first-two-video launch proposal — 2026-12-03
+
+- PUBLIC summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-first-two-tea-account-launch-videos-v0.1.md`
+- PRIVATE detailed stage: `实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-03_账号开篇前两条视频策划_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`.
+- PRIVATE branch HEAD after stage record, README and status updates: `3ea8156532160638b509312a749a184d9cbf6849`.
+- Proposed sequence: video 1 `《一杯茶，只有茶叶吗？》` establishes the account's content world; video 2 `《同一泡茶，换三只杯子，喝起来会一样吗？》` demonstrates concrete tea-and-teaware value, conditional on actual sample/cup availability.
+- State: PROPOSED / NOT FROZEN / NOT SCRIPT-APPROVED / NOT SHOT / NOT PUBLISHED.
+- Next: user review; then script and direct video 1 first, video 2 second. No account operations or publishing.
