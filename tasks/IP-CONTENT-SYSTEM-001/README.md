@@ -214,3 +214,15 @@
 - Proposed sequence: 《一杯茶，只有茶叶吗？》建立账号内容世界；《同一泡茶，换三只杯子，喝起来会一样吗？》展示具体专业体验。
 - Status: PROPOSED / NOT FROZEN / NOT SCRIPT-APPROVED / NOT SHOT / NOT PUBLISHED.
 - Next: user review; if accepted, create first video script/director plan before the second.
+
+
+## Latest tea reference-video teardown — R32 — 2026-12-03
+
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R32.md`
+- PUBLIC stage summary: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-tea-six-categories-reference-video-teardown.md`
+- PRIVATE detailed report: `实战验证/首个真实IP_茶主题账号/参考作品拉片/2026-12-03_六大茶类科普视频拉片与账号适配分析_V0.1.md` on `feat/first-real-ip-tea-account-2026-12-03`, HEAD `3e19ccb6f7103f42c0bd80717dd4818a50db4f3f`.
+- Conclusion: knowledge-visualization explainer videos are highly suitable as one recurring content type for the tea multi-presenter account. Transfer the mechanism (one stable object → process changes → visible transformation → result → conceptual summary); do not copy the source video's exact wording, title, visuals or packaging.
+- Fact review against current GB/T 30766-2014 found several oversimplifications that must be corrected before scriptwriting.
+- New launch candidates (PROPOSED / NOT FROZEN): `《六大茶类不是六种植物？一片鲜叶如何走出六条工艺路线》`; then `《绿茶为什么要杀青，白茶为什么不杀青？》`.
+- R30 proposal `《一杯茶，只有茶叶吗？》` + `《同一泡茶，换三只杯子，喝起来会一样吗？》` is preserved as historical record; it is no longer the preferred first-choice sequence pending user review.
+- No script, storyboard, shoot, publishing, account change, Project Sources update, PRIVATE main merge or Codex Skill creation.
