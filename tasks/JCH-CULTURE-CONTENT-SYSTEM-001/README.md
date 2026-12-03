@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05_AUDIT_COMPLETE / FIX05_DESIGN_PROPOSED / WAITING_USER_DECISION / NO_CODE_CHANGES / NO_DATABASE_ACCESS / SOURCE_UNCOMMITTED_NOT_PUSHED / HTTPS_PROXY_DEPLOYMENT_BLOCKED / BROWSER_E2E_PENDING / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_IMPLEMENTED_LOCAL / FIX05A_TESTS_PASS / WAITING_USER_ACCEPTANCE / NOT_COMMITTED / NOT_SYNCED_TO_PRIVATE / NO_PRODUCTION_DB_ACCESS / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-03
 
 ## 最终目标
@@ -32,16 +32,16 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
 - **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04均已用户接受。Fix-04完整npm test 22/22、定向领域19/19、HTTP 4/4、并发6/6、语法3/3、diff check均PASS。Fix-05已完成数据库迁移与成片—导演冻结版本关联审计，设计提案等待用户批准，尚未实施。
+- **MVP Alpha 0.1：** Fix-01至Fix-04均已用户接受。Fix-05A已在Mac本地实现数据库版本迁移执行器，定向迁移测试10/10、完整npm test 32/32 PASS；等待用户验收。当前MIGRATIONS注册表为空，仍为V2基线，尚未实施V2→V3成片关联迁移。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
 
 - PRIVATE仓库：https://github.com/yixiaotian-123/jiangcang-heritage-content-system
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
-- Mac本地三个未提交源码文件：app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs；未暂存、未提交、未推送。
+- Mac本地六个未提交文件：app/src/db.mjs、app/src/migrations.mjs、app/test/migrations.test.mjs（Fix-05A本轮成果），以及app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs（Fix-01至Fix-04历史成果）；均未暂存、未提交、未推送。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- 正式SQLite未访问；4310旧服务未重启；未部署。
+- 正式SQLite/WAL/SHM未访问；4310 PID 55688未重启；未部署。Mac本地HEAD 475bbfc17e958473f1a611a40a16112a07252436，PRIVATE远端分支HEAD a525b135b3ddd5685a2cd8206947fd40a7768185；Mac HTTPS fetch阻塞，未同步PRIVATE R14文档提交，源码未提交/推送。
 
 ## 关键交接文件
 
@@ -65,15 +65,20 @@
 - **Task Hub Fix-05状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-03-mvp-alpha-fix05-migration-and-version-binding-design-status.md
 - **Task Hub R13交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-03_R13.md
 
+- **PRIVATE Fix-05A实施记录：** [Fix-05A记录](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-03-mvp-alpha-fix05a-migration-executor.md)
+- **PRIVATE R14交接快照：** [R14](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-03_R14.md)
+- **Task Hub Fix-05A状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-03-mvp-alpha-fix05a-migration-executor-status.md
+- **Task Hub R14交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-03_R14.md
 ## 下一步优先级
 
-1. 等待用户批准Fix-05设计。
-2. 批准后先实现并测试版本化迁移执行器，不访问真实数据库。
-3. 再实施v2→v3精确冻结版本关联、应用校验和legacy人工补链。
-4. 完成独立SQLite与完整回归后申请验收。
-5. 真实数据库迁移、服务重启和部署另行授权。
-6. 保护Fix-01至Fix-04本地未提交源码，不得擅自提交/推送。
+1. 等待用户验收Fix-05A数据库版本迁移执行器。
+2. 验收通过后执行Fix-05B：新增003 SQL迁移，V2→V3增加director_production_freeze_id外键并指向freezes.id。
+3. 为新成片关联增加同内容单元、正确冻结节点与target_type的约束。
+4. 完成独立SQLite迁移、回滚、历史NULL保留及完整回归测试。
+5. Fix-05C再处理历史未冻结成片的PROJECT_OWNER人工补链与审计。
+6. 真实数据库迁移、服务重启、部署另行授权。
+7. 保护六个本地未提交文件，不得擅自清理、覆盖或提交。
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收。Fix-05仅完成迁移机制与版本关联审计，设计提案等待用户批准；推荐director_production_freeze_id精确引用freezes.id，先建立PRAGMA user_version版本迁移器，再做v2→v3迁移。真实数据库未访问，源码/Schema未修改。PRIVATE R13和Fix-05审计记录为接管依据。保护三个Mac本地未提交源码文件；不重启4310 PID 55688、不访问正式SQLite、不部署、不擅自提交或推送源码。
+继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收。Fix-05A已在Mac本地实现数据库版本迁移执行器，定向测试10/10、完整npm test 32/32 PASS，等待用户验收。当前MIGRATIONS为空，Schema仍为V2，没有V3字段迁移。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE远端分支HEAD a525b135b3ddd5685a2cd8206947fd40a7768185；Mac HTTPS fetch阻塞，尚未同步远端R14文档提交。六个本地未提交文件必须保护。正式SQLite未访问，4310 PID 55688未重启，未部署。验收通过后执行Fix-05B。
