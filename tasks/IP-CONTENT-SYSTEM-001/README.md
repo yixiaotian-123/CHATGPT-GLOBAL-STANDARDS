@@ -4,10 +4,19 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / DUAL_ACCOUNT_BOUNDARY_USER_CONFIRMED / PERSONAL_POSITIONING_PROPOSED_NOT_FROZEN / USER_SELECTED_THREE_TEA_VIDEO_DIRECTIONS / VIDEO_GENERATION_NOT_STARTED / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / DUAL_ACCOUNT_BOUNDARY_USER_CONFIRMED / PERSONAL_PROFILE_SCOPE_COMPLETE_NO_EVIDENCE_ASSET_BUILD / PERSONAL_POSITIONING_PROPOSED_NOT_FROZEN / USER_SELECTED_THREE_TEA_VIDEO_DIRECTIONS / VIDEO_GENERATION_NOT_STARTED / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-03
+
+## Latest scope clarification — 2026-12-03
+
+- User confirmed that Wild Horse's personal-information profile is sufficient for the current scope.
+- Personal profile collection is COMPLETE. Do not create a separate works portfolio/evidence library, capability-validation library, case-proof database, or request additional proof materials.
+- Existing PRIVATE profile V1.1 remains unchanged and is the retained personal-information asset.
+- No automatic next step for Wild Horse's personal account positioning, naming, visual identity, topic pool, filming test or launch; wait for the user's next explicit task.
+- Scope note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-wild-horse-personal-profile-scope-confirmation.md
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R55.md
 
 ## Latest personal-IP update — 2026-12-03
 
