@@ -16,6 +16,7 @@
 | JT-METHOD-INTERVIEW-001 | 匠心Talk栏目采访方法体系升级 | PROPOSED / V0.2 full document synced to GitHub main and exact read-back verified; Task Hub and Library verified; Project Sources not deployed; cross-guest validation pending; latest R03/Stage03 |
 | JT-GUEST-ZCY-001 | 张超元嘉宾任务 | REGISTERED / STATUS_RECHECK |
 | JT-GUEST-LX-001 | 雷旭嘉宾任务 | REGISTERED |
+| JT-SYSTEM-CHALLENGER-001 | 匠心Talk AI内容生产系统·挑战者版（B） | ACTIVE / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / FULL_WORKFLOW_NOT_VALIDATED / AB_TEST_NOT_RUN |
 | RSM-FOUNDER-IP-001 | 汝山明创始人IP | REGISTERED |
 | AIVP-FILM-TEAWARE-001 | JC02-C《茶器之变》 | LOCAL_ONLY |
 
