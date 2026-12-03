@@ -124,3 +124,13 @@
 - 本轮M4 V0.2仍为PROPOSED，等待用户确认创作方向；未写完整脚本/旁白。
 - M3仍为PARTIAL；方向确认后对入选片段定点核音和核对时间码，不等待全量M3返工才推进创作。
 - 最新阶段记录当前归档于分支`feat/jt-guest-lx-001-m4-rework-2026-12-03`；未修改main、原始素材或A系统。
+
+
+## 10. 2026-12-03｜个人高端片电影化人物肖像模式更新
+
+- 用户已明确本Task个人高端片采用C-F电影化人物肖像模式：以真实人生素材构成电影式人物叙事，具备主线、段落、钩子、转折、高潮/失落和主题回扣；本Task时长允许超过3分钟。
+- 当前方向稿：`notes/2026-12-03_33_m4_personal_profile_film_script_v0_4-r2.md`；状态仍为DRAFT/NOT_FINAL。
+- 本Task方向与知识库升级交叉记录：`notes/2026-12-03_34_m4_product_c_film_mode_user_direction_and_kb_cross_reference.md`。
+- B系统候选专项方法：`JT-C-PERSONAL-FILM-001`，详见Task Hub `tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-03_04_personal_profile_film_mode_root_cause_and_kb_upgrade_v0_1.md`。
+- 私有方法仓库分支：`feat/jt-system-challenger-film-mode-2026-12-03`；候选方法尚未部署至Project Sources、未更新Codex本地Skill、未完成端到端运行验证。
+- C-F模式不改变产品C常规2–3分钟标准；本Task的3分钟多为用户单独确认的项目级例外。
