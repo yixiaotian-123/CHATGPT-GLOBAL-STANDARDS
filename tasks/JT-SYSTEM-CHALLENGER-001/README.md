@@ -79,7 +79,7 @@
 - Task Hub归档分支：`feat/jt-system-challenger-film-mode-2026-12-03`（未合并main）
 - 状态：`ROOT_CAUSE_AUDIT_VERIFIED / C-F_METHOD_CANDIDATE_CREATED / NOT_FROZEN / PROJECT_SOURCES_NOT_DEPLOYED / RUNTIME_NOT_VALIDATED`
 - PRIVATE专业方法仓库分支：`feat/jt-system-challenger-film-mode-2026-12-03`
-- PRIVATE最新写入Commit：`ca817d7db16e7505034ca7f8a661480386eacf61`
+- PRIVATE最新写入Commit：`41fe810b9969dc9e658ddcbc99bc09e314f363e6`
 - 新增方法：`JT-C-PERSONAL-FILM-001`，定义产品C的C-F电影化人物肖像模式；保留C-V事业价值型名片模式。
 - 新增Project Instructions候选：`06_ProjectInstructions_挑战者独立项目_V0.2_电影化个人名片路由候选.md`；Blob SHA `604ccdc7a94058e13b403b59cd735e5947277b79`；尚未保存到Project设置。
 - 本轮只在B系统专业方法仓库新增候选文件；A系统保持不变。
