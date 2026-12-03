@@ -373,3 +373,18 @@
 - Both remain PROPOSED / NOT_USER_APPROVED / NOT_SCRIPTED / NOT_GENERATED / NOT_PUBLISHED. No virality guarantee.
 - Knowledge modules applied: 02, 13, 14, 05 and quality standard 06. Exact reference video re-read; full audio transcript remains NOT_DONE.
 - Next critical dependency: confirm whether three comparable and verifiably sourced rock-tea samples can be obtained for the blind-tasting concept. If not, replace it rather than simulating evidence.
+
+
+## Latest visual center trial — R47 — 2026-12-03
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-03_R47.md
+- Public stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-visual-center-seven-template-trial-v0.1.md (Blob 74a4149f796e2e78ad2ab54206b9049b9cdeb883).
+- PRIVATE visual center branch: feat/ip-visual-assets-center-v0.1-2026-12-03; current HEAD 3ff9d81477fe0c695ca4e513880ed07de13d27c0.
+- PRIVATE trial folder: 视觉资产与包装设计中心/04_模板试运行/2026-12-03_茶账号内部试运行/
+- Seven forms were filled from the existing tea-account dossier and R46 topic state, then each fetched back. This is an internal desk trial, not a client-submitted form or client sign-off.
+- Workflow chain tested: brief → asset/rights inventory → account diagnosis → visual decision → work order → asset ledger → QA.
+- Unknown ownership, current account evidence, portrait/voice permissions, brand files, tea-sample provenance, topic approval and scripts remain UNVERIFIED/BLOCKED.
+- Work order remains DRAFT/BLOCKED; no client-specific production was started.
+- Trial report: 00_七份模板端到端试运行报告_V0.1.md (PRIVATE Blob e4d44dbb6c73123c25c864c2f9c20d4287903ed1).
+- Six proposed template improvements are recorded; original seven V0.1 templates have NOT been modified.
+- PRIVATE main remains unchanged; no branch merge; Project Sources not updated; no account operation, AI generation, filming, editing, publication or ad spend.
