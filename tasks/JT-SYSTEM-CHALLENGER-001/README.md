@@ -57,6 +57,7 @@
 - 验证记录02：`notes/2026-12-03_02_user_global_install_and_cross_directory_smoke_test_v0_1.md`，记录用户级安装、28/28 Manifest SHA-256校验和跨目录实际发现。
 - 最新验证记录03：`notes/2026-12-03_03_guest_task_handoff_readonly_integration_smoke_test_v0_1.md`，记录雷旭Task的只读接管、GitHub Task Hub读取、本地素材预检和效率问题。
 - 最新Product C通用创作需求V0.2：`notes/2026-12-04_04_product_c_personal_profile_requirements_v0_2.md`；记录3–4分钟弹性时长、嘉宾本人第一人称后期旁白、真实故事戏剧化改编、AI历史场景重构、观看体验与传播效果要求；属于B系统，不修改A系统方法。
+- 最新Product C通用创作需求V0.2-R1审查修订：`notes/2026-12-04_05_product_c_personal_profile_requirements_v0_2_r1_audit.md`；修正3–4分钟非硬性时长、嘉宾本人后期旁白必要条件、R/E/G/D分类一致性，并补充SOURCE_REPORTED个人回忆的AI重构证据边界；B系统Project Instructions与Master Skill仍保留旧2–3分钟规则，待用户确认R1后受控同步；Project Sources未部署。
 - 跨目录运行模型按运行头记录为`gpt-6.1-terra`，Sandbox为read-only，exit code 0；Runtime约139.19秒、22,842 Tokens。
 - 雷旭Task只读接管测试：GitHub指定文件读取成功、本地README与M3状态记录读取成功、Task ID/阶段/限制识别正确，exit code 0；Runtime约177.03秒、57,861 Tokens。该测试未执行内容生产。
 - 两次运行均出现SessionStart Hook失败、模型连接重试及WebSockets回退HTTPS；功能通过，但启动稳定性、时延和Token开销需要优先优化。
