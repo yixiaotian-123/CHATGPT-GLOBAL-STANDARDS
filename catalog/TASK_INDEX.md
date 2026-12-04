@@ -4,7 +4,7 @@
 - 仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
 - 分支：`main`
 - 索引日期：2026-12-04
-- 文件树基线：`3b3ad4e81e611f07e67077f0d75c515a549b4a6b`（本次索引同步最新 main 的增量文件）
+- 文件树基线：`8d812777672a2939553ad22877b0dcb277cb0cbd`（本次索引同步最新 main 的增量文件）
 - 统计口径：仅统计 `tasks/<TASK-ID>/` 目录内的文件；不包含根目录旧档案、`jiangxintalk-os/`、其他仓库或 Project Sources。
 
 ## 1. 总览
@@ -12,13 +12,13 @@
 | 指标 | 当前值 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 516 |
+| Task 目录文件（本次更新后） | 521 |
 | 有 Task README | 10 |
 | 缺少 Task README | 2 |
 | 在权威 `PROJECT_REGISTRY.md` 中找到记录 | 10/12 |
 | 在影子 `registry.json` 中找到记录 | 6/12 |
 
-权威注册表为 `PROJECT_REGISTRY.md`（当前版本 1.4.56，2026-12-03）。`PROJECTS.md` 和 `registry.json` 明确属于影子/过渡导航，不得替代权威注册表。
+权威注册表为 `PROJECT_REGISTRY.md`（当前版本 1.4.57，2026-12-04）。`PROJECTS.md` 和 `registry.json` 明确属于影子/过渡导航，不得替代权威注册表。
 
 ## 2. Task 目录清单
 
@@ -26,14 +26,14 @@
 |---|---|---:|---|---|---|
 | `AI-SKILL-COMMERCE-001` | AI Skill 产品商业化与创新研发 | 22 | 有 | NOT FOUND | [Task README](../tasks/AI-SKILL-COMMERCE-001/README.md)；REGISTRY_ENTRY_MISSING |
 | `COMMERCIAL-FILM-CONTENT-001` | 商业短片内容框架、商业目标、故事策划与文案创作 | 81 | 有 | FOUND | [Task README](../tasks/COMMERCIAL-FILM-CONTENT-001/README.md)；REGISTERED |
-| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 101 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
-| `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 155 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
-| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 66 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 102 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
+| `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 156 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 68 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
 | `JITAJI-DIRECTOR-IP-001` | 《吉他吉导演》个人IP阶段交接（候选 Task） | 1 | 缺少 | NOT FOUND | [目录](../tasks/JITAJI-DIRECTOR-IP-001/)；PROVISIONAL / NOT REGISTERED |
 | `JT-GUEST-LX-001` | 雷旭第三位嘉宾采访与人物内容制作 | 40 | 有 | FOUND | [Task README](../tasks/JT-GUEST-LX-001/README.md)；REGISTERED |
 | `JT-METHOD-INTERVIEW-001` | 匠心Talk栏目采访方法体系升级 | 10 | 有 | FOUND | [Task README](../tasks/JT-METHOD-INTERVIEW-001/README.md)；REGISTERED |
 | `JT-METHOD-PRODUCT-001` | 匠心Talk三类内容产品定义与GPT专业制作方法 | 13 | 有 | FOUND | [Task README](../tasks/JT-METHOD-PRODUCT-001/README.md)；REGISTERED |
-| `JT-SYSTEM-CHALLENGER-001` | 匠心Talk AI内容生产系统·挑战者版 | 10 | 有 | FOUND | [Task README](../tasks/JT-SYSTEM-CHALLENGER-001/README.md)；REGISTERED |
+| `JT-SYSTEM-CHALLENGER-001` | 匠心Talk AI内容生产系统·挑战者版 | 11 | 有 | FOUND | [Task README](../tasks/JT-SYSTEM-CHALLENGER-001/README.md)；REGISTERED |
 | `NARRATIVEFLOW-STUDIO-001` | 吉他吉叙事工坊 NarrativeFlow Studio 系统优化 | 4 | 有 | FOUND | [Task README](../tasks/NARRATIVEFLOW-STUDIO-001/README.md)；REGISTERED |
 | `RSM-FOUNDER-IP-001` | 汝山明｜李可明创始人IP与商业增长 | 13 | 缺少 | FOUND | [目录](../tasks/RSM-FOUNDER-IP-001/)；REGISTERED |
 
@@ -41,14 +41,14 @@
 
 - `AI-SKILL-COMMERCE-001`：README.md=1；notes=21
 - `COMMERCIAL-FILM-CONTENT-001`：README.md=1；notes=46；snapshots=34
-- `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=42；snapshots=58
-- `IP-CONTENT-SYSTEM-001`：README.md=1；notes=93；snapshots=61
-- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=43；snapshots=22
+- `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=43；snapshots=58
+- `IP-CONTENT-SYSTEM-001`：README.md=1；notes=93；snapshots=62
+- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=44；snapshots=23
 - `JITAJI-DIRECTOR-IP-001`：snapshots=1
 - `JT-GUEST-LX-001`：README.md=1；notes=39
 - `JT-METHOD-INTERVIEW-001`：README.md=1；deliverables=1；notes=2；snapshots=6
 - `JT-METHOD-PRODUCT-001`：README.md=1；notes=12
-- `JT-SYSTEM-CHALLENGER-001`：README.md=1；notes=7；specs=2
+- `JT-SYSTEM-CHALLENGER-001`：README.md=1；notes=8；specs=2
 - `NARRATIVEFLOW-STUDIO-001`：README.md=1；notes=3
 - `RSM-FOUNDER-IP-001`：notes=13
 
@@ -65,6 +65,7 @@
 
 - [内容级分类试点登记 JSON](content-registers/JT-METHOD-PRODUCT-001_V0.1.json)
 - [本轮实施纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md)
+- [L5检索验收纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md)：六类问题均正确定位来源并区分证据状态；人工L5试点通过（有限制），不代表L6已实现。
 
 ## 6. 使用顺序
 

@@ -1,3 +1,24 @@
+## 1.50.32 — 2026-12-04 (L5 metadata-guided retrieval acceptance pilot)
+
+### Added
+- `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md`: records six natural-language retrieval tests against the PRIVATE JT-METHOD-PRODUCT-001 source corpus, exact source pointers, evidence states and transfer boundaries.
+
+### Updated
+- Task README, Task Index, catalog README, repository README and repository file index now point to the retrieval result and include the new Task note in the exact Blob inventory.
+- Current-main index reconciliation includes four concurrent Task additions already present on main. After this commit the Task directory inventory is 521 files; GLOBAL-HANDOFF-OPS-001 contains 102 files.
+
+### Verified
+- Six planned query domains resolved to the correct source documents and evidence boundaries (6/6).
+- L5 metadata-guided retrieval pilot: PASS WITH LIMITATIONS.
+- L6 semantic/vector search remains NOT IMPLEMENTED; the test was manual and not a blind top-k benchmark.
+
+### Boundaries
+- PRIVATE source text was not copied into the public Task Hub; no target Task source file was modified.
+- No Skill installation, Project Sources deployment, generated-video validation, or finished-film QC is claimed.
+- Mac HQ local-index verification remains BLOCKED by the current Remote allowed-directory boundary; no permission/configuration change was made.
+
+---
+
 ## 1.50.31 — 2026-12-04 (L4/L5 content-level classification pilot: JT-METHOD-PRODUCT-001)
 
 ### Added

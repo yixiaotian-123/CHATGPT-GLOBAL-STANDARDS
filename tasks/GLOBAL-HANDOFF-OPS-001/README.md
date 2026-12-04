@@ -1,4 +1,15 @@
-## Latest L4/L5 content classification pilot — 2026-12-04
+## Latest L5 metadata-guided retrieval acceptance — 2026-12-04
+
+- Target professional Task: `JT-METHOD-PRODUCT-001`.
+- Latest operational note: [L5 retrieval acceptance pilot](notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md) — Blob `08f130483472460e96d0d98e831c39ad3ceb40e2`.
+- Updated Task navigation: [TASK_INDEX.md](../../catalog/TASK_INDEX.md) — Blob `14755810e1b35a785acb63d0ecefbda2b7015637`.
+- Result: six planned natural-language query domains resolved to the correct source documents and evidence boundaries (6/6); PASS WITH LIMITATIONS.
+- Retrieval path: content register → topic pointer/resource ID → exact PRIVATE source path → Blob SHA check. This is manual metadata-guided retrieval, not L6 semantic/vector search.
+- Next gate: adversarial/negative retrieval checks, then a second professional Task pilot if the boundary checks pass. No vector database is approved by this result alone.
+
+---
+
+## Previous L4/L5 content classification pilot — 2026-12-04
 
 - Target professional Task: `JT-METHOD-PRODUCT-001`.
 - Latest operational note: [Content classification pilot](notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md) — Blob `f5daff84a2fdacf5485e4a96785db35d76917c34`.

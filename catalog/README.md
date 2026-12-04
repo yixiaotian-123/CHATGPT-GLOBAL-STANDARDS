@@ -17,7 +17,7 @@
 | 指标 | 数量 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 516 |
+| Task 目录文件（本次更新后） | 521 |
 | Task README | 10 |
 | 权威 PROJECT_REGISTRY 中可匹配的 Task 目录 | 10/12 |
 | registry.json 影子索引可匹配的 Task 目录 | 6/12 |
@@ -50,6 +50,7 @@
 
 - [JT-METHOD-PRODUCT-001 内容登记 JSON](content-registers/JT-METHOD-PRODUCT-001_V0.1.json)
 - [试点实施纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md)
+- [L5检索验收纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md)：六类问题定位与证据边界均通过，仍属人工元数据引导检索，不代表L6部署。
 
 ## 旧版精选跨仓库导航（保留）
 
