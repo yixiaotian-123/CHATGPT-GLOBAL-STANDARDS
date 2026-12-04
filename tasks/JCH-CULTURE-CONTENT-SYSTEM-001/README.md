@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_IMPLEMENTED_LOCAL / FIX05B_TESTS_PASS / WAITING_USER_ACCEPTANCE / NOT_COMMITTED / NOT_SYNCED_TO_PRIVATE / NO_PRODUCTION_DB_ACCESS / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_ACCEPTED / FIX05C_IMPLEMENTED_LOCAL / FIX05C_TESTS_PASS / WAITING_USER_ACCEPTANCE / NOT_COMMITTED / NOT_SYNCED_TO_PRIVATE / NO_PRODUCTION_DB_ACCESS / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-03
 
 ## 最终目标
@@ -32,16 +32,16 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
 - **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04已用户接受；Fix-05A按用户继续下一步指示视为接受。Fix-05B已在Mac本地完成V2→V3迁移与成片—导演冻结精确关联，完整npm test 36/36 PASS（迁移13/13、领域20/20、API基础3/3）。等待用户验收；源码未提交/推送。V3仅在独立测试SQLite验证，正式SQLite未访问。
+- **MVP Alpha 0.1：** Fix-01至Fix-04已用户验收；Fix-05A按用户继续下一步指示视为接受；Fix-05B已用户明确验收。Fix-05C已在Mac本地完成PROJECT_OWNER专用历史成片补链、HTTP接口、交付UI与审计触发器加固，完整npm test 39/39 PASS（API3、domain23、migrations13）。等待用户验收；源码未提交/推送，正式SQLite未访问。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
 
 - PRIVATE仓库：https://github.com/yixiaotian-123/jiangcang-heritage-content-system
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
-- Mac本地8个未提交文件：app/src/db.mjs、app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs、app/web/app.js、app/migrations/003_deliverables_director_freeze_binding.sql、app/src/migrations.mjs、app/test/migrations.test.mjs；Fix-01至Fix-04历史成果保留在domain/resources/domain.test原文件中，未reset/clean/stash/commit/push。
+- Mac本地9个未提交文件：app/src/db.mjs、app/src/migrations.mjs、app/src/domain.mjs、app/src/resources.mjs、app/server.mjs、app/web/app.js、app/test/domain.test.mjs、app/test/migrations.test.mjs、app/migrations/003_deliverables_director_freeze_binding.sql；Fix-01至Fix-05B历史成果均保留，未reset/clean/stash/commit/push。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- 正式SQLite/WAL/SHM未访问；4310 PID 55688未重启；未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE远端分支文档归档后HEAD dcbeca45e11a370eb097e094587bfa9e256f2052（仅文档提交，不含源码）；Mac HTTPS fetch未完成，源码未同步/提交/推送。
+- 正式SQLite/WAL/SHM未访问；4310 PID 55688未重启；未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE分支文档归档后HEAD 3d87fa06d4e13473723d72e3dc7d17418a23a2a3（仅任务文档，不含源码）；Mac HTTPS fetch未完成，源码未同步/提交/推送。
 
 ## 关键交接文件
 
@@ -73,16 +73,18 @@
 - **PRIVATE R15交接快照：** [R15](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-03_R15.md)
 - **Task Hub Fix-05B状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-03-mvp-alpha-fix05b-director-freeze-binding-status.md
 - **Task Hub R15交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-03_R15.md
+- **PRIVATE Fix-05C实施记录：** [Fix-05C记录](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-fix05c-legacy-director-freeze-binding.md)
+- **PRIVATE R16交接快照：** [R16](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R16.md)
+- **Task Hub Fix-05C状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-fix05c-legacy-director-freeze-binding-status.md
+- **Task Hub R16交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R16.md
 ## 下一步优先级
 
-1. 等待用户验收Fix-05B。
-2. 验收通过后执行Fix-05C：建设PROJECT_OWNER专用历史补链接口。
-3. 补链接口校验真实PROJECT_OWNER角色、项目OWNER成员权限、同内容单元、正确DIRECTOR_PRODUCTION_FREEZE/PRODUCTION_PLAN、APPROVE、人工理由与来源依据。
-4. audit_log与绑定更新放在同一BEGIN IMMEDIATE事务；已FINAL_CUT冻结的历史记录禁止补链。
-5. 完成HTTP、权限、审计、回滚、并发测试。
-6. 正式SQLite只读映射报告、生产迁移、服务重启和部署另行授权。
-7. 保护8个本地未提交文件，不得擅自清理、覆盖或提交。
+1. 等待用户验收Fix-05C。
+2. 验收通过后进行Fix-05全链路独立审计：V2→V3迁移、失败回滚、新成片强制绑定、历史补链、负责人权限、审计原子性、FINAL_CUT并发一致性及历史数据保护。
+3. 根据审计结果修复发现的问题，并再次执行完整测试。
+4. 正式SQLite只读映射、生产迁移、服务重启和部署另行授权。
+5. 保护9个本地未提交文件，不得擅自清理、覆盖或提交。
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收；Fix-05A按用户“执行下一步”指示视为接受。Fix-05B已在Mac本地完成V2→V3数据库迁移及成片—导演冻结精确关联。新成片必须明确绑定同内容单元、正确DIRECTOR_PRODUCTION_FREEZE/PRODUCTION_PLAN且APPROVE的freeze；FINAL_CUT_FREEZE只记录成片明确选择的单一freeze。V2历史deliverables保留NULL，不自动回填；已最终冻结历史记录禁止补链。完整npm test 36/36 PASS，迁移13/13、领域20/20、API基础3/3。Fix-05C尚未实现PROJECT_OWNER正式补链接口。Mac本地8个文件有未提交变更，HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE远端分支文档归档后HEAD dcbeca45e11a370eb097e094587bfa9e256f2052，Mac HTTPS fetch未完成，源码未提交/推送。正式SQLite未访问，4310 PID 55688未重启，未部署。等待用户验收Fix-05B后执行Fix-05C。
+继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收；Fix-05A按用户继续下一步指示视为接受；Fix-05B已于2026-12-04明确验收。Fix-05C已在Mac本地完成PROJECT_OWNER专用历史成片补链函数、HTTP接口及交付UI。补链必须同时校验有效PROJECT_OWNER角色和当前项目active OWNER成员权限；必须人工提供核验理由与来源依据；所选freeze必须是同内容单元、DIRECTOR_PRODUCTION_FREEZE/PRODUCTION_PLAN且APPROVE。已绑定或已FINAL_CUT_FREEZE历史成片禁止补链。审计before/after、理由、来源及绑定更新在同一BEGIN IMMEDIATE事务，失败整体回滚；V3触发器加固审计快照和来源检查。完整npm test 39/39 PASS（API3、domain23、migrations13），node --check与git diff --check PASS。Mac分支feat/jch-mvp-alpha-source-sync-2026-12-02，HEAD 475bbfc17e958473f1a611a40a16112a07252436；9个未提交文件须保护。PRIVATE分支文档归档后HEAD 3d87fa06d4e13473723d72e3dc7d17418a23a2a3，R16归档为文档提交，不含源码；源码未提交/推送，Mac HTTPS fetch未完成。正式SQLite未访问；4310 PID 55688未重启；未部署。等待用户验收Fix-05C后进行Fix-05全链路独立审计。
