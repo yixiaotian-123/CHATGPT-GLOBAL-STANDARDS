@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.57  
+**版本：** 1.4.58  
 **更新日期：** 2026-12-04
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -72,3 +72,12 @@
 - PRIVATE profile: ip-shortvideo-content-system / branch feat/first-real-ip-tea-account-2026-12-03 / path 实战验证/首个真实IP_茶主题账号/野马个人IP人物研究档案_V1.0.md
 - PRIVATE commit: e806bc3b44f8c2d52703f0e3d44679a1aa0e9a1a; Blob SHA: 83f930eeb40a8f33330d61f414cd16b34ded303d.
 - Status: profile V1.0 working research; proposed positioning not frozen; account identity still requires clarification. Raw transcript and private family details were not uploaded to the PUBLIC Task Hub.
+
+
+### GLOBAL-HANDOFF-OPS-001 — 2026-12-04
+
+- L5 adversarial/negative retrieval acceptance for target Task `JT-METHOD-PRODUCT-001`: 14/14 false-premise and unknown-information challenges correctly rejected or qualified; PASS WITH LIMITATIONS.
+- Five PRIVATE source records D003–D007 were re-opened from the recorded source main; all five Blob SHAs matched the content register.
+- This was a manual metadata-guided challenge, not blind top-k ranking, automated semantic search, or L6 deployment.
+- Detailed note: `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md`.
+- Skill installation and Project Sources deployment remain unclaimed; Mac HQ local-index verification remains BLOCKED by the current Remote allowed-directory boundary.
