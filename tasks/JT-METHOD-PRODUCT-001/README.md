@@ -7,6 +7,7 @@
 - 专业方法仓库：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
 - 当前总体方法：02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md（保持原版）；个人高端名片专项当前完整审阅稿：V1.0
 - 最新案例拆解：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md`；Task Hub增量记录：`notes/2026-12-01_02_wildhorse_personal_profile_film_case_analysis.md`。案例OBSERVED_ONCE，方法PROPOSED。
+- 个人高端名片片参考文案第一批已归档：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/参考文案原件/第一批/`，收录野马个人宣传片与雷旭用户上传版本4两份完整Markdown原文及批次索引；原始DOCX SHA-256与来源标识均记录，三份GitHub文件写后回读VERIFIED。Task Hub记录：`notes/2026-12-04_13_first_batch_personal_profile_reference_copies_archived.md`。两份文案是REFERENCE_ONLY，不是通用模板或事实核验结果。
 - 最新纠偏：PRIVATE仓库 `02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_纠偏补充_2026-12-01.md`；Task Hub纪要：`notes/2026-12-01_03_wildhorse_case_context_correction.md`。明确野马为匠仓联合创始人、栏目属匠仓；“个人故事与栏目使命连接”仅是本案例的组织关系语境，不是外部嘉宾通用规则。
   - PRIVATE案例文件Commit：`de4ec3a8a977bcc2ebb827613da8766277ab23c9`；Blob：`9efafa2e54f20fb45d83abdc74fe693bc29c76d8`；已回读验证。
   - Task Hub增量纪要Commit：`88443dc38f28e411a6cda7e2c06985e56362d699`；Blob：`79102bb56a35cfef5bdc33a0f03074980357d2e7`；已回读验证。
