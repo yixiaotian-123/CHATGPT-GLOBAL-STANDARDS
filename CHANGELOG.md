@@ -11,7 +11,7 @@
 ### Verified
 - 14/14 adversarial/negative challenge responses passed.
 - PRIVATE source main matched the register's source commit; D003–D007 Blob SHA checks passed 5/5.
-- File index reconciliation is being completed against the latest main tree.
+- File index reconciliation was completed and post-commit checked against current main: zero missing paths, zero stale Blob SHAs, and zero orphan index entries.
 
 ### Boundaries
 - Manual metadata-guided challenge only; not blind top-k retrieval, automated recall/precision, semantic/vector search, or L6.
