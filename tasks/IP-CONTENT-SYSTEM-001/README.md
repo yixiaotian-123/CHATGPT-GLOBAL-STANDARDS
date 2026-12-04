@@ -4,10 +4,10 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / DUAL_ACCOUNT_BOUNDARY_USER_CONFIRMED / PERSONAL_PROFILE_SCOPE_COMPLETE_NO_EVIDENCE_ASSET_BUILD / PERSONAL_POSITIONING_PROPOSED_NOT_FROZEN / KNOWLEDGE_BASE_VALIDATION_PLAN_V0.1_RECORDED_PROPOSED_NOT_EXECUTED / USER_SELECTED_THREE_TEA_VIDEO_DIRECTIONS / VIDEO_GENERATION_NOT_STARTED / NOT_PUBLISHED_NOT_REAL_FEEDBACK_VALIDATED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / SCRIPTS_NOT_WRITTEN / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
-- **Last verified:** 2026-12-03
+- **Last verified:** 2026-12-04
 
 ## Latest new-chat takeover — R57 — 2026-12-03
 
@@ -514,3 +514,20 @@
 - PRIVATE Blob SHA: 83f930eeb40a8f33330d61f414cd16b34ded303d
 - State: V1.0 WORKING RESEARCH / PROPOSED / NOT FROZEN; personal IP and tea multi-presenter account must remain separate.
 - Raw transcript and private family details were not uploaded to the PUBLIC Task Hub.
+
+
+## Latest Wuyi rock tea new national standard topic package — 2026-12-04 / R58
+
+- User confirmed all five Wuyi rock tea new-standard topics should be retained; the first three are approved for script development in the next conversation.
+- First three: grade vs roasting level; Dahongpao product definition vs tea-tree cultivar; special-grade liquor-color descriptions for Dahongpao and Rougui.
+- Reserve: deleted standalone hygiene indicators and food-safety requirements; producer-determined shelf life and consumer judgment.
+- PRIVATE detailed document: `实战验证/首个真实IP_茶主题账号/选题储备/2026-12-04_武夷岩茶新国标五个选题储备与首轮三期规划_V1.0.md`.
+- PRIVATE branch: `feat/first-real-ip-tea-account-2026-12-03`; detail Blob SHA `b875876ae651ae503ebe0187902738c0f57c1a94`; latest status commit `9b13fc19749f316d01e0f3fe9164d9f395eb6acf`.
+- PUBLIC note: `tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-04-wuyi-rock-tea-standard-five-topics-and-first-three.md`.
+- Latest handoff: `tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-04_R58.md`.
+- New-chat package: `tasks/IP-CONTENT-SYSTEM-001/snapshots/NEW_CHAT_PACKAGE_IP-CONTENT-SYSTEM-001_2026-12-04_R58.md`.
+- Critical boundary: current IP is not the 岩上 brand owner or official spokesperson; 刘老师 will not appear; do not copy brand-side blind tests, two-tea comparisons, eight-factor scoring, product sales or expert lecture formats.
+- Official status: GB/T 18745—2026 was published 2026-03-31 and takes effect 2027-04-01; as of 2026-12-04 it is not yet effective, and GB/T 18745—2006 remains current.
+- Three scripts remain NOT WRITTEN. No filming, AI generation, publication, account operation or real audience feedback occurred. Project Sources were not updated.
+- R57's former next task (Five Great Kilns V0.3 audit) is superseded by this new user instruction; R58 is current.
+
