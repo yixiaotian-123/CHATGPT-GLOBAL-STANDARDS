@@ -1,3 +1,26 @@
+## 1.50.33 — 2026-12-04 (L5 adversarial and negative retrieval acceptance)
+
+### Added
+- `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md`: records 14 adversarial/negative challenge cases against JT-METHOD-PRODUCT-001, including false-premise rejection, evidence/lifecycle boundaries and correct abstention.
+
+### Updated
+- Task README, Task Index and authoritative PROJECT_REGISTRY now point to the result.
+- The current-main file-index audit also reconciled concurrent Task additions and refreshed changed Task README Blob SHAs. No other Task source file was modified.
+- Current Task directory inventory at the Task Index refresh was 526 files; GLOBAL-HANDOFF-OPS-001 contains 103 files.
+
+### Verified
+- 14/14 adversarial/negative challenge responses passed.
+- PRIVATE source main matched the register's source commit; D003–D007 Blob SHA checks passed 5/5.
+- File index reconciliation is being completed against the latest main tree.
+
+### Boundaries
+- Manual metadata-guided challenge only; not blind top-k retrieval, automated recall/precision, semantic/vector search, or L6.
+- ChatGPT Library originals were not reopened; upstream provenance remains SOURCE_REPORTED.
+- No Skill installation, Project Sources deployment, product technical verification, finished-film QC, or cross-Task generalization is claimed.
+- Codex GitHub MCP was not tested; Mac HQ local-index verification remains BLOCKED; Project Sources were not updated.
+
+---
+
 ## 1.50.32 — 2026-12-04 (L5 metadata-guided retrieval acceptance pilot)
 
 ### Added
