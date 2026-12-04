@@ -1,4 +1,15 @@
-## Latest L5 metadata-guided retrieval acceptance — 2026-12-04
+## Latest L5 adversarial/negative retrieval acceptance — 2026-12-04
+
+- Target professional Task: `JT-METHOD-PRODUCT-001`.
+- Latest operational note: [L5 adversarial and negative retrieval acceptance](notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md) — Blob `84b4047d3a4e0a811850bea3b36b0cf85bedfc21`.
+- Result: 14/14 false-premise/unknown-information challenges correctly rejected or qualified; PASS WITH LIMITATIONS.
+- Five source files D003–D007 were reopened from PRIVATE main and all registered Blob SHAs matched.
+- Limits: manual metadata-guided challenge, not blind top-k retrieval or L6 semantic/vector search; no Library upstream-original re-read, Skill installation, Project Sources deployment, or finished-film QC is claimed.
+- Next gate: a second metadata-guided pilot on a materially different professional Task.
+
+---
+
+## Previous L5 metadata-guided retrieval acceptance — 2026-12-04
 
 - Target professional Task: `JT-METHOD-PRODUCT-001`.
 - Latest operational note: [L5 retrieval acceptance pilot](notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md) — Blob `08f130483472460e96d0d98e831c39ad3ceb40e2`.
