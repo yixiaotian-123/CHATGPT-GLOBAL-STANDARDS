@@ -1,0 +1,622 @@
+{
+  "schema_version": "0.1",
+  "register_type": "content-level classification pilot",
+  "index_owner_task_id": "GLOBAL-HANDOFF-OPS-001",
+  "target_task_id": "JT-METHOD-PRODUCT-001",
+  "target_project": "匠心Talk｜Grok Bot团队建设与能力升级",
+  "generated_at": "2026-12-04",
+  "source_repository": {
+    "name": "yixiaotian-123/jiangxintalk-grok-knowledge",
+    "visibility": "PRIVATE",
+    "branch": "main",
+    "head_commit": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+    "repository_role": "controlled publishing/version-management copy; ChatGPT Library is upstream original source"
+  },
+  "publication_boundary": {
+    "public_task_hub_content": "metadata and navigation pointers only",
+    "raw_private_source_text_copied": false,
+    "private_repository_modified": false,
+    "guest_personal_records_included": false,
+    "skill_created_or_installed": false,
+    "project_sources_deployed": false
+  },
+  "classification_policy": {
+    "primary_key": "task_id",
+    "secondary_key": "content_class",
+    "allowed_classes": [
+      "P",
+      "A",
+      "R",
+      "X",
+      "I",
+      "S",
+      "K",
+      "G",
+      "M",
+      "U"
+    ],
+    "evidence_and_lifecycle_separate": true,
+    "source_content_not_replaced_by_ai_summary": true
+  },
+  "summary": {
+    "document_count": 14,
+    "content_class_counts": {
+      "G": 1,
+      "P": 1,
+      "S": 9,
+      "I": 1,
+      "K": 2
+    },
+    "content_review_levels": {
+      "FULL_TEXT_READ": 5,
+      "KEY_SECTIONS_READ": 2,
+      "HEADER_METADATA_ONLY": 7
+    },
+    "knowledge_unit_count": 11,
+    "classification_scope": "document-level classification plus topic-level pointers; not paragraph/chunk-level semantic extraction"
+  },
+  "resources": [
+    {
+      "resource_id": "JT-MP-001-D001",
+      "title": "匠心Talk专业知识仓库入口与来源边界",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "G",
+      "resource_role": "REPOSITORY_ENTRYPOINT",
+      "version": null,
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "README.md",
+      "blob_sha": "17988e9f623b340649acd11f29434e94dd1455c1",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "ACTIVE",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "repository-governance",
+        "library-upstream",
+        "github-controlled-publish-copy"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D002",
+      "title": "JT-METHOD-PRODUCT-001任务入口与权威指针",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "P",
+      "resource_role": "TASK_ENTRYPOINT",
+      "version": null,
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "04_任务档案/JT-METHOD-PRODUCT-001/README.md",
+      "blob_sha": "5630dc98d2de646881cd2ab99f60256499b7c4cf",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "ACTIVE",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "task-scope",
+        "version-pointers",
+        "validation-state"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D003",
+      "title": "三类内容产品定义与GPT专业制作方法 V0.1",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "METHOD_DRAFT",
+      "version": "V0.1",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/匠心Talk三类内容产品定义与GPT专业制作方法_整合审查_V0.1.md",
+      "blob_sha": "6de8bccc7b081794551c0998ab8eee3069b889e3",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "PROPOSED",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "three-product-definition",
+        "product-boundaries",
+        "gpt-workflow",
+        "skill-structure-candidate",
+        "sources-deployment-candidate"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D004",
+      "title": "个人高端名片片创作方法 V1.0 完整审阅稿",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "METHOD_REVIEW_DRAFT",
+      "version": "V1.0",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V1.0_完整审阅稿.md",
+      "blob_sha": "af787c009d3959651540f1e854ff07b9907c44d9",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "PROPOSED",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "personal-profile-method",
+        "five-module-framework",
+        "narrative-design",
+        "opening-hook",
+        "value-proof",
+        "cta-boundaries",
+        "director-audiovisual",
+        "de-ai-execution",
+        "fact-and-rights-gates",
+        "delivery-workflow"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D005",
+      "title": "野马个人高端名片样片方法拆解",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "I",
+      "resource_role": "CASE_ANALYSIS",
+      "version": "2026-12-01",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_2026-12-01.md",
+      "blob_sha": "9efafa2e54f20fb45d83abdc74fe693bc29c76d8",
+      "evidence_status": "OBSERVED_ONCE",
+      "lifecycle_status": "ACTIVE",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "reference-case",
+        "observed-once",
+        "method-extraction-proposed",
+        "case-specific-boundaries"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D006",
+      "title": "野马案例身份关系与结尾功能纠偏补充",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "K",
+      "resource_role": "USER_CORRECTION_RECORD",
+      "version": "2026-12-01",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/案例拆解/野马个人高端名片样片方法拆解_纠偏补充_2026-12-01.md",
+      "blob_sha": "69497adc0887832b854acc403f4a575b7fdd0d97",
+      "evidence_status": "SOURCE_REPORTED",
+      "lifecycle_status": "ACTIVE",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "user-correction",
+        "organization-relationship",
+        "cta-transfer-boundary"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D007",
+      "title": "十分钟后再走去AI感实操应用测试 R0.1",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "K",
+      "resource_role": "APPLICATION_TEST_REPORT",
+      "version": "R0.1",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/案例验证/十分钟后再走_去AI感实操应用测试_R0.1.md",
+      "blob_sha": "e45da44a42c9bfac6a472e037a8a9fd2e2d8c5c6",
+      "evidence_status": "OBSERVED_ONCE",
+      "lifecycle_status": "ACTIVE",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "script-level-test",
+        "de-ai-execution",
+        "not-personal-profile-validation",
+        "finished-video-not-run"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_REVIEW"
+    },
+    {
+      "resource_id": "JT-MP-001-D008",
+      "title": "个人高端名片片创作方法 V0.2 候选",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.2",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.2_候选.md",
+      "blob_sha": "e7fe029653e44af1a84593d6a4ab61a5fa687bdb",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "case-integration"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "JT-MP-001-D009",
+      "title": "个人高端名片片创作方法 V0.3 候选",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.3",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.3_候选.md",
+      "blob_sha": "fc220a88cc4bebb803eb1b6591fb5a37d4183397",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "resource-linkage"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "JT-MP-001-D010",
+      "title": "个人高端名片片创作方法 V0.4 候选",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.4",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4_候选.md",
+      "blob_sha": "89a3c97181aaa6189cc1e5f81351bcbb9ce097df",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "guest-adaptive-modules"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "JT-MP-001-D011",
+      "title": "个人高端名片片创作方法 V0.4-R1 候选修订",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.4-R1",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.4-R1_候选.md",
+      "blob_sha": "2be668bb7ec6f83720785a1739528a00fbdc217d",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "module-five-trigger-correction"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "JT-MP-001-D012",
+      "title": "个人高端名片片创作方法 V0.5 候选",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.5",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.5_候选.md",
+      "blob_sha": "00341f8aef019fbe4f56b0f9d135427b479e48fd",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "module-boundaries",
+        "deduplication"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "JT-MP-001-D013",
+      "title": "个人高端名片片创作方法 V0.6 候选",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.6",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.6_候选.md",
+      "blob_sha": "b553ce5835a75c14a9a45db10bd0ace103b3aba7",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "opening-hook-system"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "JT-MP-001-D014",
+      "title": "个人高端名片片创作方法 V0.7 候选",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "S",
+      "resource_role": "HISTORICAL_METHOD_CANDIDATE",
+      "version": "V0.7",
+      "source_type": "CONTROLLED_PUBLISH_COPY",
+      "source_repository": "yixiaotian-123/jiangxintalk-grok-knowledge",
+      "source_branch": "main",
+      "source_commit_sha": "d2ff940f948b6fcdbd200dd6968fa5b7ff05dbe8",
+      "path": "02_专业方法/JT-METHOD-PRODUCT-001/个人高端名片片创作方法_V0.7_候选.md",
+      "blob_sha": "8659c7a18815dc64b57a509ea860a09a2f968477",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "ARCHIVED",
+      "content_review": "HEADER_METADATA_ONLY",
+      "topic_tags": [
+        "historical-version",
+        "de-ai-execution-protocol"
+      ],
+      "access_scope": "PRIVATE",
+      "last_verified": "2026-12-04",
+      "classification_basis": "HEADER_METADATA_AND_TASK_README_CROSSCHECK"
+    }
+  ],
+  "version_lineage": [
+    {
+      "sequence": [
+        "V0.2",
+        "V0.3",
+        "V0.4",
+        "V0.4-R1",
+        "V0.5",
+        "V0.6",
+        "V0.7",
+        "V1.0"
+      ],
+      "resource_ids": [
+        "JT-MP-001-D008",
+        "JT-MP-001-D009",
+        "JT-MP-001-D010",
+        "JT-MP-001-D011",
+        "JT-MP-001-D012",
+        "JT-MP-001-D013",
+        "JT-MP-001-D014",
+        "JT-MP-001-D004"
+      ],
+      "note": "V0.2–V0.7 are preserved historical candidate versions; V1.0 is the current complete review draft, READY_FOR_REVIEW / NOT_FROZEN."
+    },
+    {
+      "sequence": [
+        "Overall product method V0.1"
+      ],
+      "resource_ids": [
+        "JT-MP-001-D003"
+      ],
+      "note": "Remains a separate proposed three-product method; V1.0 is a personal-profile specialization and does not silently replace or integrate the overall V0.1."
+    }
+  ],
+  "knowledge_units": [
+    {
+      "unit_id": "JT-MP-KU-01",
+      "content_class": "S",
+      "topic_tag": "three-product-definition-and-boundaries",
+      "source_resource_ids": [
+        "JT-MP-001-D003"
+      ],
+      "source_section": "V0.1 §§2–4",
+      "evidence_status": "PROPOSED",
+      "validation_state": "NOT_CROSS_PRODUCT_VALIDATED"
+    },
+    {
+      "unit_id": "JT-MP-KU-02",
+      "content_class": "S",
+      "topic_tag": "personal-profile-product-functions-and-five-modules",
+      "source_resource_ids": [
+        "JT-MP-001-D004"
+      ],
+      "source_section": "V1.0 §§1–2",
+      "evidence_status": "SOURCE_REPORTED",
+      "validation_state": "ORIGINAL_LIBRARY_SOURCES_NOT_REOPENED_IN_THIS_TURN"
+    },
+    {
+      "unit_id": "JT-MP-KU-03",
+      "content_class": "S",
+      "topic_tag": "information-modules-versus-narrative-structure",
+      "source_resource_ids": [
+        "JT-MP-001-D004",
+        "JT-MP-001-D005"
+      ],
+      "source_section": "V1.0 §4; Wildhorse case analysis",
+      "evidence_status": "PROPOSED",
+      "validation_state": "NO_CROSS_PERSON_TRANSFER_TEST"
+    },
+    {
+      "unit_id": "JT-MP-KU-04",
+      "content_class": "S",
+      "topic_tag": "opening-hook-design",
+      "source_resource_ids": [
+        "JT-MP-001-D004"
+      ],
+      "source_section": "V1.0 §4.7",
+      "evidence_status": "PROPOSED",
+      "validation_state": "NO_PLATFORM_DATA_VALIDATION"
+    },
+    {
+      "unit_id": "JT-MP-KU-05",
+      "content_class": "K",
+      "topic_tag": "person-organization-relationship-and-case-transfer-boundary",
+      "source_resource_ids": [
+        "JT-MP-001-D005",
+        "JT-MP-001-D006"
+      ],
+      "source_section": "Wildhorse case analysis and correction supplement",
+      "evidence_status": "SOURCE_REPORTED",
+      "validation_state": "CASE_SPECIFIC; GENERALIZATION_REQUIRES_OTHER_CASES"
+    },
+    {
+      "unit_id": "JT-MP-KU-06",
+      "content_class": "S",
+      "topic_tag": "module-four-five-and-cta-boundaries",
+      "source_resource_ids": [
+        "JT-MP-001-D004"
+      ],
+      "source_section": "V1.0 §6",
+      "evidence_status": "PROPOSED",
+      "validation_state": "AWAITING_COLUMN_REVIEW_AND_REAL_CASE_VALIDATION"
+    },
+    {
+      "unit_id": "JT-MP-KU-07",
+      "content_class": "S",
+      "topic_tag": "production-workflow-and-director-audiovisual-design",
+      "source_resource_ids": [
+        "JT-MP-001-D004"
+      ],
+      "source_section": "V1.0 §7",
+      "evidence_status": "PROPOSED",
+      "validation_state": "METHOD_DOCUMENT_COMPLETE_NOT_FILM_VALIDATED"
+    },
+    {
+      "unit_id": "JT-MP-KU-08",
+      "content_class": "S",
+      "topic_tag": "factual-quality-rights-and-publication-gates",
+      "source_resource_ids": [
+        "JT-MP-001-D004"
+      ],
+      "source_section": "V1.0 §8",
+      "evidence_status": "PROPOSED",
+      "validation_state": "METHOD_GATE_DEFINED_NOT_END_TO_END_VALIDATED"
+    },
+    {
+      "unit_id": "JT-MP-KU-09",
+      "content_class": "K",
+      "topic_tag": "personal-profile-duration-standard",
+      "source_resource_ids": [
+        "JT-MP-001-D004"
+      ],
+      "source_section": "V1.0 §9.2",
+      "evidence_status": "SOURCE_REPORTED",
+      "validation_state": "USER_CONFIRMATION_RECORDED_IN_SOURCE_DOCUMENT"
+    },
+    {
+      "unit_id": "JT-MP-KU-10",
+      "content_class": "S",
+      "topic_tag": "de-ai-execution-protocol",
+      "source_resource_ids": [
+        "JT-MP-001-D004",
+        "JT-MP-001-D014"
+      ],
+      "source_section": "V1.0 §7.7B; V0.7 candidate",
+      "evidence_status": "PROPOSED",
+      "validation_state": "SCRIPT_LEVEL_APPLICATION_OBSERVED_ONCE"
+    },
+    {
+      "unit_id": "JT-MP-KU-11",
+      "content_class": "K",
+      "topic_tag": "application-test-and-validation-limits",
+      "source_resource_ids": [
+        "JT-MP-001-D007",
+        "JT-MP-001-D004"
+      ],
+      "source_section": "R0.1 §§1,5–7; V1.0 §10",
+      "evidence_status": "OBSERVED_ONCE",
+      "validation_state": "NO_GENERATED_VIDEO_OR_AUDIO; NO_FINISHED_FILM_QC"
+    }
+  ],
+  "unverified_upstream_sources": [
+    {
+      "name": "《匠心Talk高端个人名片视频策划》",
+      "source_system": "ChatGPT Library",
+      "source_status": "SOURCE_REPORTED",
+      "directly_reopened_this_turn": false,
+      "path": null,
+      "blob_sha": null,
+      "access_scope": "PRIVATE_LIBRARY"
+    },
+    {
+      "name": "《匠心Talk高端个人名片视频策划(1)》",
+      "source_system": "ChatGPT Library",
+      "source_status": "SOURCE_REPORTED",
+      "directly_reopened_this_turn": false,
+      "path": null,
+      "blob_sha": null,
+      "access_scope": "PRIVATE_LIBRARY"
+    },
+    {
+      "name": "《野马 个人宣传片 视频文案.docx》",
+      "source_system": "user-uploaded original cited by case analysis",
+      "source_status": "SOURCE_REPORTED",
+      "directly_reopened_this_turn": false,
+      "path": null,
+      "blob_sha": null,
+      "access_scope": "PRIVATE_USER_SOURCE"
+    },
+    {
+      "name": "《十分钟后再走.docx》",
+      "source_system": "user-uploaded original cited by application test",
+      "source_status": "SOURCE_REPORTED",
+      "directly_reopened_this_turn": false,
+      "path": null,
+      "blob_sha": null,
+      "access_scope": "PRIVATE_USER_SOURCE"
+    }
+  ],
+  "pilot_limits": [
+    "This pilot classifies documents and topic roles; it does not create vector embeddings or semantic search.",
+    "The public Task Hub stores metadata pointers only; private source text remains in the private repository.",
+    "The original Library documents and cited user-uploaded DOCX files were not reopened in this turn.",
+    "The V1.0 method is not frozen, not deployed as Project Sources, and not installed as a GPT Skill.",
+    "Wildhorse is a single observed case; method transfer is not validated across different people.",
+    "The Ten Minutes test is script-level de-AI planning only, not a personal-profile case or finished-film validation."
+  ]
+}

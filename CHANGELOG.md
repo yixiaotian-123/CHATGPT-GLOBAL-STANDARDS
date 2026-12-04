@@ -1,3 +1,24 @@
+## 1.50.31 — 2026-12-04 (L4/L5 content-level classification pilot: JT-METHOD-PRODUCT-001)
+
+### Added
+- `catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json`: 14 metadata-only resource records and 11 topic-level pointers for the professional-method Task.
+- `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md`: records source review, classification decisions, evidence limits and next retrieval gate.
+
+### Updated
+- `catalog/TASK_INDEX.md`: refreshes the Task inventory and links the first content-level pilot.
+- `catalog/README.md` and repository `README.md`: add the content-register entrypoint and refresh the Task file count to 512.
+- `tasks/GLOBAL-HANDOFF-OPS-001/README.md`: points to the new pilot record and register.
+- `catalog/REPOSITORY_FILE_INDEX.json`: refreshes exact current paths and Blob SHAs, including recent Task updates.
+
+### Privacy and evidence boundaries
+- The source Task's professional repository remains PRIVATE and unchanged. Public Task Hub contains metadata pointers only; no private source text is copied.
+- V1.0 remains READY_FOR_REVIEW / NOT_FROZEN. The overall V0.1 remains separately PROPOSED.
+- Wildhorse case analysis remains OBSERVED_ONCE; its reusable method inferences remain PROPOSED.
+- The “Ten Minutes Later” application test remains script-level only; no finished-film or AI-video validation is claimed.
+- No other Task registration, Project Sources, Skill installation, production data, n8n asset or Codex approval policy was modified.
+
+---
+
 ## 1.50.30 — 2026-12-04 (L4/L5 Task-first taxonomy and repository index)
 
 ### Added

@@ -17,7 +17,7 @@
 | 指标 | 数量 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 507 |
+| Task 目录文件（本次更新后） | 512 |
 | Task README | 10 |
 | 权威 PROJECT_REGISTRY 中可匹配的 Task 目录 | 10/12 |
 | registry.json 影子索引可匹配的 Task 目录 | 6/12 |
@@ -43,6 +43,13 @@
 | U｜待核对 | 归属或内容类别尚未确认的资料 |
 
 分类不改变 Task 归属。详见 [分类规则](CONTENT_TAXONOMY_V1.md)。
+
+## 内容级分类试点
+
+首个内容级试点已完成文档级分类与主题级知识指针登记，目标 Task 为 `JT-METHOD-PRODUCT-001`。其专业原件保存在 PRIVATE 仓库；本公开仓库只保存路径、Blob SHA、版本、分类和证据状态，不复制私有正文。
+
+- [JT-METHOD-PRODUCT-001 内容登记 JSON](content-registers/JT-METHOD-PRODUCT-001_V0.1.json)
+- [试点实施纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md)
 
 ## 旧版精选跨仓库导航（保留）
 

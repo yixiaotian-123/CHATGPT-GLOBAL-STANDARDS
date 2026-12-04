@@ -1,3 +1,15 @@
+## Latest L4/L5 content classification pilot — 2026-12-04
+
+- Target professional Task: `JT-METHOD-PRODUCT-001`.
+- Latest operational note: [Content classification pilot](notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md) — Blob `f5daff84a2fdacf5485e4a96785db35d76917c34`.
+- Content register: [JT-METHOD-PRODUCT-001_V0.1.json](../../catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json) — Blob `c001e3b065061a717a28d76f3bfba6b17f651457`.
+- Updated Task navigation: [TASK_INDEX.md](../../catalog/TASK_INDEX.md) — Blob `cd23c1ab58cc697e4f85539b22c56d79ee89ef5d`.
+- This pilot indexes a PRIVATE professional repository using metadata pointers only. No private source text or source files were copied or modified.
+- V1.0 remains READY_FOR_REVIEW / NOT_FROZEN; no Skill or Project Sources deployment is claimed.
+- The prior L4/L5 taxonomy and repository file index remain in force; the file index is refreshed in the same commit.
+
+---
+
 ## Current L4/L5 catalog implementation — 2026-12-04
 
 - Latest operational note: [Task-first taxonomy and index implementation](notes/2026-12-04-l4-l5-task-first-taxonomy-and-index-implementation.md) — Blob `030dfe8093df3ac1d648521dceef7be60888fe55`.

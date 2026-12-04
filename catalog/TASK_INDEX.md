@@ -1,10 +1,10 @@
-# Task Index｜当前仓库任务导航 V1.0
+# Task Index｜当前仓库任务导航 V1.1
 
 - Task ID（索引维护）：GLOBAL-HANDOFF-OPS-001
 - 仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
 - 分支：`main`
 - 索引日期：2026-12-04
-- 文件树基线：`70424869f313e913f59b18585e843517bdfde253`
+- 文件树基线：`799b99e5467fbffed5afdb67fe549b37ceacd0fc`（本次提交新增 1 条 Task note 与 1 份 catalog 内容登记）
 - 统计口径：仅统计 `tasks/<TASK-ID>/` 目录内的文件；不包含根目录旧档案、`jiangxintalk-os/`、其他仓库或 Project Sources。
 
 ## 1. 总览
@@ -12,7 +12,7 @@
 | 指标 | 当前值 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件 | 507 |
+| Task 目录文件（本次更新后） | 512 |
 | 有 Task README | 10 |
 | 缺少 Task README | 2 |
 | 在权威 `PROJECT_REGISTRY.md` 中找到记录 | 10/12 |
@@ -26,9 +26,9 @@
 |---|---|---:|---|---|---|
 | `AI-SKILL-COMMERCE-001` | AI Skill 产品商业化与创新研发 | 22 | 有 | NOT FOUND | [Task README](../tasks/AI-SKILL-COMMERCE-001/README.md)；REGISTRY_ENTRY_MISSING |
 | `COMMERCIAL-FILM-CONTENT-001` | 商业短片内容框架、商业目标、故事策划与文案创作 | 81 | 有 | FOUND | [Task README](../tasks/COMMERCIAL-FILM-CONTENT-001/README.md)；REGISTERED |
-| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 100 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
-| `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 152 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
-| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 61 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 101 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
+| `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 153 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 64 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
 | `JITAJI-DIRECTOR-IP-001` | 《吉他吉导演》个人IP阶段交接（候选 Task） | 1 | 缺少 | NOT FOUND | [目录](../tasks/JITAJI-DIRECTOR-IP-001/)；PROVISIONAL / NOT REGISTERED |
 | `JT-GUEST-LX-001` | 雷旭第三位嘉宾采访与人物内容制作 | 40 | 有 | FOUND | [Task README](../tasks/JT-GUEST-LX-001/README.md)；REGISTERED |
 | `JT-METHOD-INTERVIEW-001` | 匠心Talk栏目采访方法体系升级 | 10 | 有 | FOUND | [Task README](../tasks/JT-METHOD-INTERVIEW-001/README.md)；REGISTERED |
@@ -41,9 +41,9 @@
 
 - `AI-SKILL-COMMERCE-001`：README.md=1；notes=21
 - `COMMERCIAL-FILM-CONTENT-001`：README.md=1；notes=46；snapshots=34
-- `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=41；snapshots=58
-- `IP-CONTENT-SYSTEM-001`：README.md=1；notes=91；snapshots=60
-- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=40；snapshots=20
+- `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=42；snapshots=58
+- `IP-CONTENT-SYSTEM-001`：README.md=1；notes=92；snapshots=60
+- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=42；snapshots=21
 - `JITAJI-DIRECTOR-IP-001`：snapshots=1
 - `JT-GUEST-LX-001`：README.md=1；notes=39
 - `JT-METHOD-INTERVIEW-001`：README.md=1；deliverables=1；notes=2；snapshots=6
@@ -59,12 +59,20 @@
 3. **RSM-FOUNDER-IP-001**：权威注册表有登记，但 Task 目录缺少 README；本轮只标注缺口，不代替该 Task 补写入口。
 4. **registry.json**：当前只覆盖本清单中的 6/12 个 Task 目录；它仍是影子注册表，不能据此改写权威注册表。
 
-## 5. 使用顺序
+## 5. 内容级分类试点
+
+首个试点：`JT-METHOD-PRODUCT-001`。已建立 14 条文档元数据记录与 11 个主题级知识指针；专业原件位于 PRIVATE 仓库，只向本仓库登记路径、Blob SHA、分类、版本与证据状态，不复制原文。
+
+- [内容级分类试点登记 JSON](content-registers/JT-METHOD-PRODUCT-001_V0.1.json)
+- [本轮实施纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md)
+
+## 6. 使用顺序
 
 1. 先从 `PROJECT_REGISTRY.md` 确认 Task ID 与项目归属。
 2. 再从本索引进入对应 `tasks/<TASK-ID>/README.md`。
 3. 从 Task README 读取最新快照、阶段记录和后续 notes 指针。
 4. 按 `CONTENT_TAXONOMY_V1.md` 区分项目工作、素材、来源资源、知识、技能和历史归档。
-5. 使用 `REPOSITORY_FILE_INDEX.json` 按准确路径和 Blob SHA 定位仓库内文件。
+5. 使用 `REPOSITORY_FILE_INDEX.json` 按准确路径和 Git Blob SHA 定位本仓库文件。
+6. 对 PRIVATE 外部仓库，使用内容级登记 JSON 中的精确仓库、路径、版本与 Blob SHA；不得把公开索引当作私有正文副本。
 
 本索引只覆盖当前仓库内的 Task 目录；不代表账号所有 Project、所有 Task 或其他私有仓库均已完成注册和索引。

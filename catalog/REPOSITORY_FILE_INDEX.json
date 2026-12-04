@@ -1,17 +1,17 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "index_name": "CHATGPT-GLOBAL-STANDARDS repository file index",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-04",
-  "base_commit": "70424869f313e913f59b18585e843517bdfde253",
-  "base_tree_sha": "bf89bbda23d609170caa5ae94326f449dec7937d",
-  "files_indexed": 721,
+  "base_commit": "799b99e5467fbffed5afdb67fe549b37ceacd0fc",
+  "base_tree_sha": "71132e26c9cc8fa08b1b86f65dc6ce9c6a59a593",
+  "files_indexed": 728,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
-  "self_reference_note": "This index describes every repository file except its own Blob content. The self path is listed separately without a Blob SHA to avoid a circular hash.",
+  "self_reference_note": "This index lists every repository file except its own Blob content. The self path is included as a row with blob_sha=null to avoid a circular hash.",
   "task_directory_summary": {
     "task_directory_count": 12,
-    "task_directory_files": 507,
+    "task_directory_files": 512,
     "task_readme_count": 10,
     "task_readme_missing": [
       "JITAJI-DIRECTOR-IP-001",
@@ -30,13 +30,27 @@
       "JT-METHOD-PRODUCT-001",
       "JT-SYSTEM-CHALLENGER-001",
       "NARRATIVEFLOW-STUDIO-001"
-    ]
+    ],
+    "task_file_counts": {
+      "AI-SKILL-COMMERCE-001": 22,
+      "COMMERCIAL-FILM-CONTENT-001": 81,
+      "GLOBAL-HANDOFF-OPS-001": 101,
+      "IP-CONTENT-SYSTEM-001": 153,
+      "JCH-CULTURE-CONTENT-SYSTEM-001": 64,
+      "JITAJI-DIRECTOR-IP-001": 1,
+      "JT-GUEST-LX-001": 40,
+      "JT-METHOD-INTERVIEW-001": 10,
+      "JT-METHOD-PRODUCT-001": 13,
+      "JT-SYSTEM-CHALLENGER-001": 10,
+      "NARRATIVEFLOW-STUDIO-001": 4,
+      "RSM-FOUNDER-IP-001": 13
+    }
   },
   "classification_policy": {
     "primary_key": "task_id",
     "secondary_key": "content_class",
     "lifecycle_and_evidence_are_separate": true,
-    "classification_basis": "Path and exact filename patterns only; no semantic/full-text claim.",
+    "classification_basis": "Existing classifications preserved; changed Blob SHAs refreshed from current main; newly discovered files classified by path and exact filename only.",
     "content_review_default": "PATH_ONLY",
     "categories": {
       "P": "Projects",
@@ -52,21 +66,21 @@
     }
   },
   "counts_by_content_class": {
-    "G": 61,
-    "X": 292,
+    "G": 63,
+    "X": 293,
     "S": 13,
     "I": 1,
     "U": 11,
-    "P": 337,
+    "P": 341,
     "A": 4,
     "K": 2
   },
   "counts_by_role": {
     "governance-policy-registry-or-runbook": 19,
-    "catalog-navigation-or-index": 39,
     "legacy-root-handoff-or-stage": 95,
-    "shared-jt-method-or-standard": 13,
+    "catalog-navigation-or-index": 40,
     "shared-system-entry-or-registry": 2,
+    "shared-jt-method-or-standard": 13,
     "creative-inspiration-bank": 1,
     "shared-jt-operational-record": 1,
     "guest-operational-record": 8,
@@ -75,17 +89,18 @@
     "learning-record-or-case": 2,
     "marketing-plan": 1,
     "shared-data-schema": 1,
-    "task-note": 315,
     "task-entrypoint": 10,
-    "task-snapshot": 179,
+    "task-note": 319,
+    "task-snapshot": 180,
     "task-deliverable": 1,
     "task-specification": 2,
     "legacy-task-snapshot-or-stage-record": 14,
     "legacy-root-project-work-record": 5,
-    "legacy-root-unmapped-or-unknown": 5
+    "legacy-root-unmapped-or-unknown": 5,
+    "catalog-content-register-metadata": 1
   },
   "counts_by_task_id": {
-    "GLOBAL-HANDOFF-OPS-001": 181,
+    "GLOBAL-HANDOFF-OPS-001": 182,
     "JT-GUEST-LX-001": 66,
     "RSM-FOUNDER-IP-001": 16,
     "JT-GUEST-CXZ-001": 4,
@@ -93,8 +108,8 @@
     "JT-GUEST-ZCY-001": 4,
     "AI-SKILL-COMMERCE-001": 22,
     "COMMERCIAL-FILM-CONTENT-001": 81,
-    "IP-CONTENT-SYSTEM-001": 152,
-    "JCH-CULTURE-CONTENT-SYSTEM-001": 61,
+    "IP-CONTENT-SYSTEM-001": 153,
+    "JCH-CULTURE-CONTENT-SYSTEM-001": 64,
     "JITAJI-DIRECTOR-IP-001": 1,
     "JT-METHOD-INTERVIEW-001": 10,
     "JT-METHOD-PRODUCT-001": 13,
@@ -123,398 +138,8 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "catalog/A-assets/A-01/README.md",
-      "blob_sha": "ee32992a8fa987eb34edb11ab98dda764092eb7c",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/A-assets/README.md",
-      "blob_sha": "9706cea0d4706afa073585af84d58a2a57263b1e",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/CONTENT_TAXONOMY_V1.md",
-      "blob_sha": "9d9ee529a9a3e2e79e520d6173f517c546de6db4",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/G-governance/G-01/README.md",
-      "blob_sha": "b8f0e78a426f49dc4b1f31dfc2ab918c1ffd9ebf",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/G-governance/G-02/README.md",
-      "blob_sha": "20ada4255a2d7a8d08963e95dea42f964157ee7d",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/G-governance/README.md",
-      "blob_sha": "cfa47d5f62abe6e7f633bb286c9f876cacace40f",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/K-knowledge/K-01/README.md",
-      "blob_sha": "1d23527e4c3d27e22f9be068d42d02bdfc48d29b",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/K-knowledge/README.md",
-      "blob_sha": "8910cb019444497e0baf98b99bf81259ad290600",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/M-personal/M-01/README.md",
-      "blob_sha": "a73909805709f78d57cdbb296759b255c011ad92",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/M-personal/README.md",
-      "blob_sha": "ff059d221ecb795ffe0e4b78f4f61509d084c23e",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/AI-AUTO-EDIT-V2-001.md",
-      "blob_sha": "5750a83169e8d53b71412051c871a3ea59c075d1",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/AIVP-AGENT-001.md",
-      "blob_sha": "32ae3adb58cc36ec71daa41d393115b13cf8c545",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/CHATGPT-GLOBAL-001.md",
-      "blob_sha": "5040a80cdecdd1191ef815dfcc4e37698837df12",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/GLOBAL-HANDOFF-OPS-001.md",
-      "blob_sha": "72c57e4bf203dc8d23d52f32a9e6b24275f4b590",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/JT-GUEST-LX-001.md",
-      "blob_sha": "d61a58a67ed854278c31abce8f265aac7f6cd609",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/JT-GUEST-ZCY-001.md",
-      "blob_sha": "6b0ef6f42ed1aa55122f396533683360e6f03623",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/README.md",
-      "blob_sha": "26a540f8602e1abd0ea985f48a5ba56cee911fce",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-01/RSM-FOUNDER-IP-001.md",
-      "blob_sha": "1bfc57875848255cfd60c80693477c19d08f1683",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/AI-AUTO-EDIT-V2-001.md",
-      "blob_sha": "46bad52aec19211cc1abf3df9a1a2253fd3f83b1",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/CHATGPT-GLOBAL-001.md",
-      "blob_sha": "573bc9c028751c2bfc642af51d9690abca0c9055",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/GLOBAL-HANDOFF-OPS-001.md",
-      "blob_sha": "2e31eeaeb32b721c07cef0d713fe8ed3abcae8c0",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/JT-CAPABILITY-CASE-001.md",
-      "blob_sha": "39b8265bb2a9505d49f02fca64364f89a1fba36c",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/JT-GUEST-LX-001.md",
-      "blob_sha": "043183d10b9164f28272599e5fa6b1c63b83d5d0",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/JT-GUEST-ZCY-001.md",
-      "blob_sha": "ec53c82399efe05e301ba508d035cecc795ef933",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/README.md",
-      "blob_sha": "f8c37d8f7573fc2bd1a54b8c70b91a45fb7fa326",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-02/RSM-FOUNDER-IP-001.md",
-      "blob_sha": "45c1049ce549719041f94da2e5647ddf72fa1a71",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-03/README.md",
-      "blob_sha": "7a1b84637581241ad3213dd396db15ae5dbc7bff",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-04/README.md",
-      "blob_sha": "e923ec92fce9972f8a7e8a8cd40cc1d8355bfa01",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-05/README.md",
-      "blob_sha": "7ec7b64a97df8be0c6ac5cb1fc573f16d64856ec",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/P-06/README.md",
-      "blob_sha": "fe2500ca0d91c4bd3a7aa6e74f8b36c5db467b8e",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/P-projects/README.md",
-      "blob_sha": "67cf485eec8067f98a92459dcd966bbe8b6ad8a0",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/README.md",
-      "blob_sha": "fd1982ddc31ee18058249da97223118e1d94e861",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/S-skills/README.md",
-      "blob_sha": "92a3ce7d16d3e4f45d4a8e7360bffa2e0a7c9db6",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/S-skills/S-01/README.md",
-      "blob_sha": "11b8a03ebc5a3de3a2daf667773eb573de511094",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/S-skills/S-02/README.md",
-      "blob_sha": "c0f623adfb6dd6a908a667e6ead4db7020b3e070",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/S-skills/S-03/README.md",
-      "blob_sha": "6ae42656b2161bf00b1e05b273874031ed882533",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/TASK_INDEX.md",
-      "blob_sha": "9a20d786e4448b6e26abbc85a9dbc65f8c2501a0",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/U-review/README.md",
-      "blob_sha": "e3604d417bca85d6169579b65cfc68f016991338",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/U-review/U-01/README.md",
-      "blob_sha": "11abcd78be2c1587c4b1014fb78052bc2dcb60a5",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "md",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "CHANGELOG.md",
-      "blob_sha": "d2e2aa6692fa3e1aa503aa459509a7391162b51c",
+      "blob_sha": "4aba3c5cd43a1455a17c60379f4d5d8df8114495",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -543,6 +168,136 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md",
+      "blob_sha": "e12408db715856f77cd78b1938d119e99962927d",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "G",
+      "role": "governance-policy-registry-or-runbook",
+      "extension": "md",
+      "classification_basis": "GOVERNANCE_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R24.md",
+      "blob_sha": "b1ff3263a3e48f5ee32dcabdd95cf9d3fd72c140",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R25.md",
+      "blob_sha": "2f59a128d1c9727947de6e58d545ddd734fb054a",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R26.md",
+      "blob_sha": "b424f6a95b03f2eb9c225a41024c93470afc6ce5",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R27.md",
+      "blob_sha": "62fd2da7df89b6b9e32f4628a8749dc4435cb4d3",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R28.md",
+      "blob_sha": "b11e4b80cd78ec9fe27714218b25794b1b721918",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R29.md",
+      "blob_sha": "9a7a20332914db3cca499cd10a13928de21d34a0",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R30.md",
+      "blob_sha": "1bd556d0dd140033f3c1f24cd8c26adc48bdd610",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R31.md",
+      "blob_sha": "c5a98a89e040b3aa96e91f2e88b2661bb64181f2",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R32.md",
+      "blob_sha": "d9b69152be3422efa763020b9fc97ff43157e314",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R33.md",
+      "blob_sha": "41570396df814d24768f81759e17f36d834bd1ca",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md",
+      "blob_sha": "409b67de86d46d1677e91c62592f135563d3f88e",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "G",
+      "role": "governance-policy-registry-or-runbook",
+      "extension": "md",
+      "classification_basis": "GOVERNANCE_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md",
+      "blob_sha": "1d4eb8bc3dd1b13b36d517752397f0a21831543c",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "G",
+      "role": "governance-policy-registry-or-runbook",
+      "extension": "md",
+      "classification_basis": "GOVERNANCE_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "GLOBAL_HANDOFF_AI-AUTO-EDIT-V2-001_2026-11-24_R01.md",
       "blob_sha": "8c7345be88323f9205767d33d15ec1adaadfb673",
       "task_id": null,
@@ -560,6 +315,16 @@
       "role": "legacy-root-handoff-or-stage",
       "extension": "md",
       "classification_basis": "LEGACY_ARCHIVE_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11.md",
+      "blob_sha": "078a9c98b588645560fbf27e508090852f9507d3",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "legacy-root-handoff-or-stage",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
       "content_review": "PATH_ONLY"
     },
     {
@@ -595,16 +360,6 @@
     {
       "path": "GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11_R05.md",
       "blob_sha": "9802385e4742ebc68190f8a6eabbffcfc088d275",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-11.md",
-      "blob_sha": "078a9c98b588645560fbf27e508090852f9507d3",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "X",
       "role": "legacy-root-handoff-or-stage",
@@ -963,136 +718,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_ACCEPTANCE.md",
-      "blob_sha": "e12408db715856f77cd78b1938d119e99962927d",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "G",
-      "role": "governance-policy-registry-or-runbook",
-      "extension": "md",
-      "classification_basis": "GOVERNANCE_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R24.md",
-      "blob_sha": "b1ff3263a3e48f5ee32dcabdd95cf9d3fd72c140",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-21_R25.md",
-      "blob_sha": "2f59a128d1c9727947de6e58d545ddd734fb054a",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R26.md",
-      "blob_sha": "b424f6a95b03f2eb9c225a41024c93470afc6ce5",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R27.md",
-      "blob_sha": "62fd2da7df89b6b9e32f4628a8749dc4435cb4d3",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R28.md",
-      "blob_sha": "b11e4b80cd78ec9fe27714218b25794b1b721918",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-23_R29.md",
-      "blob_sha": "9a7a20332914db3cca499cd10a13928de21d34a0",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R30.md",
-      "blob_sha": "1bd556d0dd140033f3c1f24cd8c26adc48bdd610",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-24_R31.md",
-      "blob_sha": "c5a98a89e040b3aa96e91f2e88b2661bb64181f2",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R32.md",
-      "blob_sha": "d9b69152be3422efa763020b9fc97ff43157e314",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R33.md",
-      "blob_sha": "41570396df814d24768f81759e17f36d834bd1ca",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "legacy-root-handoff-or-stage",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_NEW_CHAT_QUICKSTART.md",
-      "blob_sha": "409b67de86d46d1677e91c62592f135563d3f88e",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "G",
-      "role": "governance-policy-registry-or-runbook",
-      "extension": "md",
-      "classification_basis": "GOVERNANCE_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "GLOBAL-HANDOFF-OPS-001_RUNBOOK_EXPLICIT_ARCHIVE.md",
-      "blob_sha": "1d4eb8bc3dd1b13b36d517752397f0a21831543c",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "G",
-      "role": "governance-policy-registry-or-runbook",
-      "extension": "md",
-      "classification_basis": "GOVERNANCE_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "HANDOFF_TEMPLATE.md",
       "blob_sha": "2e352c595860106b982da43c27a6d16d466d3d65",
       "task_id": null,
@@ -1103,368 +728,18 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "jiangxintalk-os/constitution/00_INDEX.md",
-      "blob_sha": "f0035fbdde7be05408ef79044ba4ccdfe2eb5a74",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/ANTI_AI_RULES.json",
-      "blob_sha": "a12963333009607abbddd74b5f27574cc9406d5d",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "json",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-CHENGQIAN.md",
-      "blob_sha": "c12f455c5d71754df3048ee0ef98fd9e1c198131",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-INTERVIEW-V02.md",
-      "blob_sha": "8e390b4643e6afaffafa2d964d727d9adfea7452",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-LEARNING-SOP.md",
-      "blob_sha": "b0cac831e565091d7bf2f2cbc08bb6510516598b",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-MARKETING-S1.md",
-      "blob_sha": "f16b8ff236854a1e2be2fcd1bc54ac61e571118c",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-MASTER-V07.md",
-      "blob_sha": "16c3025ce8c5c5ab471fccf400457430e90bb251",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-PERSONAL-FILM-SPEC.md",
-      "blob_sha": "cd4ad0a519d81ca332d235ba5afb4224b6b07acc",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-PERSONAL-FILM-V1.md",
-      "blob_sha": "bd48d7e3dbfdbc99e1d6dc3a8130282bd22c2b4d",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-SHARED-SKILL-V09.md",
-      "blob_sha": "54758bc95120fd25164f6ec14ddcfb9cee3b8f09",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/CONST-STORY-METHOD.md",
-      "blob_sha": "d9b186ca7d9ae11e453e4bbe666fe5d8c61025a6",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/IRON_RULES.md",
-      "blob_sha": "3976d47084a62347e7a6393addc64cd2bde335f1",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/constitution/VISUAL_MASTER_SPEC.md",
-      "blob_sha": "2304cb58949653080cb29cefba02d09232e1a8ee",
-      "task_id": null,
-      "content_class": "S",
-      "role": "shared-jt-method-or-standard",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/ENTRY.md",
-      "blob_sha": "7d748a3e6b830f3a1d07497339649ada3829e187",
-      "task_id": null,
-      "content_class": "G",
-      "role": "shared-system-entry-or-registry",
-      "extension": "md",
-      "classification_basis": "EXACT_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/growth/HOOK_QUOTE_BANK.md",
-      "blob_sha": "444c7e6f9b6b972c2e809d1da2b01344a7ee7620",
-      "task_id": null,
-      "content_class": "I",
-      "role": "creative-inspiration-bank",
-      "extension": "md",
-      "classification_basis": "EXACT_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/growth/PUBLISH_MATRIX.md",
-      "blob_sha": "2d5ba0847a6b0be477c0627455ab2efedbade849",
-      "task_id": null,
-      "content_class": "U",
-      "role": "shared-jt-operational-record",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_UNREVIEWED",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/03_editor_handoff.json",
-      "blob_sha": "324c5a9760a6c834101421ee44f58b30856fa33d",
-      "task_id": "JT-GUEST-CXZ-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/04_trackB_timeline.edl",
-      "blob_sha": "fb76238f03a23dcc1aecc970d28af0ea16def1f6",
-      "task_id": "JT-GUEST-CXZ-001",
-      "content_class": "A",
-      "role": "editing-timeline-asset",
-      "extension": "edl",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/AI_HANDOFF_SNAPSHOT.md",
-      "blob_sha": "e82da898eaf3643259f5f91cd8bbd57d06799bef",
-      "task_id": "JT-GUEST-CXZ-001",
-      "content_class": "X",
-      "role": "guest-handoff-snapshot",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/state.json",
-      "blob_sha": "bdfb636faab727bd374cb7e3a466ba9b67929237",
-      "task_id": "JT-GUEST-CXZ-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/03_editor_handoff.json",
-      "blob_sha": "026eb6b996cc488ae55a28b268843eccdf1b5490",
-      "task_id": "JT-GUEST-LX-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/04_trackB_timeline.edl",
-      "blob_sha": "7ea7f74bab077e85652823b96118105c38999306",
-      "task_id": "JT-GUEST-LX-001",
-      "content_class": "A",
-      "role": "editing-timeline-asset",
-      "extension": "edl",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/AI_HANDOFF_SNAPSHOT.md",
-      "blob_sha": "40f9d88653ed2e23aec14b628b89a4c486af5acd",
-      "task_id": "JT-GUEST-LX-001",
-      "content_class": "X",
-      "role": "guest-handoff-snapshot",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/state.json",
-      "blob_sha": "681091e4a7adc1af9778593f72a697d31f38de94",
-      "task_id": "JT-GUEST-LX-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/03_editor_handoff.json",
-      "blob_sha": "0b070ef73e2371804f31470066e5fb06b79e336b",
-      "task_id": "JT-GUEST-WXM-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/04_trackB_timeline.edl",
-      "blob_sha": "6783aa76f67498ee7c9017aee9b0135de47c4ca2",
-      "task_id": "JT-GUEST-WXM-001",
-      "content_class": "A",
-      "role": "editing-timeline-asset",
-      "extension": "edl",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/AI_HANDOFF_SNAPSHOT.md",
-      "blob_sha": "310ce302a5fe1a238ea7b812cd0f2b59532c9d55",
-      "task_id": "JT-GUEST-WXM-001",
-      "content_class": "X",
-      "role": "guest-handoff-snapshot",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/state.json",
-      "blob_sha": "e5833ec3eef658f74aa0213c3f96b420ac001e2f",
-      "task_id": "JT-GUEST-WXM-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/03_editor_handoff.json",
-      "blob_sha": "9e54268cb8bd20e8bb612a166b56aa9a7c45f215",
-      "task_id": "JT-GUEST-ZCY-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/04_trackB_timeline.edl",
-      "blob_sha": "30093b97dbd1d34b9fd1a4ca1cc7b3518d2fdc76",
-      "task_id": "JT-GUEST-ZCY-001",
-      "content_class": "A",
-      "role": "editing-timeline-asset",
-      "extension": "edl",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/AI_HANDOFF_SNAPSHOT.md",
-      "blob_sha": "6e96d9eceb5979f9459271919d3264aee59dae88",
-      "task_id": "JT-GUEST-ZCY-001",
-      "content_class": "X",
-      "role": "guest-handoff-snapshot",
-      "extension": "md",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/state.json",
-      "blob_sha": "14e60924a219b1b869f499d9830f06febf5bac1b",
-      "task_id": "JT-GUEST-ZCY-001",
-      "content_class": "P",
-      "role": "guest-operational-record",
-      "extension": "json",
-      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/learning/cases.json",
-      "blob_sha": "584c9195503edd3375cd15052ffdeb998422fa60",
-      "task_id": null,
-      "content_class": "K",
-      "role": "learning-record-or-case",
-      "extension": "json",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/learning/LEARNING_LOG.md",
-      "blob_sha": "4e0ed58848c178b2b46cec51dd02083882ad80aa",
-      "task_id": null,
-      "content_class": "K",
-      "role": "learning-record-or-case",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/marketing/SEASON1_MARKETING_PLAN.md",
-      "blob_sha": "d31142371897a39d11f015a84c66a6306308a9de",
-      "task_id": null,
-      "content_class": "P",
-      "role": "marketing-plan",
-      "extension": "md",
-      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "jiangxintalk-os/registry.json",
-      "blob_sha": "b4b37e9b3f9bd37be3e64a8f6569a95cd922e88e",
-      "task_id": null,
-      "content_class": "G",
-      "role": "shared-system-entry-or-registry",
-      "extension": "json",
-      "classification_basis": "EXACT_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "KNOWLEDGE_UPDATE_TEMPLATE.md",
       "blob_sha": "198f5567c04587583c03e469336f34dce1dbfa9e",
+      "task_id": null,
+      "content_class": "G",
+      "role": "governance-policy-registry-or-runbook",
+      "extension": "md",
+      "classification_basis": "GOVERNANCE_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "PROJECTS.md",
+      "blob_sha": "5fa92aaabad7f2025df9988e383feca77ba37cd5",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1504,17 +779,7 @@
     },
     {
       "path": "PROJECT_REGISTRY.md",
-      "blob_sha": "2347a6a7319865fcc2ca74828abbbdca2d6329ca",
-      "task_id": null,
-      "content_class": "G",
-      "role": "governance-policy-registry-or-runbook",
-      "extension": "md",
-      "classification_basis": "GOVERNANCE_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "PROJECTS.md",
-      "blob_sha": "5fa92aaabad7f2025df9988e383feca77ba37cd5",
+      "blob_sha": "bf402a2cb53fee0caa520a877f1c6f8f094bb534",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1524,21 +789,11 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "910f3f98b7fcf5ac68b4ea40620a0d02605079f4",
+      "blob_sha": "6bf2338f43cf306dfea3a8c23b14770bccd3f2a6",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
       "extension": "md",
-      "classification_basis": "GOVERNANCE_FILENAME_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "registry.json",
-      "blob_sha": "b4bc19c4797d946a4bcbc6f50610a2daf7201ff0",
-      "task_id": null,
-      "content_class": "G",
-      "role": "governance-policy-registry-or-runbook",
-      "extension": "json",
       "classification_basis": "GOVERNANCE_FILENAME_RULE",
       "content_review": "PATH_ONLY"
     },
@@ -1550,16 +805,6 @@
       "role": "legacy-root-handoff-or-stage",
       "extension": "md",
       "classification_basis": "EXACT_TASK_ID_IN_FILENAME",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "schemas/task-event.schema.json",
-      "blob_sha": "c1b84ceb586b4f1a511224f9a2045f3279694708",
-      "task_id": null,
-      "content_class": "G",
-      "role": "shared-data-schema",
-      "extension": "json",
-      "classification_basis": "SCHEMA_DIRECTORY_RULE",
       "content_review": "PATH_ONLY"
     },
     {
@@ -2003,6 +1248,796 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "catalog/A-assets/A-01/README.md",
+      "blob_sha": "ee32992a8fa987eb34edb11ab98dda764092eb7c",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/A-assets/README.md",
+      "blob_sha": "9706cea0d4706afa073585af84d58a2a57263b1e",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/CONTENT_TAXONOMY_V1.md",
+      "blob_sha": "9d9ee529a9a3e2e79e520d6173f517c546de6db4",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/G-governance/G-01/README.md",
+      "blob_sha": "b8f0e78a426f49dc4b1f31dfc2ab918c1ffd9ebf",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/G-governance/G-02/README.md",
+      "blob_sha": "20ada4255a2d7a8d08963e95dea42f964157ee7d",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/G-governance/README.md",
+      "blob_sha": "cfa47d5f62abe6e7f633bb286c9f876cacace40f",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/K-knowledge/K-01/README.md",
+      "blob_sha": "1d23527e4c3d27e22f9be068d42d02bdfc48d29b",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/K-knowledge/README.md",
+      "blob_sha": "8910cb019444497e0baf98b99bf81259ad290600",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/M-personal/M-01/README.md",
+      "blob_sha": "a73909805709f78d57cdbb296759b255c011ad92",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/M-personal/README.md",
+      "blob_sha": "ff059d221ecb795ffe0e4b78f4f61509d084c23e",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/AI-AUTO-EDIT-V2-001.md",
+      "blob_sha": "5750a83169e8d53b71412051c871a3ea59c075d1",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/AIVP-AGENT-001.md",
+      "blob_sha": "32ae3adb58cc36ec71daa41d393115b13cf8c545",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/CHATGPT-GLOBAL-001.md",
+      "blob_sha": "5040a80cdecdd1191ef815dfcc4e37698837df12",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/GLOBAL-HANDOFF-OPS-001.md",
+      "blob_sha": "72c57e4bf203dc8d23d52f32a9e6b24275f4b590",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/JT-GUEST-LX-001.md",
+      "blob_sha": "d61a58a67ed854278c31abce8f265aac7f6cd609",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/JT-GUEST-ZCY-001.md",
+      "blob_sha": "6b0ef6f42ed1aa55122f396533683360e6f03623",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/README.md",
+      "blob_sha": "26a540f8602e1abd0ea985f48a5ba56cee911fce",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-01/RSM-FOUNDER-IP-001.md",
+      "blob_sha": "1bfc57875848255cfd60c80693477c19d08f1683",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/AI-AUTO-EDIT-V2-001.md",
+      "blob_sha": "46bad52aec19211cc1abf3df9a1a2253fd3f83b1",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/CHATGPT-GLOBAL-001.md",
+      "blob_sha": "573bc9c028751c2bfc642af51d9690abca0c9055",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/GLOBAL-HANDOFF-OPS-001.md",
+      "blob_sha": "2e31eeaeb32b721c07cef0d713fe8ed3abcae8c0",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/JT-CAPABILITY-CASE-001.md",
+      "blob_sha": "39b8265bb2a9505d49f02fca64364f89a1fba36c",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/JT-GUEST-LX-001.md",
+      "blob_sha": "043183d10b9164f28272599e5fa6b1c63b83d5d0",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/JT-GUEST-ZCY-001.md",
+      "blob_sha": "ec53c82399efe05e301ba508d035cecc795ef933",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/README.md",
+      "blob_sha": "f8c37d8f7573fc2bd1a54b8c70b91a45fb7fa326",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-02/RSM-FOUNDER-IP-001.md",
+      "blob_sha": "45c1049ce549719041f94da2e5647ddf72fa1a71",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-03/README.md",
+      "blob_sha": "7a1b84637581241ad3213dd396db15ae5dbc7bff",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-04/README.md",
+      "blob_sha": "e923ec92fce9972f8a7e8a8cd40cc1d8355bfa01",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-05/README.md",
+      "blob_sha": "7ec7b64a97df8be0c6ac5cb1fc573f16d64856ec",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/P-06/README.md",
+      "blob_sha": "fe2500ca0d91c4bd3a7aa6e74f8b36c5db467b8e",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/P-projects/README.md",
+      "blob_sha": "67cf485eec8067f98a92459dcd966bbe8b6ad8a0",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/README.md",
+      "blob_sha": "1dcecd5fbf56d6bfa03c60ac4be502d5d8238f23",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/REPOSITORY_FILE_INDEX.json",
+      "blob_sha": "df3ed84ceeba76ad2d70e5f330a27d9c9bfdc8a1",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "json",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/S-skills/README.md",
+      "blob_sha": "92a3ce7d16d3e4f45d4a8e7360bffa2e0a7c9db6",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/S-skills/S-01/README.md",
+      "blob_sha": "11b8a03ebc5a3de3a2daf667773eb573de511094",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/S-skills/S-02/README.md",
+      "blob_sha": "c0f623adfb6dd6a908a667e6ead4db7020b3e070",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/S-skills/S-03/README.md",
+      "blob_sha": "6ae42656b2161bf00b1e05b273874031ed882533",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/TASK_INDEX.md",
+      "blob_sha": "cd23c1ab58cc697e4f85539b22c56d79ee89ef5d",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/U-review/README.md",
+      "blob_sha": "e3604d417bca85d6169579b65cfc68f016991338",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/U-review/U-01/README.md",
+      "blob_sha": "11abcd78be2c1587c4b1014fb78052bc2dcb60a5",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-navigation-or-index",
+      "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/ENTRY.md",
+      "blob_sha": "7d748a3e6b830f3a1d07497339649ada3829e187",
+      "task_id": null,
+      "content_class": "G",
+      "role": "shared-system-entry-or-registry",
+      "extension": "md",
+      "classification_basis": "EXACT_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/00_INDEX.md",
+      "blob_sha": "f0035fbdde7be05408ef79044ba4ccdfe2eb5a74",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/ANTI_AI_RULES.json",
+      "blob_sha": "a12963333009607abbddd74b5f27574cc9406d5d",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "json",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-CHENGQIAN.md",
+      "blob_sha": "c12f455c5d71754df3048ee0ef98fd9e1c198131",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-INTERVIEW-V02.md",
+      "blob_sha": "8e390b4643e6afaffafa2d964d727d9adfea7452",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-LEARNING-SOP.md",
+      "blob_sha": "b0cac831e565091d7bf2f2cbc08bb6510516598b",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-MARKETING-S1.md",
+      "blob_sha": "f16b8ff236854a1e2be2fcd1bc54ac61e571118c",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-MASTER-V07.md",
+      "blob_sha": "16c3025ce8c5c5ab471fccf400457430e90bb251",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-PERSONAL-FILM-SPEC.md",
+      "blob_sha": "cd4ad0a519d81ca332d235ba5afb4224b6b07acc",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-PERSONAL-FILM-V1.md",
+      "blob_sha": "bd48d7e3dbfdbc99e1d6dc3a8130282bd22c2b4d",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-SHARED-SKILL-V09.md",
+      "blob_sha": "54758bc95120fd25164f6ec14ddcfb9cee3b8f09",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/CONST-STORY-METHOD.md",
+      "blob_sha": "d9b186ca7d9ae11e453e4bbe666fe5d8c61025a6",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/IRON_RULES.md",
+      "blob_sha": "3976d47084a62347e7a6393addc64cd2bde335f1",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/constitution/VISUAL_MASTER_SPEC.md",
+      "blob_sha": "2304cb58949653080cb29cefba02d09232e1a8ee",
+      "task_id": null,
+      "content_class": "S",
+      "role": "shared-jt-method-or-standard",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/growth/HOOK_QUOTE_BANK.md",
+      "blob_sha": "444c7e6f9b6b972c2e809d1da2b01344a7ee7620",
+      "task_id": null,
+      "content_class": "I",
+      "role": "creative-inspiration-bank",
+      "extension": "md",
+      "classification_basis": "EXACT_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/growth/PUBLISH_MATRIX.md",
+      "blob_sha": "2d5ba0847a6b0be477c0627455ab2efedbade849",
+      "task_id": null,
+      "content_class": "U",
+      "role": "shared-jt-operational-record",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_UNREVIEWED",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/03_editor_handoff.json",
+      "blob_sha": "324c5a9760a6c834101421ee44f58b30856fa33d",
+      "task_id": "JT-GUEST-CXZ-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/04_trackB_timeline.edl",
+      "blob_sha": "fb76238f03a23dcc1aecc970d28af0ea16def1f6",
+      "task_id": "JT-GUEST-CXZ-001",
+      "content_class": "A",
+      "role": "editing-timeline-asset",
+      "extension": "edl",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/AI_HANDOFF_SNAPSHOT.md",
+      "blob_sha": "e82da898eaf3643259f5f91cd8bbd57d06799bef",
+      "task_id": "JT-GUEST-CXZ-001",
+      "content_class": "X",
+      "role": "guest-handoff-snapshot",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-CXZ-001/state.json",
+      "blob_sha": "bdfb636faab727bd374cb7e3a466ba9b67929237",
+      "task_id": "JT-GUEST-CXZ-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/03_editor_handoff.json",
+      "blob_sha": "026eb6b996cc488ae55a28b268843eccdf1b5490",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/04_trackB_timeline.edl",
+      "blob_sha": "7ea7f74bab077e85652823b96118105c38999306",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "A",
+      "role": "editing-timeline-asset",
+      "extension": "edl",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/AI_HANDOFF_SNAPSHOT.md",
+      "blob_sha": "40f9d88653ed2e23aec14b628b89a4c486af5acd",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "X",
+      "role": "guest-handoff-snapshot",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-LX-001/state.json",
+      "blob_sha": "681091e4a7adc1af9778593f72a697d31f38de94",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/03_editor_handoff.json",
+      "blob_sha": "0b070ef73e2371804f31470066e5fb06b79e336b",
+      "task_id": "JT-GUEST-WXM-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/04_trackB_timeline.edl",
+      "blob_sha": "6783aa76f67498ee7c9017aee9b0135de47c4ca2",
+      "task_id": "JT-GUEST-WXM-001",
+      "content_class": "A",
+      "role": "editing-timeline-asset",
+      "extension": "edl",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/AI_HANDOFF_SNAPSHOT.md",
+      "blob_sha": "310ce302a5fe1a238ea7b812cd0f2b59532c9d55",
+      "task_id": "JT-GUEST-WXM-001",
+      "content_class": "X",
+      "role": "guest-handoff-snapshot",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-WXM-001/state.json",
+      "blob_sha": "e5833ec3eef658f74aa0213c3f96b420ac001e2f",
+      "task_id": "JT-GUEST-WXM-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/03_editor_handoff.json",
+      "blob_sha": "9e54268cb8bd20e8bb612a166b56aa9a7c45f215",
+      "task_id": "JT-GUEST-ZCY-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/04_trackB_timeline.edl",
+      "blob_sha": "30093b97dbd1d34b9fd1a4ca1cc7b3518d2fdc76",
+      "task_id": "JT-GUEST-ZCY-001",
+      "content_class": "A",
+      "role": "editing-timeline-asset",
+      "extension": "edl",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/AI_HANDOFF_SNAPSHOT.md",
+      "blob_sha": "6e96d9eceb5979f9459271919d3264aee59dae88",
+      "task_id": "JT-GUEST-ZCY-001",
+      "content_class": "X",
+      "role": "guest-handoff-snapshot",
+      "extension": "md",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/guests/JT-GUEST-ZCY-001/state.json",
+      "blob_sha": "14e60924a219b1b869f499d9830f06febf5bac1b",
+      "task_id": "JT-GUEST-ZCY-001",
+      "content_class": "P",
+      "role": "guest-operational-record",
+      "extension": "json",
+      "classification_basis": "EXACT_TASK_ID_IN_GUEST_PATH",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/learning/LEARNING_LOG.md",
+      "blob_sha": "4e0ed58848c178b2b46cec51dd02083882ad80aa",
+      "task_id": null,
+      "content_class": "K",
+      "role": "learning-record-or-case",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/learning/cases.json",
+      "blob_sha": "584c9195503edd3375cd15052ffdeb998422fa60",
+      "task_id": null,
+      "content_class": "K",
+      "role": "learning-record-or-case",
+      "extension": "json",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/marketing/SEASON1_MARKETING_PLAN.md",
+      "blob_sha": "d31142371897a39d11f015a84c66a6306308a9de",
+      "task_id": null,
+      "content_class": "P",
+      "role": "marketing-plan",
+      "extension": "md",
+      "classification_basis": "SHARED_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "jiangxintalk-os/registry.json",
+      "blob_sha": "b4b37e9b3f9bd37be3e64a8f6569a95cd922e88e",
+      "task_id": null,
+      "content_class": "G",
+      "role": "shared-system-entry-or-registry",
+      "extension": "json",
+      "classification_basis": "EXACT_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "registry.json",
+      "blob_sha": "b4bc19c4797d946a4bcbc6f50610a2daf7201ff0",
+      "task_id": null,
+      "content_class": "G",
+      "role": "governance-policy-registry-or-runbook",
+      "extension": "json",
+      "classification_basis": "GOVERNANCE_FILENAME_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "schemas/task-event.schema.json",
+      "blob_sha": "c1b84ceb586b4f1a511224f9a2045f3279694708",
+      "task_id": null,
+      "content_class": "G",
+      "role": "shared-data-schema",
+      "extension": "json",
+      "classification_basis": "SCHEMA_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/AI-SKILL-COMMERCE-001/README.md",
+      "blob_sha": "f76456a2d7d80c905a33f79d777ec30c368056c7",
+      "task_id": "AI-SKILL-COMMERCE-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/AI-SKILL-COMMERCE-001/notes/2026-12-02-account-first-content-positioning.md",
       "blob_sha": "348db641389a8fedad80c1ff212dc58e7ca04db5",
       "task_id": "AI-SKILL-COMMERCE-001",
@@ -2213,11 +2248,21 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/AI-SKILL-COMMERCE-001/README.md",
-      "blob_sha": "f76456a2d7d80c905a33f79d777ec30c368056c7",
-      "task_id": "AI-SKILL-COMMERCE-001",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/README.md",
+      "blob_sha": "b3c0e85a8039e7d814a6fc226d16e290afe025ae",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-entrypoint",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-27-turn-archive-sync-clarification-01.md",
+      "blob_sha": "1f59d7498f75f1997e4b180f1d6c50c89cfb2271",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -2303,16 +2348,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-27-turn-archive-sync-clarification-01.md",
-      "blob_sha": "1f59d7498f75f1997e4b180f1d6c50c89cfb2271",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-28-HQ-curated-index-refresh-R27-acceptance.md",
       "blob_sha": "371d45faee9541c2810310a7eb196175da13f0ee",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
@@ -2373,16 +2408,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-29-new-chat-takeover-verification.md",
-      "blob_sha": "047e7dc01ceeeea84e71cf98b99d0529719163de",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-29-P5-live-mic-playback-dialogue-alignment.md",
       "blob_sha": "681a6fbfd40f7d043183730bd23b0d614ef9d4c7",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
@@ -2395,16 +2420,6 @@
     {
       "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-29-P5-uploaded-audio-technical-recheck.md",
       "blob_sha": "fe246b76017adb46bbe9da8dc3c997dfc1fc8e06",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-29-project-progress-and-final-goal-review.md",
-      "blob_sha": "57bb0f249e3a0f9b438b6460429c7008acbe9b98",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-note",
@@ -2433,8 +2448,8 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-correction-sample-research-status-and-existing-assets.md",
-      "blob_sha": "29f74f6925ce83fd3a8cc3b49661b55937a820f1",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-29-new-chat-takeover-verification.md",
+      "blob_sha": "047e7dc01ceeeea84e71cf98b99d0529719163de",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-note",
@@ -2443,8 +2458,8 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-creative-execution-first-voice-correction.md",
-      "blob_sha": "d0c2d73337827014d3654a75efbaff8292b01014",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-11-29-project-progress-and-final-goal-review.md",
+      "blob_sha": "57bb0f249e3a0f9b438b6460429c7008acbe9b98",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-note",
@@ -2533,26 +2548,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-r2-mode-d-first-creative-trial-voice.md",
-      "blob_sha": "293c94f46a61ff5702817e6dfeba837784c5d099",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-r2-portable-skill-delivery.md",
-      "blob_sha": "ad66d4fa7822f4cfea4cf22680404c348f66e01a",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-R2-upgrade-status-audit-and-failed-application-root-cause.md",
       "blob_sha": "558c3699160f9d7a74ced8e1c5e35e4c462e853a",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
@@ -2565,6 +2560,66 @@
     {
       "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-R2-user-rejection-reference-sample-reset.md",
       "blob_sha": "6a2b6879e7570a828133c9c2c2b3507253bf82f2",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-ZMS-500ML-14.5-R2-creative-discovery.md",
+      "blob_sha": "6dfa43ea97a1f34d3d5fe6de7da7c04fd519258f",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-ZMS-500ML-14.5-R2-emotional-story-test-V0.1.md",
+      "blob_sha": "89fb634a7997fd1098b633ce705ed47fa49c6256",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-correction-sample-research-status-and-existing-assets.md",
+      "blob_sha": "29f74f6925ce83fd3a8cc3b49661b55937a820f1",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-creative-execution-first-voice-correction.md",
+      "blob_sha": "d0c2d73337827014d3654a75efbaff8292b01014",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-r2-mode-d-first-creative-trial-voice.md",
+      "blob_sha": "293c94f46a61ff5702817e6dfeba837784c5d099",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-r2-portable-skill-delivery.md",
+      "blob_sha": "ad66d4fa7822f4cfea4cf22680404c348f66e01a",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-note",
@@ -2595,26 +2650,6 @@
     {
       "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-user-authored-product-story-asset-audit.md",
       "blob_sha": "4fb0e4708c63dcd4f89daf3306eac4fd45230aa2",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-ZMS-500ML-14.5-R2-creative-discovery.md",
-      "blob_sha": "6dfa43ea97a1f34d3d5fe6de7da7c04fd519258f",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-ZMS-500ML-14.5-R2-emotional-story-test-V0.1.md",
-      "blob_sha": "89fb634a7997fd1098b633ce705ed47fa49c6256",
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-note",
@@ -2678,16 +2713,6 @@
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "P",
       "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/README.md",
-      "blob_sha": "b3c0e85a8039e7d814a6fc226d16e290afe025ae",
-      "task_id": "COMMERCIAL-FILM-CONTENT-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -3028,6 +3053,16 @@
       "task_id": "COMMERCIAL-FILM-CONTENT-001",
       "content_class": "X",
       "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/README.md",
+      "blob_sha": "54bb303786c1f70597996765e8f7798d284dd867",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -3443,196 +3478,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/README.md",
-      "blob_sha": "4e70b6ddfb812e228da466e3f78100602bb12f03",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R32.md",
-      "blob_sha": "7eab0617d97fd429054fa595f1bb9a8de0c72ec3",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R33.md",
-      "blob_sha": "2916cbdf0481f97ec039fb3340fd7e0e5922b0c7",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md",
-      "blob_sha": "628f33b98c21007b3cec732f5de6213da21f0df3",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md",
-      "blob_sha": "785672859186e65c099aff53d4aab5abf8aa475d",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md",
-      "blob_sha": "fac1681805ba7418de8145030094e5ea255f9212",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md",
-      "blob_sha": "4bfc0aafbd059c85551409c94eb9d467a0cb0f7b",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R38.md",
-      "blob_sha": "9ac4c58b53076549e2dead3ebf13c7e8f5dc9d12",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R39.md",
-      "blob_sha": "31012f95c5c98aac77d04fbfbb44cfb0ee607353",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R40.md",
-      "blob_sha": "14d16a57fedf75aa2bad0e517f8aeaaba1fa8ee0",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R41.md",
-      "blob_sha": "863f99ac1f2190aba544e7ea2425382e57ca232b",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R42.md",
-      "blob_sha": "23a4a69e66927c24f7170c4c8e27407f32e8a23f",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R43.md",
-      "blob_sha": "d65f996aa7d397e576c64b76cb8413154612f587",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R44.md",
-      "blob_sha": "b23497697e02711f96d83d8b9c8716748bfafc70",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R45.md",
-      "blob_sha": "7139545e35bf195bc29645046c840f4a7edd9138",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R46.md",
-      "blob_sha": "f89dad80f7877189d354a09e532732b8ac79a8c1",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R47.md",
-      "blob_sha": "5fc7eb12255ecca3f07f4b539995686df1ef1a5c",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R48.md",
-      "blob_sha": "e75de7f176540943dcc3085378a7ff707f7618f6",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R49.md",
-      "blob_sha": "37c80cdd31e78eedd84321ef2da95d3c9aa1d368",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "X",
-      "role": "task-snapshot",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_NEW_CHAT_PACKAGE_2026-11-25_R32.md",
       "blob_sha": "6de2ee13a454740e3fd51e4a7ec78a1f890c1589",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
@@ -3815,6 +3660,186 @@
     {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL-HANDOFF-OPS-001_PROJECT_SOURCES_R38_COMBINED_HANDOFF_2026-11-25.md",
       "blob_sha": "9638e9ad22cf3c286193826033f03d5510bcb853",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R32.md",
+      "blob_sha": "7eab0617d97fd429054fa595f1bb9a8de0c72ec3",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R33.md",
+      "blob_sha": "2916cbdf0481f97ec039fb3340fd7e0e5922b0c7",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R34.md",
+      "blob_sha": "628f33b98c21007b3cec732f5de6213da21f0df3",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R35.md",
+      "blob_sha": "785672859186e65c099aff53d4aab5abf8aa475d",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R36.md",
+      "blob_sha": "fac1681805ba7418de8145030094e5ea255f9212",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R37.md",
+      "blob_sha": "4bfc0aafbd059c85551409c94eb9d467a0cb0f7b",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R38.md",
+      "blob_sha": "9ac4c58b53076549e2dead3ebf13c7e8f5dc9d12",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R39.md",
+      "blob_sha": "31012f95c5c98aac77d04fbfbb44cfb0ee607353",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R40.md",
+      "blob_sha": "14d16a57fedf75aa2bad0e517f8aeaaba1fa8ee0",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R41.md",
+      "blob_sha": "863f99ac1f2190aba544e7ea2425382e57ca232b",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R42.md",
+      "blob_sha": "23a4a69e66927c24f7170c4c8e27407f32e8a23f",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-25_R43.md",
+      "blob_sha": "d65f996aa7d397e576c64b76cb8413154612f587",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R44.md",
+      "blob_sha": "b23497697e02711f96d83d8b9c8716748bfafc70",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R45.md",
+      "blob_sha": "7139545e35bf195bc29645046c840f4a7edd9138",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R46.md",
+      "blob_sha": "f89dad80f7877189d354a09e532732b8ac79a8c1",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R47.md",
+      "blob_sha": "5fc7eb12255ecca3f07f4b539995686df1ef1a5c",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R48.md",
+      "blob_sha": "e75de7f176540943dcc3085378a7ff707f7618f6",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/GLOBAL_HANDOFF_GLOBAL-HANDOFF-OPS-001_2026-11-26_R49.md",
+      "blob_sha": "37c80cdd31e78eedd84321ef2da95d3c9aa1d368",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "X",
       "role": "task-snapshot",
@@ -4028,6 +4053,16 @@
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "X",
       "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/IP-CONTENT-SYSTEM-001/README.md",
+      "blob_sha": "3762d1408806ab8a259cf321547140ab244ef130",
+      "task_id": "IP-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -4803,6 +4838,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-04-knowledge-inventory-skill-map-v0.1.md",
+      "blob_sha": "0a065a8cb976b198bcdbfc544b2ff0ec112b0f88",
+      "task_id": "IP-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-04-stasis-method-assessment.md",
       "blob_sha": "b520b2e9590a058aeaf57b9e2cbe66efc933b2a6",
       "task_id": "IP-CONTENT-SYSTEM-001",
@@ -4938,16 +4983,6 @@
       "task_id": "IP-CONTENT-SYSTEM-001",
       "content_class": "P",
       "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/IP-CONTENT-SYSTEM-001/README.md",
-      "blob_sha": "3762d1408806ab8a259cf321547140ab244ef130",
-      "task_id": "IP-CONTENT-SYSTEM-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -5553,6 +5588,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md",
+      "blob_sha": "f71bfaa25123a2d8f1a69a589eccfe29802dd72d",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-11-30-Gemini-GitHub-access-research.md",
       "blob_sha": "23b5606cd0469fdc3ce916224e6284f96b54b9ff",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
@@ -5933,6 +5978,26 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-1745-new-chat-takeover-r18.md",
+      "blob_sha": "065faeacc448394adde0e67a5cf6333cbb31faec",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-active-sqlite-v2-readonly-inventory-backup-restore-drill.md",
+      "blob_sha": "1071974fe9f8a069683cb4b5e15acbdef2bd9ffb",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-fix05-full-chain-audit-status.md",
       "blob_sha": "5d4bb0c20ae9fb8bf410f85d54e3a26baecfa68e",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
@@ -5948,16 +6013,6 @@
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
       "content_class": "P",
       "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md",
-      "blob_sha": "9007dff43d3b6ea6b1b64913336de2b3a01cbad3",
-      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -6133,6 +6188,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R18.md",
+      "blob_sha": "940edff0cce791022a3f975f3f11eab5048ae7e9",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/JCH-CULTURE-CONTENT-SYSTEM-001_NEW_CHAT_PACKAGE_2026-11-30_R02.md",
       "blob_sha": "32a3b4a625990be3eee5dd939d284af6cdc4777d",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
@@ -6168,6 +6233,16 @@
       "task_id": "JITAJI-DIRECTOR-IP-001",
       "content_class": "X",
       "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JT-GUEST-LX-001/README.md",
+      "blob_sha": "3ab54634651bd77520a84efb965c4ade61015d4c",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -6563,9 +6638,9 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/JT-GUEST-LX-001/README.md",
-      "blob_sha": "3ab54634651bd77520a84efb965c4ade61015d4c",
-      "task_id": "JT-GUEST-LX-001",
+      "path": "tasks/JT-METHOD-INTERVIEW-001/README.md",
+      "blob_sha": "b6f2bf41232464217ce15c2aff289c77907aa8e8",
+      "task_id": "JT-METHOD-INTERVIEW-001",
       "content_class": "P",
       "role": "task-entrypoint",
       "extension": "md",
@@ -6598,16 +6673,6 @@
       "task_id": "JT-METHOD-INTERVIEW-001",
       "content_class": "P",
       "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/JT-METHOD-INTERVIEW-001/README.md",
-      "blob_sha": "b6f2bf41232464217ce15c2aff289c77907aa8e8",
-      "task_id": "JT-METHOD-INTERVIEW-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -6668,6 +6733,16 @@
       "task_id": "JT-METHOD-INTERVIEW-001",
       "content_class": "X",
       "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JT-METHOD-PRODUCT-001/README.md",
+      "blob_sha": "c48c0507ba8f3142fc580ff1d5d3de88e5933839",
+      "task_id": "JT-METHOD-PRODUCT-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -6793,9 +6868,9 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/JT-METHOD-PRODUCT-001/README.md",
-      "blob_sha": "c48c0507ba8f3142fc580ff1d5d3de88e5933839",
-      "task_id": "JT-METHOD-PRODUCT-001",
+      "path": "tasks/JT-SYSTEM-CHALLENGER-001/README.md",
+      "blob_sha": "32831ba263e18cb2a8cbb66c5f49fb8bbf757342",
+      "task_id": "JT-SYSTEM-CHALLENGER-001",
       "content_class": "P",
       "role": "task-entrypoint",
       "extension": "md",
@@ -6873,16 +6948,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "tasks/JT-SYSTEM-CHALLENGER-001/README.md",
-      "blob_sha": "32831ba263e18cb2a8cbb66c5f49fb8bbf757342",
-      "task_id": "JT-SYSTEM-CHALLENGER-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "tasks/JT-SYSTEM-CHALLENGER-001/specs/JT-PRODUCT-C-REQ-001_V0.2-R1_USER_CONFIRMED.md",
       "blob_sha": "bb76502261f454a433a68c2f57b17c3a4e4c6915",
       "task_id": "JT-SYSTEM-CHALLENGER-001",
@@ -6898,6 +6963,16 @@
       "task_id": "JT-SYSTEM-CHALLENGER-001",
       "content_class": "P",
       "role": "task-specification",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/NARRATIVEFLOW-STUDIO-001/README.md",
+      "blob_sha": "148c5d05a683dbf872fbb2403ae4c02f1008d3f9",
+      "task_id": "NARRATIVEFLOW-STUDIO-001",
+      "content_class": "P",
+      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -6928,16 +7003,6 @@
       "task_id": "NARRATIVEFLOW-STUDIO-001",
       "content_class": "P",
       "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/NARRATIVEFLOW-STUDIO-001/README.md",
-      "blob_sha": "148c5d05a683dbf872fbb2403ae4c02f1008d3f9",
-      "task_id": "NARRATIVEFLOW-STUDIO-001",
-      "content_class": "P",
-      "role": "task-entrypoint",
       "extension": "md",
       "classification_basis": "TASK_DIRECTORY_PATH_RULE",
       "content_review": "PATH_ONLY"
@@ -7310,6 +7375,26 @@
       "role": "legacy-root-unmapped-or-unknown",
       "extension": "md",
       "classification_basis": "UNMAPPED_LEGACY_ROOT",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md",
+      "blob_sha": "f5daff84a2fdacf5485e4a96785db35d76917c34",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json",
+      "blob_sha": "c001e3b065061a717a28d76f3bfba6b17f651457",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-content-register-metadata",
+      "extension": "json",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
       "content_review": "PATH_ONLY"
     },
     {
