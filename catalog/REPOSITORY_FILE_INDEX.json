@@ -4,8 +4,8 @@
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-05",
-  "base_commit": "ffe678a1739727d73053ac93e421777751b8f4ea",
-  "base_tree_sha": "37a4f5bca3ec7e47fdeb241d7998b59a1d2fe506",
+  "base_commit": "dfbf50a6640de7d2ccb2337ea85315cb89907e77",
+  "base_tree_sha": "9c01addd9b54f5c87ab529fcdfb48d2435cefd92",
   "files_indexed": 752,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
   "self_reference_note": "Every non-self repository file is indexed exactly once. The index itself appears once with blob_sha=null and is excluded from files_indexed.",
@@ -549,7 +549,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "blob_sha": "5bae50a500895a866d2d42be54bbf2240e7f2806",
+      "blob_sha": "77500b6d9770f5d2cb77efd226ab17dd56aa0194",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -3539,7 +3539,7 @@
     },
     {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/README.md",
-      "blob_sha": "cc124f0e6d0a8487ad8999b83f0c89effe926b96",
+      "blob_sha": "2a39c64638256caa16e49c5a8e71cdd8504fbe92",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "P",
       "role": "task-entrypoint",

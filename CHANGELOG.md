@@ -13,7 +13,7 @@
 - BM25 baseline: Recall@5 0.811, Precision@5 0.436, MRR 0.894, Recall@10 1.000 on the 11-query answerable development set.
 - 17/17 source Blob SHA checks PASS.
 - GitHub repository code-search index flag is false; 17 target repository probes returned zero; control repository searches returned results.
-- Post-commit repository index audit expected to reconcile all current tree paths and Blob SHAs.
+- Post-commit repository index audit: 0 missing paths, 0 stale Blob SHAs, 0 orphan entries; Task Hub main read-back confirmed.
 
 ### Boundaries
 - Development-set baseline only; source membership and gold labels derive from the curated register/prior review. Not blind/held-out, not persistent runtime, not L6.

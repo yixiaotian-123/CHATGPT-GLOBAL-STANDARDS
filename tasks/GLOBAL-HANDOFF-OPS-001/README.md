@@ -1,7 +1,7 @@
 ## Latest BM25 retrieval baseline benchmark｜2026-12-05
 
-- Benchmark note: [BM25 retrieval baseline](notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md) — pending Blob pointer.
-- Stage record: [Stage55｜BM25 retrieval baseline](snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md) — pending Blob pointer.
+- Benchmark note: [BM25 retrieval baseline](notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md) — Blob `598b7e9b693e10811e4fbf36c7d2037bd312f8d8`.
+- Stage record: [Stage55｜BM25 retrieval baseline](snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md) — Blob `d322b6cd85e122e7620a1a8e53b571068ff7dfa6`.
 - Corpus: 17 exact-Blob-pinned documents (8 main, 9 R2 candidate); 17/17 SHA checks PASS.
 - Result: 11 answerable queries + 1 unanswerable; Recall@5 0.811, Precision@5 0.436, MRR 0.894, Recall@10 1.000.
 - Failure boundaries: Top-5 noise; stale source outranked current authority on a conflict query; no-evidence query lacked abstention.
