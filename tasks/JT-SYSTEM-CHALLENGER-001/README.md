@@ -5,7 +5,7 @@
 - **任务名称**：匠心Talk AI内容生产系统·挑战者版
 - **Task Hub**：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅登记与非敏感交接）
 - **专业方法来源仓库**：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
-- **状态**：ACTIVE / PRODUCT_C_REQ_V0_2_R2_NARRATION_REQUIREMENT_USER_CONFIRMED / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / CODEX_USER_GLOBAL_INSTALL_PASS / CROSS_DIRECTORY_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / TASK_HANDOFF_AND_LOCAL_ASSET_PREFLIGHT_PASS / FULL_WORKFLOW_NOT_VALIDATED / EFFICIENCY_REVIEW_REQUIRED / NOT_COMMITTED / AB_TEST_NOT_RUN
+- **状态**：ACTIVE / PRODUCT_C_K1_METHOD_V0_2_R1_DRAFT_CREATED / LX_RETROSPECTIVE_TEXT_TEST_PARTIAL_PASS / NON_BLIND / AUDIO_NOT_RELISTENED / NOT_CROSS_GUEST_VALIDATED / K1_NOT_FROZEN / K1_NOT_DEPLOYED / PRODUCT_C_REQ_V0_2_R2_NARRATION_REQUIREMENT_USER_CONFIRMED / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / CODEX_USER_GLOBAL_INSTALL_PASS / CROSS_DIRECTORY_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / TASK_HANDOFF_AND_LOCAL_ASSET_PREFLIGHT_PASS / FULL_WORKFLOW_NOT_VALIDATED / EFFICIENCY_REVIEW_REQUIRED / NOT_COMMITTED / AB_TEST_NOT_RUN
 
 ## 1. 任务目标
 
@@ -61,6 +61,7 @@
 - 当前Product C通用创作需求最新修订V0.2-R2：[`specs/JT-PRODUCT-C-REQ-001_V0.2-R2_旁白语言要求补充稿.md`](specs/JT-PRODUCT-C-REQ-001_V0.2-R2_旁白语言要求补充稿.md)；用户已确认新增6.2旁白语言要求，原件完整归档，文档自身状态DRAFT / REVIEW_REQUIRED / NOT_FROZEN；后续旁白创作按用户确认的新要求执行，不宣称整版正式冻结或已部署。Commit `908fe77bbb7858476ce8f045be3e605300cd2b7c`；Blob `612a5ddabc1aa14646d1dcd49ce8116ecae1f4c8`。
 - 历史Product C通用需求基线V0.2-R1（曾获用户确认）：`specs/JT-PRODUCT-C-REQ-001_V0.2-R1_USER_CONFIRMED.md`；保留历史依据，退出当前版本入口，不覆盖、不删除；已确认规则继续有效，旁白语言采用R2新增要求。
 - Product C V0.2-R1用户确认记录：`notes/2026-12-04_06_product_c_personal_profile_requirements_v0_2_r1_user_confirmed.md`。B系统Project Instructions与Master Skill仍保留旧2–3分钟规则，本轮未修改；当前雷旭任务按已确认基线及R2新增语言要求执行。Project Sources未部署。
+- K1个人高端视频人物资料与采访内容核心点提取方法V0.2-R1：已完成雷旭JT-GUEST-LX-001非盲文本回顾性测试并按缺陷修订。状态DRAFT / PROPOSED / REVIEW_REQUIRED / NOT_FROZEN / NOT_DEPLOYED / AUDIO_NOT_RELISTENED / NOT_CROSS_GUEST_VALIDATED。PRIVATE方法Commit 13c612d9212f008cb480fa708887eb867c8dd185；Blob cd4a5766a27d116f37b6d3725dc119531f199b27。回顾性文本验证PARTIAL_PASS；原始MP3未重新核听，跨嘉宾迁移未验证。详细嘉宾专属报告保留在个人Library，不复制进共享知识库。PUBLIC状态记录：notes/2026-12-04_11_k1_method_v0_2_r1_and_lx_text_validation_status.md。
 - 跨目录运行模型按运行头记录为`gpt-6.1-terra`，Sandbox为read-only，exit code 0；Runtime约139.19秒、22,842 Tokens。
 - 雷旭Task只读接管测试：GitHub指定文件读取成功、本地README与M3状态记录读取成功、Task ID/阶段/限制识别正确，exit code 0；Runtime约177.03秒、57,861 Tokens。该测试未执行内容生产。
 - 两次运行均出现SessionStart Hook失败、模型连接重试及WebSockets回退HTTPS；功能通过，但启动稳定性、时延和Token开销需要优先优化。
@@ -74,3 +75,4 @@
 4. 使用一份未被A/B输出污染的新嘉宾原始资料验证M1→M6完整生产。
 5. 适配Gemini CLI与Google AI Studio，核心知识和质量标准保持一致。
 6. 冻结同输入A/B挑战测试包，分别运行并盲评；只将经真实任务验证的改进升级为正式专业方法。
+7. 继续对JT-GUEST-LX-001现有文本资料进行K1 V0.2-R1字段级复跑；不安排新采访。原始MP3可访问时再做候选内容定向核听；完成第二位真实嘉宾的迁移验证后，再评估Project Sources部署与正式冻结。
