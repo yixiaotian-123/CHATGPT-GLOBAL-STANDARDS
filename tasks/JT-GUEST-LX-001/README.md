@@ -5,7 +5,7 @@
 - 嘉宾：雷旭（第三位嘉宾）
 - 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
 - 最后核验：2026-12-04
-- 当前状态：`M3_TEXT_PERSONAL_VALUE_RESEARCH_COMPLETED / M3_AUDIO_QC_PARTIAL / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / USER_CONFIRMED_HESHENGYUAN_CORE_PROJECT_RELATIONSHIP / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_REDEFINED_AS_PERSONAL_WORK_METHOD_AND_JUDGMENT / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R4_DIRECTION_USER_CONFIRMED / PRODUCT_C_BASELINE_V0_2_R1_USER_CONFIRMED / M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_2_DRAFT / GUEST_RECORDED_VOICEOVER_REQUIRED / TARGET_DURATION_APPROX_4_MIN / NO_DETAILED_KUNGFU_GUDIAO_PROJECT_INTRO_USER_CONFIRMED / PERSONAL_VALUE_MAP_V0_1_COMPLETED / VISUAL_ASSET_INVENTORY_UNVERIFIED / TIMECODE_TEXT_ONLY / SCRIPT_PENDING_USER_REVIEW / FACT_CHECK_PARTIAL / AUTHORIZATION_UNVERIFIED / NOT_READY_FOR_HANDOFF / NOT_READY_FOR_EDIT / NOT_FINAL`
+- 当前状态：`M3_TEXT_PERSONAL_VALUE_RESEARCH_COMPLETED / M3_AUDIO_QC_PARTIAL / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / USER_CONFIRMED_HESHENGYUAN_CORE_PROJECT_RELATIONSHIP / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_REDEFINED_AS_PERSONAL_WORK_METHOD_AND_JUDGMENT / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R4_DIRECTION_USER_CONFIRMED / PRODUCT_C_BASELINE_V0_2_R1_USER_CONFIRMED / M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_3_DRAFT / GUEST_RECORDED_VOICEOVER_REQUIRED / TARGET_DURATION_APPROX_4_MIN / NO_DETAILED_KUNGFU_GUDIAO_PROJECT_INTRO_USER_CONFIRMED / PERSONAL_VALUE_MAP_V0_1_COMPLETED / VISUAL_ASSET_INVENTORY_UNVERIFIED / TIMECODE_TEXT_ONLY / SCRIPT_PENDING_USER_REVIEW / FACT_CHECK_PARTIAL / AUTHORIZATION_UNVERIFIED / NOT_READY_FOR_HANDOFF / NOT_READY_FOR_EDIT / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -30,6 +30,7 @@
 - 最新M5 Product C脚本与视觉导演方案V0.1：[`2026-12-04_35_m5_product_c_script_and_director_plan_v0_1.md`](notes/2026-12-04_35_m5_product_c_script_and_director_plan_v0_1.md)；用户已确认R4方向并进入M5；本版提供采访原声主导的约4分钟脚本、开场比较、镜头计划、导演方案、R/E/G/D和素材/授权/时间码门禁。当前DRAFT / REVIEW_REQUIRED / NOT_FINAL。
 - 最新M5 Product C脚本与视觉导演方案V0.2：完整嘉宾专属文件保存在私有Library路径`/匠心Talk｜AI内容生产系统·挑战者版/JT-GUEST-LX-001/`，SHA-256 `7c0453d55bdd0a8d1d1c5ecfc9a9c52b377c07488d99fba90bbec34d77b139ed`。按Product C V0.2-R1改为嘉宾本人第一人称后期旁白；不再使用采访原声作为成片叙述音轨。完整脚本不上传PUBLIC Task Hub；仅同步非敏感状态记录。
 - M5 V0.2创作状态记录：[`2026-12-04_36_m5_product_c_v0_2_first_person_voiceover_creation_status.md`](notes/2026-12-04_36_m5_product_c_v0_2_first_person_voiceover_creation_status.md)；状态SCRIPT_DRAFT / DIRECTOR_PLAN_DRAFT / REVIEW_REQUIRED / NOT_FINAL；原始MP3人工核听、真实素材目录和授权仍未全部核验。
+- 最新M5 Product C脚本与视觉导演方案V0.3：完整嘉宾专属文件保存在个人Library路径`/匠心Talk｜AI内容生产系统·挑战者版/JT-GUEST-LX-001/雷旭个人高端名片片_ProductC_M5完整脚本与视觉导演方案_V0.3.md`；SHA-256 `6420b17452f366bdbc29579546533633d9dc5ca084979366a0669a66f8d75925`。V0.3以功夫古雕为事业主线和视觉锚点，开场约25秒安排太极/咏春与真实工作动作匹配剪辑，片名约20–30秒出现；人物故事、专业投入、信任、团队和生活层次融合。完整脚本不上传PUBLIC Task Hub；详见增量记录`2026-12-04_37_m5_product_c_v0_3_integrated_story_and_martial_arts_matchcut.md`。
 - 最新阶段记录11：[`STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_11_M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_11_M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_1.md)；记录用户方向确认、M5实际读取来源、脚本与导演交付、证据状态和下一阶段门禁。
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
@@ -93,6 +94,8 @@
 - **职业经历（仅据采访文稿）：00:15:54嘉宾称创业前在民营医院任管理岗位；00:49:53称曾在民营企业工作、较少亲自动手，后来走向管理企业/科室/医院；02:17:34自述“我在外科待过好几年”；02:21:55提及运营民营企业及公立医院科室。采访文稿未明确自述“我是医生/曾任医生”，未提供医生职称、执业身份、具体临床岗位、医院名称或工作年份。不得将外科经历或医院管理经历推定为医生身份；不补充外部医生资料。详见2026-12-03_22更正。**
 - 用户已上传时间码文稿DOCX（219,235 bytes）；全文读取62页/3,086行，文稿时间码从00:00:00至03:12:14（仅限文稿自身），正文无稳定说话人标签。文稿全文读取VERIFIED；说话人归属、逐句精确时间码和转写准确性未核。原始MP3实际时长03:12:33.336，比文稿末尾长19.336秒；差异原因未确认。
 
+- **VERIFIED（2026-12-04）：M5 Product C V0.3完整脚本与视觉导演方案已生成并保存至个人Library，SHA-256 `6420b17452f366bdbc29579546533633d9dc5ca084979366a0669a66f8d75925`；PUBLIC Task Hub仅归档非敏感状态记录`2026-12-04_37`。用户方向确认不等于脚本最终批准；雷旭本人旁白未确认/未录制，动作匹配、真实素材、音频逐句核听及授权仍待核。**
+
 ### 尚未完成 / 未核验
 - P1音频交叉检查已完成：Whisper small 8/8，medium复核P1M-01/P1M-04及P1M-01扩展段；这只是ASR复核，不是人工听音。人工逐段听音、说话人归属、关键专名/数字/否定词校对及逐句时间码校准仍未完成。
 - 02:10:45–02:14:30客户健康个案段落未形成可用ASR；需人工听音并单独核查医疗主张、事实证据与第三方授权。02:14:27–02:16:41老人客户故事也未完成人工核听。
@@ -120,7 +123,7 @@
 3. 故事发现至少提出3个有具体素材依据的切口，并比较至少2条驱动力互斥的故事路线；不沿用用户已否定的故事卡V0.3。
 4. 重新筛选3–4条账号流量短视频：每条以单一主题/核心问题独立立项，按目标观众、平台、传播切口、开场钩子、观看承诺、信息增量、留存推进、结尾兑现和真实证据评估；以爆款潜力为创作目标但不承诺必然爆款，不按固定四类配额凑数。
 5. 独立策划1条个人高端名片片：先形成完整、全面、立体的人物洞察与核心定位，再设计一条整体叙事；五模块仅作信息检查维度，不得做成五段固定结构，不拼接四条流量短视频。功夫古雕及太极/练桩等真实功夫画面服务于人物表达，但整片不得变成单一业务介绍或功夫展示片。
-6. Product C路线1及Brief R4人物方向已由用户确认；通用Product C需求V0.2-R1也已确认为B系统当前执行基线。雷旭目标时长约4分钟，不介绍功夫古雕具体项目。M5 V0.2已形成第一人称旁白脚本和导演方案，当前待用户审阅；旁白须由雷旭本人后期录制，不使用采访原声作为成片叙述音轨。原始MP3人工核听、现有实拍素材目录、source_asset_id及授权仍未全部核验。下一步审阅旁白稿，确认后安排本人录音，并核验素材和授权；不安排新采访。3–4条账号流量短视频仍是独立工作流，不与Product C混写。
+6. Product C路线1及Brief R4人物方向已由用户确认；通用Product C需求V0.2-R1也已确认为B系统当前执行基线。雷旭目标时长约4分钟。M5 V0.2保留为历史版本；最新M5 V0.3已形成完整第一人称旁白和视觉导演方案，开场采用太极/咏春与真实功夫古雕工作动作匹配，片名约20–30秒出现，功夫古雕作为事业主线但不展开项目说明。当前待用户审阅、雷旭本人确认旁白并录制；原始MP3人工核听、真实素材目录、source_asset_id及授权仍未全部核验。不安排新采访。3–4条账号流量短视频仍是独立工作流，不与Product C混写。
 7. 对入选内容针对性校对原始音频、准确原话、说话人及真实时间码；M3仍为PARTIAL，不得把ASR复核等同人工核听，也不得把文稿时间码直接当剪辑点。
 8. 医疗/第三方客户案例及健康结果继续HOLD；嘉宾明确要求排除的私人话题继续EXCLUDE。医生/外科/医院经历只按采访文稿原文，不外查医生身份或资格、不作推断。
 9. 真实功夫练习、工作纪实、生活纪实及环境画面是否存在、可用时长和授权，按实际素材目录核验；未核实前标为素材缺口，不写成已拍摄。
@@ -133,7 +136,7 @@
 - 不把SOURCE_REPORTED升级为VERIFIED；不把候选故事路线提前冻结。
 - 不将医疗资质、非遗认定、商标、疗效、师承或第三方个案作为已核事实。
 - 不将嘉宾提供资料等同于公开传播授权。
-- 当前内容目标为3–4条账号流量视频+1条个人高端名片片；完整脚本仍须在用户确认创意方向后制作。
+- 当前内容目标为3–4条账号流量视频+1条个人高端名片片；Product C方向已确认，M5 V0.3脚本/导演方案已形成并待审阅，尚未录制旁白、核验素材/授权或进入剪辑。
 - 不修改其他嘉宾任务资料，不迁移或覆盖原始资料。
 
 ## 新对话接管要求
