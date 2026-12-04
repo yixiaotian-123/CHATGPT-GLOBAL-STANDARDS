@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_REGRESSION_TESTS_PASS / LIVE_DB_V3_FORMAL_MIGRATION_VERIFIED / SERVICE_RUNNING_LOCAL_4310_PID_77799 / HEALTH_200 / STATIC_ASSETS_200 / AUTH_GUARD_401_PASS / VALID_LOGIN_AND_CHROME_E2E_PENDING / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_REGRESSION_TESTS_PASS / LIVE_DB_V3_FORMAL_MIGRATION_VERIFIED / SERVICE_RUNNING_LOCAL_4310 / HEALTH_200 / VALID_LOGIN_VERIFIED / API_IN_MEMORY_E2E_101_OF_101_PASS / AUTHZ_NEGATIVE_TESTS_8_OF_8_PASS / REAL_BROWSER_UI_NAVIGATION_UNVERIFIED / HEADLESS_UI_SMOKE_ABORTED_ASSERTION_MISMATCH / TEMP_BROWSER_CLEANUP_UNVERIFIED / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-04
 
 ## 最终目标
@@ -32,7 +32,7 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
 - **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过（R18阶段审计）。2026-12-04正式活动SQLite已通过项目实际`openDatabase()`入口完成V2→V3迁移，并在服务重启后再次核验：user_version=3、36张表/63个非内部结构对象、integrity_check=ok、foreign_key_check=0。V2备份SHA-256 `364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202`。本机4310服务由`npm start`运行，Node PID 77799；health、首页、CSS/JS均HTTP 200；完整回归测试43/43通过。未登录权限拦截和无效登录返回401；未执行真实账号登录，未创建真实项目或业务数据。真实Chrome UI E2E、HTTPS反向代理边界待验证；AI尚未接入。
+- **MVP Alpha 0.1：** Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过（R18阶段审计）。2026-12-04正式活动SQLite通过项目实际`openDatabase()`入口完成V2→V3迁移；R20重启后核验36表/63对象、integrity_check=ok、foreign_key_check=0。本机4310服务健康检查200。R21用户真实管理员登录VERIFIED；独立SQLite `:memory:` API业务集成测试101/101 PASS，8项负向权限/流程测试全部正确拒绝，正式活动数据库未被测试使用。真实Chrome逐页UI导航仍未验证；headless UI测试脚本角色标签断言不匹配而中止，临时进程/profile清理待Remote回读。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
@@ -100,7 +100,7 @@
 - PUBLIC实施记录：[R19正式迁移实施与验收](notes/2026-12-04-mvp-alpha-live-v2-to-v3-formal-migration.md)
 - PUBLIC最新交接快照：[R19](snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R19.md)
 
-## 最新服务启动记录（R20）
+## 历史服务启动记录（R20；登录与API集成状态由R21更新）
 
 - 2026-12-04，本机4310服务通过现有`npm start`启动；Node PID 77799，监听`127.0.0.1:4310`。
 - `GET /api/health` HTTP 200；`setupRequired=false`、`aiConnected=false`。首页、CSS、JS均HTTP 200。
@@ -112,16 +112,28 @@
 - PUBLIC实施记录：[R20服务重启与健康检查](tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-v3-service-restart-health-check.md)
 - PUBLIC最新交接快照：[R20](tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R20.md)
 
+## 最新登录与业务集成测试记录（R21）
+
+- 用户真实管理员登录：VERIFIED。
+- 项目实际`createApp()` + `openDatabase(':memory:')`隔离API业务集成测试：101/101 PASS，0 FAIL。
+- 8项负向权限/流程检查全部正确拒绝；内存数据库完整性检查通过，外键异常0。
+- 覆盖账号、项目、内容、研究、证据、故事、剧本、人物、制作、资产、任务、质量门禁、审批冻结、交付、发布、指标和复盘。
+- 正式活动数据库未被R21测试使用；未创建真实业务数据。
+- 真实Chrome逐页导航/视觉UI验收仍UNVERIFIED。headless UI脚本在角色标签断言处中止，不能宣称UI通过；临时进程/profile清理待Remote回读。
+- PRIVATE实施记录：[R21隔离内存数据库API集成测试](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-inmemory-api-e2e-101.md)
+- PUBLIC实施记录：[R21隔离内存数据库API集成测试](tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-inmemory-api-e2e-101.md)
+- PUBLIC最新交接快照：[R21](snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R21.md)
+
 ## 下一步优先级
 
-1. 使用现有管理员凭证在本机浏览器完成真实登录；不要在聊天中发送密码或Cookie。
-2. 使用隔离测试数据库完成认证后项目创建、成员权限和真实Chrome UI E2E；真实工作库写入测试数据前需明确授权。
+1. 核实并清理（若仍存在）R21 headless Chrome测试进程及临时profile，回读确认。
+2. 完成真实Chrome逐页导航、页面视觉与表单交互验收；真实管理员会话已建立。
 3. 验证HTTPS反向代理可信边界。
 4. 核实是否存在独立远程托管生产数据库。
-5. 源码同步/提交/推送、合并、部署和Project Sources更新分别授权。
-6. 保护9个本地未提交源码文件。
+5. AI接入及真实题材案例验证。
+6. 源码提交/推送、合并、部署和Project Sources更新分别授权；保护9个未提交源码文件。
 
 
 ## 新对话接管指令
 
-继续JCH-CULTURE-CONTENT-SYSTEM-001。本机正式活动SQLite为V3，36表/63对象，完整性ok、外键异常0；4310服务已运行，health和静态资源200，完整测试43/43通过，未登录权限拦截401。真实管理员成功登录、Chrome UI E2E和HTTPS代理边界待验证。Mac分支`feat/jch-mvp-alpha-source-sync-2026-12-02`，HEAD `475bbfc17e958473f1a611a40a16112a07252436`，9个未提交源码文件受保护。不得自行提交/推送/合并/部署或更新Project Sources；远程托管生产库是否存在UNKNOWN。
+继续JCH-CULTURE-CONTENT-SYSTEM-001。R21用户真实管理员登录已验证；独立SQLite :memory: API业务集成测试101/101 PASS，8项负向权限/流程测试全部正确拒绝，正式活动数据库未被测试使用。真实Chrome逐页导航/视觉UI验收仍未完成；headless UI脚本角色标签断言不匹配而中止，临时进程/profile清理待Remote回读。Mac最后完整现场核验为R20：分支`feat/jch-mvp-alpha-source-sync-2026-12-02`，HEAD `475bbfc17e958473f1a611a40a16112a07252436`，9个未提交源码文件受保护。下一步先核实headless临时资源，再完成真实浏览器逐页导航/表单交互；HTTPS代理边界和远程生产库存在性仍待验证。不得自行提交/推送/合并/部署或更新Project Sources。
