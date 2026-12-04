@@ -4,10 +4,23 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / SCRIPTS_NOT_WRITTEN / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_NOT_CREATED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / SCRIPTS_NOT_WRITTEN / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_DISCOVERY_OBSERVED_ONCE / IMPLICIT_INVOCATION_BLOCKED / CHATGPT_UI_UNVERIFIED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-04
+
+## Latest Skill V0.1 build and local Codex discovery — 2026-12-04 / R59
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-04_R59.md
+- PRIVATE Skill branch: feat/ip-content-skill-v0.1-2026-12-04; HEAD f94d2f9d9a25791aedc16e861cab248ecd5368f1.
+- Unified Skill created: ip-shortvideo-content; one SKILL.md + agents/openai.yaml + seven references; regression test set contains 9 positive and 6 negative cases.
+- Local user-level installation: /Users/jitaji/.agents/skills/ip-shortvideo-content/; 9 files' Git Blob SHAs match the PRIVATE branch.
+- Codex CLI 0.167.0; codex debug prompt-input shows ip-shortvideo-content under r1=/Users/jitaji/.agents/skills (OBSERVED_ONCE).
+- Actual codex exec invocation remains BLOCKED by repeated request timeouts; ChatGPT desktop Skills UI and negative model tests remain UNVERIFIED.
+- Stage note: tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-04-skill-v0.1-created-local-codex-discovery.md.
+- Regression tests: PRIVATE skill-design/Skill自动触发与质量回归测试_V0.1.md.
+- R58 remains authoritative for the approved Wuyi rock tea first-three-script workstream; scripts are still NOT_WRITTEN. Do not mix the two workstreams.
+- No merge to PRIVATE main, no changes to existing Codex config/AGENTS.md/skills, no Project Sources update, no filming or publishing.
 
 ## Latest new-chat takeover — R57 — 2026-12-03
 
