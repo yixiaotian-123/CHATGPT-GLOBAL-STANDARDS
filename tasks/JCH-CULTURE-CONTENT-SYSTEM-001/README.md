@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_ACCEPTED / FIX05C_IMPLEMENTED_LOCAL / FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_TESTS_PASS / WAITING_USER_ACCEPTANCE / LIVE_DB_V3_FORMAL_MIGRATION_VERIFIED / PRE_MIGRATION_V2_BACKUP_VERIFIED / DATA_UNCHANGED_36_OF_36_TABLES / SERVICE_STOPPED_WAITING_SEPARATE_RESTART_AUTHORIZATION / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / UI_E2E_PENDING / HTTPS_TRUST_BOUNDARY_PENDING / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_REGRESSION_TESTS_PASS / LIVE_DB_V3_FORMAL_MIGRATION_VERIFIED / SERVICE_RUNNING_LOCAL_4310_PID_77799 / HEALTH_200 / STATIC_ASSETS_200 / AUTH_GUARD_401_PASS / VALID_LOGIN_AND_CHROME_E2E_PENDING / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-04
 
 ## 最终目标
@@ -32,7 +32,7 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
 - **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过。本机4310活动服务PID 55688实际打开的SQLite已完成只读盘点：WAL-aware有效版本V2，36表/60结构对象与schema.sql完全匹配，integrity_check=ok、foreign_key_check=0。业务数据仅users1、roles11、user_roles2、sessions1、audit_log1；项目/内容/成片/冻结/审批均0。V2备份和独立恢复演练通过；真实备份副本使用Node SQLite 3.53.0完成V2→V3迁移演练，记录数量和数据摘要不变。正式活动库仍V2，未迁移；4310仍运行。等待用户授权维护窗口（停止服务+正式迁移），重启另行授权。远程托管生产库是否存在未知。
+- **MVP Alpha 0.1：** Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过（R18阶段审计）。2026-12-04正式活动SQLite已通过项目实际`openDatabase()`入口完成V2→V3迁移，并在服务重启后再次核验：user_version=3、36张表/63个非内部结构对象、integrity_check=ok、foreign_key_check=0。V2备份SHA-256 `364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202`。本机4310服务由`npm start`运行，Node PID 77799；health、首页、CSS/JS均HTTP 200；完整回归测试43/43通过。未登录权限拦截和无效登录返回401；未执行真实账号登录，未创建真实项目或业务数据。真实Chrome UI E2E、HTTPS反向代理边界待验证；AI尚未接入。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
@@ -41,7 +41,7 @@
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
 - Mac本地9个未提交文件：app/server.mjs、app/src/db.mjs、app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs、app/web/app.js、app/migrations/003_deliverables_director_freeze_binding.sql、app/src/migrations.mjs、app/test/migrations.test.mjs；Fix-01至Fix-05B历史成果均保留，未reset/clean/stash/commit/push。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- 本机活动SQLite已只读盘点，正式活动库仍V2未迁移；V2备份SHA-256 364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202，恢复演练及隔离V2→V3迁移演练通过。备份保存在本机项目仓库外的受限目录，未上传。4310 PID 55688未停止/重启，未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE分支README更新后HEAD 1480daa8fc8e9aab5a44befd45cf37969f69c43b（仅文档提交，不含源码）；9个本地未提交源码文件受保护，Mac HTTPS fetch未完成，源码未同步/提交/推送。
+- Mac Remote / 本地工作区：分支 `feat/jch-mvp-alpha-source-sync-2026-12-02`；HEAD `475bbfc17e958473f1a611a40a16112a07252436`；9个未提交源码文件保持保护，未reset/clean/stash/commit/push；`git diff --check`通过。活动SQLite V3；4310服务Node PID 77799运行；HTTP health 200；npm test 43/43通过。真实管理员成功登录及Chrome UI E2E待验证；HTTPS代理边界待验证。远程托管生产库是否存在UNKNOWN。
 
 ## 关键交接文件
 
@@ -88,7 +88,7 @@
 - **Task Hub R18状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-active-sqlite-v2-readonly-inventory-backup-restore-drill.md
 - **Task Hub R18交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R18.md
 
-## 最新正式迁移记录（R19）
+## 历史正式迁移记录（R19；服务启动状态由R20更新）
 
 - 2026-12-04，本机4310活动SQLite已通过项目实际`openDatabase()`入口正式从V2迁移到V3。
 - 迁移后：36张表、63个非内部结构对象；`integrity_check=ok`、`foreign_key_check=0`；全部36张表记录数及逐表数据摘要与迁移前即时V2备份一致。
@@ -100,16 +100,28 @@
 - PUBLIC实施记录：[R19正式迁移实施与验收](notes/2026-12-04-mvp-alpha-live-v2-to-v3-formal-migration.md)
 - PUBLIC最新交接快照：[R19](snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R19.md)
 
+## 最新服务启动记录（R20）
+
+- 2026-12-04，本机4310服务通过现有`npm start`启动；Node PID 77799，监听`127.0.0.1:4310`。
+- `GET /api/health` HTTP 200；`setupRequired=false`、`aiConnected=false`。首页、CSS、JS均HTTP 200。
+- V3数据库复核：36张表/63个非内部结构对象；`integrity_check=ok`、`foreign_key_check=0`。
+- 完整回归测试43/43通过，0失败。
+- 未登录API访问及未登录项目创建正确返回401；无效测试身份登录返回401。未使用真实管理员凭证，未创建业务记录。
+- 真实Chrome UI E2E、成功登录、HTTPS代理边界待验证；远程托管生产库是否存在UNKNOWN。
+- PRIVATE实施记录：[R20服务重启与健康检查](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-v3-service-restart-health-check.md)
+- PUBLIC实施记录：[R20服务重启与健康检查](tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-v3-service-restart-health-check.md)
+- PUBLIC最新交接快照：[R20](tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R20.md)
+
 ## 下一步优先级
 
-1. 等待用户另行明确授权重启4310服务；未授权前保持停机。
-2. 获授权后启动V3服务，核验启动幂等性、user_version、integrity_check、foreign_key_check、端口及HTTP健康状态。
-3. 完成真实Chrome UI E2E与HTTPS反向代理信任边界验证。
-4. 核实是否存在独立远程托管生产数据库；当前只核验本机4310活动数据库。
-5. 源码同步/提交/推送、合并、生产部署及Project Sources更新分别授权。
-6. 保护9个本地未提交源码文件，不得擅自覆盖或清理。
+1. 使用现有管理员凭证在本机浏览器完成真实登录；不要在聊天中发送密码或Cookie。
+2. 使用隔离测试数据库完成认证后项目创建、成员权限和真实Chrome UI E2E；真实工作库写入测试数据前需明确授权。
+3. 验证HTTPS反向代理可信边界。
+4. 核实是否存在独立远程托管生产数据库。
+5. 源码同步/提交/推送、合并、部署和Project Sources更新分别授权。
+6. 保护9个本地未提交源码文件。
 
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过。本机4310活动服务PID 55688实际打开的SQLite已只读盘点：WAL-aware有效user_version2，36表/60对象与schema.sql完全匹配，完整性ok、外键异常0；数据仅users1、roles11、user_roles2、sessions1、audit_log1，项目/内容/成片/冻结/审批均0。V2备份已创建并通过独立恢复演练，SHA-256 364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202。真实备份副本使用Node SQLite 3.53.0完成V2→V3迁移演练，所有数据摘要不变。正式活动库仍V2，未迁移；4310 PID 55688仍运行。Mac分支feat/jch-mvp-alpha-source-sync-2026-12-02，HEAD 475bbfc17e958473f1a611a40a16112a07252436，9个未提交文件受保护。PRIVATE README更新后HEAD 1480daa8fc8e9aab5a44befd45cf37969f69c43b，文档不含源码。下一步等待用户授权维护窗口（停止服务+正式迁移）；迁移后保持服务停止，重启另行授权。远程托管生产库是否存在UNKNOWN。源码提交/推送、部署和Project Sources更新分别授权。
+继续JCH-CULTURE-CONTENT-SYSTEM-001。本机正式活动SQLite为V3，36表/63对象，完整性ok、外键异常0；4310服务已运行，health和静态资源200，完整测试43/43通过，未登录权限拦截401。真实管理员成功登录、Chrome UI E2E和HTTPS代理边界待验证。Mac分支`feat/jch-mvp-alpha-source-sync-2026-12-02`，HEAD `475bbfc17e958473f1a611a40a16112a07252436`，9个未提交源码文件受保护。不得自行提交/推送/合并/部署或更新Project Sources；远程托管生产库是否存在UNKNOWN。
