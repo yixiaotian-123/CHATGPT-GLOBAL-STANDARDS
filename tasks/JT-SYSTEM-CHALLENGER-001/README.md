@@ -5,7 +5,7 @@
 - **任务名称**：匠心Talk AI内容生产系统·挑战者版
 - **Task Hub**：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅登记与非敏感交接）
 - **专业方法来源仓库**：yixiaotian-123/jiangxintalk-grok-knowledge（PRIVATE）
-- **状态**：ACTIVE / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / CODEX_USER_GLOBAL_INSTALL_PASS / CROSS_DIRECTORY_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / TASK_HANDOFF_AND_LOCAL_ASSET_PREFLIGHT_PASS / FULL_WORKFLOW_NOT_VALIDATED / EFFICIENCY_REVIEW_REQUIRED / NOT_COMMITTED / AB_TEST_NOT_RUN
+- **状态**：ACTIVE / PRODUCT_C_REQ_V0_2_R1_USER_CONFIRMED / CODEX_SKILL_LOCAL_BUILD_V0.1 / CODEX_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / CODEX_USER_GLOBAL_INSTALL_PASS / CROSS_DIRECTORY_DISCOVERY_AND_READONLY_SMOKE_TEST_PASS / TASK_HANDOFF_AND_LOCAL_ASSET_PREFLIGHT_PASS / FULL_WORKFLOW_NOT_VALIDATED / EFFICIENCY_REVIEW_REQUIRED / NOT_COMMITTED / AB_TEST_NOT_RUN
 
 ## 1. 任务目标
 
@@ -58,6 +58,8 @@
 - 最新验证记录03：`notes/2026-12-03_03_guest_task_handoff_readonly_integration_smoke_test_v0_1.md`，记录雷旭Task的只读接管、GitHub Task Hub读取、本地素材预检和效率问题。
 - 最新Product C通用创作需求V0.2：`notes/2026-12-04_04_product_c_personal_profile_requirements_v0_2.md`；记录3–4分钟弹性时长、嘉宾本人第一人称后期旁白、真实故事戏剧化改编、AI历史场景重构、观看体验与传播效果要求；属于B系统，不修改A系统方法。
 - 最新Product C通用创作需求V0.2-R1审查修订：`notes/2026-12-04_05_product_c_personal_profile_requirements_v0_2_r1_audit.md`；修正3–4分钟非硬性时长、嘉宾本人后期旁白必要条件、R/E/G/D分类一致性，并补充SOURCE_REPORTED个人回忆的AI重构证据边界；B系统Project Instructions与Master Skill仍保留旧2–3分钟规则，待用户确认R1后受控同步；Project Sources未部署。
+- 当前Product C通用需求基线V0.2-R1（用户确认）：`specs/JT-PRODUCT-C-REQ-001_V0.2-R1_USER_CONFIRMED.md`；状态USER_CONFIRMED / ACTIVE_BASELINE / NOT_FROZEN。用户明确要求先按此执行，后续遇到实际问题再修订。
+- Product C V0.2-R1用户确认记录：`notes/2026-12-04_06_product_c_personal_profile_requirements_v0_2_r1_user_confirmed.md`。B系统Project Instructions与Master Skill仍保留旧2–3分钟规则，本轮未修改；当前雷旭任务按最新确认基线执行。Project Sources未部署。
 - 跨目录运行模型按运行头记录为`gpt-6.1-terra`，Sandbox为read-only，exit code 0；Runtime约139.19秒、22,842 Tokens。
 - 雷旭Task只读接管测试：GitHub指定文件读取成功、本地README与M3状态记录读取成功、Task ID/阶段/限制识别正确，exit code 0；Runtime约177.03秒、57,861 Tokens。该测试未执行内容生产。
 - 两次运行均出现SessionStart Hook失败、模型连接重试及WebSockets回退HTTPS；功能通过，但启动稳定性、时延和Token开销需要优先优化。
