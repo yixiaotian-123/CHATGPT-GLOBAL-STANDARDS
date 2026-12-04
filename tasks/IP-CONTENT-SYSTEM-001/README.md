@@ -4,10 +4,23 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / SCRIPTS_NOT_WRITTEN / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_DISCOVERY_OBSERVED_ONCE / IMPLICIT_INVOCATION_BLOCKED / CHATGPT_UI_UNVERIFIED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / SCRIPTS_NOT_WRITTEN / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_AUTO_INVOCATION_VERIFIED_FOR_REPRESENTATIVE_CASES / NEGATIVE_NON_TRIGGER_VERIFIED / CHATGPT_UI_UNVERIFIED / REAL_CONTENT_OUTCOME_NOT_TESTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-04
+
+## Latest Skill V0.1 runtime validation — 2026-12-04 / R60
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-04_R60.md
+- PRIVATE Skill branch: feat/ip-content-skill-v0.1-2026-12-04; HEAD 3a6a0a38ad91cf26e7e84c1c9d5a0d937e33bc90.
+- Root cause of prior Codex request timeouts: terminal did not inherit macOS system proxy variables. Process-level temporary HTTP_PROXY/HTTPS_PROXY/ALL_PROXY to 127.0.0.1:21081 fixed connectivity; no persistent network or Codex settings changed.
+- Codex CLI 0.167.0: P01/P02/P04/P08B all automatically loaded ip-shortvideo-content and expected references; N01/N02/N05 did not load the target Skill. Representative tests: 4/4 positive PASS, 3/3 negative PASS.
+- P08 boundary clarified: generic product-ad prompt routes to ChatCut UGC ad Skill; explicit brand-IP account product-consultation content routes to IP Skill and loads marketing module 06.
+- PRIVATE runtime report: skill-design/Skill运行时验收报告_V0.1.md.
+- Updated regression test: skill-design/Skill自动触发与质量回归测试_V0.1.md.
+- ChatGPT desktop direct discovery of local Codex Skill remains UNVERIFIED; existing Project Instructions are separate from Codex local Skill.
+- No change to PRIVATE main, raw knowledge, Project Sources, tea-account files, Codex permanent config, or macOS network settings.
+- R58 remains valid: first three Wuyi rock tea scripts are approved but NOT_WRITTEN.
 
 ## Latest Skill V0.1 build and local Codex discovery — 2026-12-04 / R59
 
