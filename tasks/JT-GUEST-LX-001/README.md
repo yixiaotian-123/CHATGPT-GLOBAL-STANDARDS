@@ -5,7 +5,7 @@
 - 嘉宾：雷旭（第三位嘉宾）
 - 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
 - 最后核验：2026-12-04
-- 当前状态：`M3_TEXT_PERSONAL_VALUE_RESEARCH_COMPLETED / M3_AUDIO_QC_PARTIAL / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / USER_CONFIRMED_HESHENGYUAN_CORE_PROJECT_RELATIONSHIP / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_REDEFINED_AS_PERSONAL_WORK_METHOD_AND_JUDGMENT / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R4_DIRECTION_USER_CONFIRMED / PRODUCT_C_BASELINE_V0_2_R1_USER_CONFIRMED / M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_3_DRAFT / GUEST_RECORDED_VOICEOVER_REQUIRED / TARGET_DURATION_APPROX_4_MIN / NO_DETAILED_KUNGFU_GUDIAO_PROJECT_INTRO_USER_CONFIRMED / PERSONAL_VALUE_MAP_V0_1_COMPLETED / VISUAL_ASSET_INVENTORY_UNVERIFIED / TIMECODE_TEXT_ONLY / SCRIPT_PENDING_USER_REVIEW / FACT_CHECK_PARTIAL / AUTHORIZATION_UNVERIFIED / NOT_READY_FOR_HANDOFF / NOT_READY_FOR_EDIT / NOT_FINAL`
+- 当前状态：`M3_TEXT_PERSONAL_VALUE_RESEARCH_COMPLETED / M3_AUDIO_QC_PARTIAL / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / USER_CONFIRMED_HESHENGYUAN_CORE_PROJECT_RELATIONSHIP / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_STATUS_NOT_RECHECKED / V0_3_HISTORICAL / V0_4_V0_5_CHAT_ONLY_REJECTED_AS_UNBALANCED / PRODUCT_C_SCOPE_REBALANCE_REQUIRED / PRODUCT_C_MULTI_BUSINESS_VALUE_REQUIRED / KUNGFU_GUDIAO_MAIN_ANCHOR_NOT_EXCLUSIVE / OPENING_MARTIAL_ARTS_WORK_MATCHCUT_USER_CONFIRMED / GRANDFATHER_TCM_INTERNAL_MEDICINE_GYNECOLOGY_BRIEF / BRT_EVENT_EXCLUDED / PRODUCT_C_BRIEF_R4_SUPERSEDED_IN_SCOPE / PRODUCT_C_BASELINE_V0_2_R1_USER_CONFIRMED / GUEST_RECORDED_VOICEOVER_REQUIRED / TARGET_DURATION_APPROX_4_MIN / PERSONAL_VALUE_MAP_V0_1_COMPLETED / VISUAL_ASSET_INVENTORY_UNVERIFIED / TIMECODE_TEXT_ONLY / BRIEF_R5_PENDING / SCRIPT_REWRITE_PENDING / FACT_CHECK_PARTIAL / AUTHORIZATION_UNVERIFIED / NOT_READY_FOR_HANDOFF / NOT_READY_FOR_EDIT / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -31,6 +31,7 @@
 - 最新M5 Product C脚本与视觉导演方案V0.2：完整嘉宾专属文件保存在私有Library路径`/匠心Talk｜AI内容生产系统·挑战者版/JT-GUEST-LX-001/`，SHA-256 `7c0453d55bdd0a8d1d1c5ecfc9a9c52b377c07488d99fba90bbec34d77b139ed`。按Product C V0.2-R1改为嘉宾本人第一人称后期旁白；不再使用采访原声作为成片叙述音轨。完整脚本不上传PUBLIC Task Hub；仅同步非敏感状态记录。
 - M5 V0.2创作状态记录：[`2026-12-04_36_m5_product_c_v0_2_first_person_voiceover_creation_status.md`](notes/2026-12-04_36_m5_product_c_v0_2_first_person_voiceover_creation_status.md)；状态SCRIPT_DRAFT / DIRECTOR_PLAN_DRAFT / REVIEW_REQUIRED / NOT_FINAL；原始MP3人工核听、真实素材目录和授权仍未全部核验。
 - 最新M5 Product C脚本与视觉导演方案V0.3：完整嘉宾专属文件保存在个人Library路径`/匠心Talk｜AI内容生产系统·挑战者版/JT-GUEST-LX-001/雷旭个人高端名片片_ProductC_M5完整脚本与视觉导演方案_V0.3.md`；SHA-256 `6420b17452f366bdbc29579546533633d9dc5ca084979366a0669a66f8d75925`。V0.3以功夫古雕为事业主线和视觉锚点，开场约25秒安排太极/咏春与真实工作动作匹配剪辑，片名约20–30秒出现；人物故事、专业投入、信任、团队和生活层次融合。完整脚本不上传PUBLIC Task Hub；详见增量记录`2026-12-04_37_m5_product_c_v0_3_integrated_story_and_martial_arts_matchcut.md`。
+- 最新Product C多业务平衡纠偏与GitHub同步审计记录：[`2026-12-04_38_product_c_scope_balance_and_github_sync_audit.md`](notes/2026-12-04_38_product_c_scope_balance_and_github_sync_audit.md)；记录用户最新纠偏（功夫古雕为主事业锚点但非唯一内容、呈现和生元多业务/客户价值、外公中医内科与妇科传承简洁呈现、固定开场匹配剪辑、BRT事件排除）、本轮重新读取的来源证据、当前业务状态边界及GitHub同步缺口。该记录优先于Brief R4中已被用户最新意见修正的“只作背景、不展开项目”口径。
 - 最新阶段记录11：[`STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_11_M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_11_M5_PRODUCT_C_SCRIPT_AND_DIRECTOR_PLAN_V0_1.md)；记录用户方向确认、M5实际读取来源、脚本与导演交付、证据状态和下一阶段门禁。
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
@@ -66,6 +67,11 @@
 - 三类产品共用方法独立Task：`JT-METHOD-PRODUCT-001`；当前整合审查V0.1为PROPOSED，详见Task Hub `tasks/JT-METHOD-PRODUCT-001/README.md`。该关联不合并嘉宾Task。
 
 ### 已核验 / 已报告
+
+- **USER_CONFIRMED（2026-12-04，本轮最新）：Product C不再按Brief R4的“功夫古雕仅作背景、不展开项目”范围执行。功夫古雕是和生元体系核心项目及本片主事业锚点，但不是全片唯一内容；必须呈现和生元多业务/服务线及客户价值，说明雷旭实际在做什么、服务谁、能带来什么。开场匹配剪辑方向保持锁定；外公医学传承简洁说明为中医内科、妇科知识；2013年BRT事件排除；不铺陈童年苦难。详见2026-12-04_38。**
+- **VERIFIED（2026-12-04）：GitHub main此前最后一条JT-GUEST-LX-001记录停留在V0.3状态记录37；V0.4/V0.5和之后的用户纠偏此前未同步。已确认原因是助手未执行逐轮增量归档，并非本轮仓库连接不可用。当前Mac AUTO-MIRROR状态未重新核验。**
+
+
 - GitHub 权威仓库 `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS` 的 `main` 分支可读取。
 - R08与阶段记录08已读取；V1.2专业审稿完成，但其历史审批状态仍为 `PROPOSED / 待用户审定`。
 - 个人Library中存在V1.2采访精简版（2026-11-25）及彩色采访手卡（2026-11-27）；均保留为历史候选版本。
@@ -123,7 +129,7 @@
 3. 故事发现至少提出3个有具体素材依据的切口，并比较至少2条驱动力互斥的故事路线；不沿用用户已否定的故事卡V0.3。
 4. 重新筛选3–4条账号流量短视频：每条以单一主题/核心问题独立立项，按目标观众、平台、传播切口、开场钩子、观看承诺、信息增量、留存推进、结尾兑现和真实证据评估；以爆款潜力为创作目标但不承诺必然爆款，不按固定四类配额凑数。
 5. 独立策划1条个人高端名片片：先形成完整、全面、立体的人物洞察与核心定位，再设计一条整体叙事；五模块仅作信息检查维度，不得做成五段固定结构，不拼接四条流量短视频。功夫古雕及太极/练桩等真实功夫画面服务于人物表达，但整片不得变成单一业务介绍或功夫展示片。
-6. Product C路线1及Brief R4人物方向已由用户确认；通用Product C需求V0.2-R1也已确认为B系统当前执行基线。雷旭目标时长约4分钟。M5 V0.2保留为历史版本；最新M5 V0.3已形成完整第一人称旁白和视觉导演方案，开场采用太极/咏春与真实功夫古雕工作动作匹配，片名约20–30秒出现，功夫古雕作为事业主线但不展开项目说明。当前待用户审阅、雷旭本人确认旁白并录制；原始MP3人工核听、真实素材目录、source_asset_id及授权仍未全部核验。不安排新采访。3–4条账号流量短视频仍是独立工作流，不与Product C混写。
+6. Product C方向按用户2026-12-04最新纠偏更新，Brief R4中“功夫古雕只作背景、不展开项目”的范围口径已被最新意见取代；Brief R4保留历史。雷旭目标时长约4分钟，嘉宾本人第一人称后期旁白。开场固定为太极/咏春等真实武术动作与功夫古雕真实工作动作匹配剪辑，几句旁白说明动作/力量控制相通处后引出片名。功夫古雕是和生元体系核心项目及本片主事业锚点，但不是唯一内容；必须呈现和生元整体事业与其他服务线、目标对象及客户价值，区分当前业务、历史调整与未来计划。外公只简洁交代其传承中医内科、妇科知识；2013年BRT事件排除；不做童年卖惨。此前V0.4/V0.5为聊天草稿且被判定失衡，不作为有效脚本；保留V0.4中专业段落的有效内容。当前需先形成Brief R5，再进行一次整体脚本重写；和生元各服务线当前运营状态、医疗资质、素材目录、时间码和授权仍按证据核验。不安排新采访。3–4条账号流量短视频仍是独立工作流，不与Product C混写。
 7. 对入选内容针对性校对原始音频、准确原话、说话人及真实时间码；M3仍为PARTIAL，不得把ASR复核等同人工核听，也不得把文稿时间码直接当剪辑点。
 8. 医疗/第三方客户案例及健康结果继续HOLD；嘉宾明确要求排除的私人话题继续EXCLUDE。医生/外科/医院经历只按采访文稿原文，不外查医生身份或资格、不作推断。
 9. 真实功夫练习、工作纪实、生活纪实及环境画面是否存在、可用时长和授权，按实际素材目录核验；未核实前标为素材缺口，不写成已拍摄。
