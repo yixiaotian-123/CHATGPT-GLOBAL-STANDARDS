@@ -10,6 +10,9 @@
 - `tasks/GLOBAL-HANDOFF-OPS-001/README.md`: points to the new pilot record and register.
 - `catalog/REPOSITORY_FILE_INDEX.json`: refreshes exact current paths and Blob SHAs, including recent Task updates.
 
+### Follow-up index correction
+- Post-write read-back found the index's own path duplicated as an ordinary row plus a self-reference row. Corrected in schema 1.1.1: every non-self file is indexed once; the index itself appears once with `blob_sha=null` and is excluded from `files_indexed`.
+
 ### Privacy and evidence boundaries
 - The source Task's professional repository remains PRIVATE and unchanged. Public Task Hub contains metadata pointers only; no private source text is copied.
 - V1.0 remains READY_FOR_REVIEW / NOT_FROZEN. The overall V0.1 remains separately PROPOSED.

@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.1.1",
   "index_name": "CHATGPT-GLOBAL-STANDARDS repository file index",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-04",
-  "base_commit": "799b99e5467fbffed5afdb67fe549b37ceacd0fc",
-  "base_tree_sha": "71132e26c9cc8fa08b1b86f65dc6ce9c6a59a593",
-  "files_indexed": 728,
+  "base_commit": "84fc0c8b2e34c64155f4d858f6f246ab72ad4d34",
+  "base_tree_sha": "267a15394ae5810499e604098b2da3de9a460e87",
+  "files_indexed": 727,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
-  "self_reference_note": "This index lists every repository file except its own Blob content. The self path is included as a row with blob_sha=null to avoid a circular hash.",
+  "self_reference_note": "All repository files except this index's own Blob content are indexed exactly once. A single self row with blob_sha=null is appended below to avoid circular hashing.",
   "task_directory_summary": {
     "task_directory_count": 12,
     "task_directory_files": 512,
@@ -66,7 +66,7 @@
     }
   },
   "counts_by_content_class": {
-    "G": 63,
+    "G": 62,
     "X": 293,
     "S": 13,
     "I": 1,
@@ -78,7 +78,8 @@
   "counts_by_role": {
     "governance-policy-registry-or-runbook": 19,
     "legacy-root-handoff-or-stage": 95,
-    "catalog-navigation-or-index": 40,
+    "catalog-navigation-or-index": 39,
+    "catalog-content-register-metadata": 1,
     "shared-system-entry-or-registry": 2,
     "shared-jt-method-or-standard": 13,
     "creative-inspiration-bank": 1,
@@ -96,8 +97,7 @@
     "task-specification": 2,
     "legacy-task-snapshot-or-stage-record": 14,
     "legacy-root-project-work-record": 5,
-    "legacy-root-unmapped-or-unknown": 5,
-    "catalog-content-register-metadata": 1
+    "legacy-root-unmapped-or-unknown": 5
   },
   "counts_by_task_id": {
     "GLOBAL-HANDOFF-OPS-001": 182,
@@ -1568,16 +1568,6 @@
       "content_review": "PATH_ONLY"
     },
     {
-      "path": "catalog/REPOSITORY_FILE_INDEX.json",
-      "blob_sha": "df3ed84ceeba76ad2d70e5f330a27d9c9bfdc8a1",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-navigation-or-index",
-      "extension": "json",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
       "path": "catalog/S-skills/README.md",
       "blob_sha": "92a3ce7d16d3e4f45d4a8e7360bffa2e0a7c9db6",
       "task_id": null,
@@ -1644,6 +1634,16 @@
       "content_class": "G",
       "role": "catalog-navigation-or-index",
       "extension": "md",
+      "classification_basis": "CATALOG_DIRECTORY_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json",
+      "blob_sha": "c001e3b065061a717a28d76f3bfba6b17f651457",
+      "task_id": null,
+      "content_class": "G",
+      "role": "catalog-content-register-metadata",
+      "extension": "json",
       "classification_basis": "CATALOG_DIRECTORY_RULE",
       "content_review": "PATH_ONLY"
     },
@@ -3450,6 +3450,16 @@
     {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-github-repository-audit-against-l1-l7-knowledge-system-image.md",
       "blob_sha": "65360e3fca301a9592afe693d0964a3127bfb91c",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md",
+      "blob_sha": "f5daff84a2fdacf5485e4a96785db35d76917c34",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "P",
       "role": "task-note",
@@ -7375,26 +7385,6 @@
       "role": "legacy-root-unmapped-or-unknown",
       "extension": "md",
       "classification_basis": "UNMAPPED_LEGACY_ROOT",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md",
-      "blob_sha": "f5daff84a2fdacf5485e4a96785db35d76917c34",
-      "task_id": "GLOBAL-HANDOFF-OPS-001",
-      "content_class": "P",
-      "role": "task-note",
-      "extension": "md",
-      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
-      "content_review": "PATH_ONLY"
-    },
-    {
-      "path": "catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json",
-      "blob_sha": "c001e3b065061a717a28d76f3bfba6b17f651457",
-      "task_id": null,
-      "content_class": "G",
-      "role": "catalog-content-register-metadata",
-      "extension": "json",
-      "classification_basis": "CATALOG_DIRECTORY_RULE",
       "content_review": "PATH_ONLY"
     },
     {
