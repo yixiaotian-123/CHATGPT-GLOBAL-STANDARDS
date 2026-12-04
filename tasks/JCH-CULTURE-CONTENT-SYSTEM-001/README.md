@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_ACCEPTED / FIX05C_IMPLEMENTED_LOCAL / FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_TESTS_PASS / WAITING_USER_ACCEPTANCE / ACTIVE_LOCAL_DB_V2_READONLY_AUDITED / BASE_SCHEMA_MATCH_60_OF_60 / DB_INTEGRITY_PASS / SECURE_V2_BACKUP_VERIFIED / RESTORE_DRILL_PASS / ISOLATED_V2_TO_V3_PASS / WAITING_USER_AUTHORIZATION_FOR_LIVE_MIGRATION / LIVE_DB_NOT_MIGRATED / SERVICE_RUNNING_NOT_RESTARTED / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / UI_E2E_PENDING / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_ACCEPTED / FIX05C_IMPLEMENTED_LOCAL / FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_TESTS_PASS / WAITING_USER_ACCEPTANCE / LIVE_DB_V3_FORMAL_MIGRATION_VERIFIED / PRE_MIGRATION_V2_BACKUP_VERIFIED / DATA_UNCHANGED_36_OF_36_TABLES / SERVICE_STOPPED_WAITING_SEPARATE_RESTART_AUTHORIZATION / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / UI_E2E_PENDING / HTTPS_TRUST_BOUNDARY_PENDING / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-04
 
 ## 最终目标
@@ -88,13 +88,27 @@
 - **Task Hub R18状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-active-sqlite-v2-readonly-inventory-backup-restore-drill.md
 - **Task Hub R18交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R18.md
 
+## 最新正式迁移记录（R19）
+
+- 2026-12-04，本机4310活动SQLite已通过项目实际`openDatabase()`入口正式从V2迁移到V3。
+- 迁移后：36张表、63个非内部结构对象；`integrity_check=ok`、`foreign_key_check=0`；全部36张表记录数及逐表数据摘要与迁移前即时V2备份一致。
+- 新增nullable TEXT字段`deliverables.director_production_freeze_id`，外键关联`freezes(id)`并使用`ON DELETE RESTRICT`；索引和两个业务触发器均通过检查，原有不可变触发器仍存在。
+- 停机后即时V2备份已在本机受限目录创建并核验；SHA-256 `364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202`。备份未上传公共仓库。
+- 正式迁移完成后4310服务保持停止；服务重启另行授权。
+- Mac分支`feat/jch-mvp-alpha-source-sync-2026-12-02`；本地HEAD `475bbfc17e958473f1a611a40a16112a07252436`；9个未提交源码文件受保护，未commit/push/merge/deploy。
+- PRIVATE实施记录：[R19正式迁移实施与验收](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/notes/2026-12-04-mvp-alpha-live-v2-to-v3-formal-migration.md)
+- PUBLIC实施记录：[R19正式迁移实施与验收](notes/2026-12-04-mvp-alpha-live-v2-to-v3-formal-migration.md)
+- PUBLIC最新交接快照：[R19](snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R19.md)
+
 ## 下一步优先级
 
-1. 等待用户明确授权维护窗口：停止4310活动服务并执行本机活动SQLite V2→V3正式迁移。
-2. 正式迁移后保持服务停止并报告；服务重启另行授权。
-3. 是否另有独立远程托管生产数据库仍需核实。
-4. 源码提交/推送、部署及Project Sources更新分别授权。
-5. 保护9个本地未提交源码文件，不得清理或覆盖。
+1. 等待用户另行明确授权重启4310服务；未授权前保持停机。
+2. 获授权后启动V3服务，核验启动幂等性、user_version、integrity_check、foreign_key_check、端口及HTTP健康状态。
+3. 完成真实Chrome UI E2E与HTTPS反向代理信任边界验证。
+4. 核实是否存在独立远程托管生产数据库；当前只核验本机4310活动数据库。
+5. 源码同步/提交/推送、合并、生产部署及Project Sources更新分别授权。
+6. 保护9个本地未提交源码文件，不得擅自覆盖或清理。
+
 
 ## 新对话接管指令
 
