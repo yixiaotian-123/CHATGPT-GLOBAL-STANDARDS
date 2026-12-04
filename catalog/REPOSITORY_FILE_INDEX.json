@@ -1,17 +1,17 @@
 {
-  "schema_version": "1.1.2",
+  "schema_version": "1.1.3",
   "index_name": "CHATGPT-GLOBAL-STANDARDS repository file index",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-04",
-  "base_commit": "85f5414117608af2f1daad1b3f1880fecb8212ac",
-  "base_tree_sha": "8b809917689910e1ae1188e4e1c54250bb9d6375",
-  "files_indexed": 727,
+  "base_commit": "3b3ad4e81e611f07e67077f0d75c515a549b4a6b",
+  "base_tree_sha": "9b4cd8414ef926099ba15e9c196c97b7d50dce9c",
+  "files_indexed": 731,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
-  "self_reference_note": "All repository files except this index's own Blob content are indexed exactly once. A single self row with blob_sha=null is appended below to avoid circular hashing.",
+  "self_reference_note": "Every non-self repository file is indexed exactly once. The index itself appears once with blob_sha=null and is excluded from files_indexed.",
   "task_directory_summary": {
     "task_directory_count": 12,
-    "task_directory_files": 512,
+    "task_directory_files": 516,
     "task_readme_count": 10,
     "task_readme_missing": [
       "JITAJI-DIRECTOR-IP-001",
@@ -35,8 +35,8 @@
       "AI-SKILL-COMMERCE-001": 22,
       "COMMERCIAL-FILM-CONTENT-001": 81,
       "GLOBAL-HANDOFF-OPS-001": 101,
-      "IP-CONTENT-SYSTEM-001": 153,
-      "JCH-CULTURE-CONTENT-SYSTEM-001": 64,
+      "IP-CONTENT-SYSTEM-001": 155,
+      "JCH-CULTURE-CONTENT-SYSTEM-001": 66,
       "JITAJI-DIRECTOR-IP-001": 1,
       "JT-GUEST-LX-001": 40,
       "JT-METHOD-INTERVIEW-001": 10,
@@ -50,7 +50,7 @@
     "primary_key": "task_id",
     "secondary_key": "content_class",
     "lifecycle_and_evidence_are_separate": true,
-    "classification_basis": "Existing classifications preserved; changed Blob SHAs refreshed from current main; newly discovered files classified by path and exact filename only.",
+    "classification_basis": "Existing classifications preserved and Blob SHAs refreshed from current main; newly discovered Task files classified by exact Task path. This is path-level classification, not semantic review.",
     "content_review_default": "PATH_ONLY",
     "categories": {
       "P": "Projects",
@@ -67,11 +67,11 @@
   },
   "counts_by_content_class": {
     "G": 62,
-    "X": 293,
+    "X": 295,
     "S": 13,
     "I": 1,
     "U": 11,
-    "P": 341,
+    "P": 343,
     "A": 4,
     "K": 2
   },
@@ -91,8 +91,8 @@
     "marketing-plan": 1,
     "shared-data-schema": 1,
     "task-entrypoint": 10,
-    "task-note": 319,
-    "task-snapshot": 180,
+    "task-note": 321,
+    "task-snapshot": 182,
     "task-deliverable": 1,
     "task-specification": 2,
     "legacy-task-snapshot-or-stage-record": 14,
@@ -108,8 +108,8 @@
     "JT-GUEST-ZCY-001": 4,
     "AI-SKILL-COMMERCE-001": 22,
     "COMMERCIAL-FILM-CONTENT-001": 81,
-    "IP-CONTENT-SYSTEM-001": 153,
-    "JCH-CULTURE-CONTENT-SYSTEM-001": 64,
+    "IP-CONTENT-SYSTEM-001": 155,
+    "JCH-CULTURE-CONTENT-SYSTEM-001": 66,
     "JITAJI-DIRECTOR-IP-001": 1,
     "JT-METHOD-INTERVIEW-001": 10,
     "JT-METHOD-PRODUCT-001": 13,
@@ -139,7 +139,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "blob_sha": "366419e3765b349f7c949349fea015e62df031be",
+      "blob_sha": "e406a88a8ac3ee4067275b9c82f3c6c96c4f739f",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -779,7 +779,7 @@
     },
     {
       "path": "PROJECT_REGISTRY.md",
-      "blob_sha": "bf402a2cb53fee0caa520a877f1c6f8f094bb534",
+      "blob_sha": "f8d146d14338abab71899a81af2de3e521bb6c5b",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -789,7 +789,7 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6bf2338f43cf306dfea3a8c23b14770bccd3f2a6",
+      "blob_sha": "70ea496fdc65b2c4eb8c879fea033d6742a0eab3",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1559,7 +1559,7 @@
     },
     {
       "path": "catalog/README.md",
-      "blob_sha": "1dcecd5fbf56d6bfa03c60ac4be502d5d8238f23",
+      "blob_sha": "1d2752ce368862ae04a0fb3f7465a58058d58e10",
       "task_id": null,
       "content_class": "G",
       "role": "catalog-navigation-or-index",
@@ -1609,7 +1609,7 @@
     },
     {
       "path": "catalog/TASK_INDEX.md",
-      "blob_sha": "cd23c1ab58cc697e4f85539b22c56d79ee89ef5d",
+      "blob_sha": "ecbe303f1448963e60c4f2fff090642398d8737c",
       "task_id": null,
       "content_class": "G",
       "role": "catalog-navigation-or-index",
@@ -4069,7 +4069,7 @@
     },
     {
       "path": "tasks/IP-CONTENT-SYSTEM-001/README.md",
-      "blob_sha": "3762d1408806ab8a259cf321547140ab244ef130",
+      "blob_sha": "e7adaf4dc76cfc040bc4d8db05e90a008d4fde03",
       "task_id": "IP-CONTENT-SYSTEM-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -4858,6 +4858,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-04-skill-v0.1-created-local-codex-discovery.md",
+      "blob_sha": "feab61934f91ca2e732bb8196af689cddb4e20f1",
+      "task_id": "IP-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-04-stasis-method-assessment.md",
       "blob_sha": "b520b2e9590a058aeaf57b9e2cbe66efc933b2a6",
       "task_id": "IP-CONTENT-SYSTEM-001",
@@ -5578,6 +5588,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-04_R59.md",
+      "blob_sha": "e50d85692ed81b39d9220666b63c205bda4cbd2e",
+      "task_id": "IP-CONTENT-SYSTEM-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/IP-CONTENT-SYSTEM-001/snapshots/NEW_CHAT_PACKAGE_IP-CONTENT-SYSTEM-001_2026-12-03_R57.md",
       "blob_sha": "fe24e5760ddcc2dac0b295ec9ac883418d4e7b70",
       "task_id": "IP-CONTENT-SYSTEM-001",
@@ -5599,7 +5619,7 @@
     },
     {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md",
-      "blob_sha": "f71bfaa25123a2d8f1a69a589eccfe29802dd72d",
+      "blob_sha": "bd00a6899365032788dcfeb8df78cfbaf2da7028",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -6028,6 +6048,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-live-v2-to-v3-formal-migration.md",
+      "blob_sha": "69e17d31e1d7820138080a978c9c627425f10f21",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-11-30_R01.md",
       "blob_sha": "b10efe88eb64958549ac81c306c5a87d7d336cb8",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
@@ -6200,6 +6230,16 @@
     {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R18.md",
       "blob_sha": "940edff0cce791022a3f975f3f11eab5048ae7e9",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R19.md",
+      "blob_sha": "14d7071dbd3266dd61518ff9d9d78d5409d543b3",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
       "content_class": "X",
       "role": "task-snapshot",

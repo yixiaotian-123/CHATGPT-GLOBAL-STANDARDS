@@ -1,10 +1,10 @@
-# Task Index｜当前仓库任务导航 V1.1
+# Task Index｜当前仓库任务导航 V1.2
 
 - Task ID（索引维护）：GLOBAL-HANDOFF-OPS-001
 - 仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
 - 分支：`main`
 - 索引日期：2026-12-04
-- 文件树基线：`799b99e5467fbffed5afdb67fe549b37ceacd0fc`（本次提交新增 1 条 Task note 与 1 份 catalog 内容登记）
+- 文件树基线：`3b3ad4e81e611f07e67077f0d75c515a549b4a6b`（本次索引同步最新 main 的增量文件）
 - 统计口径：仅统计 `tasks/<TASK-ID>/` 目录内的文件；不包含根目录旧档案、`jiangxintalk-os/`、其他仓库或 Project Sources。
 
 ## 1. 总览
@@ -12,7 +12,7 @@
 | 指标 | 当前值 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 512 |
+| Task 目录文件（本次更新后） | 516 |
 | 有 Task README | 10 |
 | 缺少 Task README | 2 |
 | 在权威 `PROJECT_REGISTRY.md` 中找到记录 | 10/12 |
@@ -27,8 +27,8 @@
 | `AI-SKILL-COMMERCE-001` | AI Skill 产品商业化与创新研发 | 22 | 有 | NOT FOUND | [Task README](../tasks/AI-SKILL-COMMERCE-001/README.md)；REGISTRY_ENTRY_MISSING |
 | `COMMERCIAL-FILM-CONTENT-001` | 商业短片内容框架、商业目标、故事策划与文案创作 | 81 | 有 | FOUND | [Task README](../tasks/COMMERCIAL-FILM-CONTENT-001/README.md)；REGISTERED |
 | `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 101 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
-| `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 153 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
-| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 64 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 155 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 66 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
 | `JITAJI-DIRECTOR-IP-001` | 《吉他吉导演》个人IP阶段交接（候选 Task） | 1 | 缺少 | NOT FOUND | [目录](../tasks/JITAJI-DIRECTOR-IP-001/)；PROVISIONAL / NOT REGISTERED |
 | `JT-GUEST-LX-001` | 雷旭第三位嘉宾采访与人物内容制作 | 40 | 有 | FOUND | [Task README](../tasks/JT-GUEST-LX-001/README.md)；REGISTERED |
 | `JT-METHOD-INTERVIEW-001` | 匠心Talk栏目采访方法体系升级 | 10 | 有 | FOUND | [Task README](../tasks/JT-METHOD-INTERVIEW-001/README.md)；REGISTERED |
@@ -42,8 +42,8 @@
 - `AI-SKILL-COMMERCE-001`：README.md=1；notes=21
 - `COMMERCIAL-FILM-CONTENT-001`：README.md=1；notes=46；snapshots=34
 - `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=42；snapshots=58
-- `IP-CONTENT-SYSTEM-001`：README.md=1；notes=92；snapshots=60
-- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=42；snapshots=21
+- `IP-CONTENT-SYSTEM-001`：README.md=1；notes=93；snapshots=61
+- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=43；snapshots=22
 - `JITAJI-DIRECTOR-IP-001`：snapshots=1
 - `JT-GUEST-LX-001`：README.md=1；notes=39
 - `JT-METHOD-INTERVIEW-001`：README.md=1；deliverables=1；notes=2；snapshots=6

@@ -2,7 +2,7 @@
 
 - Task ID：GLOBAL-HANDOFF-OPS-001（仅维护共享导航，不改变原件归属）
 - 更新日期：2026-12-04
-- 当前导航版本：内容分类 V1.0｜Task Index V1.0｜仓库文件索引 V1.0
+- 当前导航版本：内容分类 V1.0｜Task Index V1.2｜仓库文件索引 V1.1.3
 
 ## 从这里开始
 
@@ -17,7 +17,7 @@
 | 指标 | 数量 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 512 |
+| Task 目录文件（本次更新后） | 516 |
 | Task README | 10 |
 | 权威 PROJECT_REGISTRY 中可匹配的 Task 目录 | 10/12 |
 | registry.json 影子索引可匹配的 Task 目录 | 6/12 |

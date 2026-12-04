@@ -13,6 +13,9 @@
 ### Follow-up index correction
 - Post-write read-back found the index's own path duplicated as an ordinary row plus a self-reference row. Corrected in schema 1.1.2: every non-self file is indexed once; the index itself appears once with `blob_sha=null` and is excluded from `files_indexed`.
 
+### Current-main refresh
+- The latest main tree contains 516 Task-directory files. The Task Index and repository file inventory are refreshed to include the recent IP-CONTENT-SYSTEM-001 and JCH-CULTURE-CONTENT-SYSTEM-001 notes/snapshots; their Task content remains untouched by this catalog update.
+
 ### Privacy and evidence boundaries
 - The source Task's professional repository remains PRIVATE and unchanged. Public Task Hub contains metadata pointers only; no private source text is copied.
 - V1.0 remains READY_FOR_REVIEW / NOT_FROZEN. The overall V0.1 remains separately PROPOSED.
