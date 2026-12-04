@@ -1,8 +1,10 @@
-## Latest L4/L5 catalog update — 2026-12-04
+## Latest L5 adversarial retrieval acceptance — 2026-12-04
 
-The repository now has a Task-first navigation layer and a separate content taxonomy. Start at [catalog/README.md](catalog/README.md), then use [catalog/TASK_INDEX.md](catalog/TASK_INDEX.md), [catalog/CONTENT_TAXONOMY_V1.md](catalog/CONTENT_TAXONOMY_V1.md), and [catalog/REPOSITORY_FILE_INDEX.json](catalog/REPOSITORY_FILE_INDEX.json), and the [JT-METHOD-PRODUCT-001 content register](catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json). The Task Index covers 12 Task directories and 521 files under `tasks/`; it flags missing registry entries and missing Task READMEs instead of guessing. The file index records exact paths and Git Blob SHAs from the audited main tree, with path-only classification clearly distinguished from full-text semantic review.
+The Task-first catalog and content-level register now support a second manual challenge: 14 adversarial/negative questions against JT-METHOD-PRODUCT-001 were correctly rejected or qualified (14/14 PASS). The challenge re-opened five registered PRIVATE source files and matched all five Blob SHAs to the content register. It preserved method lifecycle, case-transfer, product-claim, script-versus-finished-film, source-provenance and abstention boundaries.
 
-No existing Task files were moved, renamed, deleted, or copied. `PROJECT_REGISTRY.md` remains authoritative; `PROJECTS.md` and `registry.json` remain shadow indexes. This update does not implement L6 semantic/vector search or account-wide automatic capture.
+Start at [catalog/README.md](catalog/README.md), then use [catalog/TASK_INDEX.md](catalog/TASK_INDEX.md), [catalog/CONTENT_TAXONOMY_V1.md](catalog/CONTENT_TAXONOMY_V1.md), [catalog/REPOSITORY_FILE_INDEX.json](catalog/REPOSITORY_FILE_INDEX.json), and the [JT-METHOD-PRODUCT-001 content register](catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json). The Task Index covers 12 Task directories and 526 files under `tasks/`. The file index records exact paths and Git Blob SHAs; path-only classification remains distinct from full-text semantic review.
+
+This is a manually guided metadata-retrieval challenge, not blind top-k retrieval, automated semantic search, or an L6 implementation. No vector database, Skill deployment, Project Sources deployment, or account-wide automatic capture is claimed. `PROJECT_REGISTRY.md` remains authoritative; `PROJECTS.md` and `registry.json` remain shadow indexes.
 
 ---
 
