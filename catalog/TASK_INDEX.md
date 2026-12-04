@@ -4,7 +4,7 @@
 - 仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
 - 分支：`main`
 - 索引日期：2026-12-04
-- 文件树基线：`8606cb2c0c02623ba36bb3b4053363149c72b3ee`（本次索引同步当前 main 的增量文件）
+- 文件树基线：`efd6a0388ab2e35e4caa19c9683f14c1e954fa32`（本次索引同步当前 main 的增量文件）
 - 统计口径：仅统计 `tasks/<TASK-ID>/` 目录内的文件；不包含根目录旧档案、`jiangxintalk-os/`、其他仓库或 Project Sources。
 
 ## 1. 总览
@@ -12,7 +12,7 @@
 | 指标 | 当前值 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 526 |
+| Task 目录文件（本次更新后） | 524 |
 | 有 Task README | 10 |
 | 缺少 Task README | 2 |
 | 在权威 `PROJECT_REGISTRY.md` 中找到记录 | 10/12 |
@@ -30,7 +30,7 @@
 | `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 157 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
 | `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 68 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
 | `JITAJI-DIRECTOR-IP-001` | 《吉他吉导演》个人IP阶段交接（候选 Task） | 1 | 缺少 | NOT FOUND | [目录](../tasks/JITAJI-DIRECTOR-IP-001/)；PROVISIONAL / NOT REGISTERED |
-| `JT-GUEST-LX-001` | 雷旭第三位嘉宾采访与人物内容制作 | 42 | 有 | FOUND | [Task README](../tasks/JT-GUEST-LX-001/README.md)；REGISTERED |
+| `JT-GUEST-LX-001` | 雷旭第三位嘉宾采访与人物内容制作 | 40 | 有 | FOUND | [Task README](../tasks/JT-GUEST-LX-001/README.md)；REGISTERED |
 | `JT-METHOD-INTERVIEW-001` | 匠心Talk栏目采访方法体系升级 | 10 | 有 | FOUND | [Task README](../tasks/JT-METHOD-INTERVIEW-001/README.md)；REGISTERED |
 | `JT-METHOD-PRODUCT-001` | 匠心Talk三类内容产品定义与GPT专业制作方法 | 13 | 有 | FOUND | [Task README](../tasks/JT-METHOD-PRODUCT-001/README.md)；REGISTERED |
 | `JT-SYSTEM-CHALLENGER-001` | 匠心Talk AI内容生产系统·挑战者版 | 12 | 有 | FOUND | [Task README](../tasks/JT-SYSTEM-CHALLENGER-001/README.md)；REGISTERED |
@@ -45,7 +45,7 @@
 - `IP-CONTENT-SYSTEM-001`：README.md=1；notes=93；snapshots=63
 - `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=44；snapshots=23
 - `JITAJI-DIRECTOR-IP-001`：snapshots=1
-- `JT-GUEST-LX-001`：README.md=1；notes=41
+- `JT-GUEST-LX-001`：README.md=1；notes=39
 - `JT-METHOD-INTERVIEW-001`：README.md=1；deliverables=1；notes=2；snapshots=6
 - `JT-METHOD-PRODUCT-001`：README.md=1；notes=12
 - `JT-SYSTEM-CHALLENGER-001`：README.md=1；notes=9；specs=2
