@@ -5,7 +5,7 @@
 - 嘉宾：雷旭（第三位嘉宾）
 - 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
 - 最后核验：2026-12-04
-- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R3_SERVICE_METHOD_RESEARCH_UPDATED / TARGET_DURATION_APPROX_4_MIN / HESHENGYUAN_CORE_PROJECT_RELATIONSHIP_USER_CONFIRMED / SERVICE_METHOD_MAP_V0_1_COMPLETED / CURRENT_SERVICE_MENU_UNVERIFIED / VALUE_EVIDENCE_GAP_OPEN / THIRD_PARTY_HEALTH_CASES_HOLD / BRIEF_PENDING_REVIEW / PREVIOUS_BRIEF_V0_1_NOT_APPROVED_REWORK_REQUIRED / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_TEXT_PERSONAL_VALUE_RESEARCH_COMPLETED / M3_AUDIO_QC_PARTIAL / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / USER_CONFIRMED_HESHENGYUAN_CORE_PROJECT_RELATIONSHIP / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_REDEFINED_AS_PERSONAL_WORK_METHOD_AND_JUDGMENT / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R4_PERSON_CENTERED_DRAFT / TARGET_DURATION_APPROX_4_MIN / NO_DETAILED_KUNGFU_GUDIAO_PROJECT_INTRO_USER_CONFIRMED / PERSONAL_VALUE_MAP_V0_1_COMPLETED / VISUAL_ASSET_INVENTORY_UNVERIFIED / BRIEF_PENDING_REVIEW / R4_PENDING_USER_REVIEW / FACT_CHECK_PARTIAL / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -24,6 +24,9 @@
 - 最新和生元—功夫古雕关系用户确认记录：[`2026-12-04_29_user_confirmation_heshengyuan_kungfu_gudiao_relationship.md`](notes/2026-12-04_29_user_confirmation_heshengyuan_kungfu_gudiao_relationship.md)；用户明确确认功夫古雕仍属于和生元体系中的核心项目；法律主体、品牌登记/持有关系、正式职务和各服务线运营状态仍待核。该确认已由Product C Brief V1.0-R2吸收。
 - 最新功夫古雕产品服务、专业方法与价值证据地图V0.1：[`2026-12-04_31_m3_m4_kungfu_gudiao_service_method_value_evidence_map_v0_1.md`](notes/2026-12-04_31_m3_m4_kungfu_gudiao_service_method_value_evidence_map_v0_1.md)；已读取个人资料事实地图、2026-11-19分享文本和采访文稿相关段落，梳理直接服务线索、方法自述、其他体系业务边界、第三方健康案例HOLD及价值证明缺口。
 - 最新阶段记录09：[`STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_09_PRODUCT_C_SERVICE_METHOD_VALUE_MAP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_09_PRODUCT_C_SERVICE_METHOD_VALUE_MAP_V0_1.md)；记录本阶段读取来源、已完成研究、证据状态、Brief R3修订、GitHub Commit/Blob及下一阶段接管要求。
+- 最新人物价值地图与故事路线V0.1：[`2026-12-04_33_m3_m4_lei_xu_personal_value_map_and_story_routes_v0_1.md`](notes/2026-12-04_33_m3_m4_lei_xu_personal_value_map_and_story_routes_v0_1.md)；重新复盘采访中的职业选择、专业沉潜、工作方式、经营判断、团队观念与生活层次；推荐路线A「专业自我发现」为主线、路线B「以人为本的经营选择」作辅助。
+- 最新Product C Brief V1.0-R4（人物价值重心修订）：[`2026-12-04_34_m4_personal_profile_product_c_brief_v1_0_r4_person_centered.md`](notes/2026-12-04_34_m4_personal_profile_product_c_brief_v1_0_r4_person_centered.md)；落实用户最新要求：不介绍功夫古雕具体项目内容，以雷旭本人、真实专业投入、工作方式、经营判断和合作信任为主线；继承约4分钟项目专项时长。
+- 最新阶段记录10：[`STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_10_PERSONAL_VALUE_MAP_AND_PRODUCT_C_R4.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-12-04_10_PERSONAL_VALUE_MAP_AND_PRODUCT_C_R4.md)；记录本阶段来源、人物价值发现、路线比较、Brief R4、GitHub证据及后续审批门禁。
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
@@ -74,6 +77,8 @@
 - **VERIFIED（2026-12-04）：用户上传《雷旭 个人资料.pdf》4页，已逐页视觉读取并形成事实地图`2026-12-04_28`。该资料中的职业经历、机构、资质、业务、客户案例均按SOURCE_REPORTED处理；医疗/第三方健康案例HOLD。PDF第1页/第4页出现「功夫骨雕」文字，与此前用户明确确认的正式名称「功夫古雕」存在来源异文；不覆盖已确认名称。**
 - **SOURCE_REPORTED（2026-12-04）：PDF将「功夫骨雕」（与用户确认正式名称「功夫古雕」存在字形差异）列在「和生元中医康养系统」下，并自述和生元2018年建立、主营门诊医疗及家庭医养。**
 - **USER_CONFIRMED（2026-12-04）：用户明确确认「现在的功夫古雕，仍然属于和生元体系中的核心项目」。关系层级现已明确为「和生元事业体系—功夫古雕核心项目」。和生元准确法律主体、品牌登记/持有关系、雷旭正式职务与具体管理权限、其他服务线当前运营状态仍未核实。**
+- **USER_CONFIRMED（2026-12-04，本轮）：Product C不介绍功夫古雕具体项目内容；以雷旭本人为主体，围绕专业投入、工作方式、职业价值判断、经营选择和合作信任建立人物认知。功夫古雕仅作为事业背景，必要时一句带过，不展开项目、服务、操作流程、价格、客户或疗效。**
+- **VERIFIED（2026-12-04）：已重新复盘采访文稿相关段落、个人资料PDF既有事实地图、历史人物研究和前轮M4纠偏记录；新增人物价值地图V0.1及Product C Brief V1.0-R4。该研究为文本级；音频逐句核听、精确时间码和实拍素材/授权仍未全部核验。**
 - **VERIFIED（2026-12-04）：已新增关系确认记录`2026-12-04_29`及Product C Brief V1.0-R2`2026-12-04_30`；原V1.0、R1和事实地图V0.1均保留，未覆盖。**
 - **VERIFIED：2026-12-02读取《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图及资产地图草案，详见2026-12-02_11与_12记录。**
 - **SOURCE_REPORTED（用户明确确认并于2026-12-02依据音频纠正正式名称）：功夫古雕是雷旭目前主营项目，且采访对其有较大篇幅；个人高端名片片须包含真实功夫相关画面（如太极、站桩/练桩）。**
@@ -111,7 +116,7 @@
 3. 故事发现至少提出3个有具体素材依据的切口，并比较至少2条驱动力互斥的故事路线；不沿用用户已否定的故事卡V0.3。
 4. 重新筛选3–4条账号流量短视频：每条以单一主题/核心问题独立立项，按目标观众、平台、传播切口、开场钩子、观看承诺、信息增量、留存推进、结尾兑现和真实证据评估；以爆款潜力为创作目标但不承诺必然爆款，不按固定四类配额凑数。
 5. 独立策划1条个人高端名片片：先形成完整、全面、立体的人物洞察与核心定位，再设计一条整体叙事；五模块仅作信息检查维度，不得做成五段固定结构，不拼接四条流量短视频。功夫古雕及太极/练桩等真实功夫画面服务于人物表达，但整片不得变成单一业务介绍或功夫展示片。
-6. Product C路线1已获用户确认，目标时长约4分钟；和生元—功夫古雕核心项目关系已确认。产品服务、专业方法与价值证据地图V0.1已完成，Brief V1.0-R3已修订并待审阅；当前正式服务菜单、SOP、人员资质、服务边界和独立价值证据仍缺。下一步优先读取现有最新项目介绍/服务菜单或操作流程资料，不安排新采访；在关键事实和证据足够前不写完整旁白/完整脚本。3–4条账号流量短视频仍是独立任务，选题尚未批准，不与Product C混写。
+6. Product C路线1已获用户确认，目标时长约4分钟；功夫古雕与和生元核心项目关系已确认。用户最新明确要求不介绍功夫古雕具体项目。人物价值地图V0.1与Brief V1.0-R4已形成，当前待用户审阅「路线A专业自我发现为主线、路线B以人为本的经营选择为辅助」。获批后进入M5整体结构、脚本与导演方案；不要求新采访，不再把服务菜单/SOP作为本Brief前置条件。3–4条账号流量短视频仍是独立工作流，不与Product C混写。
 7. 对入选内容针对性校对原始音频、准确原话、说话人及真实时间码；M3仍为PARTIAL，不得把ASR复核等同人工核听，也不得把文稿时间码直接当剪辑点。
 8. 医疗/第三方客户案例及健康结果继续HOLD；嘉宾明确要求排除的私人话题继续EXCLUDE。医生/外科/医院经历只按采访文稿原文，不外查医生身份或资格、不作推断。
 9. 真实功夫练习、工作纪实、生活纪实及环境画面是否存在、可用时长和授权，按实际素材目录核验；未核实前标为素材缺口，不写成已拍摄。
