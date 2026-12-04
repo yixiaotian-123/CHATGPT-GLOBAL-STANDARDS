@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.1.1",
+  "schema_version": "1.1.2",
   "index_name": "CHATGPT-GLOBAL-STANDARDS repository file index",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-04",
-  "base_commit": "84fc0c8b2e34c64155f4d858f6f246ab72ad4d34",
-  "base_tree_sha": "267a15394ae5810499e604098b2da3de9a460e87",
+  "base_commit": "708c995c26bbb9c784dec946fe0dc1028c8609f7",
+  "base_tree_sha": "0a89690908ebe7e05893b9a504a141fb166c5bcb",
   "files_indexed": 727,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
   "self_reference_note": "All repository files except this index's own Blob content are indexed exactly once. A single self row with blob_sha=null is appended below to avoid circular hashing.",
@@ -139,7 +139,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "blob_sha": "4aba3c5cd43a1455a17c60379f4d5d8df8114495",
+      "blob_sha": "28271f87d7c6d0c913e8ab63ea7b7b2fa5ccecc4",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
