@@ -32,7 +32,7 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
 - **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04沿用此前验收状态；Fix-05全链路独立审计43/43通过，整体验收状态不由本轮擅自改变。R19正式活动SQLite V2→V3迁移及数据保护记录保留；R21真实管理员登录与隔离SQLite API集成测试101/101 PASS、8项负向检查正确拒绝。R22定位并修复前端refreshProjectAccess缺失导致showApp初始化中断、bindShell未执行的问题；语法检查PASS、完整npm test 43/43 PASS、隔离Chrome导航E2E 7/7 PASS且未捕获异常0。正式Chrome硬刷新后已显示项目总览；真实Chrome人工鼠标点击仍UNVERIFIED。当前正式数据库无项目/内容业务记录，页面显示空状态。
+- **MVP Alpha 0.1：** Fix-01至Fix-04沿用此前验收状态；Fix-05全链路独立审计43/43通过。R19正式活动SQLite V2→V3迁移及数据保护记录保留；R21真实管理员登录与隔离SQLite API集成测试101/101 PASS、8项负向检查正确拒绝。R22修复refreshProjectAccess缺失导致的showApp初始化中断；语法检查、完整npm test 43/43、隔离Chrome导航E2E 7/7均通过。R23用户确认正式Chrome左侧「选题与研究」可以切换，记为SOURCE_REPORTED / USER_CONFIRMED。正式Chrome工作台导航人工验收已完成。架构蓝图仍DRAFT/NOT_APPROVED/NOT_FROZEN，MVP范围与验收标准仍DRAFT/未冻结；因此尚未建立首个正式内容项目。当前正式数据库无项目/内容业务记录，页面显示空状态。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
@@ -41,7 +41,7 @@
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
 - Mac本地9个未提交文件：app/server.mjs、app/src/db.mjs、app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs、app/web/app.js、app/migrations/003_deliverables_director_freeze_binding.sql、app/src/migrations.mjs、app/test/migrations.test.mjs；Fix-01至Fix-05B历史成果均保留，未reset/clean/stash/commit/push。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- Mac Remote / 本地工作区：分支 `feat/jch-mvp-alpha-source-sync-2026-12-02`；HEAD `475bbfc17e958473f1a611a40a16112a07252436`；9个未提交源码文件保持保护，未reset/clean/stash/commit/push；4310服务在本轮接管时发现已停止，按既有`npm start`重新启动后health 200；正式SQLite V3只读integrity_check=ok、foreign_key_check无异常、user_version=3；导航初始化修复保留在既有app/web/app.js未提交文件中；完整npm test 43/43 PASS；隔离Chrome UI导航7/7 PASS；真实Chrome硬刷新后显示项目总览，人工鼠标点击未验证；临时4311/9223测试端口与profile清理核验通过。
+- Mac Remote / 本地工作区：分支 `feat/jch-mvp-alpha-source-sync-2026-12-02`；HEAD `475bbfc17e958473f1a611a40a16112a07252436`；9个未提交源码文件继续保护，未reset/clean/stash/commit/push；R22最后核验4310 health 200、正式SQLite V3只读integrity_check=ok、foreign_key_check无异常、user_version=3；R22代码语法、完整npm test 43/43、隔离Chrome UI导航7/7通过；R23用户确认正式Chrome「选题与研究」可切换（SOURCE_REPORTED / USER_CONFIRMED）。R23未修改代码或正式数据库。
 
 ## 关键交接文件
 
@@ -127,6 +127,17 @@
 
 ## 最新UI导航初始化修复记录（R22）
 
+## 正式Chrome导航人工验收确认（R23）
+
+- 用户在正式Chrome工作台实际点击左侧「选题与研究」，明确回复“可以切换”。该人工导航验收记录为 **SOURCE_REPORTED / USER_CONFIRMED**，不冒充助手独立观察。
+- 累计工程与自动化证据：语法PASS、完整npm test 43/43 PASS、隔离Chrome UI E2E 7/7 PASS、未捕获异常0；正式Chrome硬刷新后显示项目总览（OBSERVED_ONCE）。
+- 重新读取PRIVATE阶段三架构蓝图：`docs/03_系统架构/总体架构与人机协作蓝图_V1.0-DRAFT.md`，Blob SHA `571befb33062cd7a22ae32301f455b0143c57fbf`；文件仍为DRAFT / NOT_APPROVED / NOT_FROZEN，MVP最终交付边界仍PROPOSED。
+- 设计状态差异待评审：架构蓝图定义六个工作区；README历史记录称五工作区原型V0.1待评审；当前MVP Alpha界面显示六个主导航入口。必须对照现有实现与原型分支厘清as-built / to-be，再批准MVP范围。
+- 首个正式内容项目题材、名称、编号和内容目标仍未选定。本轮没有创建任何项目或内容记录。不得因UI验收通过就跳过架构/MVP审批门槛。
+- **R23人工验收记录：** `notes/2026-12-05-formal-chrome-navigation-user-confirmation.md`
+- **R23交接快照：** `snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R23.md`
+
+
 - 根因：`refreshProjects()`调用未定义的`refreshProjectAccess()`；异常发生在`bindShell()`之前，导致导航监听器没有绑定；`init()`将`showApp()`初始化异常误处理为重新显示登录页。
 - 修复：在本地`app/web/app.js`补入项目成员权限刷新函数，使用现有`/api/projects/:id/members`接口，不新增API、Schema或业务表。
 - 验证：语法检查PASS；完整npm test 43/43 PASS；git diff --check PASS；隔离Chrome UI E2E 7/7 PASS，未捕获异常0；4310 health 200；正式Chrome硬刷新后显示项目总览。
@@ -136,11 +147,12 @@
 - **R22交接快照：** `snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R22.md`
 
 ## 下一步优先级
-1. 用户在正式Chrome当前工作台手动点击「选题与研究」，确认真实鼠标交互；通过后再标记人工点击VERIFIED。
-2. 用户确认后建立第一个正式内容项目；不得为UI测试创建正式业务数据。
-3. 继续HTTPS可信代理边界核验与远程托管生产数据库存在性核验。
-4. 规划真实文化/非遗案例端到端验证。
-5. 9个未提交源码文件继续保护；提交、推送、合并、部署及Project Sources更新分别授权。
+1. 评审阶段三《总体架构与人机协作蓝图V1.0-DRAFT》，厘清产品边界与责任模型。
+2. 对照当前运行中的MVP Alpha六个导航工作区、历史五工作区原型分支和架构蓝图，整理as-built / to-be差异。
+3. 评审并冻结MVP范围、用户流程和验收标准；未经用户批准不得将DRAFT标记为正式冻结。
+4. 上述门槛完成后，再选择真正值得拍摄的中国文化/非遗题材，建立首个正式项目并完成端到端生产验证。
+5. 继续核验HTTPS可信代理边界与远程托管生产数据库存在性。
+6. 保护9个本地未提交源码文件；提交、推送、合并、部署和Project Sources更新分别授权。
 ## 新对话接管指令
 
-继续JCH-CULTURE-CONTENT-SYSTEM-001。先读取R22交接快照、2026-12-05导航修复Note、PRIVATE Fix-05全链路审计并核对Mac现场。导航初始化根因已修复；语法PASS、npm test 43/43 PASS、隔离Chrome UI E2E 7/7 PASS、未捕获异常0；正式Chrome硬刷新后显示项目总览。正式Chrome人工鼠标点击仍UNVERIFIED，需用户确认。4310 health 200；正式SQLite V3只读完整性检查通过。9个本地未提交文件和HEAD继续保护，不得reset/clean/stash/commit/push/merge/rebase/deploy。当前0项目为实际空状态，不是数据丢失。用户确认后再创建首个正式项目。
+继续JCH-CULTURE-CONTENT-SYSTEM-001。先读取R23交接快照、R23正式Chrome导航人工确认Note、PRIVATE阶段三架构蓝图和Fix-05全链路审计，再核对Mac现场。用户已确认正式Chrome点击「选题与研究」可以切换，记录为SOURCE_REPORTED / USER_CONFIRMED。语法、完整npm test 43/43、隔离Chrome UI E2E 7/7均通过，未捕获异常0。阶段三架构仍DRAFT/NOT_APPROVED/NOT_FROZEN，MVP范围仍DRAFT/未冻结；不得因导航验收通过就创建首个正式项目。先评审架构、现有六工作区实现与历史五工作区原型之间的as-built/to-be差异，再评审并冻结MVP范围，取得用户批准后选择首个真实文化/非遗项目。首个题材尚未选定。9个本地未提交文件和HEAD 475bbfc17e958473f1a611a40a16112a07252436继续保护，不得reset/clean/stash/commit/push/merge/rebase/deploy。
