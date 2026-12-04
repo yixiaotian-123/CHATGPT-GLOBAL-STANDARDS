@@ -4,14 +4,14 @@
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-04",
-  "base_commit": "8d812777672a2939553ad22877b0dcb277cb0cbd",
-  "base_tree_sha": "7decf1251445f02bb8d19640feb83102348fef08",
-  "files_indexed": 736,
+  "base_commit": "76b57fdc16910a3b7fd6bc4f6de176464fdaad37",
+  "base_tree_sha": "1a20f913ff370ba831e099fd72a2497174d54e4b",
+  "files_indexed": 741,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
   "self_reference_note": "Every non-self repository file is indexed exactly once. The index itself appears once with blob_sha=null and is excluded from files_indexed.",
   "task_directory_summary": {
     "task_directory_count": 12,
-    "task_directory_files": 521,
+    "task_directory_files": 526,
     "task_readme_count": 10,
     "task_readme_missing": [
       "JITAJI-DIRECTOR-IP-001",
@@ -34,14 +34,14 @@
     "task_file_counts": {
       "AI-SKILL-COMMERCE-001": 22,
       "COMMERCIAL-FILM-CONTENT-001": 81,
-      "GLOBAL-HANDOFF-OPS-001": 102,
-      "IP-CONTENT-SYSTEM-001": 156,
+      "GLOBAL-HANDOFF-OPS-001": 103,
+      "IP-CONTENT-SYSTEM-001": 157,
       "JCH-CULTURE-CONTENT-SYSTEM-001": 68,
       "JITAJI-DIRECTOR-IP-001": 1,
-      "JT-GUEST-LX-001": 40,
+      "JT-GUEST-LX-001": 42,
       "JT-METHOD-INTERVIEW-001": 10,
       "JT-METHOD-PRODUCT-001": 13,
-      "JT-SYSTEM-CHALLENGER-001": 11,
+      "JT-SYSTEM-CHALLENGER-001": 12,
       "NARRATIVEFLOW-STUDIO-001": 4,
       "RSM-FOUNDER-IP-001": 13
     }
@@ -70,10 +70,10 @@
     "G": 62,
     "I": 1,
     "K": 2,
-    "P": 346,
+    "P": 350,
     "S": 13,
     "U": 11,
-    "X": 297
+    "X": 298
   },
   "counts_by_role": {
     "catalog-content-register-metadata": 1,
@@ -95,24 +95,24 @@
     "shared-system-entry-or-registry": 2,
     "task-deliverable": 1,
     "task-entrypoint": 10,
-    "task-note": 324,
-    "task-snapshot": 184,
+    "task-note": 328,
+    "task-snapshot": 185,
     "task-specification": 2
   },
   "counts_by_task_id": {
     "AI-SKILL-COMMERCE-001": 22,
     "COMMERCIAL-FILM-CONTENT-001": 81,
-    "GLOBAL-HANDOFF-OPS-001": 183,
-    "IP-CONTENT-SYSTEM-001": 156,
+    "GLOBAL-HANDOFF-OPS-001": 184,
+    "IP-CONTENT-SYSTEM-001": 157,
     "JCH-CULTURE-CONTENT-SYSTEM-001": 68,
     "JITAJI-DIRECTOR-IP-001": 1,
     "JT-GUEST-CXZ-001": 4,
-    "JT-GUEST-LX-001": 66,
+    "JT-GUEST-LX-001": 68,
     "JT-GUEST-WXM-001": 4,
     "JT-GUEST-ZCY-001": 4,
     "JT-METHOD-INTERVIEW-001": 10,
     "JT-METHOD-PRODUCT-001": 13,
-    "JT-SYSTEM-CHALLENGER-001": 11,
+    "JT-SYSTEM-CHALLENGER-001": 12,
     "NARRATIVEFLOW-STUDIO-001": 4,
     "RSM-FOUNDER-IP-001": 16
   },
@@ -459,7 +459,7 @@
     },
     {
       "path": "catalog/README.md",
-      "blob_sha": "9032eadd1106115b600d5362ecfa8210dab4fed0",
+      "blob_sha": "b451c4a1037a018d1f565b5620f48f1f53ac5cd8",
       "task_id": null,
       "content_class": "G",
       "role": "catalog-navigation-or-index",
@@ -509,7 +509,7 @@
     },
     {
       "path": "catalog/TASK_INDEX.md",
-      "blob_sha": "14755810e1b35a785acb63d0ecefbda2b7015637",
+      "blob_sha": "6bf69ebbfd7d722bd3524a077880afe5b28c1933",
       "task_id": null,
       "content_class": "G",
       "role": "catalog-navigation-or-index",
@@ -539,7 +539,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "blob_sha": "1fbe7f662ca8ebd837599948b467056bfc537839",
+      "blob_sha": "90907a4f8443b69de4fa238a0b0ec6e11a2b6d78",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1529,7 +1529,7 @@
     },
     {
       "path": "PROJECT_REGISTRY.md",
-      "blob_sha": "bff48f3fe2dc462e810edf3b60c7b8c5e6230fd8",
+      "blob_sha": "b56727c6418f6275c0d8dc866592b8e723da24a2",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1549,7 +1549,7 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b98fd13fd48fd33e76cdf11c4fe205f4b0389fa2",
+      "blob_sha": "db3cbc232cf6eefeaee9aaf3b526230a4ca86f81",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -3468,6 +3468,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md",
+      "blob_sha": "84b4047d3a4e0a811850bea3b36b0cf85bedfc21",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md",
       "blob_sha": "08f130483472460e96d0d98e831c39ad3ceb40e2",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
@@ -3489,7 +3499,7 @@
     },
     {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/README.md",
-      "blob_sha": "92067e5dfb6ffb90713d91e36d26dd1fd005fda6",
+      "blob_sha": "bd6f8f7107144ff4a7f8cb619ecb30848cea741d",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -5009,7 +5019,7 @@
     },
     {
       "path": "tasks/IP-CONTENT-SYSTEM-001/README.md",
-      "blob_sha": "9d5047eae885504a95e413a2e2b5791e7c8456d9",
+      "blob_sha": "d545fb586c83c29b4a1da1364344aee81f374775",
       "task_id": "IP-CONTENT-SYSTEM-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -5610,6 +5620,16 @@
     {
       "path": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-04_R60.md",
       "blob_sha": "7a6e0cc074ab644a02aaaf53e0d7e3562e67c946",
+      "task_id": "IP-CONTENT-SYSTEM-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-04_R61.md",
+      "blob_sha": "6b8f086ca55e6591848ff65a182f26a0b6d6c693",
       "task_id": "IP-CONTENT-SYSTEM-001",
       "content_class": "X",
       "role": "task-snapshot",
@@ -6718,8 +6738,28 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/JT-GUEST-LX-001/notes/2026-12-04_40_new_chat_takeover_and_m5_v0_5_r1_readback_review.md",
+      "blob_sha": "0589c0f1673bed0fbd6ea1448a4fdeb6dd5cdece",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JT-GUEST-LX-001/notes/2026-12-04_41_user_preferred_reference_script_and_creative_direction.md",
+      "blob_sha": "f39035d7bc46d461c9eb60d69fc8108cf3194d01",
+      "task_id": "JT-GUEST-LX-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/JT-GUEST-LX-001/README.md",
-      "blob_sha": "3ab54634651bd77520a84efb965c4ade61015d4c",
+      "blob_sha": "5d00bc31bf8a9a6faea2434d4ee40f187405f328",
       "task_id": "JT-GUEST-LX-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -7030,6 +7070,16 @@
     {
       "path": "tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-04_11_k1_method_v0_2_r1_and_lx_text_validation_status.md",
       "blob_sha": "7a595888990adc894060a6b8efe10e0c9900ad19",
+      "task_id": "JT-SYSTEM-CHALLENGER-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JT-SYSTEM-CHALLENGER-001/notes/2026-12-04_13_k1_v0_2_r2_current_status_and_validation.md",
+      "blob_sha": "34375722d5f8c9b0f518e7e315cd9bf13f8f7275",
       "task_id": "JT-SYSTEM-CHALLENGER-001",
       "content_class": "P",
       "role": "task-note",
