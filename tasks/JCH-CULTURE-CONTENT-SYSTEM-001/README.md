@@ -41,7 +41,7 @@
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
 - Mac本地9个未提交文件：app/server.mjs、app/src/db.mjs、app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs、app/web/app.js、app/migrations/003_deliverables_director_freeze_binding.sql、app/src/migrations.mjs、app/test/migrations.test.mjs；Fix-01至Fix-05B历史成果均保留，未reset/clean/stash/commit/push。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- 正式SQLite/WAL/SHM未访问；4310 PID 55688未重启；未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE分支README更新后HEAD d3b81ca5bcd9118e7b5a066fdead8f8b0933659d（仅文档提交，不含源码）；Mac HTTPS fetch未完成，源码未同步/提交/推送。
+- 正式SQLite/WAL/SHM未访问；4310 PID 55688未重启；未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE分支README更新后HEAD 722b82e85c35a85b0b96695c469371d5c60b5454（仅文档提交，不含源码）；Mac HTTPS fetch未完成，源码未同步/提交/推送。
 
 ## 关键交接文件
 
@@ -91,4 +91,4 @@
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收；Fix-05A按用户继续下一步视为接受；Fix-05B已明确验收。Fix-05C已在Mac本地实现，Fix-05全链路独立审计通过43/43测试（API3、Domain25、Migrations15）。本轮修复了事务内PROJECT_OWNER/项目OWNER权限复核、共享导演freeze审批/身份/版本/时间/SHA-256校验、V3触发器一致性、已应用迁移启动漂移检测及重复FINAL_CUT冻结保护。PRIVATE审计记录与R17快照已归档。Mac分支feat/jch-mvp-alpha-source-sync-2026-12-02，HEAD 475bbfc17e958473f1a611a40a16112a07252436；9个未提交文件须保护。PRIVATE分支README更新后HEAD d3b81ca5bcd9118e7b5a066fdead8f8b0933659d；R17只归档文档，源码未commit/push，Mac HTTPS fetch未完成。正式SQLite未访问；4310 PID 55688未重启；未部署。UI真实Chrome E2E及HTTPS代理信任边界待验证。Fix-05等待用户整体验收，不要把普通修复拆成频繁确认。
+继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收；Fix-05A按用户继续下一步视为接受；Fix-05B已明确验收。Fix-05C已在Mac本地实现，Fix-05全链路独立审计通过43/43测试（API3、Domain25、Migrations15）。本轮修复了事务内PROJECT_OWNER/项目OWNER权限复核、共享导演freeze审批/身份/版本/时间/SHA-256校验、V3触发器一致性、已应用迁移启动漂移检测及重复FINAL_CUT冻结保护。PRIVATE审计记录与R17快照已归档。Mac分支feat/jch-mvp-alpha-source-sync-2026-12-02，HEAD 475bbfc17e958473f1a611a40a16112a07252436；9个未提交文件须保护。PRIVATE分支README更新后HEAD 722b82e85c35a85b0b96695c469371d5c60b5454；R17只归档文档，源码未commit/push，Mac HTTPS fetch未完成。正式SQLite未访问；4310 PID 55688未重启；未部署。UI真实Chrome E2E及HTTPS代理信任边界待验证。Fix-05等待用户整体验收，不要把普通修复拆成频繁确认。
