@@ -1,3 +1,14 @@
+## Current L4/L5 catalog implementation — 2026-12-04
+
+- Latest operational note: [Task-first taxonomy and index implementation](notes/2026-12-04-l4-l5-task-first-taxonomy-and-index-implementation.md) — Blob `030dfe8093df3ac1d648521dceef7be60888fe55`.
+- Content taxonomy: [CONTENT_TAXONOMY_V1.md](../../catalog/CONTENT_TAXONOMY_V1.md) — Blob `9d9ee529a9a3e2e79e520d6173f517c546de6db4`.
+- Task navigation: [TASK_INDEX.md](../../catalog/TASK_INDEX.md) — Blob `9a20d786e4448b6e26abbc85a9dbc65f8c2501a0`.
+- Machine-readable repository index: [REPOSITORY_FILE_INDEX.json](../../catalog/REPOSITORY_FILE_INDEX.json).
+- This is an incremental L4/L5 catalog update, not a new full handoff snapshot. R49 / Stage53 remains the last full snapshot/stage pair; their historical files are preserved.
+- No other Task, registry entry, private repository, Project Sources, production data, n8n asset or Codex approval policy was modified.
+
+---
+
 # GLOBAL-HANDOFF-OPS-001
 
 - Project: 全局任务交接中枢｜GLOBAL-HANDOFF-OPS

@@ -1,39 +1,67 @@
 # 个人 AI 资料总目录
 
-Task ID: GLOBAL-HANDOFF-OPS-001（索引维护，不改变原件归属）
-更新：2026-11-27，分类导航 V2。
+- Task ID：GLOBAL-HANDOFF-OPS-001（仅维护共享导航，不改变原件归属）
+- 更新日期：2026-12-04
+- 当前导航版本：内容分类 V1.0｜Task Index V1.0｜仓库文件索引 V1.0
 
-四个自有私有仓库 main 写前共 223 个文件路径。这里只存导航链接，不复制正文、不移动原件。
+## 从这里开始
 
-先选择用途，再选择所属 Task。只读取相关分类与原件；当前进度先查 [PROJECT_REGISTRY](../PROJECT_REGISTRY.md)，不要把历史快照当最新。
+1. **先确定 Task ID：** 以 [PROJECT_REGISTRY.md](../PROJECT_REGISTRY.md) 为权威项目/任务注册表。
+2. **定位 Task：** 使用 [TASK_INDEX.md](TASK_INDEX.md) 查看本仓库内全部 Task 目录、入口文件和登记缺口。
+3. **确定内容类别：** 使用 [CONTENT_TAXONOMY_V1.md](CONTENT_TAXONOMY_V1.md) 区分项目、素材、来源资源、知识、技能、灵感与历史归档。
+4. **定位具体文件：** 使用 [REPOSITORY_FILE_INDEX.json](REPOSITORY_FILE_INDEX.json) 按路径、Task ID、内容类别和 Git Blob SHA 查找。
+5. **继续工作：** 进入对应 Task README，再读取最新交接指针和其后的 notes；不要把旧快照当作当前状态。
 
-| 分类 | 用途 | 原件数 |
-|---|---|---:|
-| [G-01](G-governance/G-01/README.md) | 治理规范与配置 | 27 |
-| [G-02](G-governance/G-02/README.md) | 操作手册与教程 | 5 |
-| [P-01](P-projects/P-01/README.md) | 交接快照与接管包 | 94 |
-| [P-02](P-projects/P-02/README.md) | 阶段记录与对话纪要 | 76 |
-| [P-03](P-projects/P-03/README.md) | 人物研究与事实核验 | 2 |
-| [P-04](P-projects/P-04/README.md) | 采访策划与拍摄执行 | 8 |
-| [P-05](P-projects/P-05/README.md) | 影视剧本、分镜与故事脚本 | 0 |
-| [P-06](P-projects/P-06/README.md) | 商业文案与传播 | 0 |
-| [K-01](K-knowledge/K-01/README.md) | 专业研究与知识 | 1 |
-| [S-01](S-skills/S-01/README.md) | 专业技能、方法与标准 | 7 |
-| [S-02](S-skills/S-02/README.md) | AI提示词与质量检查 | 3 |
-| [S-03](S-skills/S-03/README.md) | 程序脚本与自动化 | 0 |
-| [A-01](A-assets/A-01/README.md) | 素材与视觉参考 | 0 |
-| [M-01](M-personal/M-01/README.md) | 个人经验与审美 | 0 |
-| [U-01](U-review/U-01/README.md) | 待核对归类 | 0 |
+## 当前仓库盘点
 
-## 来源仓库
-- GOV：[CHATGPT-GLOBAL-STANDARDS](https://github.com/yixiaotian-123/CHATGPT-GLOBAL-STANDARDS)，201 路径；树接口标识 `6d62c482672d525b8c454e5b82a7bbf279faed69`。
-- FILM：[AIFILM-SKILL-001](https://github.com/yixiaotian-123/AIFILM-SKILL-001)，15 路径；树接口标识 `967183c9ec0a38ae986a97871a747f039417421f`。
-- JT：[jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)，6 路径；树接口标识 `c092243af2954f32d12a5e6833e790072cf9860d`。
-- TUT：[desktop-tutorial](https://github.com/yixiaotian-123/desktop-tutorial)，1 路径；树接口标识 `8f262dc423648034401883e2322bb3f0cc8b2484`。
+| 指标 | 数量 |
+|---|---:|
+| Task 目录 | 12 |
+| Task 目录文件（本次更新后） | 507 |
+| Task README | 10 |
+| 权威 PROJECT_REGISTRY 中可匹配的 Task 目录 | 10/12 |
+| registry.json 影子索引可匹配的 Task 目录 | 6/12 |
 
-## 规则
-- 影视剧本 P-05、商业文案 P-06、程序脚本 S-03 独立分类；采访策划不等于商业文案，编剧方法不等于成品剧本。
-- 先项目/Task，再内容类型和版本；目录只是导航，不改变原项目隔离。
-- 路径和覆盖数由 Git 树核对；用途依据文件名、目录和上轮索引推断，未逐篇全文审读。
-- GOV-SHARED、JT-PROJECT-SHARED、TUTORIAL-REPO 为导航标签，不是 Task ID。
-- 历史原件、既有链接及冻结规范保留；本轮未物理迁移。目录不自动更新，新增资料时须维护相关索引，不保证全账号后台同步。
+- 权威注册表：`PROJECT_REGISTRY.md`（本次读取版本 1.4.56，2026-12-03）。
+- `PROJECTS.md` 与 `registry.json`：仓库明确标注为影子/过渡导航，不能替代权威注册表。
+- 两个 Task 目录尚未出现在权威注册表：`AI-SKILL-COMMERCE-001`（目录和README存在，登记缺口）及 `JITAJI-DIRECTOR-IP-001`（其交接明确标注候选、尚未正式登记）。
+- `RSM-FOUNDER-IP-001` 已在权威注册表，但目录缺少 Task README。
+
+## 内容分类入口
+
+| 类别 | 用途 |
+|---|---|
+| G｜治理 | 账号/项目规范、注册表、Schema、权限和操作规则 |
+| P｜项目 | Task 入口、当前工作、方案、规格和执行记录 |
+| A｜资产 | 原始/授权素材、媒体、工程文件和可复用数字资产 |
+| R｜资源 | 官方文档、论文、原始来源、教程和外部资料 |
+| X｜归档 | 历史快照、阶段记录、旧版本和已取代成果 |
+| I｜灵感 | 创意参考、案例、视觉和表达样本 |
+| S｜技能 | 可复用专业方法、SOP、Skill 和工作流 |
+| K｜知识 | 有来源、有条件、有证据状态的结构化结论 |
+| M｜个人 | 用户明确希望保留的非敏感经验与偏好 |
+| U｜待核对 | 归属或内容类别尚未确认的资料 |
+
+分类不改变 Task 归属。详见 [分类规则](CONTENT_TAXONOMY_V1.md)。
+
+## 旧版精选跨仓库导航（保留）
+
+以下索引保留原有链接和历史结构，但它们是 2026-11-27 的精选跨仓库导航，不是当前仓库全量文件清单；其原件数和外部仓库 HEAD 未在本轮全部重验。
+
+- [G-01｜治理规范与配置](G-governance/G-01/README.md)
+- [G-02｜操作手册与教程](G-governance/G-02/README.md)
+- [P-01｜交接快照与接管包](P-projects/P-01/README.md)
+- [P-02｜阶段记录与对话纪要](P-projects/P-02/README.md)
+- [P-03｜人物研究与事实核验](P-projects/P-03/README.md)
+- [P-04｜采访策划与拍摄执行](P-projects/P-04/README.md)
+- [P-05｜影视剧本、分镜与故事脚本](P-projects/P-05/README.md)
+- [P-06｜商业文案与传播](P-projects/P-06/README.md)
+- [K-01｜专业研究与知识](K-knowledge/K-01/README.md)
+- [S-01｜专业技能、方法与标准](S-skills/S-01/README.md)
+- [S-02｜AI提示词与质量检查](S-skills/S-02/README.md)
+- [S-03｜程序脚本与自动化](S-skills/S-03/README.md)
+- [A-01｜素材与视觉参考](A-assets/A-01/README.md)
+- [M-01｜个人经验与审美](M-personal/M-01/README.md)
+- [U-01｜待核对归类](U-review/U-01/README.md)
+
+旧版目录只提供导航，不复制正文、不移动原件。后续逐项校验后再决定是否更新其条目；不得把 223 个历史精选路径当作当前全库规模。

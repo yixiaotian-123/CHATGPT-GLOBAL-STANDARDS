@@ -1,4 +1,12 @@
-## AI-Task-Hub current status — 2026-11-28 (account-wide rollout)
+## Latest L4/L5 catalog update — 2026-12-04
+
+The repository now has a Task-first navigation layer and a separate content taxonomy. Start at [catalog/README.md](catalog/README.md), then use [catalog/TASK_INDEX.md](catalog/TASK_INDEX.md), [catalog/CONTENT_TAXONOMY_V1.md](catalog/CONTENT_TAXONOMY_V1.md), and [catalog/REPOSITORY_FILE_INDEX.json](catalog/REPOSITORY_FILE_INDEX.json). The Task Index covers 12 Task directories and 507 files under `tasks/`; it flags missing registry entries and missing Task READMEs instead of guessing. The file index records exact paths and Git Blob SHAs from the audited main tree, with path-only classification clearly distinguished from full-text semantic review.
+
+No existing Task files were moved, renamed, deleted, or copied. `PROJECT_REGISTRY.md` remains authoritative; `PROJECTS.md` and `registry.json` remain shadow indexes. This update does not implement L6 semantic/vector search or account-wide automatic capture.
+
+---
+
+## Historical status snapshot — 2026-11-28 (account-wide rollout; consult live registry for current state)
 
 GLOBAL-HANDOFF-OPS-001 is ACTIVE / ACCOUNT-WIDE ROLLOUT IN PROGRESS. The current Project's active-chat GitHub path (invoke app → resolve Task → read current main → append Task note → read back exact content/Commit/Blob) is VERIFIED. GitHub app is globally enabled/installed; the GitHub-specific permission is Allow all actions. The Mac AUTO-MIRROR LaunchAgent is deployed and its guarded main-only sync path is verified.
 The account-level user instructions already require GPT to embed the unified Task Hub module when generating long-term Project Instructions. This release aligns AGENTS.md, CHATGPT_HANDOFF_POLICY.md, PROJECT_INHERITANCE_INSTRUCTION.md and PROJECT_ONBOARDING_TEMPLATE.md so new GPT-generated long-term Projects receive one integrated module rather than separate copy/paste blocks.

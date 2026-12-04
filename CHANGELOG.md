@@ -1,3 +1,24 @@
+## 1.50.30 — 2026-12-04 (L4/L5 Task-first taxonomy and repository index)
+
+### Added
+- `catalog/CONTENT_TAXONOMY_V1.md`: Task ID first, content type second; defines P/A/R/X/I/S/K/G/M/U and keeps evidence/lifecycle states independent.
+- `catalog/TASK_INDEX.md`: inventories all 12 Task directories, exact file counts, README coverage and gaps against authoritative `PROJECT_REGISTRY.md` and shadow `registry.json`.
+- `catalog/REPOSITORY_FILE_INDEX.json`: machine-readable path inventory with Git Blob SHAs and explicit path-only classification.
+
+### Updated
+- `catalog/README.md`: new entrypoint and distinction between current repository inventory and legacy curated cross-repository indexes.
+- `README.md`: current navigation pointer added; the 2026-11-28 status block is explicitly marked historical.
+- `tasks/GLOBAL-HANDOFF-OPS-001/README.md`: current L4/L5 implementation pointers and latest operational note added.
+
+### Protection and limits
+- No Task files moved, renamed, deleted or semantically rewritten.
+- `PROJECT_REGISTRY.md` remains authoritative; `PROJECTS.md` and `registry.json` remain shadow indexes.
+- Two registry/entrypoint gaps are exposed, not silently repaired: `AI-SKILL-COMMERCE-001` missing from the authoritative registry; `JITAJI-DIRECTOR-IP-001` remains explicitly provisional; `RSM-FOUNDER-IP-001` lacks a Task README.
+- File-index classifications are path-based navigation metadata, not a full-text review of every document.
+- L6 vector/semantic search and L7 commercial automation are not implemented by this change.
+
+---
+
 ## 1.50.29 — 2026-12-01 (JT-GUEST-LX-001: Ray Xu personal high-end profile copy V0.1 draft)
 
 ### User instruction and product scope
