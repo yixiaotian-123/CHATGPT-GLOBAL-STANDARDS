@@ -1,3 +1,26 @@
+## 1.50.36 — 2026-12-05 (JCH Stage 3 architecture and MVP scope review)
+
+### Added
+- tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-05-stage3-architecture-and-mvp-scope-readonly-review.md: read-only review of Stage 3 architecture, MVP Alpha as-built state, prototype-to-six-workspace mapping and AT-01–AT-16 acceptance coverage.
+- tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R24.md: R24 handoff snapshot.
+
+### Updated
+- Task README records R24 review status, 8 IMPLEMENTED / 8 PARTIAL acceptance mapping, and next draft deliverables.
+- PROJECT_REGISTRY updated to V1.4.64 with R24 pointers and formal approval boundaries.
+
+### Verified
+- R24 review note and snapshot fetched back from PUBLIC main; Task ID and status markers confirmed.
+- Task README fetched back with R24 pointers and next priorities.
+- PROJECT_REGISTRY fetched back; Blob SHA 270dd428aac1a8e1d983992b813feb286a59e36c; R24 pointers and NOT_APPROVED / NOT_FROZEN status confirmed.
+
+### Boundaries
+- PRIVATE source repository and local Mac code were not modified or synchronized.
+- No code, formal database or business records changed; nine local uncommitted source files remain protected.
+- No architecture/MVP approval or freeze, no project creation, no deployment and no Project Sources update.
+- registry.json and PROJECTS.md remain shadow indexes; no registry migration was attempted.
+
+---
+
 ## 1.50.35 — 2026-12-05 (BM25 retrieval baseline benchmark)
 
 ### Added
