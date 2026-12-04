@@ -5,7 +5,7 @@
 - 嘉宾：雷旭（第三位嘉宾）
 - 本轮执行Project：匠心Talk｜AI内容生产系统·挑战者版（B）；Task Hub原始登记Project仍为匠心Talk｜Grok Bot团队建设与能力升级（A）。B按项目指令沿用同一Task ID；不修改A的Project Instructions、Sources、Bot、Routine、权限或原始状态文件。
 - 最后核验：2026-12-04
-- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R1_DURATION_UPDATED / TARGET_DURATION_APPROX_4_MIN / PERSONAL_PROFILE_PDF_RECEIVED_AND_MAPPED / HE_SHENGYUAN_KUNGFU_GUDIAO_RELATIONSHIP_UNRESOLVED / BRIEF_PENDING_REVIEW / PREVIOUS_BRIEF_V0_1_NOT_APPROVED_REWORK_REQUIRED / FACT_CHECK_OPEN / NOT_FINAL`
+- 当前状态：`M3_PARTIAL_AUDIO_RECHECKED_CAREER_RESEARCH_UPDATED_FACT_MATRIX_DRAFT / AUDIO_INTEGRITY_VERIFIED_HASH_MATCH / USER_CONFIRMED_KUNGFU_GUDIAO_AS_MAIN_BUSINESS / USER_CONFIRMED_OFFICIAL_NAME_KUNGFU_GUDIAO / CAREER_DOCX_ONLY_SURGERY_EXPERIENCE_SELF_REPORTED_NO_EXPLICIT_DOCTOR_IDENTITY / P1_ASR_CROSSCHECKED_NOT_HUMAN_LISTENED / P1_USER_LISTENING_PARTIAL / MEDICAL_CASES_HOLD / LOCAL_MIRROR_NOT_SYNCED / VALUE_PROOF_GAP_OPEN / V0_3_REJECTED_FOR_PRODUCT_SELECTION / M4_ROUTE1_USER_CONFIRMED / PRODUCT_C_BRIEF_V1_0_R2_HESHENGYUAN_RELATIONSHIP_UPDATED / TARGET_DURATION_APPROX_4_MIN / PERSONAL_PROFILE_PDF_RECEIVED_AND_MAPPED / HESHENGYUAN_CORE_PROJECT_RELATIONSHIP_USER_CONFIRMED / LEGAL_AND_OPERATIONAL_DETAILS_UNVERIFIED / BRIEF_PENDING_REVIEW / PREVIOUS_BRIEF_V0_1_NOT_APPROVED_REWORK_REQUIRED / FACT_CHECK_OPEN / NOT_FINAL`
 - 本文件性质：Task导航页；不替代、不迁移、不覆盖历史档案。
 
 ## 任务目标
@@ -18,7 +18,9 @@
 - 本轮M4第一轮故事发现与五项产品方向提案V0.1（历史草案）：[`2026-12-03_24_m4_story_discovery_and_five_product_briefs_v0_1.md`](notes/2026-12-03_24_m4_story_discovery_and_five_product_briefs_v0_1.md)；Commit `d7150a1f42369de257eee7f434d744237f66e2dc`；Blob `62daf268d04e6f4a038b86015095feedbb00ac63`；写后回读VERIFIED。用户随后明确纠正两类作品的创作逻辑；其中四条短视频的主题分类仅保留为候选，高端片分点结构撤回，不作为正式创作结构。
 - 最新M4两类内容产品创作逻辑分离纠偏记录：[`2026-12-03_25_m4_product_logic_separation_correction_v0_1.md`](notes/2026-12-03_25_m4_product_logic_separation_correction_v0_1.md)；记录用户明确要求、Project Sources方法回读、V0.1草案纠偏及下一阶段执行规则。
 - 最新Product C Brief V1.0-R1（时长专项修订）：[`2026-12-04_27_m4_personal_profile_product_c_brief_v1_0_r1_duration_adjustment.md`](notes/2026-12-04_27_m4_personal_profile_product_c_brief_v1_0_r1_duration_adjustment.md)；依据用户2026-12-04明确要求，将本项目目标时长调整为约4分钟、不设机械性硬上限；不修改通用方法V1.0。原V1.0草案保留为历史版本。
+- 最新Product C Brief V1.0-R2（和生元体系关系确认修订）：[`2026-12-04_30_m4_personal_profile_product_c_brief_v1_0_r2_heshengyuan_relationship.md`](notes/2026-12-04_30_m4_personal_profile_product_c_brief_v1_0_r2_heshengyuan_relationship.md)；用户确认功夫古雕仍属于和生元体系中的核心项目，已按「和生元事业体系—功夫古雕核心项目」修订人物事业定位、事实矩阵和下一步核验项；继承约4分钟专项时长。
 - 最新雷旭个人资料PDF接收与事实地图：[`2026-12-04_28_m3_personal_profile_pdf_intake_and_fact_map_v0_1.md`](notes/2026-12-04_28_m3_personal_profile_pdf_intake_and_fact_map_v0_1.md)；记录用户上传4页《雷旭 个人资料.pdf》（一对一深度交流表、GAINS工作表、会员个人资料表）的逐页读取结果、SOURCE_REPORTED内容、资质/医疗/第三方案例HOLD、PDF中「功夫骨雕」与用户确认「功夫古雕」的名称差异，以及和生元与当前功夫古雕业务关系待澄清事项。原始PDF仍保留为对话附件，本轮仅同步内容地图，不声称原始PDF已上传GitHub。
+- 最新和生元—功夫古雕关系用户确认记录：[`2026-12-04_29_user_confirmation_heshengyuan_kungfu_gudiao_relationship.md`](notes/2026-12-04_29_user_confirmation_heshengyuan_kungfu_gudiao_relationship.md)；用户明确确认功夫古雕仍属于和生元体系中的核心项目；法律主体、品牌登记/持有关系、正式职务和各服务线运营状态仍待核。该确认已由Product C Brief V1.0-R2吸收。
 - 最新历史交接快照：[`快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md`](../../快照/GLOBAL_HANDOFF_JT-GUEST-LX-001_2026-11-24_R08.md)
 - 最新阶段记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_08_FORMAL_INTERVIEW_V1_2_AUDIT.md)
 - 前一阶段拍摄筹备记录：[`阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md`](../../阶段记录/STAGE_RECORD_JT-GUEST-LX-001_2026-11-24_07_SHOOT_PREP_V0_1.md)
@@ -67,7 +69,9 @@
 - **USER_CONFIRMED（2026-12-04）：雷旭本条Product C目标时长调整为约4分钟，不设置机械性硬性上限；以人物塑造、专业价值证明和合作信任所需的真实内容为准，不为时长填充或删减关键专业信息。此为本项目专项规则，不修改通用方法V1.0。**
 - **VERIFIED（2026-12-04）：Product C Brief V1.0-R1时长专项修订稿已写入Task Hub并完成写后回读；原V1.0保留。Brief仍为DRAFT / REVIEW_REQUIRED / NOT_FINAL。**
 - **VERIFIED（2026-12-04）：用户上传《雷旭 个人资料.pdf》4页，已逐页视觉读取并形成事实地图`2026-12-04_28`。该资料中的职业经历、机构、资质、业务、客户案例均按SOURCE_REPORTED处理；医疗/第三方健康案例HOLD。PDF第1页/第4页出现「功夫骨雕」文字，与此前用户明确确认的正式名称「功夫古雕」存在来源异文；不覆盖已确认名称。**
-- **VERIFIED（2026-12-04）：PDF将功夫骨雕列在「和生元中医康养系统」下，并自述和生元2018年建立、主营门诊医疗及家庭医养；用户此前确认功夫古雕为当前主营项目。两者当前的主体、品牌和业务关系尚未厘清，Brief不得将二者合并或断言和生元已停止运营。**
+- **SOURCE_REPORTED（2026-12-04）：PDF将「功夫骨雕」（与用户确认正式名称「功夫古雕」存在字形差异）列在「和生元中医康养系统」下，并自述和生元2018年建立、主营门诊医疗及家庭医养。**
+- **USER_CONFIRMED（2026-12-04）：用户明确确认「现在的功夫古雕，仍然属于和生元体系中的核心项目」。关系层级现已明确为「和生元事业体系—功夫古雕核心项目」。和生元准确法律主体、品牌登记/持有关系、雷旭正式职务与具体管理权限、其他服务线当前运营状态仍未核实。**
+- **VERIFIED（2026-12-04）：已新增关系确认记录`2026-12-04_29`及Product C Brief V1.0-R2`2026-12-04_30`；原V1.0、R1和事实地图V0.1均保留，未覆盖。**
 - **VERIFIED：2026-12-02读取《雷旭采访音频_时间码文稿.docx》全文，62页、3,086行，文稿时间码00:00:00—03:12:14；本轮形成M3文本级内容地图及资产地图草案，详见2026-12-02_11与_12记录。**
 - **SOURCE_REPORTED（用户明确确认并于2026-12-02依据音频纠正正式名称）：功夫古雕是雷旭目前主营项目，且采访对其有较大篇幅；个人高端名片片须包含真实功夫相关画面（如太极、站桩/练桩）。**
 - **VERIFIED（2026-12-02及2026-12-03复核）：原始MP3在Mac微信本地文件区仍可访问，原始文件只读；MP3、48kHz、双声道、320kbps、时长03:12:33.336、462,133,490 bytes；ffmpeg全文件解码退出码0、错误0行；SHA-256：`856c5df4b345f887e4f3c98acf17ac88979cdd82757e2095b0483770e4051966`，与前次登记一致。外置盘当前未挂载；本轮P1派生片段仅临时生成，未写入外置盘。详见2026-12-03_22。**
@@ -104,7 +108,7 @@
 3. 故事发现至少提出3个有具体素材依据的切口，并比较至少2条驱动力互斥的故事路线；不沿用用户已否定的故事卡V0.3。
 4. 重新筛选3–4条账号流量短视频：每条以单一主题/核心问题独立立项，按目标观众、平台、传播切口、开场钩子、观看承诺、信息增量、留存推进、结尾兑现和真实证据评估；以爆款潜力为创作目标但不承诺必然爆款，不按固定四类配额凑数。
 5. 独立策划1条个人高端名片片：先形成完整、全面、立体的人物洞察与核心定位，再设计一条整体叙事；五模块仅作信息检查维度，不得做成五段固定结构，不拼接四条流量短视频。功夫古雕及太极/练桩等真实功夫画面服务于人物表达，但整片不得变成单一业务介绍或功夫展示片。
-6. Product C路线1已获用户确认，Product C Brief V1.0草案已形成并待审阅；在Brief通过审阅、关键业务事实与价值证据补齐前，不写完整旁白/完整脚本。3–4条账号流量短视频仍是独立任务，选题尚未批准，不与Product C混写。
+6. Product C路线1已获用户确认，目标时长约4分钟；功夫古雕属于和生元体系中的核心项目已获用户确认，Brief V1.0-R2已修订并待审阅。下一步核验和生元法律主体/品牌关系、雷旭正式角色、功夫古雕具体产品服务与价值证据；在关键事实和证据足够前不写完整旁白/完整脚本。3–4条账号流量短视频仍是独立任务，选题尚未批准，不与Product C混写。
 7. 对入选内容针对性校对原始音频、准确原话、说话人及真实时间码；M3仍为PARTIAL，不得把ASR复核等同人工核听，也不得把文稿时间码直接当剪辑点。
 8. 医疗/第三方客户案例及健康结果继续HOLD；嘉宾明确要求排除的私人话题继续EXCLUDE。医生/外科/医院经历只按采访文稿原文，不外查医生身份或资格、不作推断。
 9. 真实功夫练习、工作纪实、生活纪实及环境画面是否存在、可用时长和授权，按实际素材目录核验；未核实前标为素材缺口，不写成已拍摄。
