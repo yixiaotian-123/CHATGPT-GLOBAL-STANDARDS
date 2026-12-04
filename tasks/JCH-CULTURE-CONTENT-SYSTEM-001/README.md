@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_ACCEPTED / FIX05C_IMPLEMENTED_LOCAL / FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_TESTS_PASS / WAITING_USER_ACCEPTANCE / LOCAL_SOURCE_UNCOMMITTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DB_ACCESS / NO_PRODUCTION_DEPLOYMENT / UI_E2E_PENDING / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01_ACCEPTED / FIX02_ACCEPTED / FIX03_ACCEPTED / FIX04_ACCEPTED / FIX05A_ACCEPTED / FIX05B_ACCEPTED / FIX05C_IMPLEMENTED_LOCAL / FIX05_FULL_CHAIN_AUDIT_PASS / 43_OF_43_TESTS_PASS / WAITING_USER_ACCEPTANCE / ACTIVE_LOCAL_DB_V2_READONLY_AUDITED / BASE_SCHEMA_MATCH_60_OF_60 / DB_INTEGRITY_PASS / SECURE_V2_BACKUP_VERIFIED / RESTORE_DRILL_PASS / ISOLATED_V2_TO_V3_PASS / WAITING_USER_AUTHORIZATION_FOR_LIVE_MIGRATION / LIVE_DB_NOT_MIGRATED / SERVICE_RUNNING_NOT_RESTARTED / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / UI_E2E_PENDING / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-04
 
 ## 最终目标
@@ -32,7 +32,7 @@
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
 - **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04已用户验收；Fix-05A按用户继续下一步指示视为接受；Fix-05B已明确验收。Fix-05C已实现，Fix-05全链路独立审计通过43/43测试（API3、Domain25、Migrations15），0失败。审计修复了事务内负责人权限复核、导演冻结审批/身份/版本/时间/SHA-256校验、V3触发器一致性、已应用迁移启动漂移检测及重复FINAL_CUT冻结保护。Fix-05等待用户整体验收；源码未提交/推送，正式SQLite未访问。
+- **MVP Alpha 0.1：** Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过。本机4310活动服务PID 55688实际打开的SQLite已完成只读盘点：WAL-aware有效版本V2，36表/60结构对象与schema.sql完全匹配，integrity_check=ok、foreign_key_check=0。业务数据仅users1、roles11、user_roles2、sessions1、audit_log1；项目/内容/成片/冻结/审批均0。V2备份和独立恢复演练通过；真实备份副本使用Node SQLite 3.53.0完成V2→V3迁移演练，记录数量和数据摘要不变。正式活动库仍V2，未迁移；4310仍运行。等待用户授权维护窗口（停止服务+正式迁移），重启另行授权。远程托管生产库是否存在未知。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
@@ -41,7 +41,7 @@
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
 - Mac本地9个未提交文件：app/server.mjs、app/src/db.mjs、app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs、app/web/app.js、app/migrations/003_deliverables_director_freeze_binding.sql、app/src/migrations.mjs、app/test/migrations.test.mjs；Fix-01至Fix-05B历史成果均保留，未reset/clean/stash/commit/push。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- 正式SQLite/WAL/SHM未访问；4310 PID 55688未重启；未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE分支README更新后HEAD 722b82e85c35a85b0b96695c469371d5c60b5454（仅文档提交，不含源码）；Mac HTTPS fetch未完成，源码未同步/提交/推送。
+- 本机活动SQLite已只读盘点，正式活动库仍V2未迁移；V2备份SHA-256 364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202，恢复演练及隔离V2→V3迁移演练通过。备份保存在本机项目仓库外的受限目录，未上传。4310 PID 55688未停止/重启，未部署。Mac HEAD 475bbfc17e958473f1a611a40a16112a07252436；PRIVATE分支README更新后HEAD 1480daa8fc8e9aab5a44befd45cf37969f69c43b（仅文档提交，不含源码）；9个本地未提交源码文件受保护，Mac HTTPS fetch未完成，源码未同步/提交/推送。
 
 ## 关键交接文件
 
@@ -82,13 +82,19 @@
 - **Task Hub Fix-05全链路状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-fix05-full-chain-audit-status.md
 - **Task Hub R17快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R17.md
 
+- **PRIVATE R18活动SQLite盘点/备份/隔离迁移演练：** [R18实施记录](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-active-sqlite-v2-readonly-inventory-backup-restore-drill.md)
+- **PRIVATE R18交接快照：** [HANDOFF R18](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/blob/feat/jch-mvp-alpha-source-sync-2026-12-02/tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R18.md)
+- **Task Hub R18状态记录：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-active-sqlite-v2-readonly-inventory-backup-restore-drill.md
+- **Task Hub R18交接快照：** tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R18.md
+
 ## 下一步优先级
 
-1. 等待用户对Fix-05整体验收；不再将普通代码修复拆成逐项确认。
-2. 进入部署准备时，先做正式SQLite只读结构映射、备份及恢复方案核对。
-3. 正式数据库迁移、服务重启、源码提交/推送和部署需分别明确授权。
-4. 保护9个本地未提交文件，不得擅自清理或覆盖。
+1. 等待用户明确授权维护窗口：停止4310活动服务并执行本机活动SQLite V2→V3正式迁移。
+2. 正式迁移后保持服务停止并报告；服务重启另行授权。
+3. 是否另有独立远程托管生产数据库仍需核实。
+4. 源码提交/推送、部署及Project Sources更新分别授权。
+5. 保护9个本地未提交源码文件，不得清理或覆盖。
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已用户验收；Fix-05A按用户继续下一步视为接受；Fix-05B已明确验收。Fix-05C已在Mac本地实现，Fix-05全链路独立审计通过43/43测试（API3、Domain25、Migrations15）。本轮修复了事务内PROJECT_OWNER/项目OWNER权限复核、共享导演freeze审批/身份/版本/时间/SHA-256校验、V3触发器一致性、已应用迁移启动漂移检测及重复FINAL_CUT冻结保护。PRIVATE审计记录与R17快照已归档。Mac分支feat/jch-mvp-alpha-source-sync-2026-12-02，HEAD 475bbfc17e958473f1a611a40a16112a07252436；9个未提交文件须保护。PRIVATE分支README更新后HEAD 722b82e85c35a85b0b96695c469371d5c60b5454；R17只归档文档，源码未commit/push，Mac HTTPS fetch未完成。正式SQLite未访问；4310 PID 55688未重启；未部署。UI真实Chrome E2E及HTTPS代理信任边界待验证。Fix-05等待用户整体验收，不要把普通修复拆成频繁确认。
+继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。Fix-01至Fix-04已验收，Fix-05A按用户继续指示视为接受，Fix-05B已验收，Fix-05全链路43/43通过。本机4310活动服务PID 55688实际打开的SQLite已只读盘点：WAL-aware有效user_version2，36表/60对象与schema.sql完全匹配，完整性ok、外键异常0；数据仅users1、roles11、user_roles2、sessions1、audit_log1，项目/内容/成片/冻结/审批均0。V2备份已创建并通过独立恢复演练，SHA-256 364dc260eb62c5972a18070282e2233681290af9537a261a51e5859088a28202。真实备份副本使用Node SQLite 3.53.0完成V2→V3迁移演练，所有数据摘要不变。正式活动库仍V2，未迁移；4310 PID 55688仍运行。Mac分支feat/jch-mvp-alpha-source-sync-2026-12-02，HEAD 475bbfc17e958473f1a611a40a16112a07252436，9个未提交文件受保护。PRIVATE README更新后HEAD 1480daa8fc8e9aab5a44befd45cf37969f69c43b，文档不含源码。下一步等待用户授权维护窗口（停止服务+正式迁移）；迁移后保持服务停止，重启另行授权。远程托管生产库是否存在UNKNOWN。源码提交/推送、部署和Project Sources更新分别授权。
