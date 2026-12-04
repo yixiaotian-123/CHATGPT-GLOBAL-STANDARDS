@@ -41,7 +41,7 @@
 - M5脚本与视觉导演方案V0.1：
   - 路径：tasks/JT-GUEST-LX-001/notes/2026-12-04_35_m5_product_c_script_and_director_plan_v0_1.md
   - Commit：71f29260b52015857e37fdaef3cb35d26c6209e0
-  - Blob SHA：写后回读时记录
+  - Blob SHA：89d43c33a77802332c59fba30739949d463be60b
 
 ## 5. 状态
 
