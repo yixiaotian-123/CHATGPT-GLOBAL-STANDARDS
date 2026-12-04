@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.59  
+**版本：** 1.4.60  
 **更新日期：** 2026-12-04
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -90,3 +90,13 @@
 - 真实Chrome逐页导航仍未验证；headless UI测试脚本因角色标签断言不匹配中止，临时进程/profile清理待Remote回读。
 - 实施记录：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-04-mvp-alpha-inmemory-api-e2e-101.md
 - PUBLIC交接快照：tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-04_R21.md
+
+
+### GLOBAL-HANDOFF-OPS-001 — 2026-12-04（Stage54｜L5第二个专业Task试点）
+
+- 目标Task：`COMMERCIAL-FILM-CONTENT-001`，当前main已登记；R2候选分支保持只读且与main DIVERGED。
+- 试点结果：12/12正向检索、18/18反向/对抗挑战、17/17来源Blob SHA核验通过；PASS WITH LIMITATIONS。
+- 第二个内容登记：`catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json`。
+- 详细纪要：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-second-task-pilot-commercial-film-content-001.md`。
+- 本结果是人工元数据引导L5检索，不是盲测、自动语义检索或L6；不据此建设向量数据库。
+- 未修改目标Task、R2候选分支、独立导演Task、Project Sources或Mac HQ镜像。

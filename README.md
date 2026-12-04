@@ -1,10 +1,10 @@
-## Latest L5 adversarial retrieval acceptance — 2026-12-04
+## Latest L5 second professional Task pilot — 2026-12-04
 
-The Task-first catalog and content-level register now support a second manual challenge: 14 adversarial/negative questions against JT-METHOD-PRODUCT-001 were correctly rejected or qualified (14/14 PASS). The challenge re-opened five registered PRIVATE source files and matched all five Blob SHAs to the content register. It preserved method lifecycle, case-transfer, product-claim, script-versus-finished-film, source-provenance and abstention boundaries.
+The second cross-domain pilot against `COMMERCIAL-FILM-CONTENT-001` passed 12/12 positive retrieval queries, 18/18 adversarial/negative challenges and 17/17 exact source Blob SHA checks. The 17 selected sources span current main and the read-only R2 candidate branch. The pilot also detected and correctly isolated stale Task/branch metadata in an older provenance reference.
 
-Start at [catalog/README.md](catalog/README.md), then use [catalog/TASK_INDEX.md](catalog/TASK_INDEX.md), [catalog/CONTENT_TAXONOMY_V1.md](catalog/CONTENT_TAXONOMY_V1.md), [catalog/REPOSITORY_FILE_INDEX.json](catalog/REPOSITORY_FILE_INDEX.json), and the [JT-METHOD-PRODUCT-001 content register](catalog/content-registers/JT-METHOD-PRODUCT-001_V0.1.json). The Task Index covers 12 Task directories and 524 files under `tasks/`. The file index records exact paths and Git Blob SHAs; path-only classification remains distinct from full-text semantic review.
+Start at [catalog/README.md](catalog/README.md), then use [catalog/TASK_INDEX.md](catalog/TASK_INDEX.md), [catalog/CONTENT_TAXONOMY_V1.md](catalog/CONTENT_TAXONOMY_V1.md), [catalog/REPOSITORY_FILE_INDEX.json](catalog/REPOSITORY_FILE_INDEX.json), and the [COMMERCIAL-FILM-CONTENT-001 content register](catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json). The Task Index covers 12 Task directories and 530 files under `tasks/`.
 
-This is a manually guided metadata-retrieval challenge, not blind top-k retrieval, automated semantic search, or an L6 implementation. No vector database, Skill deployment, Project Sources deployment, or account-wide automatic capture is claimed. `PROJECT_REGISTRY.md` remains authoritative; `PROJECTS.md` and `registry.json` remain shadow indexes.
+This is manual metadata-guided L5 retrieval, not blind top-k ranking, automated semantic search or L6. The two pilots support the current Task-first catalog and metadata-register approach; they do not justify a vector database by themselves. R2 Runtime, human testing, P1/P5/P6 completion and cross-category business outcomes remain unverified.
 
 ---
 

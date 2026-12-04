@@ -1,3 +1,31 @@
+## 1.50.34 — 2026-12-04 (L5 second professional Task pilot)
+
+### Added
+- `catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json`: 17 selected source records and 12 topic-level pointers across the current Task main and read-only R2 candidate branch.
+- `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-second-task-pilot-commercial-film-content-001.md`: 12 positive queries and 18 adversarial/negative challenges, with branch, source identity and evidence-boundary checks.
+- `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-04_54_L5_SECOND_TASK_PILOT_COMMERCIAL_FILM_CONTENT.md`: Stage54 result and L6 decision gate.
+
+### Updated
+- Global Task README, Task Index V1.4, catalog README, repository README and PROJECT_REGISTRY V1.4.60 now point to the second pilot.
+- Shared repository index reconciles concurrent Task additions, stale README Blob pointers and the new register/note/stage files.
+- Task directory inventory after this archive: 530 files; GLOBAL-HANDOFF-OPS-001: 105 files.
+
+### Verified
+- 12/12 positive retrieval queries PASS.
+- 18/18 adversarial/negative challenges PASS.
+- 17/17 source Blob SHA checks PASS across main and the R2 candidate branch.
+- Post-commit repository index audit: zero missing paths, zero stale Blob SHAs and zero orphan entries.
+
+### Boundaries
+- Manual metadata-guided retrieval only; not blind top-k ranking, automated semantic search, vector retrieval or L6.
+- Raw user Excel and original video were not reopened in this turn; their prior audit details remain SOURCE_REPORTED.
+- P1 continuous viewing NOT_PASSED; P5 manual listening PENDING; P6 CANDIDATE_ONLY.
+- R2 Runtime, human blind test, platform Adapter, cross-category production and business outcomes remain unverified.
+- R2 candidate branch remains diverged and was not modified; no Skill installation, Project Sources update, Mac mirror check or Codex MCP test is claimed.
+- No target Task, director Task, PRIVATE source repository or other Task content was modified.
+
+---
+
 ## 1.50.33 — 2026-12-04 (L5 adversarial and negative retrieval acceptance)
 
 ### Added

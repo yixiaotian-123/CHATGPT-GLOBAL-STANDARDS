@@ -2,7 +2,7 @@
 
 - Task ID：GLOBAL-HANDOFF-OPS-001（仅维护共享导航，不改变原件归属）
 - 更新日期：2026-12-04
-- 当前导航版本：内容分类 V1.0｜Task Index V1.2｜仓库文件索引 V1.1.3
+- 当前导航版本：内容分类 V1.0｜Task Index V1.4｜仓库文件索引 V1.1.3
 
 ## 从这里开始
 
@@ -17,12 +17,12 @@
 | 指标 | 数量 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 524 |
+| Task 目录文件（本次更新后） | 530 |
 | Task README | 10 |
 | 权威 PROJECT_REGISTRY 中可匹配的 Task 目录 | 10/12 |
 | registry.json 影子索引可匹配的 Task 目录 | 6/12 |
 
-- 权威注册表：`PROJECT_REGISTRY.md`（本次读取版本 1.4.58，2026-12-04）。
+- 权威注册表：`PROJECT_REGISTRY.md`（本次读取版本 1.4.60，2026-12-04）。
 - `PROJECTS.md` 与 `registry.json`：仓库明确标注为影子/过渡导航，不能替代权威注册表。
 - 两个 Task 目录尚未出现在权威注册表：`AI-SKILL-COMMERCE-001`（目录和README存在，登记缺口）及 `JITAJI-DIRECTOR-IP-001`（其交接明确标注候选、尚未正式登记）。
 - `RSM-FOUNDER-IP-001` 已在权威注册表，但目录缺少 Task README。
@@ -52,6 +52,8 @@
 - [试点实施纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l4-l5-content-classification-pilot-jt-method-product-001.md)
 - [L5检索验收纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-retrieval-acceptance-jt-method-product-001.md)：六类问题定位与证据边界均通过，仍属人工元数据引导检索，不代表L6部署。
 - [L5反向与对抗性检索验收纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md)：14类错误前提与未知信息挑战均通过；人工测试，非L6自动检索。
+- [COMMERCIAL-FILM-CONTENT-001内容登记 JSON](content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json)：第二个专业Task的17份文档元数据与12个主题指针。
+- [L5第二个专业Task试点验收](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-second-task-pilot-commercial-film-content-001.md)：12/12正向查询、18/18反向挑战通过；人工L5，非L6。
 
 ## 旧版精选跨仓库导航（保留）
 

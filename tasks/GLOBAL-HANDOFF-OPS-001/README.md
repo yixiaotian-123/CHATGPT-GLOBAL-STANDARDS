@@ -1,4 +1,17 @@
-## Latest L5 adversarial/negative retrieval acceptance — 2026-12-04
+## Latest L5 second professional Task pilot — 2026-12-04
+
+- Target professional Task: `COMMERCIAL-FILM-CONTENT-001`（已在main正式登记）。
+- Content register: [COMMERCIAL-FILM-CONTENT-001_V0.1.json](../../catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json) — Blob `d994e640a8ee4dfbca37bf73a829353f9936dcd6`.
+- Latest operational note: [L5 second professional Task pilot](notes/2026-12-04-l5-second-task-pilot-commercial-film-content-001.md) — Blob `aa6b3ebcf4c03c222e55e28c863a5ff4d79bef70`.
+- Stage record: [Stage54｜L5 second professional Task pilot](snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-04_54_L5_SECOND_TASK_PILOT_COMMERCIAL_FILM_CONTENT.md) — Blob `1cdb704102b0ab4fb789c32a43c76c023dfa8dfd`.
+- Result: 12/12 positive retrieval queries, 18/18 adversarial/negative challenges and 17/17 source Blob SHA checks PASS; overall PASS WITH LIMITATIONS.
+- Sources span current main and the read-only R2 candidate branch. The branches remain DIVERGED; no merge/rebase/force-push or target Task modification was performed.
+- Limits: manual metadata-guided retrieval, not blind top-k or L6; P1 continuous viewing remains NOT_PASSED, P5 manual audio listening PENDING, P6 CANDIDATE_ONLY; R2 Runtime, human test, cross-category and business outcomes remain unverified.
+- Decision: the two pilots support manual L5 metadata-guided retrieval. Do not build a vector database or claim L6 without a measured automated-retrieval need and a separate held-out benchmark.
+
+---
+
+## Previous L5 adversarial/negative retrieval acceptance — 2026-12-04
 
 - Target professional Task: `JT-METHOD-PRODUCT-001`.
 - Latest operational note: [L5 adversarial and negative retrieval acceptance](notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md) — Blob `84b4047d3a4e0a811850bea3b36b0cf85bedfc21`.

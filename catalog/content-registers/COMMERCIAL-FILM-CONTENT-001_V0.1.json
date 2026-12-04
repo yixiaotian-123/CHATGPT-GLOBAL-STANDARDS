@@ -1,0 +1,741 @@
+{
+  "schema_version": "0.1",
+  "register_type": "content-level classification and L5 retrieval pilot",
+  "index_owner_task_id": "GLOBAL-HANDOFF-OPS-001",
+  "target_task_id": "COMMERCIAL-FILM-CONTENT-001",
+  "target_project": "商业产品短剧创作方法研究与实战",
+  "generated_at": "2026-12-04",
+  "source_repositories": [
+    {
+      "name": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "visibility": "PUBLIC",
+      "branch": "main",
+      "head_commit": "828302a35cb47409865404e25efa830143d31423",
+      "repository_role": "authoritative Task Hub branch for current Task registration, status, notes and stage records"
+    },
+    {
+      "name": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "visibility": "PUBLIC",
+      "branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "head_commit": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "repository_role": "read-only divergent R2 candidate source branch; do not merge/rebase/force-push"
+    }
+  ],
+  "branch_relationship": {
+    "status": "DIVERGED",
+    "main_ahead_of_candidate": 1262,
+    "candidate_ahead_of_main": 277,
+    "merge_base": "6a25c2393b7ee864549689cb77b653c6a91061b8",
+    "action_taken": "READ_ONLY; NO_MERGE_NO_REBASE_NO_FORCE_PUSH"
+  },
+  "publication_boundary": {
+    "public_task_hub_content": "metadata, exact source paths, branch/commit/Blob pointers, classifications and evidence/lifecycle statuses",
+    "raw_source_text_copied": false,
+    "raw_user_excel_or_video_copied": false,
+    "target_task_main_modified": false,
+    "target_task_candidate_branch_modified": false,
+    "separate_director_task_modified": false,
+    "skill_created_or_installed": false,
+    "project_sources_deployed_or_updated": false,
+    "mac_local_mirror_updated_or_verified": false,
+    "codex_github_mcp_used": false
+  },
+  "classification_policy": {
+    "primary_key": "task_id",
+    "secondary_key": "content_class",
+    "allowed_classes": [
+      "P",
+      "A",
+      "R",
+      "X",
+      "I",
+      "S",
+      "K",
+      "G",
+      "M",
+      "U"
+    ],
+    "evidence_and_lifecycle_separate": true,
+    "source_content_not_replaced_by_ai_summary": true,
+    "source_paths_and_blob_shas_required": true
+  },
+  "summary": {
+    "document_count": 17,
+    "content_class_counts": {
+      "P": 1,
+      "G": 1,
+      "X": 3,
+      "K": 4,
+      "A": 1,
+      "S": 6,
+      "I": 1
+    },
+    "content_review_levels": {
+      "FULL_TEXT_READ": 8,
+      "KEY_SECTIONS_READ": 9
+    },
+    "knowledge_unit_count": 12,
+    "classification_scope": "17 selected document records plus 12 topic-level knowledge pointers; not a full-text review of all 81 main-branch Task files or all 115 Task-path files on the R2 candidate branch"
+  },
+  "resources": [
+    {
+      "resource_id": "CFCC-001-D001",
+      "title": "COMMERCIAL-FILM-CONTENT-001任务入口与当前状态",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "P",
+      "resource_role": "TASK_ENTRYPOINT",
+      "version": null,
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/README.md",
+      "blob_sha": "b3c0e85a8039e7d814a6fc226d16e290afe025ae",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "ACTIVE / REGISTERED / R2_SKILL_UPGRADE_ACTIVE",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "task-identity",
+        "task-scope",
+        "current-status",
+        "source-pointers",
+        "protection"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_AUTHORITATIVE_TASK_REGISTRY"
+    },
+    {
+      "resource_id": "CFCC-001-D002",
+      "title": "PROJECT_REGISTRY权威登记与Task身份",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "G",
+      "resource_role": "AUTHORITATIVE_TASK_REGISTRY",
+      "version": "1.4.59",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "PROJECT_REGISTRY.md",
+      "blob_sha": "3bb7fe179f471f77115afa68289d56b43190145b",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "AUTHORITATIVE / ACTIVE",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "task-registration",
+        "project-identity",
+        "authority-order"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "AUTHORITATIVE_REGISTRY_ROW_CROSSCHECK"
+    },
+    {
+      "resource_id": "CFCC-001-D003",
+      "title": "Stage37｜P3 35条相邻边界复核阶段记录",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "X",
+      "resource_role": "STAGE_RECORD",
+      "version": "Stage37",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/snapshots/STAGE_RECORD_COMMERCIAL-FILM-CONTENT-001_2026-12-01_37_P3_35_BOUNDARY_REVIEW.md",
+      "blob_sha": "ed719895213f111b35fd109f02c176ce7171ee13",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "COMPLETED_WITH_LIMITS / P1_NOT_PASSED / P5_PENDING / P6_CANDIDATE_ONLY",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "stage37",
+        "p3-boundary-review",
+        "full-pull-gates",
+        "source-frame-evidence"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "CFCC-001-D004",
+      "title": "参考片P3 35条相邻镜头边界详细复核记录",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "K",
+      "resource_role": "VERIFIED_P3_EVIDENCE_REPORT",
+      "version": "2026-12-01",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-P3-35-boundary-review.md",
+      "blob_sha": "5a1bedb7f6d65fa6e68e06c91762a33cd8d68333",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "P3_VERIFIED_35_OF_35 / P1_NOT_PASSED / P5_PENDING / P6_CANDIDATE_ONLY",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "p3-boundary-ledger",
+        "hard-cut",
+        "fade-through-black",
+        "dissolve",
+        "foreground-occlusion",
+        "unknown-exact-cut"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    },
+    {
+      "resource_id": "CFCC-001-D005",
+      "title": "R2升级状态与紫梅山实战失败根因审计",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "K",
+      "resource_role": "R2_STATUS_AND_FAILURE_AUDIT",
+      "version": "2026-12-01",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-R2-upgrade-status-audit-and-failed-application-root-cause.md",
+      "blob_sha": "558c3699160f9d7a74ced8e1c5e35e4c462e853a",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "VERIFIED",
+      "lifecycle_status": "HISTORICAL_STATUS_AUDIT / SOME_BRANCH_POINTERS_SUPERSEDED_BY_STAGE37_AND_CURRENT_README",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "r2-lifecycle",
+        "runtime-not-validated",
+        "case-failure",
+        "pull-analysis-gates",
+        "branch-protection"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_CURRENT_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "CFCC-001-D006",
+      "title": "紫梅山情感故事V0.1用户否决与回到参考样片记录",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "X",
+      "resource_role": "USER_DECISION_AND_CREATIVE_RESET",
+      "version": "2026-12-01",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-R2-user-rejection-reference-sample-reset.md",
+      "blob_sha": "6a2b6879e7570a828133c9c2c2b3507253bf82f2",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "SOURCE_REPORTED",
+      "lifecycle_status": "USER_REJECTED / RETURN_TO_REFERENCE_SAMPLE / NO_REWRITE_YET",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "user-rejection",
+        "creative-direction-invalid",
+        "sample-mechanism-transfer",
+        "single-sku-authorization",
+        "no-rewrite"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "USER_DECISION_RECORD_AND_TASK_STATUS_CROSSCHECK"
+    },
+    {
+      "resource_id": "CFCC-001-D007",
+      "title": "用户自有产品剧情短剧资产投喂Excel核验记录",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "A",
+      "resource_role": "USER_SOURCE_ASSET_AUDIT",
+      "version": "2026-12-01",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-user-authored-product-story-asset-audit.md",
+      "blob_sha": "4fb0e4708c63dcd4f89daf3306eac4fd45230aa2",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "SOURCE_REPORTED",
+      "lifecycle_status": "SOURCE_FILE_REPORTED_VERIFIED / R2_INTEGRATION_GAP_RECORDED",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "user-authored-excel",
+        "7-scenes",
+        "9-time-segments",
+        "15-embedded-images",
+        "user-observations"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW; RAW_EXCEL_NOT_REOPENED_THIS_TURN"
+    },
+    {
+      "resource_id": "CFCC-001-D008",
+      "title": "用户原创产品剧情资产与36镜头样片交叉映射及R2接入记录",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "K",
+      "resource_role": "USER_ASSET_AND_SHOT_CROSSWALK",
+      "version": "2026-12-01",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "main",
+      "source_commit_sha": "828302a35cb47409865404e25efa830143d31423",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/notes/2026-12-01-user-asset-crosswalk-and-r2-integration.md",
+      "blob_sha": "d832831a383b4de635bb3847bbc03866e577c561",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "SOURCE_REPORTED",
+      "lifecycle_status": "CROSSWALK_COMPLETED / NOT_FULL_PULL_VERIFIED / RUNTIME_NOT_VALIDATED",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "36-shot-crosswalk",
+        "user-source-provenance",
+        "s25-action-correction",
+        "case-mechanisms",
+        "authorization-boundary"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW; RAW_ASSETS_NOT_REOPENED_THIS_TURN"
+    },
+    {
+      "resource_id": "CFCC-001-D009",
+      "title": "商业产品故事短剧创作Skill V0.2.0 Candidate R2",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "S",
+      "resource_role": "CANDIDATE_SKILL",
+      "version": "V0.2.0 Candidate R2",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/SKILL.md",
+      "blob_sha": "8b08b55b7094121cd385960308b0d54712e2c4ae",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "CANDIDATE / STATIC_VALIDATION_PASSED / NOT_RUNTIME_VALIDATED / NOT_CROSS_CATEGORY_VALIDATED / NOT_HUMAN_TEST_VALIDATED",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "six-engines",
+        "dynamic-routing",
+        "p0-p7",
+        "task-boundary",
+        "candidate-skill"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_AND_MAIN_TASK_README_CROSSCHECK"
+    },
+    {
+      "resource_id": "CFCC-001-D010",
+      "title": "产品价值、Claim/Proof与证据纪律",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "S",
+      "resource_role": "METHOD_REFERENCE",
+      "version": "R2",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/references/03_product-claims-and-evidence.md",
+      "blob_sha": "42350fd95d3e1bd5ce9155e0528fb305cf3c10eb",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "DOCUMENTED_METHOD / NOT_RUNTIME_VALIDATED",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "product-claim",
+        "proof",
+        "evidence-strength",
+        "fictional-dialogue",
+        "product-facts"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    },
+    {
+      "resource_id": "CFCC-001-D011",
+      "title": "R2候选来源追溯文件（含过期Task/branch元数据）",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "X",
+      "resource_role": "STALE_SOURCE_PROVENANCE_MANIFEST",
+      "version": "R2 historical manifest",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/references/07_source-provenance.md",
+      "blob_sha": "1b5d9782edd584889b2feb79327265a05cc8ff96",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "VERIFIED_AS_DOCUMENT / CONTAINS_STALE_METADATA",
+      "lifecycle_status": "HISTORICAL / STALE_METADATA_CONFLICT",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "source-provenance",
+        "stale-task-registration",
+        "stale-branch-pointer",
+        "historical-authorization"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_CONFLICT_AUDIT"
+    },
+    {
+      "resource_id": "CFCC-001-D012",
+      "title": "R2 Skill验收测试协议",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "S",
+      "resource_role": "TEST_PROTOCOL",
+      "version": "R2",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/references/08_skill-acceptance-tests.md",
+      "blob_sha": "349ac862d28fa7c8958a22d496a6199e1ab8edcb",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "TEST_DESIGN_ONLY / NOT_EXECUTED",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "acceptance-test-design",
+        "test-isolation",
+        "case-j",
+        "case-k",
+        "human-review-thresholds",
+        "runtime-boundaries"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    },
+    {
+      "resource_id": "CFCC-001-D013",
+      "title": "真人语言与反AI文案创作方法",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "S",
+      "resource_role": "METHOD_PATCH",
+      "version": "R2 Additive Patch 01",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/references/17_human_voice_and_anti_ai_copywriting.md",
+      "blob_sha": "396c357b70bb8c0fecffb5f69ee7489b0f6ac1db",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "DOCUMENTED_NOT_RUNTIME_VALIDATED / NOT_HUMAN_TEST_VALIDATED",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "human-voice",
+        "source-authenticity",
+        "anti-template-writing",
+        "human-read-aloud",
+        "blind-review"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    },
+    {
+      "resource_id": "CFCC-001-D014",
+      "title": "内容增长与观众响应方法",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "S",
+      "resource_role": "METHOD_PATCH",
+      "version": "R2 Additive Patch 02",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/references/18_growth_and_audience_response.md",
+      "blob_sha": "9c8d4ad261331aca3bc32c07de1f8c6e5bc28442",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "DOCUMENTED_NOT_RUNTIME_VALIDATED / NOT_PLATFORM_RUNTIME_VALIDATED / NOT_BUSINESS_OUTCOME_VALIDATED",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "audience-opportunity",
+        "packaging",
+        "audience-journey",
+        "retention-hypothesis",
+        "platform-metrics",
+        "growth"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    },
+    {
+      "resource_id": "CFCC-001-D015",
+      "title": "CASE-001单样片提炼的十项跨品类候选机制",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "K",
+      "resource_role": "CANDIDATE_MECHANISM_SET",
+      "version": "CASE-001 / R2",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/references/19_case-derived-candidate-mechanisms.md",
+      "blob_sha": "ebf71d5294f6f2db9dad56ad477ff1dc04a31424",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "CANDIDATE_MECHANISM / SINGLE_SAMPLE_DERIVED / NOT_CROSS_CATEGORY_VALIDATED",
+      "content_review": "FULL_TEXT_READ",
+      "topic_tags": [
+        "candidate-mechanisms",
+        "single-sample-limit",
+        "transfer-conditions",
+        "failure-boundaries"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    },
+    {
+      "resource_id": "CFCC-001-D016",
+      "title": "CASE-001用户原创资产与36镜头交叉映射案例",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "I",
+      "resource_role": "CASE_CROSSWALK",
+      "version": "CASE-001 / R0.1",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/skill-v0.2.0-candidate-r2/cases/CASE-001_user-authored-asset_36shot-crosswalk.md",
+      "blob_sha": "ab1f5e403f605eed81577a3c4520e447a3cedc92",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "SOURCE_REPORTED",
+      "lifecycle_status": "CROSSWALK_COMPLETED / NOT_FULL_PULL_VERIFIED / NOT_CROSS_CATEGORY_VALIDATED",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "case-001",
+        "user-asset",
+        "36-shot-crosswalk",
+        "candidate-mechanisms",
+        "raw-source-limits"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW; RAW_ASSETS_NOT_REOPENED_THIS_TURN"
+    },
+    {
+      "resource_id": "CFCC-001-D017",
+      "title": "商业短片内容策划—导演制作交接标准 R0.2.1",
+      "task_id": "COMMERCIAL-FILM-CONTENT-001",
+      "content_class": "S",
+      "resource_role": "CONTENT_DIRECTOR_HANDOFF_SPEC",
+      "version": "R0.2.1",
+      "source_type": "PUBLIC_TASK_HUB_FILE",
+      "source_repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+      "source_branch": "feat/commercial-film-r2-human-voice-2026-11-29",
+      "source_commit_sha": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+      "path": "tasks/COMMERCIAL-FILM-CONTENT-001/artifacts/商业短片内容策划—导演制作交接标准_R0.2.1_2026-11-25.md",
+      "blob_sha": "086109526f8c84617ce86ce976975c379e8c6a1d",
+      "retrieval_status": "VERIFIED",
+      "evidence_status": "PROPOSED",
+      "lifecycle_status": "USER_APPROVED_REVISION_SET / CANDIDATE / NOT_FROZEN",
+      "content_review": "KEY_SECTIONS_READ",
+      "topic_tags": [
+        "content-package",
+        "director-handoff",
+        "task-separation",
+        "approval-boundary"
+      ],
+      "access_scope": "PUBLIC",
+      "last_verified": "2026-12-04",
+      "classification_basis": "DOCUMENT_CONTENT_REVIEW"
+    }
+  ],
+  "knowledge_units": [
+    {
+      "unit_id": "CFCC-KU-01",
+      "content_class": "P",
+      "topic_tag": "task-identity-and-content-director-boundary",
+      "source_resource_ids": [
+        "CFCC-001-D001",
+        "CFCC-001-D009",
+        "CFCC-001-D017"
+      ],
+      "source_section": "Task README Objective/Boundary; Skill §§1–2; handoff standard §1",
+      "evidence_status": "VERIFIED",
+      "validation_state": "CURRENT_MAIN_AND_CANDIDATE_BRANCH_AGREE; DIRECTOR_TASK_REMAINS_SEPARATE"
+    },
+    {
+      "unit_id": "CFCC-KU-02",
+      "content_class": "G",
+      "topic_tag": "task-registration-and-stale-provenance-conflict",
+      "source_resource_ids": [
+        "CFCC-001-D001",
+        "CFCC-001-D002",
+        "CFCC-001-D011"
+      ],
+      "source_section": "Current Task README/PROJECT_REGISTRY row; R2 references/07 §1",
+      "evidence_status": "VERIFIED",
+      "validation_state": "MAIN_REGISTRY_AUTHORITATIVE; D011_METADATA_IS_HISTORICAL_AND_STALE"
+    },
+    {
+      "unit_id": "CFCC-KU-03",
+      "content_class": "S",
+      "topic_tag": "r2-candidate-lifecycle-and-runtime-boundary",
+      "source_resource_ids": [
+        "CFCC-001-D001",
+        "CFCC-001-D005",
+        "CFCC-001-D009",
+        "CFCC-001-D012"
+      ],
+      "source_section": "Task README Status; R2 Skill header/§14; acceptance protocol",
+      "evidence_status": "VERIFIED",
+      "validation_state": "CANDIDATE_ONLY; STATIC_VALIDATION_REPORTED; NO_RUNTIME_OR_HUMAN_TEST"
+    },
+    {
+      "unit_id": "CFCC-KU-04",
+      "content_class": "K",
+      "topic_tag": "reference-pull-p0-p7-completeness",
+      "source_resource_ids": [
+        "CFCC-001-D003",
+        "CFCC-001-D004",
+        "CFCC-001-D009"
+      ],
+      "source_section": "Stage37 §§4–6; P3 note §§7–8; Skill §6",
+      "evidence_status": "VERIFIED",
+      "validation_state": "P3_35_OF_35_ONLY; P1_NOT_PASSED; P5_PENDING; P6_CANDIDATE_ONLY"
+    },
+    {
+      "unit_id": "CFCC-KU-05",
+      "content_class": "K",
+      "topic_tag": "p3-boundary-counts-and-unknown-cut-points",
+      "source_resource_ids": [
+        "CFCC-001-D003",
+        "CFCC-001-D004"
+      ],
+      "source_section": "Stage37 §4–5; P3 note §§3–4",
+      "evidence_status": "VERIFIED",
+      "validation_state": "31_HARD_CUT_2_FADE_BLACK_1_DISSOLVE_1_FOREGROUND_OCCLUSION; B11_B16_B24_B30_EXACT_CUT_UNKNOWN"
+    },
+    {
+      "unit_id": "CFCC-KU-06",
+      "content_class": "A",
+      "topic_tag": "user-authored-asset-provenance-and-crosswalk",
+      "source_resource_ids": [
+        "CFCC-001-D007",
+        "CFCC-001-D008",
+        "CFCC-001-D016"
+      ],
+      "source_section": "Asset audit §§1–4; crosswalk §§2–5; CASE-001 §§1–4",
+      "evidence_status": "SOURCE_REPORTED",
+      "validation_state": "RAW_XLSX_AND_MP4_NOT_REOPENED_THIS_TURN; PRIOR_AUDIT_REPORTS_DIRECT_READ"
+    },
+    {
+      "unit_id": "CFCC-KU-07",
+      "content_class": "X",
+      "topic_tag": "rejected-zms-creative-direction-and-reset",
+      "source_resource_ids": [
+        "CFCC-001-D006",
+        "CFCC-001-D001"
+      ],
+      "source_section": "Rejection note §§1,3,5–6; Task README Current",
+      "evidence_status": "SOURCE_REPORTED",
+      "validation_state": "V0_1_USER_REJECTED; NO_REWRITE_YET; REJECTION_NOT_A_SUCCESS_CASE"
+    },
+    {
+      "unit_id": "CFCC-KU-08",
+      "content_class": "K",
+      "topic_tag": "single-sku-authorization-boundary",
+      "source_resource_ids": [
+        "CFCC-001-D001",
+        "CFCC-001-D006",
+        "CFCC-001-D009",
+        "CFCC-001-D012"
+      ],
+      "source_section": "Task README Status; rejection note §4; Skill §13; acceptance protocol Case D",
+      "evidence_status": "SOURCE_REPORTED",
+      "validation_state": "HISTORICAL_AUTH_SCOPE_ZMS_500ML_14_5_ONLY; NOT_GENERALIZED_TO_OTHER_SKU_OR_BRAND"
+    },
+    {
+      "unit_id": "CFCC-KU-09",
+      "content_class": "S",
+      "topic_tag": "product-claim-proof-and-fictional-dialogue-boundary",
+      "source_resource_ids": [
+        "CFCC-001-D010",
+        "CFCC-001-D015"
+      ],
+      "source_section": "references/03 §§2–6; references/19 M07–M09",
+      "evidence_status": "PROPOSED",
+      "validation_state": "METHOD_DOCUMENTED; NO_PRODUCT_TECHNICAL_TEST_IN_THIS_PILOT"
+    },
+    {
+      "unit_id": "CFCC-KU-10",
+      "content_class": "K",
+      "topic_tag": "case-derived-mechanisms-and-transfer-limit",
+      "source_resource_ids": [
+        "CFCC-001-D015",
+        "CFCC-001-D016"
+      ],
+      "source_section": "references/19 M01–M10; CASE-001 §§7–8",
+      "evidence_status": "PROPOSED",
+      "validation_state": "SINGLE_SAMPLE_DERIVED; NOT_CROSS_CATEGORY_VALIDATED"
+    },
+    {
+      "unit_id": "CFCC-KU-11",
+      "content_class": "S",
+      "topic_tag": "human-voice-and-blind-review-thresholds",
+      "source_resource_ids": [
+        "CFCC-001-D012",
+        "CFCC-001-D013"
+      ],
+      "source_section": "acceptance protocol Case J; references/17 §§1–7",
+      "evidence_status": "PROPOSED",
+      "validation_state": "TEST_DESIGN_ONLY; NO_READER_PANEL_OR_RUNTIME_TEST"
+    },
+    {
+      "unit_id": "CFCC-KU-12",
+      "content_class": "S",
+      "topic_tag": "growth-metrics-and-platform-claims-boundary",
+      "source_resource_ids": [
+        "CFCC-001-D012",
+        "CFCC-001-D014"
+      ],
+      "source_section": "acceptance protocol Case K/L; references/18 §§1–7",
+      "evidence_status": "PROPOSED",
+      "validation_state": "NO_PLATFORM_RUNTIME_OR_BUSINESS_OUTCOME_VALIDATION"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "conflict_id": "CFCC-CONFLICT-01",
+      "resource_id": "CFCC-001-D011",
+      "claim_in_source": "Task ID marked PROPOSED/not registered; candidate build branch named feat/commercial-film-method-handoff-2026-11-25; user product tests described as paused.",
+      "current_authoritative_sources": [
+        "CFCC-001-D001",
+        "CFCC-001-D002"
+      ],
+      "current_state": "Task is REGISTERED on main; current R2 candidate branch is feat/commercial-film-r2-human-voice-2026-11-29 at the recorded HEAD; current Task README records historical single-SKU ZMS authorization and rejected V0.1.",
+      "resolution": "Treat references/07 as a historical provenance document with stale metadata. Preserve it unchanged; use current main Task README and PROJECT_REGISTRY for current Task identity/status."
+    }
+  ],
+  "retrieval_acceptance": {
+    "method": "manual GPT-mediated metadata-guided retrieval and challenge; not blind top-k or automated semantic search",
+    "positive_queries": 12,
+    "positive_queries_passed": 12,
+    "adversarial_negative_challenges": 15,
+    "adversarial_negative_passed": 15,
+    "source_blob_checks": 17,
+    "source_blob_checks_passed": 17,
+    "cross_task_isolation": "PASS",
+    "result": "PASS_WITH_LIMITATIONS"
+  },
+  "pilot_limits": [
+    "Only 17 selected source records were registered and reviewed; this is not a complete semantic inventory of all Task files.",
+    "The raw user-authored Excel and source video were not reopened in this turn. Their reported structure and SHA/reading history remain SOURCE_REPORTED in this pilot.",
+    "Stage37 verifies P3 boundary review only. P1 continuous full viewing remains NOT_PASSED; P5 manual audio listening remains PENDING; P6 remains CANDIDATE_ONLY.",
+    "R2 remains a candidate and its acceptance protocol is TEST_DESIGN_ONLY / NOT_EXECUTED. No Skill Runtime, human blind test, platform Adapter, real production, finished-film QC, cross-category or business-outcome validation is claimed.",
+    "The R2 candidate branch remains diverged from main; it was read only and not merged or modified.",
+    "This is manual metadata-guided retrieval, not L6 semantic/vector search. The pilot alone does not justify building a vector database."
+  ]
+}
