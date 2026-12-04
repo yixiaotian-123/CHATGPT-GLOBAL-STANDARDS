@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / REGRESSION_43_OF_43_PASS / LIVE_DB_V3_FORMAL_MIGRATION_VERIFIED / SERVICE_RUNNING_LOCAL_4310 / HEALTH_200 / NAV_INIT_FIX_IMPLEMENTED_LOCAL / HEADLESS_CHROME_UI_E2E_7_OF_7_PASS / ZERO_UNCAUGHT_EXCEPTIONS / REAL_CHROME_DASHBOARD_RENDERED / MANUAL_POINTER_CLICK_UNVERIFIED / TEMP_TEST_CLEANUP_VERIFIED / FORMAL_SQLITE_V3_READONLY_CHECK_PASS / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / REGRESSION_43_OF_43_PASS / NAV_INIT_FIX_IMPLEMENTED_LOCAL / HEADLESS_CHROME_UI_E2E_7_OF_7_PASS / ZERO_UNCAUGHT_EXCEPTIONS / REAL_CHROME_NAVIGATION_USER_CONFIRMED_SOURCE_REPORTED / STAGE3_ARCH_REVIEW_READONLY_COMPLETE / STRUCTURE_CONDITIONALLY_ACCEPTABLE / STAGE2_METHOD_NOT_APPROVED / AT01_16_8_IMPLEMENTED_8_PARTIAL / ARCHITECTURE_NOT_APPROVED_NOT_FROZEN / MVP_SCOPE_NOT_APPROVED_NOT_FROZEN / FIRST_FORMAL_PROJECT_NOT_SELECTED / NO_CODE_CHANGE_R24 / NO_BUSINESS_DATA_CHANGE_R24 / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_SOURCE_NOT_SYNCED / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-05
 
 ## 最终目标
@@ -31,8 +31,8 @@
 
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
 - **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
-- **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT未批准、未冻结；五工作区原型V0.1仍独立待评审。
-- **MVP Alpha 0.1：** Fix-01至Fix-04沿用此前验收状态；Fix-05全链路独立审计43/43通过。R19正式活动SQLite V2→V3迁移及数据保护记录保留；R21真实管理员登录与隔离SQLite API集成测试101/101 PASS、8项负向检查正确拒绝。R22修复refreshProjectAccess缺失导致的showApp初始化中断；语法检查、完整npm test 43/43、隔离Chrome导航E2E 7/7均通过。R23用户确认正式Chrome左侧「选题与研究」可以切换，记为SOURCE_REPORTED / USER_CONFIRMED。正式Chrome工作台导航人工验收已完成。架构蓝图仍DRAFT/NOT_APPROVED/NOT_FROZEN，MVP范围与验收标准仍DRAFT/未冻结；因此尚未建立首个正式内容项目。当前正式数据库无项目/内容业务记录，页面显示空状态。
+- **阶段三：** 总体架构与人机协作蓝图V1.0-DRAFT、MVP范围与验收标准V0.1-DRAFT仍未批准、未冻结；R24已完成只读评审，结构方向基本成立但存在操作界面、AI接入、证据自动化和角色原件待核等差距；阶段二方法论V1.0-R1.1.1仍NOT_APPROVED / NOT_FROZEN。五工作区原型与Alpha六工作区差异已解释为W5/W6合并与拆分。下一步形成架构V1.0-R1-DRAFT及MVP V0.2-DRAFT，不自动冻结。
+- **MVP Alpha 0.1：** Fix-01至Fix-04沿用此前验收状态；Fix-05全链路独立审计43/43通过。R19正式活动SQLite V2→V3迁移及数据保护记录保留；R21真实管理员登录与隔离SQLite API集成测试101/101 PASS、8项负向检查正确拒绝。R22修复refreshProjectAccess缺失导致的showApp初始化中断；语法检查、完整npm test 43/43、隔离Chrome导航E2E 7/7均通过。R23用户确认正式Chrome左侧「选题与研究」可以切换（SOURCE_REPORTED / USER_CONFIRMED）。R24只读评审当前Alpha：AT-01至AT-16中8项IMPLEMENTED、8项PARTIAL；Brief、段落编辑、生成执行、专业验收、审计UI及AI/存储等仍有差距。43/43工程回归不等于16项MVP验收全部通过。当前正式数据库无项目/内容业务记录，页面空状态为实际情况。
 - **真实案例生产：** NOT_STARTED。
 
 ## 项目私有仓库与接入状态
@@ -41,7 +41,7 @@
 - MVP Alpha分支：`feat/jch-mvp-alpha-source-sync-2026-12-02`。
 - Mac本地9个未提交文件：app/server.mjs、app/src/db.mjs、app/src/domain.mjs、app/src/resources.mjs、app/test/domain.test.mjs、app/web/app.js、app/migrations/003_deliverables_director_freeze_binding.sql、app/src/migrations.mjs、app/test/migrations.test.mjs；Fix-01至Fix-05B历史成果均保留，未reset/clean/stash/commit/push。
 - PUBLIC Task Hub不保存源码Diff或完整文件哈希；详细技术证据保存在PRIVATE仓库。
-- Mac Remote / 本地工作区：分支 `feat/jch-mvp-alpha-source-sync-2026-12-02`；HEAD `475bbfc17e958473f1a611a40a16112a07252436`；9个未提交源码文件继续保护，未reset/clean/stash/commit/push；R22最后核验4310 health 200、正式SQLite V3只读integrity_check=ok、foreign_key_check无异常、user_version=3；R22代码语法、完整npm test 43/43、隔离Chrome UI导航7/7通过；R23用户确认正式Chrome「选题与研究」可切换（SOURCE_REPORTED / USER_CONFIRMED）。R23未修改代码或正式数据库。
+- Mac Remote / 本地工作区：分支 feat/jch-mvp-alpha-source-sync-2026-12-02；HEAD 475bbfc17e958473f1a611a40a16112a07252436；R24只读审查时仍有9个未提交文件，未reset/clean/stash/commit/push；本轮未修改源码或正式数据库。4310 health最近可引用的现场核验仍为R22 HTTP 200，R24 Remote复核未返回，不标记为本轮新验证。
 
 ## 关键交接文件
 
@@ -136,6 +136,8 @@
 - 首个正式内容项目题材、名称、编号和内容目标仍未选定。本轮没有创建任何项目或内容记录。不得因UI验收通过就跳过架构/MVP审批门槛。
 - **R23人工验收记录：** `notes/2026-12-05-formal-chrome-navigation-user-confirmation.md`
 - **R23交接快照：** `snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R23.md`
+- **R24阶段三只读评审记录：** notes/2026-12-05-stage3-architecture-and-mvp-scope-readonly-review.md
+- **R24交接快照：** snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R24.md
 
 
 - 根因：`refreshProjects()`调用未定义的`refreshProjectAccess()`；异常发生在`bindShell()`之前，导致导航监听器没有绑定；`init()`将`showApp()`初始化异常误处理为重新显示登录页。
@@ -147,12 +149,12 @@
 - **R22交接快照：** `snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R22.md`
 
 ## 下一步优先级
-1. 评审阶段三《总体架构与人机协作蓝图V1.0-DRAFT》，厘清产品边界与责任模型。
-2. 对照当前运行中的MVP Alpha六个导航工作区、历史五工作区原型分支和架构蓝图，整理as-built / to-be差异。
-3. 评审并冻结MVP范围、用户流程和验收标准；未经用户批准不得将DRAFT标记为正式冻结。
-4. 上述门槛完成后，再选择真正值得拍摄的中国文化/非遗题材，建立首个正式项目并完成端到端生产验证。
-5. 继续核验HTTPS可信代理边界与远程托管生产数据库存在性。
-6. 保护9个本地未提交源码文件；提交、推送、合并、部署和Project Sources更新分别授权。
+1. 形成《总体架构与人机协作蓝图 V1.0-R1-DRAFT》，增加AS-BUILT / TO-BE / NOT-IN-SCOPE对照和未决责任项。
+2. 形成《MVP范围与验收标准 V0.2-DRAFT》，将AT-01至AT-16改写为可执行用例，区分核心业务闭环与AI辅助增量。
+3. 读取现行HC权威原件，重点核对HC-A1证据细则及HC-B2职责；未读取原件前不冻结自动规则。
+4. 使用标记为虚构的Demo数据逐项验证AT-01至AT-16；通过后再选择真实文化/非遗题材。
+5. 用户正式批准前，不将架构/MVP标记为FROZEN，不创建首个正式业务项目。
+6. 保护9个本地未提交源码文件；源码提交、推送、合并、部署及Project Sources更新分别授权。
 ## 新对话接管指令
 
-继续JCH-CULTURE-CONTENT-SYSTEM-001。先读取R23交接快照、R23正式Chrome导航人工确认Note、PRIVATE阶段三架构蓝图和Fix-05全链路审计，再核对Mac现场。用户已确认正式Chrome点击「选题与研究」可以切换，记录为SOURCE_REPORTED / USER_CONFIRMED。语法、完整npm test 43/43、隔离Chrome UI E2E 7/7均通过，未捕获异常0。阶段三架构仍DRAFT/NOT_APPROVED/NOT_FROZEN，MVP范围仍DRAFT/未冻结；不得因导航验收通过就创建首个正式项目。先评审架构、现有六工作区实现与历史五工作区原型之间的as-built/to-be差异，再评审并冻结MVP范围，取得用户批准后选择首个真实文化/非遗项目。首个题材尚未选定。9个本地未提交文件和HEAD 475bbfc17e958473f1a611a40a16112a07252436继续保护，不得reset/clean/stash/commit/push/merge/rebase/deploy。
+继续JCH-CULTURE-CONTENT-SYSTEM-001。先读取R24交接快照、R24阶段三只读评审Note、PRIVATE阶段三架构蓝图、MVP范围V0.1、阶段二方法论和Fix-05全链路审计，再核对Mac现场。R23用户已确认正式Chrome左侧「选题与研究」可切换。R24评审结论：总体架构方向成立，但阶段二方法论仍NOT_APPROVED/NOT_FROZEN，架构和MVP仍未批准/冻结；五工作区原型将质量与交付合并，Alpha拆成W5/W6，属于界面分组差异。AT-01至AT-16为8项IMPLEMENTED、8项PARTIAL，43/43工程回归不等于完整MVP验收。下一步形成架构V1.0-R1-DRAFT与MVP V0.2-DRAFT，并读取HC原件；不得擅自冻结或创建真实项目。9个本地未提交文件和HEAD 475bbfc17e958473f1a611a40a16112a07252436继续保护，不得reset/clean/stash/commit/push/merge/rebase/deploy。
