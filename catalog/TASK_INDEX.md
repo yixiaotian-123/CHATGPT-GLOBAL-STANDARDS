@@ -1,10 +1,10 @@
-# Task Index｜当前仓库任务导航 V1.4
+# Task Index｜当前仓库任务导航 V1.5
 
 - Task ID（索引维护）：GLOBAL-HANDOFF-OPS-001
 - 仓库：`yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`
 - 分支：`main`
-- 索引日期：2026-12-04
-- 文件树基线：`828302a35cb47409865404e25efa830143d31423`（本次索引同步当前 main 的增量文件）
+- 索引日期：2026-12-05
+- 文件树基线：`ffe678a1739727d73053ac93e421777751b8f4ea`（本次索引同步当前 main 的增量文件）
 - 统计口径：仅统计 `tasks/<TASK-ID>/` 目录内的文件；不包含根目录旧档案、`jiangxintalk-os/`、其他仓库或 Project Sources。
 
 ## 1. 总览
@@ -12,13 +12,13 @@
 | 指标 | 当前值 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 530 |
+| Task 目录文件（本次更新后） | 536 |
 | 有 Task README | 10 |
 | 缺少 Task README | 2 |
 | 在权威 `PROJECT_REGISTRY.md` 中找到记录 | 10/12 |
 | 在影子 `registry.json` 中找到记录 | 6/12 |
 
-权威注册表为 `PROJECT_REGISTRY.md`（当前版本 1.4.60，2026-12-04）。`PROJECTS.md` 和 `registry.json` 明确属于影子/过渡导航，不得替代权威注册表。
+权威注册表为 `PROJECT_REGISTRY.md`（当前版本 1.4.63，2026-12-05）。`PROJECTS.md` 和 `registry.json` 明确属于影子/过渡导航，不得替代权威注册表。
 
 ## 2. Task 目录清单
 
@@ -26,9 +26,9 @@
 |---|---|---:|---|---|---|
 | `AI-SKILL-COMMERCE-001` | AI Skill 产品商业化与创新研发 | 23 | 有 | NOT FOUND | [Task README](../tasks/AI-SKILL-COMMERCE-001/README.md)；REGISTRY_ENTRY_MISSING |
 | `COMMERCIAL-FILM-CONTENT-001` | 商业短片内容框架、商业目标、故事策划与文案创作 | 81 | 有 | FOUND | [Task README](../tasks/COMMERCIAL-FILM-CONTENT-001/README.md)；REGISTERED |
-| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 105 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
+| `GLOBAL-HANDOFF-OPS-001` | 全局任务交接中枢运行能力审计与闭环完善 | 107 | 有 | FOUND | [Task README](../tasks/GLOBAL-HANDOFF-OPS-001/README.md)；REGISTERED |
 | `IP-CONTENT-SYSTEM-001` | 个人IP与企业IP短视频内容系统建设 | 157 | 有 | FOUND | [Task README](../tasks/IP-CONTENT-SYSTEM-001/README.md)；REGISTERED |
-| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 70 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
+| `JCH-CULTURE-CONTENT-SYSTEM-001` | 匠仓文化非遗故事化内容系统建设 | 74 | 有 | FOUND | [Task README](../tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md)；REGISTERED |
 | `JITAJI-DIRECTOR-IP-001` | 《吉他吉导演》个人IP阶段交接（候选 Task） | 1 | 缺少 | NOT FOUND | [目录](../tasks/JITAJI-DIRECTOR-IP-001/)；PROVISIONAL / NOT REGISTERED |
 | `JT-GUEST-LX-001` | 雷旭第三位嘉宾采访与人物内容制作 | 40 | 有 | FOUND | [Task README](../tasks/JT-GUEST-LX-001/README.md)；REGISTERED |
 | `JT-METHOD-INTERVIEW-001` | 匠心Talk栏目采访方法体系升级 | 10 | 有 | FOUND | [Task README](../tasks/JT-METHOD-INTERVIEW-001/README.md)；REGISTERED |
@@ -41,9 +41,9 @@
 
 - `AI-SKILL-COMMERCE-001`：README.md=1；notes=22
 - `COMMERCIAL-FILM-CONTENT-001`：README.md=1；notes=46；snapshots=34
-- `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=45；snapshots=59
+- `GLOBAL-HANDOFF-OPS-001`：README.md=1；notes=46；snapshots=60
 - `IP-CONTENT-SYSTEM-001`：README.md=1；notes=93；snapshots=63
-- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=45；snapshots=24
+- `JCH-CULTURE-CONTENT-SYSTEM-001`：README.md=1；notes=47；snapshots=26
 - `JITAJI-DIRECTOR-IP-001`：snapshots=1
 - `JT-GUEST-LX-001`：README.md=1；notes=39
 - `JT-METHOD-INTERVIEW-001`：README.md=1；deliverables=1；notes=2；snapshots=6
@@ -69,6 +69,7 @@
 - [L5反向与对抗性检索验收纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-adversarial-negative-retrieval-jt-method-product-001.md)：14类错误前提/未知信息挑战全部正确拒绝或保留限定；人工测试通过（有限制），不代表自动语义检索或L6部署。
 - [COMMERCIAL-FILM-CONTENT-001内容级登记 JSON](content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json)：第二个专业Task的17份来源元数据与12个主题指针。
 - [L5第二个专业Task试点验收纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-second-task-pilot-commercial-film-content-001.md)：12/12正向检索、18/18对抗挑战、17/17 Blob核验通过；仅为人工元数据引导L5试点。
+- [BM25自动检索基线测试](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md)：17份精确版本文档，11个可回答问题和1个无证据问题；Recall@5 81.1%、Precision@5 43.6%、MRR 89.4%、Recall@10 100%；开发集基线，非L6。
 
 ## 6. 使用顺序
 

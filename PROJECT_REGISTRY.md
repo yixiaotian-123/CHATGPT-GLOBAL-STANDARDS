@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.62
+**版本：** 1.4.63
 **更新日期：** 2026-12-05
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -100,3 +100,14 @@
 - 详细纪要：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-04-l5-second-task-pilot-commercial-film-content-001.md`。
 - 本结果是人工元数据引导L5检索，不是盲测、自动语义检索或L6；不据此建设向量数据库。
 - 未修改目标Task、R2候选分支、独立导演Task、Project Sources或Mac HQ镜像。
+
+
+### GLOBAL-HANDOFF-OPS-001 — 2026-12-05（Stage55｜BM25自动检索基线）
+
+- 目标专业Task：`COMMERCIAL-FILM-CONTENT-001`。
+- 语料：17份精确Blob锁定文档（main 8份、R2候选分支9份），17/17 SHA核验通过。
+- 12题测试：11个可回答、1个无证据问题；Recall@5 0.811、Precision@5 0.436、MRR 0.894、Recall@10 1.000。
+- 发现：Top-5噪声、历史来源权威排序错误、无证据问题缺少拒答门。
+- GitHub代码搜索索引未就绪（`is_code_search_indexed=false`）；Mac本地镜像本轮未能读取。
+- 结果仅为开发集BM25基线，不是盲测、持久运行时或L6；不据此建设向量数据库。
+- 详细记录：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md`；阶段记录：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md`。

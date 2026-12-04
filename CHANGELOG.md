@@ -1,3 +1,29 @@
+## 1.50.35 — 2026-12-05 (BM25 retrieval baseline benchmark)
+
+### Added
+- `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md`: one-session BM25 lexical baseline over 17 exact-Blob-pinned documents; 12 queries (11 answerable, 1 unanswerable), metrics and failure analysis.
+- `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md`: Stage55 result, GitHub search-index status and Mac Remote access boundary.
+
+### Updated
+- Global Task README, Task Index V1.5, catalog README, repository README and PROJECT_REGISTRY V1.4.63 now point to Stage55.
+- Repository file index reconciles four concurrent JCH Task additions, refreshed PROJECT_REGISTRY/JCH README Blob SHAs, and the two new GLOBAL-HANDOFF-OPS-001 records.
+- Task directory inventory after archive: 536 files; GLOBAL-HANDOFF-OPS-001: 107 files; JCH-CULTURE-CONTENT-SYSTEM-001: 74 files.
+
+### Verified
+- BM25 baseline: Recall@5 0.811, Precision@5 0.436, MRR 0.894, Recall@10 1.000 on the 11-query answerable development set.
+- 17/17 source Blob SHA checks PASS.
+- GitHub repository code-search index flag is false; 17 target repository probes returned zero; control repository searches returned results.
+- Post-commit repository index audit expected to reconcile all current tree paths and Blob SHAs.
+
+### Boundaries
+- Development-set baseline only; source membership and gold labels derive from the curated register/prior review. Not blind/held-out, not persistent runtime, not L6.
+- One unanswerable query was not rejected; a methodology document ranked first.
+- Current source-authority and lifecycle reranking are not implemented.
+- Mac HQ mirror HEAD/index/worktree remains UNVERIFIED; Codex GitHub MCP not tested.
+- No local allow-list changes, source Task edits, candidate-branch edits, Project Sources changes, vector DB, merge or deletion.
+
+---
+
 ## 1.50.34 — 2026-12-04 (L5 second professional Task pilot)
 
 ### Added

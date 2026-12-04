@@ -1,3 +1,15 @@
+## Latest BM25 retrieval baseline benchmark｜2026-12-05
+
+- Benchmark note: [BM25 retrieval baseline](notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md) — pending Blob pointer.
+- Stage record: [Stage55｜BM25 retrieval baseline](snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md) — pending Blob pointer.
+- Corpus: 17 exact-Blob-pinned documents (8 main, 9 R2 candidate); 17/17 SHA checks PASS.
+- Result: 11 answerable queries + 1 unanswerable; Recall@5 0.811, Precision@5 0.436, MRR 0.894, Recall@10 1.000.
+- Failure boundaries: Top-5 noise; stale source outranked current authority on a conflict query; no-evidence query lacked abstention.
+- GitHub code-search index reports `is_code_search_indexed=false`; 17 target-repository probes returned zero. Mac Remote is online, but Task Hub mirror path is outside the current allow-list; local mirror state remains UNVERIFIED.
+- Decision: no vector database/L6 claim. Next build a small authority-aware hybrid retriever with evidence-state gating and abstention, then test on held-out queries.
+
+---
+
 ## Latest L5 second professional Task pilot — 2026-12-04
 
 - Target professional Task: `COMMERCIAL-FILM-CONTENT-001`（已在main正式登记）。

@@ -1,10 +1,10 @@
-## Latest L5 second professional Task pilot — 2026-12-04
+## Latest BM25 retrieval baseline — 2026-12-05
 
-The second cross-domain pilot against `COMMERCIAL-FILM-CONTENT-001` passed 12/12 positive retrieval queries, 18/18 adversarial/negative challenges and 17/17 exact source Blob SHA checks. The 17 selected sources span current main and the read-only R2 candidate branch. The pilot also detected and correctly isolated stale Task/branch metadata in an older provenance reference.
+A one-session BM25 lexical baseline was executed over 17 exact-Blob-pinned documents from `COMMERCIAL-FILM-CONTENT-001` (8 main, 9 R2 candidate). On 11 answerable queries and one unanswerable query, mean Recall@5 was 0.811, Precision@5 0.436, MRR 0.894 and Recall@10 1.000. The run exposed three gaps: Top-5 noise, authority-order failure on stale provenance, and lack of an abstention gate.
 
-Start at [catalog/README.md](catalog/README.md), then use [catalog/TASK_INDEX.md](catalog/TASK_INDEX.md), [catalog/CONTENT_TAXONOMY_V1.md](catalog/CONTENT_TAXONOMY_V1.md), [catalog/REPOSITORY_FILE_INDEX.json](catalog/REPOSITORY_FILE_INDEX.json), and the [COMMERCIAL-FILM-CONTENT-001 content register](catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json). The Task Index covers 12 Task directories and 530 files under `tasks/`.
+The target repository reports `is_code_search_indexed=false`; 17 search probes returned no results. Mac Remote was online but its current allow-list did not include the Task Hub mirror path, so the local mirror remains unverified. This is a development-set BM25 baseline, not a blind benchmark, persistent runtime or L6 implementation. Do not create a vector database on this evidence alone.
 
-This is manual metadata-guided L5 retrieval, not blind top-k ranking, automated semantic search or L6. The two pilots support the current Task-first catalog and metadata-register approach; they do not justify a vector database by themselves. R2 Runtime, human testing, P1/P5/P6 completion and cross-category business outcomes remain unverified.
+See [Stage55](tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md), [full benchmark note](tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md), [Task Index](catalog/TASK_INDEX.md) and [content register](catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json).
 
 ---
 
