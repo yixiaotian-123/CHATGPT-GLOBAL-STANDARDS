@@ -54,7 +54,8 @@
 
 
 ## Latest records
-- Latest handoff R28: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R28.md (Blob de433ace092c3d532dd0cc05d88280295b7dd523; final content update commit pending readback).
+- Current feature branch comparison after the R28 and README updates: 129 commits ahead / 26 behind main (DIVERGED). No merge, rebase or force-push was performed.
+- Latest handoff R28: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R28.md (Blob 41ce064318cf9ea14b3888ab46aa29d6d3b5499b; final content update commit 961b79a765da3537f431cd74d1f398af33c9c740).
 - Poly Haven/Quaternius/Mixkit 3D/VFX batch note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-polyhaven-quaternius-mixkit-free-asset-batch.md (Blob 3655d5b573c18b38b124b0a6656681d2a12ae675; commit 279ed3bfc48bbc559984696ea7451744260d86e3).
 - Historical handoff R27: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R27.md (Blob c90d97702dbc87b3bd34fb581e43654d891623d6; commit f29dd7097a92117ed966cc89e916f95da3b5897a).
 - Free asset scope/quality and coverage-gap assessment: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-free-asset-library-scope-quality-gap-assessment.md (Blob 8ce8e3bc281918feb4b125546a73deaa1d8a3fe7; commit 0c98d7cb032744dcbebf79d0593b9fd7e66965b0).
