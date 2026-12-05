@@ -163,7 +163,7 @@ Keep GPT-CODEX-WORKBENCH-001 and specialist Tasks independent; integrate only th
 - CHAR-001 remains STRUCTURE_REVIEWED / SAMPLE_PREVIEWED / RIGHTS_PENDING / DEDUP_PENDING; do not bulk-open, move, rename, delete or merge its original files.
 - Three byte-identical sample pairs are recorded only as duplicate candidates; preserve all copies until separately authorized.
 - CHAR-001 image/prompt correspondence samples are OBSERVED_ONCE only; do not claim complete mapping based on three samples.
-- Free vector/code-animation downloads remain staged in Downloads only until the external asset-library volume is mounted and a verified copy is made. Preserve original tarballs/ZIPs and package LICENSE files.
+- Free vector/code-animation downloads and the new 3D expansion remain in the current Mac Downloads staging location, as approved by the user. Do not wait for external drive recovery. Preserve original tarballs/ZIPs, Blender projects, GLTF files, textures and package LICENSE/attribution records.
 - Vinish CC BY 4.0 assets require attribution; CraftPixel assets may not be redistributed as a raw pack. Do not merge license scopes.
 - Do not upload Personal Context body, detailed personal facts, private local paths or sensitive asset details to the PUBLIC Task Hub.
 - Employer, client, brand and project-specific assets remain excluded by default unless explicit permission covers the specific cross-Task use.
