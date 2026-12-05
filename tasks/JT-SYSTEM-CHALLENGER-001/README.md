@@ -92,3 +92,5 @@
 - 2026-12-05 雷旭M5历史稿失败根因复盘：[增量记录](notes/2026-12-05_K2_LeiXu_M5_failure_root_review.md)。PRIVATE详细研究Blob SHA `c92051c434f86a539508a5561dcebc26b7b461ba`；研究未冻结、未部署、未写新脚本。
 
 - 2026-12-05 雷旭R5素材映射进展：[增量记录](notes/2026-12-05_R5_material_to_story_function_mapping.md)。PRIVATE详细研究Blob SHA `8b9c64728d4945b2297b6a38b09b2f6794d07641`；研究为PARTIAL_SOURCE_TRACE，未写完整脚本、未冻结、未部署。
+
+- 2026-12-05 雷旭R5来源补充与结构评审进展：[增量记录](notes/2026-12-05_R5_source_supplement_and_structure_review.md)。PRIVATE素材映射V0.2 Blob SHA `89abe5d36eda1037a56bec01766be34999acccf9`；PRIVATE结构评审V0.1 Blob SHA `e9eb90a9e6e7726f3589a63c49e41c7a7fc4c814`。原始MP3及P1工作区已在本地观察到；原始DOCX本轮未找到；未写完整脚本。
