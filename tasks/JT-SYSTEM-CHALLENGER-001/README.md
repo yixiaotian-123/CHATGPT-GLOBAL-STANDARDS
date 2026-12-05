@@ -82,3 +82,5 @@
 - 新聊天沿用主Task `JT-SYSTEM-CHALLENGER-001`，关联雷旭嘉宾Task `JT-GUEST-LX-001`；两者保持独立。
 - 上一轮助手提出的路线A未获用户批准；继续前先核对雷旭Task最新Brief和用户确认，不提前写完整脚本。
 - 接管包仅代表已准备交接资料，不代表ChatGPT新聊天已创建、Project Sources已更新或跨聊天自动同步已部署。
+
+- 2026-12-05 K2双样本参考研究与失败根因复核：[增量记录](notes/2026-12-05_K2_reference_research_and_failure_root_audit.md)。详细研究保存在PRIVATE专业仓库，Blob SHA `6182056bd22827244018ab7d03b98ad73ba8bdb4`；本轮未批准创作路线、未写完整脚本、未修改A系统、未部署Project Sources。
