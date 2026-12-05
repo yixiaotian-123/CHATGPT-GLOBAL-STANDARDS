@@ -47,6 +47,7 @@
 - Latest handoff R10: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R10.md` (Blob `ac6da4858203a170d104a0809e6165a7f163609d`; commit `237274ad3baf7c4dde6c8a0da735422a2ea5ba40`)
 - Previous R01-R09 handoffs are preserved.
 - Latest R10 final readback/branch-status note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r10-final-readback-and-branch-status.md` (Blob `ea5c2737a4c322b2f2b59e92f597c8b0305af0d4`; commit `b32f4296bfa3fcbf3284e63c383417c64ab760db`).
+- Latest final Task index/branch verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r10-final-task-index-and-branch-check.md` (Blob `829137be6a92d85fefc4aa21535784b69a0eebae`; commit `1c5a428e261d02288e2f4f46433e549af035ef99`).
 - Branch status: DIVERGED from main; no merge/rebase performed. Exact comparison evidence is recorded in the latest Task-scoped branch-check note; do not infer that this feature branch is synchronized with main.
 - Feature branch/main divergence check: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-feature-branch-main-divergence-check.md` (Blob `513de46155b7084fe0ffeaa61dac4d9dd107d97e`)
 - Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
