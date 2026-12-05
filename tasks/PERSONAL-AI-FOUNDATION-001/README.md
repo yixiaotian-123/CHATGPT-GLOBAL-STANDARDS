@@ -53,6 +53,26 @@
 - User confirmed the existing Mac Downloads staging location is acceptable while the external drive is unavailable. The earlier scope/quality assessment captured the first 2D batch as narrow (vector icons/UI, small animated icons/loaders, code-driven UI and sci-fi HUD) and noted that no meaningful 3D collection was present at that time. This is historical and is superseded by the subsequent Poly Haven/Quaternius/Mixkit batch below. The assessment note has been read back (Blob 8ce8e3bc281918feb4b125546a73deaa1d8a3fe7; commit 0c98d7cb032744dcbebf79d0593b9fd7e66965b0). Full video-production asset coverage remains INCOMPLETE.
 
 
+## Next priorities
+1. Expand 3D with selected vegetation/environment assets and a genuine free photorealistic-human/wardrobe route. Keep photorealistic film assets separate from stylized/game-ready Quaternius assets.
+2. Add selected ambientCG PBR materials and representative Blender demo scenes; prioritize assets that fill real category gaps rather than mass-downloading entire libraries.
+3. Expand professional VFX toward 4K ProRes 4444/EXR/PNG-sequence Alpha assets, particles, smoke, fire, atmospheric effects and transitions. Verify item-level commercial terms; do not access subscription-only files without authorization.
+4. Complete the first 2D vector/HUD/code-animation batch: verify Line MD icon count, copy its MIT LICENSE locally, create the Chinese resource manifest/license-attribution CSV and searchable local preview gallery.
+5. Add stock footage, sound effects/ambience/music, typography, LUT/grading and editing/compositing templates as separate categories.
+6. Keep Mixkit raw MP4s private. They may be used in finished productions under the Free License, but must not be redistributed as raw stock, exposed as a downloadable third-party tool/template or included in a redistributable source package.
+7. Do not add assets to the formal asset index until provenance, rights/attribution and representative visual/technical QA are reviewed. Do not claim Project Sources, Codex or Agent deployment.
+8. Keep the current Mac Downloads staging location; the user explicitly confirmed it is acceptable while the external drive remains unavailable. Do not block on external-drive recovery.
+9. After asset batches and preview work stabilize, resume DES-001 design source files with read-only structure/file-type counts; exclude incomplete TIFF downloads and do not open or modify unfinished files.
+10. Keep CHAR-001 image/prompt correspondence observations at OBSERVED_ONCE only; do not infer full-collection mapping. Preserve originals and do not deduplicate automatically.
+11. Evaluate broader CHAR-001 hash-based dedup separately. 707 filenames contain duplicate markers, but only three sample pairs were hash-verified; do not delete, merge or rename originals.
+12. VFX-011 is SKIPPED_BY_USER; do not resume purchase-proof recovery or preview/import work unless the user explicitly reopens it.
+13. Keep VFX-008, VFX-009 and VFX-012 blocked for commercial use due to their LookAE non-commercial restrictions unless separate original licenses are produced.
+14. Keep VFX-014 unknown-format and VFX-015 encrypted archives untouched; do not attempt to bypass encryption.
+15. Keep third-party items RIGHTS_PENDING and out of the formal asset index until permitted-use scope is established.
+16. Keep music, third-party voice samples, reference videos, company/client/project assets and separate Task assets segregated.
+17. Leave incomplete brush/brushstroke downloads untouched until the user confirms the download is complete.
+18. Later register specialist Skills by reference and validate ChatGPT/Codex access separately.
+
 ## Latest records
 - Last comparison before R29 creation: 139 commits ahead / 26 behind main (DIVERGED); no merge, rebase or force-push performed.
 - Latest handoff R29: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R29.md (Blob cec055f9ff7d37b759ffc3b195bf720a9f430227; commit 2b769a1897ed147ca5e213ccc3d3da5c7bb9ec8d).
