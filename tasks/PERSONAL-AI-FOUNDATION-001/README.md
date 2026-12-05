@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / PERSONAL_CONTEXT_V0.2_RECOVERED_AND_SAVED_AS_DRAFT / NOT_APPROVED / V0.2-R1_NO_COMPLETE_ARTIFACT_FOUND / FEATURE_BRANCH_DIVERGED_FROM_MAIN / NOT_MERGED_TO_MAIN / NOT_DEPLOYED`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / PERSONAL_CONTEXT_V0.2-R2_SAVED_AND_READBACK_VERIFIED / DRAFT_NOT_APPROVED / V0.2_R1_NOT_SAVED_AS_LOCAL_ARTIFACT / FEATURE_BRANCH_DIVERGED_FROM_MAIN / NOT_MERGED_TO_MAIN / NOT_DEPLOYED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -33,21 +33,23 @@
 - GitHub canonical registry and current main governance read in this execution.
 - No duplicate Task ID or existing Personal Context/Asset Library Task found in the canonical registry.
 - Task-specific feature branch created from current main.
-- Local directory scaffold and architecture V0.1 created; local read-back is the next verification gate.
-- User-supplied Personal Context V0.2 draft has been saved privately and read back; it remains DRAFT / NOT APPROVED. Historical search found only a prior assistant claim that V0.2-R1 was prepared; no complete R1 body or file was found. Do not treat R1 as a completed artifact.
+- Local directory scaffold and architecture V0.1 created and read back.
+- User-supplied Personal Context V0.2-R2 was saved to the private local source path and read back in full (419 lines); it remains DRAFT / NOT APPROVED.
+- The earlier V0.2 user-provided draft remains preserved as a separate local historical file. The full R2 body is not published to this PUBLIC Task Hub.
 - Asset index, Skill registry implementation, Agent adapters and real-task validation are not built.
 
 ## Latest records
-- Personal Context V0.2 recovery and R1 status note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-recovered-r1-not-found.md` (Blob `a5fc034104d994f05ee689f695aadbcbd0d68187`)
-- Latest handoff R05: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R05.md` (Blob `d5f79f5b2b75ac64de2ff06073c9b5a773ecefe6`; commit `03a2e65422a89d5a47da3acee467d066487c8561`)
-- Previous R01-R04 handoffs are preserved.
+- Personal Context V0.2-R2 private save/read-back note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r2-local-save-and-readback.md` (Blob `838fd31bc65e38290099cef7bc2a33d39c6e5a7a`; commit `d273052627e5ec551b8c342874189f9da268ad74`)
+- Latest handoff R06: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R06.md` (Blob `dca83476768c47c4233731c32d1cd5caa37005d1`; commit `6c266a51a5bd5c71442ec2c9133aa56154990e09`)
+- Previous R01-R05 handoffs are preserved.
+- Latest branch comparison: 24 ahead / 19 behind main; DIVERGED; main HEAD `8c1f3e8aba1c2ec798024ddb1d1dadae1dd15b15`; not merged.
 - Feature branch/main divergence check: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-feature-branch-main-divergence-check.md` (Blob `513de46155b7084fe0ffeaa61dac4d9dd107d97e`)
 - Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
 
 ## Next priorities
-1. Verify local README, architecture file and directory scaffold by read-back.
-2. Review and approve the Personal Context Library V0.2-R1 draft; only then save its private canonical copy.
+1. User review of private Personal Context V0.2-R2; do not mark approved or frozen without explicit confirmation.
+2. After approval, update the private canonical status while preserving previous drafts.
 3. Pilot an asset index on a small, reusable, non-sensitive sample without moving originals.
 4. Register existing specialist Skills and their Task ownership; define minimum routing metadata.
 5. Validate ChatGPT and Codex access separately, then test one real creative task end-to-end.
