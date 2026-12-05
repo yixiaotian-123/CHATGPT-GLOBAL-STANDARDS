@@ -13,7 +13,7 @@ The user clarified that the visual-element/code-animation collection must be fre
 ## 2. Local staging location
 
 Downloaded to:
-`/Users/jitaji/Downloads/个人AI素材库_免费矢量与代码动画素材_首批/`
+`Mac 的 Downloads/个人AI素材库_免费矢量与代码动画素材_首批/`
 
 The previously used external-drive asset-library root `/Volumes/日常素材盘/吉他吉素材/吉他吉AI资料` returned NOT_FOUND during this session. Therefore the download batch is staged in Downloads and has not yet been moved into the formal Personal Asset Library. Do not claim that the external library has been updated.
 
