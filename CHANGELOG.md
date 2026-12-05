@@ -1,3 +1,30 @@
+## 1.50.39 — 2026-12-05 (JCH Stage 2 methodology and HC source audit)
+
+### Added
+- `tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-05-stage2-methodology-version-and-hc-source-audit-r26.md`: R26 partial methodology/version and HC source audit.
+- `tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R26.md`: R26 global handoff snapshot.
+
+### Updated
+- JCH Task README records R1.1.2 as an unregistered, unapproved candidate; current registered Stage 2 baseline remains R1.1.1.
+- JCH Task README records HC-00/HC-B2/HC-B3 formal full-text access as blocked and identifies the minimum source handoff needed.
+- PROJECT_REGISTRY updated to V1.4.67 with R26 pointers.
+- PRIVATE source index records unregistered R1.1.2 and historical Stage 3/Stage 4 drafts without adopting them; project overview and Task README updated.
+
+### Verified
+- PUBLIC R26 note and snapshot fetched back; Task ID, candidate version, source-blocked status and handoff markers confirmed.
+- PUBLIC Task README fetched back; R26 status, next steps and snapshot pointers confirmed.
+- PROJECT_REGISTRY fetched back; Blob SHA 91f628cabe6e3f5723867d73d462b70be8934b88; version 1.4.67 and R26 pointers confirmed.
+- PRIVATE R26 note and snapshot fetched back; Blob SHAs 7a72ece06c7a9f749e0d6c8601046e8e2b9f411d and d029736e8ca264db9b514630b7b804621bbeb3e7.
+- PRIVATE source index, project overview and Task README fetched back after updates.
+
+### Boundaries
+- No source code, formal SQLite database, business data or HC role configuration changed.
+- Nine local uncommitted source files remain protected; remote documentation changes are not synced to the Mac working tree.
+- No methodology/architecture/MVP approval or freeze, no AI connection, no Bot/Skill deployment, no production deployment and no Project Sources update.
+- HC-00, HC-B2 and HC-B3 formal PDFs remain unread; Library summaries and delivery reports were not substituted for original text.
+
+---
+
 ## 1.50.38 — 2026-12-05 (JCH Stage 3 architecture and MVP draft delivery)
 
 ### Added
