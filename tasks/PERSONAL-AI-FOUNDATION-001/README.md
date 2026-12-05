@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_CREATED / DRAFT / NOT_DEPLOYED`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / TASK_HUB_READBACK_VERIFIED / DRAFT / NOT_DEPLOYED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -38,8 +38,10 @@
 - Asset index, Skill registry implementation, Agent adapters and real-task validation are not built.
 
 ## Latest records
+- Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
-- Initial handoff: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R01.md`
+- Latest handoff R02: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R02.md` (Blob `fb0c72d3b2971513efec02786400980a82a1333e`; commit `e85b20726f72d5fdf8b9f37738dbbfbfdf89da4b`)
+- Previous handoff R01 is preserved.
 
 ## Next priorities
 1. Verify local README, architecture file and directory scaffold by read-back.
