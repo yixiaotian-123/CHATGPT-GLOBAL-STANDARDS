@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / DOWNLOAD_STAGING_AREA_CREATED / LOCAL_READBACK_VERIFIED / EXISTING_MATERIALS_NOT_REVIEWED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / DOWNLOAD_STAGING_AREA_CREATED / ONE_CANDIDATE_FOLDER_OBSERVED / OWNERSHIP_PENDING / LOCAL_READBACK_VERIFIED / EXISTING_MATERIALS_NOT_REVIEWED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -39,6 +39,7 @@
 - The earlier V0.2 user-provided draft remains preserved as a separate local historical file. The full R2 body is not published to this PUBLIC Task Hub.
 - Personal Asset Library physical storage root 个人创作素材总库 was created locally with a categorized folder structure and README instructions; directory tree and README files were read back. The Personal Asset Library README and Task root README were updated. Existing scattered materials have not been reviewed or moved. The metadata CSV remains header-only; zero assets indexed. Skill registry implementation, Agent adapters and real-task validation are not built.
 - User clarified that the previously mentioned candidate folder 1-1自用笔画整理 is an incomplete download, not a completed asset collection. It was not inspected or touched. A separate 09_下载暂存区 was created with 01_下载中, 02_下载中断待续传 and 03_下载完成待整理; its README and the storage/asset-library documentation were read back. No download was indexed or moved.
+- A different bounded candidate folder for brush/brushstroke resources was inventoried read-only. Observed 58 PSD, 54 JPG, 6 ABR, 3 .qkdownloading temporary files and 121 macOS ._ sidecars. Ownership, source and permitted use remain unverified. No source file was opened, moved, copied, renamed, edited or indexed. The user must confirm acquisition source and permissions before testing or indexing.
 
 ## Latest records
 - Personal Context V0.2-R2 private save/read-back note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r2-local-save-and-readback.md` (Blob `838fd31bc65e38290099cef7bc2a33d39c6e5a7a`; commit `d273052627e5ec551b8c342874189f9da268ad74`)
@@ -49,6 +50,8 @@
 - Latest handoff R12: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R12.md` (Blob `fa0b2ef1775e023827146a43e3f2431ff39835c0`; commit `08574737737e5b68defb4759a7477e4ff6783525`)
 - Latest R12 final readback/branch-status note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r12-final-readback-and-branch-status.md` (Blob `5a69a28ce0964cceb72a11503fda1b4884a5b1ac`; commit `0c6174290cd47bbf883c0aecb82a78fbcd1b7076`).
 - Download staging area creation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-download-staging-area-created.md` (Blob `c86d8ff5c8f479ffce6fb56c4c08e880f07bee9e`; commit `35c3863a1c133c7310d87ec9e8a75142354ec981`).
+- Brush assets candidate read-only inventory note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-brush-assets-candidate-readonly-inventory.md` (Blob `2dfa74d67febaf8ae95d178b9857765f391d30d3`; commit `38f12d5e757a87bb7544027ff88a76dd130664ca`).
+- Latest handoff R14: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R14.md` (Blob `1ec14161a3c59814d3550f42b07c82376c7dc527`; commit `32cf594c4fd56703fd9a65ff8340ddd05741536a`).
 - Latest handoff R13: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R13.md` (Blob `200cb5206c1ab6e93976e83b1346f92e9b44d18e`; commit `78cd04ce931e3a5e29bac266600d60dc7e0a7127`).
 - Previous R01-R11 handoffs are preserved.
 - Personal Asset Library pilot preparation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-asset-library-pilot-prepared.md` (Blob `d4c2f1df52a327c31cdf161d2c0424ccb794fdc4`; commit `923acb2ed5f039a697de156ecb06dbc0832f68f7`)
@@ -62,7 +65,10 @@
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
 
 ## Next priorities
-1. Select a different bounded folder containing completed materials for read-only inventory; do not use the directory identified by the user as an incomplete download. The new Personal Asset Storage Root is a destination, not evidence that older folders are personally owned.
+1. Ask the user to confirm the acquisition source and permission status for the brush/brushstroke collection just inventoried.
+2. Confirm whether the three .qkdownloading files are still downloading or interrupted; do not move them until their state is clear.
+3. If source and permissions are clear, test a small sample of PSD/ABR files, then index only verified assets.
+4. Continue with one different bounded folder at a time after this candidate's rights question is resolved.
 2. Inspect only direct contents of that candidate folder; do not recursively scan the whole drive.
 3. Build a candidate inventory and classify owner, source, sensitivity, reuse value, provenance and permissions.
 4. Index only materials whose ownership and permitted use are sufficiently clear.
