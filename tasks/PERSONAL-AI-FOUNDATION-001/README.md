@@ -40,8 +40,8 @@
 ## Latest records
 - Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
-- Latest handoff R02: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R02.md` (Blob `fb0c72d3b2971513efec02786400980a82a1333e`; commit `e85b20726f72d5fdf8b9f37738dbbfbfdf89da4b`)
-- Previous handoff R01 is preserved.
+- Latest handoff R03: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R03.md` (Blob `ea9bf1f34753f1a049014a747ae9c9119645a938`; commit `83e078e7c01d55d381d2c0e90806313602eb3cf6`)
+- Previous handoffs R01 and R02 are preserved.
 
 ## Next priorities
 1. Verify local README, architecture file and directory scaffold by read-back.
