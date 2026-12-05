@@ -6,7 +6,7 @@
 - **Task Hub：** yixiaotian-123/CHATGPT-GLOBAL-STANDARDS（PUBLIC，仅治理、登记及非敏感交接）
 - **项目专属仓库：** [yixiaotian-123/jiangcang-heritage-content-system](https://github.com/yixiaotian-123/jiangcang-heritage-content-system)（PRIVATE）
 - **MVP Alpha源码分支：** [feat/jch-mvp-alpha-source-sync-2026-12-02](https://github.com/yixiaotian-123/jiangcang-heritage-content-system/tree/feat/jch-mvp-alpha-source-sync-2026-12-02)（未合并main）
-- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / REGRESSION_43_OF_43_PASS / NAV_INIT_FIX_IMPLEMENTED_LOCAL / HEADLESS_CHROME_UI_E2E_7_OF_7_PASS / ZERO_UNCAUGHT_EXCEPTIONS / REAL_CHROME_NAVIGATION_USER_CONFIRMED_SOURCE_REPORTED / R24_ARCH_REVIEW_READONLY_COMPLETE / R25_ARCH_V1.0-R1_DRAFT_CREATED_READBACK_VERIFIED / R25_MVP_V0.2_DRAFT_CREATED_READBACK_VERIFIED / AT01_16_8_IMPLEMENTED_8_PARTIAL_AS_BUILT / HC_ROLE_INDEX_11_OF_11_CONFIGURED / HC_BOTS_0_SKILLS_0_CAPABILITY_VALIDATION_0 / STAGE2_METHOD_NOT_APPROVED / ARCHITECTURE_NOT_APPROVED_NOT_FROZEN / MVP_NOT_APPROVED_NOT_FROZEN / FIRST_FORMAL_PROJECT_NOT_SELECTED / NO_CODE_CHANGE_R25 / NO_BUSINESS_DATA_CHANGE_R25 / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_REMOTE_DOCS_UPDATED_LOCAL_NOT_SYNCED / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
+- **当前状态：** ACTIVE / FIX01–FIX05_FULL_CHAIN_AUDIT_PASS / REGRESSION_43_OF_43_PASS / NAV_INIT_FIX_IMPLEMENTED_LOCAL / HEADLESS_CHROME_UI_E2E_7_OF_7_PASS / ZERO_UNCAUGHT_EXCEPTIONS / REAL_CHROME_NAVIGATION_USER_CONFIRMED_SOURCE_REPORTED / R24_ARCH_REVIEW_READONLY_COMPLETE / R25_ARCH_V1.0-R1_DRAFT_CREATED_READBACK_VERIFIED / R25_MVP_V0.2_DRAFT_CREATED_READBACK_VERIFIED / R26_STAGE2_REVIEW_PARTIAL / R1.1.2_UNREGISTERED_UNAPPROVED_CANDIDATE / HC00_B2_B3_FULL_TEXT_BLOCKED / OLD_STAGE3_R1_AND_STAGE4_V1_UNAPPROVED_HISTORICAL / AT01_16_8_IMPLEMENTED_8_PARTIAL_AS_BUILT / HC_ROLE_INDEX_11_OF_11_CONFIGURED / HC_BOTS_0_SKILLS_0_CAPABILITY_VALIDATION_0 / STAGE2_METHOD_NOT_APPROVED / ARCHITECTURE_NOT_APPROVED_NOT_FROZEN / MVP_NOT_APPROVED_NOT_FROZEN / FIRST_FORMAL_PROJECT_NOT_SELECTED / NO_CODE_CHANGE_R26 / NO_BUSINESS_DATA_CHANGE_R26 / LOCAL_SOURCE_UNCOMMITTED_9_FILES_PROTECTED / PRIVATE_REMOTE_DOCS_UPDATED_LOCAL_NOT_SYNCED / HTTPS_TRUST_BOUNDARY_PENDING / REMOTE_PRODUCTION_DB_UNKNOWN / NO_PRODUCTION_DEPLOYMENT / AI_NOT_CONNECTED / NO_CASE_PRODUCTION
 - **最后核验：** 2026-12-05
 
 ## 最终目标
@@ -30,8 +30,8 @@
 ## 当前阶段
 
 - **阶段一：** V1.1研究报告已获“有条件通过”（SOURCE_REPORTED）；原片直看及部分一手资料缺口仍保留。
-- **阶段二：** V1.0-R1.1.1为当前工作基线，NOT_APPROVED / NOT_FROZEN；PROPOSED/UNVERIFIED事项不自动升级为正式制度。
-- **阶段三：** R24只读架构评审完成，整体方向成立但未批准/未冻结。R25已在PRIVATE建设分支创建并回读验证《总体架构与人机协作蓝图 V1.0-R1-DRAFT》和《MVP范围与验收标准 V0.2-DRAFT》；原V1.0/V0.1保留。新稿补齐AS-BUILT/TO-BE/NOT-IN-SCOPE、11个HC岗位责任、G1–G4与四个用户审批节点分离、AT-01至AT-16可执行验收及受控AI辅助增量。两份文件均NOT_APPROVED / NOT_FROZEN；阶段二方法论仍NOT_APPROVED / NOT_FROZEN。HC-TEAM-BUILD-026/027索引确认11/11岗位配置有归档，HC-00为已批准非冻结版、其余10岗有批准/冻结记录；Bot/Skill/能力验证均为0。
+- **阶段二：** V1.0-R1.1.1仍为PRIVATE索引登记的当前工作基线，NOT_APPROVED / NOT_FROZEN。R26在个人Library发现V1.0-R1.1.2（2026-12-01）未登记候选稿，自身NOT_APPROVED / NOT_FROZEN，无实际用户批准证据，不替换R1.1.1。R1.1.2的真人签发、故事真实性边界、对白/行为、两阶段选题、视觉双维度和独立发布授权值得评审；HC-00/B2/B3正式原件当前全文读取受阻。
+- **阶段三：** R25已在PRIVATE建设分支创建并回读验证总体架构V1.0-R1-DRAFT与MVP V0.2-DRAFT；两份均NOT_APPROVED / NOT_FROZEN，用户只同意形成草案。R26发现旧阶段三V1.0-R1与阶段四软件/数据/原型V1.0两份Library历史文件，均NOT_APPROVED / NOT_FROZEN；阶段四文件关于前置审批的说法没有实际用户批准证据，不作为当前基线。R25架构/MVP待方法论与HC原件核验后再最小对齐。
 - **MVP Alpha 0.1：** Fix-01至Fix-04沿用此前验收状态；Fix-05全链路独立审计43/43通过。R19正式活动SQLite V2→V3迁移及数据保护记录保留；R21真实管理员登录与隔离SQLite API集成测试101/101 PASS、8项负向检查正确拒绝。R22修复refreshProjectAccess缺失导致的showApp初始化中断；语法检查、完整npm test 43/43、隔离Chrome导航E2E 7/7均通过。R23用户确认正式Chrome左侧「选题与研究」可以切换（SOURCE_REPORTED / USER_CONFIRMED）。R24只读评审当前Alpha：AT-01至AT-16中8项IMPLEMENTED、8项PARTIAL；Brief、段落编辑、生成执行、专业验收、审计UI及AI/存储等仍有差距。43/43工程回归不等于16项MVP验收全部通过。当前正式数据库无项目/内容业务记录，页面空状态为实际情况。
 - **真实案例生产：** NOT_STARTED。
 
@@ -140,6 +140,8 @@
 - **R24交接快照：** snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R24.md
 - **R25阶段三修订草案交付记录：** notes/2026-12-05-stage3-architecture-and-mvp-drafts-r25.md
 - **R25交接快照：** snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R25.md
+- **R26阶段二方法论与HC原件审计：** notes/2026-12-05-stage2-methodology-version-and-hc-source-audit-r26.md
+- **R26交接快照：** snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R26.md
 
 
 - 根因：`refreshProjects()`调用未定义的`refreshProjectAccess()`；异常发生在`bindShell()`之前，导致导航监听器没有绑定；`init()`将`showApp()`初始化异常误处理为重新显示登录页。
@@ -151,15 +153,15 @@
 - **R22交接快照：** `snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R22.md`
 
 ## 下一步优先级
-1. 用户评审《总体架构与人机协作蓝图 V1.0-R1-DRAFT》和《MVP范围与验收标准 V0.2-DRAFT》；未获批准前保持DRAFT。
-2. 完成阶段二方法论V1.0-R1.1.1正式评审，决定A/B/C/D标记、视觉分类矩阵等PROPOSED项。
-3. 读取HC-00、HC-B2、HC-B3必要正式岗位原件；不得用索引摘要或待审查草案替代正式正文。
-4. 在独立测试数据库使用显式标记为虚构的复杂Demo数据执行AT-01至AT-16。
-5. 核心人工闭环和至少一个受控AI辅助流程均通过后，提交完整MVP验收报告。
-6. 用户批准后再选择首个真实文化/非遗题材；此前不创建正式业务项目。
-7. 保护9个本地未提交源码文件；远程文档与Mac工作树同步须单独计划，禁止直接pull/rebase或清理工作区。
-8. HTTPS可信代理、远程生产数据库、备份恢复和生产安全另行验收；源码提交/推送、合并、部署及Project Sources更新分别授权。
+1. 用户提供 HC-00、HC-B2、HC-B3 三份正式批准/冻结 PDF；优先直接上传当前对话，不能用索引、交付总表或待审查草案替代。
+2. 逐字读取三份正式原件，补齐11个HC岗位的来源等级与岗位责任映射。
+3. 完成V1.0-R1.1.1与未登记候选V1.0-R1.1.2的差异评审并给出专业推荐；由用户决定方法论基线，不自动采纳R1.1.2。
+4. 用户评审R25架构V1.0-R1-DRAFT与MVP V0.2-DRAFT；方法论与架构获用户批准后，再做最小必要修订。
+5. 用户批准架构/MVP后，在隔离Demo数据库执行AT-01至AT-16。
+6. 核心人工闭环与至少一个受控AI辅助流程均通过后，提交完整MVP验收报告。
+7. 用户批准后再选择首个真实文化/非遗题材；此前不创建正式业务项目。
+8. 保护9个本地未提交源码文件；远程文档与Mac工作树同步须单独计划，禁止直接pull/rebase或清理工作区。
 
 ## 新对话接管指令
 
-继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取R25交接快照、R25阶段记录、PRIVATE架构V1.0-R1-DRAFT、MVP V0.2-DRAFT、Task README、阶段二方法论和R24审查记录，再核对Mac现场。两份修订草案已创建并回读验证，但均未批准/冻结。阶段二方法论仍未批准；HC-00/B2/B3必要正式原件仍待读取。下一步先由用户评审草案，再完成阶段二和HC原件核验，之后在独立Demo数据库执行AT-01至AT-16。9个本地未提交源码文件继续保护；PRIVATE远程文档已更新，Mac工作树未同步，禁止直接pull/rebase、reset/clean/stash/commit/push/merge/deploy。
+继续Task ID JCH-CULTURE-CONTENT-SYSTEM-001。先读取R26交接快照与阶段记录，再读取R25架构/MVP草案、R1.1.1和R1.1.2方法论候选、HC-TEAM-BUILD-026/027索引。优先取得并直接读取HC-00、HC-B2、HC-B3正式PDF；当前Cursor Canvas登录墙和Remote /workspace允许目录限制导致正文BLOCKED，最小动作是用户上传三份正式PDF。R1.1.2未登记且未批准，不替换R1.1.1。旧阶段三R1和阶段四V1.0均未批准，不作为当前基线。用户批准R25架构/MVP前，不进入Demo验收或阶段四；9个本地未提交源码文件继续保护。
