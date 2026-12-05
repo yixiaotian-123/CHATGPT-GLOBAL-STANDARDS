@@ -104,7 +104,7 @@
 - 完整增量记录：[M5语言工艺知识库审查与增量升级](notes/2026-12-05_04_m5_language_craft_knowledge_audit_and_upgrade.md)。
 - Library与PRIVATE仓库写入/回读已验证（11/11 EXACT）；Project Sources未部署，Project Instructions未回读，方法未冻结、未跨嘉宾验证。
 
-- 最新完整交付包：Library目录 /匠心Talk｜AI内容生产系统·挑战者版/JT-SYSTEM-CHALLENGER-001/ 中的 JT-SYSTEM-CHALLENGER-001_M5语言工艺升级文档包_V0.2-R3_回读验收候选.zip；最新Sources索引候选V0.1-R5-R3。R3已修复R2包版本元数据与引用错误；Library/PRIVATE仓库12/12 EXACT，ZIP字节回读VERIFIED。Project Sources仍NOT_DEPLOYED，Project Instructions未保存，方法仍NOT_FROZEN。
+- 最新完整交付包：Library目录 /匠心Talk｜AI内容生产系统·挑战者版/JT-SYSTEM-CHALLENGER-001/ 中的 JT-SYSTEM-CHALLENGER-001_M5语言工艺升级文档包_V0.2-R4_回读验收候选.zip；最新Sources索引候选V0.1-R5-R4。R3修复了R2包版本元数据与引用错误；R4补齐模拟朗读与嘉宾本人认领的执行门禁。Library/PRIVATE仓库12/12 EXACT，ZIP字节回读VERIFIED。Project Sources仍NOT_DEPLOYED，Project Instructions未保存，方法仍NOT_FROZEN。
 
 
 ## 10. M5语言工艺文档包R3部署前复审与版本修正（2026-12-05）
@@ -114,3 +114,12 @@
 - Library/PRIVATE仓库12/12 EXACT；ZIP字节回读一致，SHA-256 `a1aa3d88c7f31c7f5682834a600f5a8ee0d64dee67b606ebf9e4174b305ced6e`。
 - Project Sources仍NOT_DEPLOYED；Project Instructions保存回读UNVERIFIED；跨嘉宾和真实成片验证NOT_TESTED；方法PROPOSED / NOT_FROZEN。
 - PRIVATE最新交接快照：`HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-05_M5_LANGUAGE_CRAFT_UPGRADE_R02.md`。
+
+
+## 11. M5语言工艺文档包R4模拟朗读门禁修正（2026-12-05）
+
+- [R4模拟朗读门禁修正记录](notes/2026-12-05_06_m5_language_craft_package_r4_simulated_read_gate.md)：R3最后复核发现方法6.2正文未真正落实模拟朗读与嘉宾本人认领的区分，R4方法V0.1-R2及依赖文件已修正。
+- 模拟朗读必须记录read_aloud_mode=SIMULATED，guest_voice_ownership=PENDING；只有嘉宾本人实际朗读或明确审阅确认关键表达后，才可更新本人认领。
+- R4文档包Library/PRIVATE仓库12/12 EXACT；ZIP字节回读一致，74,102 bytes，SHA-256 `767b0c0e8e3e01cea0c79e6ebab516f431dbe61850d945dc9bb0544ebf5bd8e2`。
+- Project Sources仍NOT_DEPLOYED；Project Instructions保存回读UNVERIFIED；跨嘉宾/真实成片验证NOT_TESTED；方法PROPOSED / NOT_FROZEN。
+- PRIVATE最新交接快照：`HANDOFF_JT-SYSTEM-CHALLENGER-001_2026-12-05_M5_LANGUAGE_CRAFT_UPGRADE_R03.md`。
