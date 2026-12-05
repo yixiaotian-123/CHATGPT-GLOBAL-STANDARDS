@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / TASK_HUB_READBACK_VERIFIED / FEATURE_BRANCH_DIVERGED_FROM_MAIN / NOT_MERGED_TO_MAIN / DRAFT / NOT_DEPLOYED`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / TASK_HUB_READBACK_VERIFIED / USER_APPROVED_PERSONAL_CONTEXT_V0.2-R1 / SOURCE_BODY_UNAVAILABLE / CANONICAL_SAVE_BLOCKED / FEATURE_BRANCH_DIVERGED_FROM_MAIN / NOT_MERGED_TO_MAIN / NOT_DEPLOYED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -34,10 +34,12 @@
 - No duplicate Task ID or existing Personal Context/Asset Library Task found in the canonical registry.
 - Task-specific feature branch created from current main.
 - Local directory scaffold and architecture V0.1 created; local read-back is the next verification gate.
-- Personal Context V0.2-R1 remains a draft and is not yet written as a canonical personal file.
+- Personal Context V0.2-R1 has been explicitly approved by the user, but its exact full body could not be recovered; canonical private save is BLOCKED. No substitute was reconstructed.
 - Asset index, Skill registry implementation, Agent adapters and real-task validation are not built.
 
 ## Latest records
+- Personal Context V0.2-R1 approval/source recovery blocker: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r1-approval-source-recovery-blocker.md` (Blob `257800921d2f676964ae4e3016a9f37b291b7228`)
+- Latest handoff R04: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R04.md` (Blob `99612693c048535fc1de004d030c498096e1c248`; commit `5c02a017c2ad7ad6cce470c7c089659c323bb1c8`)
 - Feature branch/main divergence check: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-feature-branch-main-divergence-check.md` (Blob `513de46155b7084fe0ffeaa61dac4d9dd107d97e`)
 - Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
