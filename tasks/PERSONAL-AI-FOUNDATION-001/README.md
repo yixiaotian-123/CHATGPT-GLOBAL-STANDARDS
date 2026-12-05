@@ -45,7 +45,7 @@
 - Personal Context V0.2-R3 candidate status metadata note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r3-candidate-created.md` (Blob `30cd6b1e925879f70620908bc4e3bf4a8d6b06a3`; commit `39a1fd6ab86c3dac2327aef680b87add776bd737`)
 - Latest handoff R09: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R09.md` (Blob `4d31d8a5b2c0534ae561413fbaa363361a3e5932`; commit `808ba6ebeb15304fd0c26bf45ce6d514a17b52d5`)
 - Previous R01-R08 handoffs are preserved.
-- Latest branch comparison: 35 ahead / 19 behind main; DIVERGED; main HEAD `8c1f3e8aba1c2ec798024ddb1d1dadae1dd15b15`; not merged.
+- Branch status: DIVERGED from main; no merge/rebase performed. Exact comparison evidence is recorded in the latest Task-scoped branch-check note; do not infer that this feature branch is synchronized with main.
 - Feature branch/main divergence check: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-feature-branch-main-divergence-check.md` (Blob `513de46155b7084fe0ffeaa61dac4d9dd107d97e`)
 - Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
