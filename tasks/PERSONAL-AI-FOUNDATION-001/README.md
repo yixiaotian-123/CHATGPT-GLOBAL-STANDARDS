@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / LOCAL_READBACK_VERIFIED / NOT_DEPLOYED / ASSET_INDEX_NOT_STARTED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / LOCAL_SCAFFOLD_VERIFIED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / LOCAL_READBACK_VERIFIED / ASSET_INDEX_PILOT_PREPARED / SOURCE_PATH_PENDING / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -37,15 +37,16 @@
 - User-supplied Personal Context V0.2-R2 was saved to the private local source path and read back in full (419 lines); it is preserved as a historical DRAFT candidate.
 - The user approved the complete V0.2-R3 candidate. The 437-line R3 file was promoted to the canonical local filename, marked APPROVED / FROZEN, and read back successfully. R2 remains preserved unchanged under a versioned historical filename.
 - The earlier V0.2 user-provided draft remains preserved as a separate local historical file. The full R2 body is not published to this PUBLIC Task Hub.
-- Asset index, Skill registry implementation, Agent adapters and real-task validation are not built.
+- Personal Asset Library pilot scaffold (README and header-only CSV) is prepared locally and read back. No source folder has been designated; no asset was scanned or indexed. Skill registry implementation, Agent adapters and real-task validation are not built.
 
 ## Latest records
 - Personal Context V0.2-R2 private save/read-back note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r2-local-save-and-readback.md` (Blob `838fd31bc65e38290099cef7bc2a33d39c6e5a7a`; commit `d273052627e5ec551b8c342874189f9da268ad74`)
 - Personal Context V0.2-R2 content-audit metadata note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r2-content-audit.md` (Blob `dc1d5f93e7211a70a18878bcb66aee8f69870b8b`; commit `b265cf27f6867c36c6abca46a60a22fe1ea1485f`)
 - Personal Context V0.2-R3 candidate status metadata note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r3-candidate-created.md` (Blob `30cd6b1e925879f70620908bc4e3bf4a8d6b06a3`; commit `39a1fd6ab86c3dac2327aef680b87add776bd737`)
 - Personal Context V0.2-R3 approved/frozen metadata note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r3-approved-frozen.md` (Blob `58eb63dcd308db12f885621569d63fb6b3c93cc9`; commit `4187f924de75bd4778d4c1be260077017e3de453`)
-- Latest handoff R10: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R10.md` (Blob `ac6da4858203a170d104a0809e6165a7f163609d`; commit `237274ad3baf7c4dde6c8a0da735422a2ea5ba40`)
-- Previous R01-R09 handoffs are preserved.
+- Latest handoff R11: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R11.md` (Blob `dd107ce96dac92451f3975eff98387887b5b60bb`; commit `9faee25e8eb6b2c788492974fcf7b183030593d5`)
+- Personal Asset Library pilot preparation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-asset-library-pilot-prepared.md` (Blob `d4c2f1df52a327c31cdf161d2c0424ccb794fdc4`; commit `923acb2ed5f039a697de156ecb06dbc0832f68f7`)
+- Previous R01-R10 handoffs are preserved.
 - Latest R10 final readback/branch-status note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r10-final-readback-and-branch-status.md` (Blob `ea5c2737a4c322b2f2b59e92f597c8b0305af0d4`; commit `b32f4296bfa3fcbf3284e63c383417c64ab760db`).
 - Latest final Task index/branch verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r10-final-task-index-and-branch-check.md` (Blob `829137be6a92d85fefc4aa21535784b69a0eebae`; commit `1c5a428e261d02288e2f4f46433e549af035ef99`).
 - Branch status: DIVERGED from main; no merge/rebase performed. Exact comparison evidence is recorded in the latest Task-scoped branch-check note; do not infer that this feature branch is synchronized with main.
@@ -54,8 +55,8 @@
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
 
 ## Next priorities
-1. Begin a small, non-sensitive Personal Asset Library indexing pilot.
-2. Inspect candidate asset sources and classify by owner, sensitivity, reuse value, permissions and provenance.
-3. Create metadata/index entries only; do not move, copy, rename, alter or upload original assets.
-4. Avoid broad asset crawling; select one small sample with clear permissions and practical retrieval value.
+1. Obtain one user-designated personal-owned or explicitly authorized source directory; do not guess or scan other directories.
+2. Inspect only that bounded directory in read-only mode and screen a small sample for ownership, sensitivity, provenance and permitted use.
+3. Add metadata only for approved assets; preserve all original files in place and verify the CSV readback.
+4. Run a practical retrieval test on the indexed sample.
 5. Later register specialist Skills by reference and validate ChatGPT/Codex access separately.
