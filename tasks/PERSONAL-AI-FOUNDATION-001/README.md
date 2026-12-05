@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / LOCAL_READBACK_VERIFIED / EXISTING_MATERIALS_NOT_REVIEWED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / DOWNLOAD_STAGING_AREA_CREATED / LOCAL_READBACK_VERIFIED / EXISTING_MATERIALS_NOT_REVIEWED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -38,6 +38,7 @@
 - The user approved the complete V0.2-R3 candidate. The 437-line R3 file was promoted to the canonical local filename, marked APPROVED / FROZEN, and read back successfully. R2 remains preserved unchanged under a versioned historical filename.
 - The earlier V0.2 user-provided draft remains preserved as a separate local historical file. The full R2 body is not published to this PUBLIC Task Hub.
 - Personal Asset Library physical storage root 个人创作素材总库 was created locally with a categorized folder structure and README instructions; directory tree and README files were read back. The Personal Asset Library README and Task root README were updated. Existing scattered materials have not been reviewed or moved. The metadata CSV remains header-only; zero assets indexed. Skill registry implementation, Agent adapters and real-task validation are not built.
+- User clarified that the previously mentioned candidate folder 1-1自用笔画整理 is an incomplete download, not a completed asset collection. It was not inspected or touched. A separate 09_下载暂存区 was created with 01_下载中, 02_下载中断待续传 and 03_下载完成待整理; its README and the storage/asset-library documentation were read back. No download was indexed or moved.
 
 ## Latest records
 - Personal Context V0.2-R2 private save/read-back note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r2-local-save-and-readback.md` (Blob `838fd31bc65e38290099cef7bc2a33d39c6e5a7a`; commit `d273052627e5ec551b8c342874189f9da268ad74`)
@@ -47,6 +48,8 @@
 - Personal Asset Storage Root creation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-asset-storage-root-created.md` (Blob `bd9ceae800a5ddcca22eee7af402f83053b01ac9`; commit `0b970a60e60f03ca7924b612274aa21580e5a4b3`)
 - Latest handoff R12: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R12.md` (Blob `fa0b2ef1775e023827146a43e3f2431ff39835c0`; commit `08574737737e5b68defb4759a7477e4ff6783525`)
 - Latest R12 final readback/branch-status note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r12-final-readback-and-branch-status.md` (Blob `5a69a28ce0964cceb72a11503fda1b4884a5b1ac`; commit `0c6174290cd47bbf883c0aecb82a78fbcd1b7076`).
+- Download staging area creation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-download-staging-area-created.md` (Blob `c86d8ff5c8f479ffce6fb56c4c08e880f07bee9e`; commit `35c3863a1c133c7310d87ec9e8a75142354ec981`).
+- Latest handoff R13: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R13.md` (Blob `200cb5206c1ab6e93976e83b1346f92e9b44d18e`; commit `78cd04ce931e3a5e29bac266600d60dc7e0a7127`).
 - Previous R01-R11 handoffs are preserved.
 - Personal Asset Library pilot preparation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-asset-library-pilot-prepared.md` (Blob `d4c2f1df52a327c31cdf161d2c0424ccb794fdc4`; commit `923acb2ed5f039a697de156ecb06dbc0832f68f7`)
 - Previous R01-R10 handoffs are preserved.
@@ -59,7 +62,7 @@
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
 
 ## Next priorities
-1. Select one bounded candidate folder from the user's existing scattered materials for read-only inventory; the new Personal Asset Storage Root is a destination, not evidence that older folders are personally owned.
+1. Select a different bounded folder containing completed materials for read-only inventory; do not use the directory identified by the user as an incomplete download. The new Personal Asset Storage Root is a destination, not evidence that older folders are personally owned.
 2. Inspect only direct contents of that candidate folder; do not recursively scan the whole drive.
 3. Build a candidate inventory and classify owner, source, sensitivity, reuse value, provenance and permissions.
 4. Index only materials whose ownership and permitted use are sufficiently clear.
