@@ -1,0 +1,130 @@
+# HANDOFF｜PERSONAL-AI-FOUNDATION-001｜R19｜2026-12-05
+
+## 1. Task identity
+- Task ID: PERSONAL-AI-FOUNDATION-001
+- ChatGPT Project: 全领域专家
+- Task name: 个人AI上下文与创作资产基础系统
+- Originating chat title: NOT PROVIDED
+- Current stage: PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN; PERSONAL_ASSET_STORAGE_ROOT_CREATED; DOWNLOAD_STAGING_AREA_CREATED; PRIMARY_MEDIA_ROOT_FIRST_PASS_SCANNED; CANDIDATE_DIRECTORY_CATALOG_CREATED; ALPHA_PRORES_FIRST_BATCH_TECHNICALLY_VERIFIED; INK_TRANSITIONS_SECOND_BATCH_TECHNICALLY_VERIFIED; GLOW_TRANSITIONS_THIRD_BATCH_TECHNICALLY_VERIFIED; 142_CANDIDATE_ASSETS_PREVIEWED
+- Status: PERSONAL_CONTEXT_FROZEN / ALPHA_PRORES_BATCH_51_PREVIEWED / INK_BATCH_76_PREVIEWED / GLOW_BATCH_15_FULL_ALPHA_SCANNED / SOURCE_AND_RIGHTS_PENDING / BRUSH_BATCH_PAUSED / NO_ASSETS_INDEXED / NO_MIGRATION / NOT_DEPLOYED
+- Last verified: 2026-12-05
+- Task Hub: yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
+- Branch: feat/personal-ai-foundation-001-2026-12-05
+- Branch remains DIVERGED from main. No merge, rebase, force-push or history rewrite performed. Recheck exact ahead/behind before any branch integration.
+
+## 2. Goal and architecture
+Build a local-first, user-controlled personal AI foundation:
+1. Personal Context Library.
+2. Personal Asset Library physical storage plus metadata index and retrieval.
+3. Specialist Skill registry/routing; Skill bodies remain owned by their specialist Tasks.
+4. Separate Agent access adapters and permissions.
+5. Real-task testing to validate retrieval and output improvement.
+
+The current active workstream is the Personal Asset Library. Preserve original locations and build a searchable metadata layer first. Do not bulk-copy the media drive. Work one bounded category at a time.
+
+Keep GPT-CODEX-WORKBENCH-001 and specialist Tasks independent; integrate only through explicit interfaces. Do not merge client, brand, employer, project or specialist Task source materials into the generic personal asset pool without scope-specific authorization.
+
+## 3. Personal Context V0.2-R3
+- VERIFIED: user explicitly approved the complete V0.2-R3 candidate.
+- VERIFIED: formal local file is 01_个人上下文库/个人上下文库.md (V0.2-R3; 437 lines; APPROVED / FROZEN).
+- VERIFIED: V0.2-R2 is preserved unchanged as a historical candidate.
+- VERIFIED: original user-provided historical draft remains preserved.
+- NOT DEPLOYED: Local Agent and ChatGPT Project Sources.
+- NOT TESTED: Codex/other Agent access.
+
+## 4. Personal Asset Library structure and first-pass inventory
+- VERIFIED: local physical storage root 个人创作素材总库 exists with categorized folders and README.
+- VERIFIED: separate 09_下载暂存区 exists with 01_下载中, 02_下载中断待续传 and 03_下载完成待整理.
+- VERIFIED: directory-level candidate catalog exists locally with 28 candidate rows.
+- VERIFIED: detailed local first-pass inventory report exists.
+- VERIFIED: formal per-asset metadata CSV remains header-only; zero individual assets indexed.
+- NOT DONE: no original assets moved, copied, renamed, modified or deleted.
+- NOT DEPLOYED: no Local Agent, Codex or ChatGPT Project Sources connection has been tested.
+
+## 5. First Alpha/ProRes batch
+- Scope: VFX-001 four alpha cloud-swoop MOVs; VFX-002 two alpha cloud-float MOVs; VFX-004 forty-five FootageCrate dust/debris ProRes MOVs; 51 files total.
+- VERIFIED: 51/51 ffprobe reads succeeded; all 51 preview thumbnails generated; HTML browser page, technical CSV and contact sheets created locally.
+- VFX-001: CFHD 1920×1080, 30000/1001 fps, gbrap12le.
+- VFX-002: ProRes 4444 1920×1080, 30000/1001 fps, yuva444p12le.
+- VFX-004: ProRes 4444 3840×2160, 30 fps, 10 seconds, yuva444p12le.
+- 51/51 sampled alpha planes were non-constant at tested frames. This is not a full-frame alpha-edge quality review.
+- User-reported usability is SOURCE_REPORTED; Baotu purchase/license scope and FootageCrate account/project scope remain unverified.
+- These 51 candidates are not in the formal asset index.
+- Task note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-alpha-prores-candidate-technical-preview.md (Blob 43b6f224ffcafe2ae77a4a73c8c209a543d31789).
+
+## 6. Second ink-transition/liquid-ink batch
+- Scope: VFX-005 36 MOVs in 36组4K水墨晕染转场视频素材; VFX-006 40 MP4s in the actual directory 40个水墨溶解4K视频素材 Liquid Ink Kit 25641712.
+- VERIFIED: 76/76 ffprobe reads succeeded and 76/76 three-point preview strips were generated at approximately 15%, 50% and 85% of each clip.
+- VFX-005: H.264 4096×2160, 60000/1001 fps, yuv420p, no Alpha; duration 2.002–3.003 seconds.
+- VFX-006: H.264 3840×2160, 25 fps, yuv420p, no Alpha; duration 13.20–33.64 seconds; 20 Background + 20 Drop.
+- Visual spot-check across multiple IDs:
+  - VFX-005 shows black-and-white ink diffusion/edge wipes; candidate for luminance-matte transitions, not transparent Alpha overlay.
+  - VFX-006 shows green-tinted liquid ink backgrounds/drops; full-frame dynamic footage, not transparent Alpha overlay. Keying/matte extraction not tested.
+- A local HTML browser preview, file-level technical CSV, 36-item contact sheet, 40-item contact sheet and 76 preview strips were generated.
+- The actual VFX-006 folder suffix is 25641712. The earlier catalog entry 25694909 was incorrect and has been corrected. The separate encrypted 60-dark-fluid archive uses 25694909 and must not be confused with VFX-006.
+- The VFX-005 folder contains a Baotu copyright agreement stating rights remain with Baotu, template content should be modified before use, and included photography is restricted to contracted Baotu designers. This does not prove the user's purchase or specific project scope.
+- The VFX-006 direct folder listing contains no separate license document. Source/purchase evidence remains unverified.
+- Both groups remain PREVIEWED / RIGHTS_PENDING.
+- Formal asset index remains header-only; no assets have been added.
+- Local detailed note: 05_来源与版本记录/2026-12-05_水墨转场与水墨动画第二批技术核验记录.md.
+- Public Task Hub note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-ink-transitions-second-batch-technical-preview.md (Blob f79bc1c53efd1a61d5fa775523ff37a872287aed; commit af40de9cd08399ebfa0e09db14dd81f0fd64ca4f).
+
+## 7. Third glow-transition batch — VFX-007
+- Scope: 15 MOVs, Transition 01.mov through Transition 15.mov, from the source folder 15个1080P红蓝炫光转场素材.
+- VERIFIED: 15/15 ffprobe reads succeeded; 15/15 are PNG codec, 1920×1080, RGBA, 29.97 fps, 30 frames, approximately 1.001001 seconds.
+- VERIFIED: all 450/450 frames were decoded and Alpha-extracted for full-frame statistics.
+- Full-frame Alpha results: 419/450 frames have non-constant Alpha; 15 frames are fully transparent; 16 frames are fully opaque. All 15 files contain actual non-opaque Alpha values. Five files have non-constant Alpha in every frame.
+- VERIFIED: 15 checkerboard composite preview JPGs, 15 Alpha grayscale PNGs, a checkerboard contact sheet, an Alpha contact sheet, a browser preview and a 15-row file-level technical CSV were generated.
+- Visual contact sheet shows warm gold, orange, red, blue/cyan and purple flares/light streaks. The set is broader than only red-blue hues.
+- Use judgment: suitable candidates for short light-flare/lens-glow overlays in workflows supporting transparent video. No Premiere/After Effects import/composite test has been run. RGB edge quality and every-frame visual appearance have not been manually reviewed.
+- Source folder direct listing showed no independent purchase/license document. Source and permitted-use scope remain PENDING_VERIFICATION / RIGHTS_PENDING.
+- The formal asset index remains header-only; no assets have been added.
+- Original 15 MOVs, descriptive MP4 and macOS sidecars were not moved, copied, renamed, modified or deleted.
+- Local detailed note: 05_来源与版本记录/2026-12-05_红蓝炫光转场第三批技术核验记录.md.
+- Public Task Hub note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-glow-transitions-vfx007-full-alpha-review.md (Blob 6da8824ac2a98247ee3e7bbc99c2b1b589a8c72a; commit 92411c0e75750e076ffc07cdcbe6482d43859037).
+
+## 8. Brush/brushstroke candidate batch — paused
+- User confirmed that the brush/brushstroke batch previously observed has not finished downloading and explicitly instructed that it not be processed yet.
+- Do not inspect, open, test, copy, move, rename, edit, delete or index this batch.
+- Leave the original folder and files unchanged.
+- Re-inventory only after the user confirms downloading is complete.
+- Public pause note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-brush-assets-download-incomplete-pause.md (Blob b2e13196ebe08f581b3eaf052f2863a9ecc041a0).
+
+## 9. Local records
+- Personal Context: 01_个人上下文库/个人上下文库.md (V0.2-R3; APPROVED / FROZEN).
+- Personal Asset Library README: 02_个人素材资产库/README.md.
+- Formal asset index: 02_个人素材资产库/资产索引.csv (header only).
+- Directory-level candidate catalog: 02_个人素材资产库/候选素材目录清单.csv (28 candidate rows; VFX-005, VFX-006 and VFX-007 updated).
+- Alpha/ProRes preview directory: 02_个人素材资产库/候选预览/2026-12-05_Alpha与ProRes特效首批/.
+- Ink preview directory: 02_个人素材资产库/候选预览/2026-12-05_水墨转场与水墨动画第二批/.
+- Glow preview directory: 02_个人素材资产库/候选预览/2026-12-05_红蓝炫光转场第三批/ (15 composite previews, 15 Alpha mattes, 2 contact sheets, HTML, CSV).
+- First-pass inventory report: 05_来源与版本记录/2026-12-05_个人素材资产库首轮素材盘点报告.md.
+- Ink technical review report: 05_来源与版本记录/2026-12-05_水墨转场与水墨动画第二批技术核验记录.md.
+- Glow technical review report: 05_来源与版本记录/2026-12-05_红蓝炫光转场第三批技术核验记录.md.
+- Local Task root README: README.md.
+- No private absolute local paths, raw source assets or detailed personal-context body are published to the PUBLIC Task Hub.
+
+## 10. Outstanding work and next phase
+1. Next technical batch: VFX-003 fire-effect MP4s (approximately 101 files); assess backgrounds, blend/keying behavior and representative previews.
+2. Then review AE/MOGRT templates only after checking archive contents and purchase/license evidence. Do not install plugins or execute project files.
+3. Verify Baotu purchase/license records and FootageCrate account/project scope. User-reported usability is not independent proof of commercial or cross-project permission.
+4. Keep the formal asset index empty until each individual asset passes source, ownership, sensitivity and permitted-use checks.
+5. Keep LookAE learning-only resources blocked for commercial work unless separate original licenses are produced.
+6. Review static character references separately from animated video clips.
+7. Keep music, third-party voice samples, reference videos, company/client/project assets and separate Task assets segregated.
+8. Leave incomplete downloads and encrypted archives untouched.
+9. Later register specialist Skills by reference and validate ChatGPT/Codex access separately.
+
+## 11. Protection requirements
+- Keep Personal Context V0.2-R3 read-only and frozen; later changes require V0.2-R4 or later.
+- Preserve all historical context drafts and previous handoffs.
+- Preserve original media files and their paths; no bulk migration or cleanup.
+- Do not touch incomplete downloads or encrypted archives.
+- Do not use LookAE learning-only assets in commercial work without separate original licenses.
+- Do not upload Personal Context body, detailed personal facts, private local paths or sensitive asset details to the PUBLIC Task Hub.
+- Employer, client, brand and project-specific assets remain excluded by default unless explicit permission covers the specific cross-Task use.
+- Do not merge/rebase/force-push the diverged Task branch without separate review.
+- Do not claim Local Agent, Codex, other Agent or ChatGPT Project Sources deployment.
+
+## 12. New-chat takeover instructions
+Continue PERSONAL-AI-FOUNDATION-001 in ChatGPT Project 全领域专家. Read current main governance and current PROJECT_REGISTRY, then this Task README, latest notes and R19 handoff from the Task branch. Verify Blob SHAs and branch divergence. Read the private local Task README, frozen Personal Context V0.2-R3, Personal Asset Library README/CSV, candidate catalog, first-pass report, Alpha/ProRes preview directory, ink preview directory and glow preview directory. Treat V0.2-R3 as approved/frozen. The Personal Asset Library is in a bounded technical-preview phase: 51 Alpha/ProRes, 76 ink and 15 glow candidates have previews; VFX-007's 450 Alpha frames were scanned; formal asset index remains empty; rights remain pending. Brush/brushstroke incomplete downloads remain untouched. The next batch is VFX-003 fire effects. Preserve original assets, private paths and all Task boundaries.
