@@ -1,5 +1,5 @@
 # 项目与任务注册表
-**版本：** 1.4.64
+**版本：** 1.4.65
 **更新日期：** 2026-12-05
 
 本文件只登记已知且有证据的项目。未确认的仓库、Task ID、目录不作推断。
@@ -111,3 +111,14 @@
 - GitHub代码搜索索引未就绪（`is_code_search_indexed=false`）；Mac本地镜像本轮未能读取。
 - 结果仅为开发集BM25基线，不是盲测、持久运行时或L6；不据此建设向量数据库。
 - 详细记录：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md`；阶段记录：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md`。
+
+
+### GLOBAL-HANDOFF-OPS-001 — 2026-12-05（Stage56｜权威性约束混合检索原型）
+
+- 目标专业Task：`COMMERCIAL-FILM-CONTENT-001`。
+- 17份来源文档、118,773字符、17/17 Blob SHA核验通过；D002内容登记指针过期，已按当前main PROJECT_REGISTRY V1.4.64处理并保留差异记录。
+- BM25同语料开发集：Recall@5 91.0%、Precision@5 51.7%、Precision@3 69.4%、MRR 95.8%。
+- 混合检索开发集：Recall@5 100%、Precision@5 58.3%、Precision@3 86.1%、MRR 100%；2/2无实证来源问题拒答，0误拒答。
+- 修复后挑战集：6/6可回答问题命中来源，2/2无实证来源问题拒答，0误拒答。
+- 状态：单Task有限原型，非持久运行时、非向量数据库、非L6；后续进入Stage57跨Task验证。
+- 纪要：`tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-stage56-hybrid-retrieval-prototype-benchmark.md`；阶段记录：`tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_56_AUTHORITY_AWARE_HYBRID_RETRIEVAL_PROTOTYPE.md`；原型：`tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/stage56_hybrid_retrieval_prototype_v0.1.1.py`。

@@ -1,3 +1,17 @@
+## Latest Stage56｜权威性约束混合检索原型（2026-12-05）
+
+- Stage record: [Stage56｜Authority-aware Hybrid Retrieval](snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_56_AUTHORITY_AWARE_HYBRID_RETRIEVAL_PROTOTYPE.md) — Blob `3be2f77865bc2baf81ce6812d3da368d991d3699`.
+- Operational note: [Stage56 benchmark and calibration note](notes/2026-12-05-stage56-hybrid-retrieval-prototype-benchmark.md) — Blob `62347a5ee6abab203e42110a56de3b372c6994bf`.
+- Prototype: [Python v0.1.1](artifacts/retrieval-prototype/stage56_hybrid_retrieval_prototype_v0.1.1.py) — Blob `36b8485abe96cdff755cf65e0db59c2ed242fdfa`.
+- Results: [Stage56 benchmark JSON](artifacts/retrieval-prototype/stage56_benchmark_results_v0.1.1.json) — Blob `1e2649a660c57f2a7a386b4b29294742348f6a25`.
+- Run guide: [Prototype README](artifacts/retrieval-prototype/README.md) — Blob `46f72fe22cc1e087c239ccc660644d9e4cba4907`.
+- Corpus: 17 documents / 118,773 characters; 17/17 exact source Blob checks passed. One expected content-register pointer drift on D002 was handled by using current main registry V1.4.64; the register itself was not modified.
+- Same-corpus development comparison: Recall@5 91.0% → 100.0%; Precision@5 51.7% → 58.3%; Precision@3 69.4% → 86.1%; MRR 95.8% → 100.0%.
+- Post-fix holdout: 6/6 answerable queries retrieved a gold source; 2/2 unsupported empirical queries abstained; no false abstentions.
+- Status: limited single-Task prototype only; no persistent runtime, vector database, L6 or Project Sources deployment.
+
+---
+
 ## Latest BM25 retrieval baseline benchmark｜2026-12-05
 
 - Benchmark note: [BM25 retrieval baseline](notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md) — Blob `598b7e9b693e10811e4fbf36c7d2037bd312f8d8`.

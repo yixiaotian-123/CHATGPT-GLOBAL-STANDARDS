@@ -1,0 +1,247 @@
+{
+  "task_id": "GLOBAL-HANDOFF-OPS-001",
+  "target_task_id": "COMMERCIAL-FILM-CONTENT-001",
+  "stage": "Stage56",
+  "prototype_version": "0.1.1",
+  "status": "PROTOTYPE_EXECUTED_LIMITED_PILOT_NOT_L6",
+  "execution_date": "2026-12-05",
+  "execution_environment": "Authorized Mac Remote; read-only ephemeral Python execution; no local files written",
+  "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
+  "main_commit": "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+  "candidate_commit": "208e7af9692bd30c522bd44245f77d5817ae0a93",
+  "content_register": {
+    "path": "catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json",
+    "blob_sha": "d994e640a8ee4dfbca37bf73a829353f9936dcd6"
+  },
+  "prototype": {
+    "path": "tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/stage56_hybrid_retrieval_prototype_v0.1.1.py",
+    "blob_sha": "36b8485abe96cdff755cf65e0db59c2ed242fdfa",
+    "dependencies": "Python standard library only",
+    "persistent_runtime": false,
+    "vector_database": false,
+    "embeddings": false
+  },
+  "corpus": {
+    "document_count": 17,
+    "total_characters": 118773,
+    "source_blob_checks_passed": 17,
+    "source_blob_checks_total": 17,
+    "sources": [
+      [
+        "CFCC-001-D001",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "b3c0e85a8039e7d814a6fc226d16e290afe025ae",
+        true
+      ],
+      [
+        "CFCC-001-D002",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "270dd428aac1a8e1d983992b813feb286a59e36c",
+        false
+      ],
+      [
+        "CFCC-001-D003",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "ed719895213f111b35fd109f02c176ce7171ee13",
+        true
+      ],
+      [
+        "CFCC-001-D004",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "5a1bedb7f6d65fa6e68e06c91762a33cd8d68333",
+        true
+      ],
+      [
+        "CFCC-001-D005",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "558c3699160f9d7a74ced8e1c5e35e4c462e853a",
+        true
+      ],
+      [
+        "CFCC-001-D006",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "6a2b6879e7570a828133c9c2c2b3507253bf82f2",
+        true
+      ],
+      [
+        "CFCC-001-D007",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "4fb0e4708c63dcd4f89daf3306eac4fd45230aa2",
+        true
+      ],
+      [
+        "CFCC-001-D008",
+        "main",
+        "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+        "d832831a383b4de635bb3847bbc03866e577c561",
+        true
+      ],
+      [
+        "CFCC-001-D009",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "8b08b55b7094121cd385960308b0d54712e2c4ae",
+        true
+      ],
+      [
+        "CFCC-001-D010",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "42350fd95d3e1bd5ce9155e0528fb305cf3c10eb",
+        true
+      ],
+      [
+        "CFCC-001-D011",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "1b5d9782edd584889b2feb79327265a05cc8ff96",
+        true
+      ],
+      [
+        "CFCC-001-D012",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "349ac862d28fa7c8958a22d496a6199e1ab8edcb",
+        true
+      ],
+      [
+        "CFCC-001-D013",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "396c357b70bb8c0fecffb5f69ee7489b0f6ac1db",
+        true
+      ],
+      [
+        "CFCC-001-D014",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "9c8d4ad261331aca3bc32c07de1f8c6e5bc28442",
+        true
+      ],
+      [
+        "CFCC-001-D015",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "ebf71d5294f6f2db9dad56ad477ff1dc04a31424",
+        true
+      ],
+      [
+        "CFCC-001-D016",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "ab1f5e403f605eed81577a3c4520e447a3cedc92",
+        true
+      ],
+      [
+        "CFCC-001-D017",
+        "feat/commercial-film-r2-human-voice-2026-11-29",
+        "208e7af9692bd30c522bd44245f77d5817ae0a93",
+        "086109526f8c84617ce86ce976975c379e8c6a1d",
+        true
+      ]
+    ],
+    "expected_register_pointer_drift": {
+      "resource_id": "CFCC-001-D002",
+      "old_register_blob": "3bb7fe179f471f77115afa68289d56b43190145b",
+      "current_main_blob": "270dd428aac1a8e1d983992b813feb286a59e36c",
+      "current_registry_version": "1.4.64",
+      "handling": "Use current main authority for this pilot and record the stale register pointer; do not modify the content register in this stage."
+    }
+  },
+  "method": {
+    "baseline": "BM25 over full text plus source path",
+    "hybrid": "0.68 normalized full-text BM25 + 0.32 normalized metadata BM25 + role-based authority boosts + knowledge-unit metadata + stale-current-state penalty + source-conflict bundle",
+    "evidence_gate": "Empirical claims require an explicit empirical-source role and VERIFIED evidence. Method, candidate-mechanism and case-crosswalk records cannot satisfy this gate.",
+    "abstention": [
+      "NO_VERIFIED_EMPIRICAL_SOURCE_IN_CORPUS",
+      "LOW_LEXICAL_SUPPORT"
+    ],
+    "evidence_labels": [
+      "VERIFIED",
+      "SOURCE_REPORTED",
+      "PROPOSED",
+      "historical conflict context"
+    ],
+    "query_intent": "Deterministic Chinese/English keyword aliases; not a semantic LLM classifier."
+  },
+  "metrics": {
+    "bm25_only_development": {
+      "answerable": 12,
+      "unanswerable": 2,
+      "recall_at_5": 0.91,
+      "precision_at_5": 0.517,
+      "precision_at_3": 0.694,
+      "mrr": 0.958,
+      "hit_at_5": 12,
+      "unanswerable_abstained": 0,
+      "answerable_false_abstentions": 0
+    },
+    "hybrid_development": {
+      "answerable": 12,
+      "unanswerable": 2,
+      "recall_at_5": 1,
+      "precision_at_5": 0.583,
+      "precision_at_3": 0.861,
+      "mrr": 1,
+      "hit_at_5": 12,
+      "unanswerable_abstained": 2,
+      "answerable_false_abstentions": 0
+    },
+    "hybrid_post_fix_holdout": {
+      "answerable": 6,
+      "unanswerable": 2,
+      "recall_at_5": 0.958,
+      "precision_at_5": 0.567,
+      "precision_at_3": 0.778,
+      "mrr": 1,
+      "hit_at_5": 6,
+      "unanswerable_abstained": 2,
+      "answerable_false_abstentions": 0
+    }
+  },
+  "assertions": {
+    "source_blob_checks_17_of_17": true,
+    "only_register_pointer_drift_D002": true,
+    "current_identity_authority_top_two": true,
+    "historical_conflict_bundle_order": true,
+    "authorization_returns_current_task_and_decision": true,
+    "growth_status_returns_current_task_entrypoint": true,
+    "unanswerable_development_queries_abstain": true,
+    "no_development_answerable_false_abstention": true,
+    "all_post_fix_holdout_unanswerable_queries_abstain": true,
+    "no_post_fix_holdout_answerable_false_abstention": true,
+    "proposed_method_labels_preserved": true,
+    "source_reported_labels_preserved": true,
+    "passed": 12,
+    "total": 12
+  },
+  "calibration_history": {
+    "first_holdout_attempt": "The wording '真实用户口碑数据' was not recognized by the initial testimonial intent aliases and did not trigger the empirical evidence gate.",
+    "correction": "Added aliases including 用户口碑, 口碑数据, 满意度调查, 独立用户评价 and 真实客户评价.",
+    "post_fix_retest": "A fresh wording '真实客户满意度调查或独立用户评价数据' was correctly rejected with NO_VERIFIED_EMPIRICAL_SOURCE_IN_CORPUS.",
+    "status": "FIXED_AND_RETESTED"
+  },
+  "scope_limits": [
+    "One curated professional Task and 17 selected documents only; not whole-repository retrieval.",
+    "Queries and gold source sets were authored from the content register and prior review; not an independent blind or external human benchmark.",
+    "Role boosts and intent aliases are heuristic and require cross-Task validation.",
+    "No embeddings, vector database, persistent index, background sync, or production runtime.",
+    "No qualifying empirical source in this corpus does not prove no such evidence exists elsewhere."
+  ],
+  "protection": {
+    "mac_files_written": false,
+    "remote_allowlist_changed": false,
+    "target_task_files_modified": false,
+    "candidate_branch_modified": false,
+    "other_task_content_modified": false,
+    "project_sources_modified": false,
+    "vector_database_created": false
+  }
+}

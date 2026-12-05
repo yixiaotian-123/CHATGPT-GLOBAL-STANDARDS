@@ -2,7 +2,7 @@
 
 - Task ID：GLOBAL-HANDOFF-OPS-001（仅维护共享导航，不改变原件归属）
 - 更新日期：2026-12-05
-- 当前导航版本：内容分类 V1.0｜Task Index V1.5｜仓库文件索引 V1.1.3
+- 当前导航版本：内容分类 V1.0｜Task Index V1.6｜仓库文件索引 V1.1.4
 
 ## 从这里开始
 
@@ -17,12 +17,12 @@
 | 指标 | 数量 |
 |---|---:|
 | Task 目录 | 12 |
-| Task 目录文件（本次更新后） | 536 |
+| Task 目录文件（本次更新后） | 543 |
 | Task README | 10 |
 | 权威 PROJECT_REGISTRY 中可匹配的 Task 目录 | 10/12 |
 | registry.json 影子索引可匹配的 Task 目录 | 6/12 |
 
-- 权威注册表：`PROJECT_REGISTRY.md`（本次读取版本 1.4.63，2026-12-05）。
+- 权威注册表：`PROJECT_REGISTRY.md`（本次读取版本 1.4.65，2026-12-05）。
 - `PROJECTS.md` 与 `registry.json`：仓库明确标注为影子/过渡导航，不能替代权威注册表。
 - 两个 Task 目录尚未出现在权威注册表：`AI-SKILL-COMMERCE-001`（目录和README存在，登记缺口）及 `JITAJI-DIRECTOR-IP-001`（其交接明确标注候选、尚未正式登记）。
 - `RSM-FOUNDER-IP-001` 已在权威注册表，但目录缺少 Task README。
@@ -82,3 +82,10 @@
 
 - [BM25检索基线测试纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md)：17份精确Blob来源、12个测试问题；Top 5平均召回率81.1%，Top 10召回率100%。该测试为开发集基线，不是盲测或L6。
 - [Stage55阶段记录](../tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md)：记录检索精度、来源权威排序、拒答缺口及GitHub/Mac检索基础设施限制。
+
+
+## Stage56｜权威性约束混合检索原型（2026-12-05）
+
+- [Stage56测试纪要](../tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-stage56-hybrid-retrieval-prototype-benchmark.md)：17份来源文档、BM25与混合检索同语料对照、开发集与修复后挑战集结果。
+- [Stage56阶段记录](../tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_56_AUTHORITY_AWARE_HYBRID_RETRIEVAL_PROTOTYPE.md)：明确单Task有限试点边界、拒答门、权威排序及后续Stage57验收门。
+- [原型代码与运行说明](../tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/README.md)：Python标准库原型；无本地持久写入、无向量数据库、非L6。

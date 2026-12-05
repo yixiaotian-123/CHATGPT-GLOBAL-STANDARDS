@@ -4,14 +4,14 @@
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "branch": "main",
   "generated_at": "2026-12-05",
-  "base_commit": "dfbf50a6640de7d2ccb2337ea85315cb89907e77",
-  "base_tree_sha": "9c01addd9b54f5c87ab529fcdfb48d2435cefd92",
-  "files_indexed": 752,
+  "base_commit": "3cf95679bbc86fecf58c1bec7118fa647be0b5f9",
+  "base_tree_sha": "d0a1d98f17b09842338bdd656ecf2e295a5f9222",
+  "files_indexed": 759,
   "self_excluded_path": "catalog/REPOSITORY_FILE_INDEX.json",
   "self_reference_note": "Every non-self repository file is indexed exactly once. The index itself appears once with blob_sha=null and is excluded from files_indexed.",
   "task_directory_summary": {
     "task_directory_count": 12,
-    "task_directory_files": 536,
+    "task_directory_files": 543,
     "task_readme_count": 10,
     "task_readme_missing": [
       "JITAJI-DIRECTOR-IP-001",
@@ -34,9 +34,9 @@
     "task_file_counts": {
       "AI-SKILL-COMMERCE-001": 23,
       "COMMERCIAL-FILM-CONTENT-001": 81,
-      "GLOBAL-HANDOFF-OPS-001": 107,
+      "GLOBAL-HANDOFF-OPS-001": 112,
       "IP-CONTENT-SYSTEM-001": 157,
-      "JCH-CULTURE-CONTENT-SYSTEM-001": 74,
+      "JCH-CULTURE-CONTENT-SYSTEM-001": 76,
       "JITAJI-DIRECTOR-IP-001": 1,
       "JT-GUEST-LX-001": 40,
       "JT-METHOD-INTERVIEW-001": 10,
@@ -70,10 +70,10 @@
     "G": 63,
     "I": 1,
     "K": 2,
-    "P": 355,
+    "P": 360,
     "S": 13,
     "U": 11,
-    "X": 303
+    "X": 305
   },
   "counts_by_role": {
     "catalog-content-register-metadata": 2,
@@ -93,18 +93,18 @@
     "shared-jt-method-or-standard": 13,
     "shared-jt-operational-record": 1,
     "shared-system-entry-or-registry": 2,
-    "task-deliverable": 1,
+    "task-deliverable": 4,
     "task-entrypoint": 10,
-    "task-note": 333,
-    "task-snapshot": 190,
+    "task-note": 335,
+    "task-snapshot": 192,
     "task-specification": 2
   },
   "counts_by_task_id": {
     "AI-SKILL-COMMERCE-001": 23,
     "COMMERCIAL-FILM-CONTENT-001": 81,
-    "GLOBAL-HANDOFF-OPS-001": 188,
+    "GLOBAL-HANDOFF-OPS-001": 193,
     "IP-CONTENT-SYSTEM-001": 157,
-    "JCH-CULTURE-CONTENT-SYSTEM-001": 74,
+    "JCH-CULTURE-CONTENT-SYSTEM-001": 76,
     "JITAJI-DIRECTOR-IP-001": 1,
     "JT-GUEST-CXZ-001": 4,
     "JT-GUEST-LX-001": 66,
@@ -469,7 +469,7 @@
     },
     {
       "path": "catalog/README.md",
-      "blob_sha": "a3ea5e021c639c36ad534ebc3008a57bf606eab1",
+      "blob_sha": "48d367d2660f0276b6cdc4cb0f0695e81e0aec61",
       "task_id": null,
       "content_class": "G",
       "role": "catalog-navigation-or-index",
@@ -519,7 +519,7 @@
     },
     {
       "path": "catalog/TASK_INDEX.md",
-      "blob_sha": "efaeccede0c7ca6d4e7d3c0bfa294f3424ae2dc8",
+      "blob_sha": "28632deacb9d3b8a5b53565e3a7efb93b5e79063",
       "task_id": null,
       "content_class": "G",
       "role": "catalog-navigation-or-index",
@@ -549,7 +549,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "blob_sha": "77500b6d9770f5d2cb77efd226ab17dd56aa0194",
+      "blob_sha": "9b0c640a9794f52cb772a1bd8754a132167d1769",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1539,7 +1539,7 @@
     },
     {
       "path": "PROJECT_REGISTRY.md",
-      "blob_sha": "0b7b7123de974db3a2af91972910800c6a2f33bb",
+      "blob_sha": "67908cd9f670ad811851f3b7a5403934ac85ceb7",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -1559,7 +1559,7 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "de00c348e4f367fd97ba3ec5783bbabf2233bca5",
+      "blob_sha": "df16b504b7d35e868ad78320cad97120bfefed7f",
       "task_id": null,
       "content_class": "G",
       "role": "governance-policy-registry-or-runbook",
@@ -3078,6 +3078,36 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/README.md",
+      "blob_sha": "46f72fe22cc1e087c239ccc660644d9e4cba4907",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-deliverable",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/stage56_benchmark_results_v0.1.1.json",
+      "blob_sha": "1e2649a660c57f2a7a386b4b29294742348f6a25",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-deliverable",
+      "extension": "json",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/stage56_hybrid_retrieval_prototype_v0.1.1.py",
+      "blob_sha": "36b8485abe96cdff755cf65e0db59c2ed242fdfa",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-deliverable",
+      "extension": "py",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-11-27-afternoon-recovery-progress-baseline-correction-17.md",
       "blob_sha": "c3bcc1b5def7a3b42e9ddce3f478cdfa400468a2",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
@@ -3528,6 +3558,16 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-stage56-hybrid-retrieval-prototype-benchmark.md",
+      "blob_sha": "62347a5ee6abab203e42110a56de3b372c6994bf",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/notes/README.md",
       "blob_sha": "f6c8dcada955f379a0b0ab129c913a290c25087d",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
@@ -3539,7 +3579,7 @@
     },
     {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/README.md",
-      "blob_sha": "2a39c64638256caa16e49c5a8e71cdd8504fbe92",
+      "blob_sha": "75e3a4ce25b650b38b285cb82c475b212375ebe7",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -4140,6 +4180,16 @@
     {
       "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md",
       "blob_sha": "d322b6cd85e122e7620a1a8e53b571068ff7dfa6",
+      "task_id": "GLOBAL-HANDOFF-OPS-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_56_AUTHORITY_AWARE_HYBRID_RETRIEVAL_PROTOTYPE.md",
+      "blob_sha": "3be2f77865bc2baf81ce6812d3da368d991d3699",
       "task_id": "GLOBAL-HANDOFF-OPS-001",
       "content_class": "X",
       "role": "task-snapshot",
@@ -6188,8 +6238,18 @@
       "content_review": "PATH_ONLY"
     },
     {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-05-stage3-architecture-and-mvp-scope-readonly-review.md",
+      "blob_sha": "ada98b6e9ce3c3e9a780196a2f1eff96417a56b9",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "P",
+      "role": "task-note",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/README.md",
-      "blob_sha": "b92c323075ec6a3609a4d4a5b8c94ae656e3ca1a",
+      "blob_sha": "fcad949c47937332b7f14c81c4528883cb506d50",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
       "content_class": "P",
       "role": "task-entrypoint",
@@ -6420,6 +6480,16 @@
     {
       "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R23.md",
       "blob_sha": "01632029369aa15c394761958d03d8f8b3d054a8",
+      "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
+      "content_class": "X",
+      "role": "task-snapshot",
+      "extension": "md",
+      "classification_basis": "TASK_DIRECTORY_PATH_RULE",
+      "content_review": "PATH_ONLY"
+    },
+    {
+      "path": "tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R24.md",
+      "blob_sha": "3029a302f6b7b2d956fcf310e9c3596b86b09e7a",
       "task_id": "JCH-CULTURE-CONTENT-SYSTEM-001",
       "content_class": "X",
       "role": "task-snapshot",

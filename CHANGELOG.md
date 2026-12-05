@@ -1,3 +1,33 @@
+## 1.50.37 — 2026-12-05 (Stage56 authority-aware hybrid retrieval prototype)
+
+### Added
+- `tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-stage56-hybrid-retrieval-prototype-benchmark.md`: Stage56 source audit, BM25-vs-hybrid comparison, post-fix holdout results, calibration history and limitations.
+- `tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_56_AUTHORITY_AWARE_HYBRID_RETRIEVAL_PROTOTYPE.md`: Stage56 formal record and Stage57 gate.
+- `tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/stage56_hybrid_retrieval_prototype_v0.1.1.py`: Python standard-library retrieval prototype v0.1.1.
+- `tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/stage56_benchmark_results_v0.1.1.json`: exact source pins, metrics, assertions and scope limits.
+- `tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/README.md`: prototype run guide and limitations.
+
+### Updated
+- Global Task README now points to Stage56 as the latest operational state.
+- Task Index V1.6, catalog README V1.1.4, repository README and PROJECT_REGISTRY V1.4.65 reflect Stage56.
+- Repository file index reconciles two concurrent JCH Task additions, three stale Blob pointers, and five new GLOBAL-HANDOFF-OPS-001 files.
+- Task directory inventory after archive: 543 files; GLOBAL-HANDOFF-OPS-001: 112 files; JCH-CULTURE-CONTENT-SYSTEM-001: 76 files.
+
+### Verified
+- 17/17 source Blob checks pass; only expected register-pointer drift is D002.
+- Same-corpus development metrics: Recall@5 0.910 → 1.000; Precision@5 0.517 → 0.583; Precision@3 0.694 → 0.861; MRR 0.958 → 1.000.
+- Post-fix holdout: 6/6 answerable queries hit a gold source; 2/2 unsupported empirical queries abstained; no false abstentions.
+- All 12 specialized assertions passed.
+- Prototype executed read-only on Mac Remote; no local files written.
+
+### Boundaries
+- Single-Task, 17-document limited pilot; not blind/external human evaluation or whole-repository acceptance.
+- No embeddings, vector database, persistent index, background synchronization, Project Sources deployment, L6 or production runtime.
+- First holdout alias miss was documented, corrected and retested with fresh wording.
+- No target Task, candidate branch, other Task, Project Sources, Mac allow-list or production data was modified.
+
+---
+
 ## 1.50.36 — 2026-12-05 (JCH Stage 3 architecture and MVP scope review)
 
 ### Added

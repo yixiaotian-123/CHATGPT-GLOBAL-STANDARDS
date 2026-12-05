@@ -1,10 +1,10 @@
-## Latest BM25 retrieval baseline — 2026-12-05
+## Latest Stage56 — authority-aware hybrid retrieval prototype (2026-12-05)
 
-A one-session BM25 lexical baseline was executed over 17 exact-Blob-pinned documents from `COMMERCIAL-FILM-CONTENT-001` (8 main, 9 R2 candidate). On 11 answerable queries and one unanswerable query, mean Recall@5 was 0.811, Precision@5 0.436, MRR 0.894 and Recall@10 1.000. The run exposed three gaps: Top-5 noise, authority-order failure on stale provenance, and lack of an abstention gate.
+A read-only Mac Remote run executed a Python standard-library prototype over 17 exact-Blob-pinned documents (118,773 characters) from `COMMERCIAL-FILM-CONTENT-001`. Same-corpus development comparison: Recall@5 91.0% → 100.0%, Precision@5 51.7% → 58.3%, Precision@3 69.4% → 86.1%, MRR 95.8% → 100.0%. The post-fix holdout challenge retrieved a gold source for 6/6 answerable queries and abstained on 2/2 unsupported empirical requests, with no false abstentions.
 
-The target repository reports `is_code_search_indexed=false`; 17 search probes returned no results. Mac Remote was online but its current allow-list did not include the Task Hub mirror path, so the local mirror remains unverified. This is a development-set BM25 baseline, not a blind benchmark, persistent runtime or L6 implementation. Do not create a vector database on this evidence alone.
+The prototype adds role-aware authority ranking, lifecycle penalties, a source-conflict bundle and a strict empirical-source gate. It remains a limited single-Task pilot, not a persistent runtime, vector database, L6 or production deployment. One stale content-register pointer for D002 was resolved by using the current main registry without editing the register.
 
-See [Stage55](tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_55_BM25_RETRIEVAL_BASELINE_BENCHMARK.md), [full benchmark note](tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-bm25-retrieval-baseline-benchmark-commercial-film-content-001.md), [Task Index](catalog/TASK_INDEX.md) and [content register](catalog/content-registers/COMMERCIAL-FILM-CONTENT-001_V0.1.json).
+See [Stage56 record](tasks/GLOBAL-HANDOFF-OPS-001/snapshots/STAGE_RECORD_GLOBAL-HANDOFF-OPS-001_2026-12-05_56_AUTHORITY_AWARE_HYBRID_RETRIEVAL_PROTOTYPE.md), [benchmark note](tasks/GLOBAL-HANDOFF-OPS-001/notes/2026-12-05-stage56-hybrid-retrieval-prototype-benchmark.md) and [prototype README](tasks/GLOBAL-HANDOFF-OPS-001/artifacts/retrieval-prototype/README.md).
 
 ---
 
