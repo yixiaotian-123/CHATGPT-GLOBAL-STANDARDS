@@ -46,6 +46,7 @@
 - Personal Context V0.2-R3 approved/frozen metadata note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r3-approved-frozen.md` (Blob `58eb63dcd308db12f885621569d63fb6b3c93cc9`; commit `4187f924de75bd4778d4c1be260077017e3de453`)
 - Personal Asset Storage Root creation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-asset-storage-root-created.md` (Blob `bd9ceae800a5ddcca22eee7af402f83053b01ac9`; commit `0b970a60e60f03ca7924b612274aa21580e5a4b3`)
 - Latest handoff R12: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R12.md` (Blob `fa0b2ef1775e023827146a43e3f2431ff39835c0`; commit `08574737737e5b68defb4759a7477e4ff6783525`)
+- Latest R12 final readback/branch-status note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-r12-final-readback-and-branch-status.md` (Blob `5a69a28ce0964cceb72a11503fda1b4884a5b1ac`; commit `0c6174290cd47bbf883c0aecb82a78fbcd1b7076`).
 - Previous R01-R11 handoffs are preserved.
 - Personal Asset Library pilot preparation note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-asset-library-pilot-prepared.md` (Blob `d4c2f1df52a327c31cdf161d2c0424ccb794fdc4`; commit `923acb2ed5f039a697de156ecb06dbc0832f68f7`)
 - Previous R01-R10 handoffs are preserved.
