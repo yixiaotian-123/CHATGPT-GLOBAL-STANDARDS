@@ -74,3 +74,11 @@
 4. 使用一份未被A/B输出污染的新嘉宾原始资料验证M1→M6完整生产。
 5. 适配Gemini CLI与Google AI Studio，核心知识和质量标准保持一致。
 6. 冻结同输入A/B挑战测试包，分别运行并盲评；只将经真实任务验证的改进升级为正式专业方法。
+
+## 8. 新对话接管（2026-12-05）
+
+- PUBLIC状态记录：[`2026-12-05_new_chat_handoff_package_record.md`](notes/2026-12-05_new_chat_handoff_package_record.md)。
+- PRIVATE完整接管包：`04_任务档案/JT-SYSTEM-CHALLENGER-001/snapshots/NEW_CHAT_PACKAGE_2026-12-05_K2_THIRD_ROUND_CONTINUATION.md`，位于专业方法仓库 `yixiaotian-123/jiangxintalk-grok-knowledge` 的分支 `feat/jt-system-challenger-k1-method-v0-2-r2-2026-12-04`。
+- 新聊天沿用主Task `JT-SYSTEM-CHALLENGER-001`，关联雷旭嘉宾Task `JT-GUEST-LX-001`；两者保持独立。
+- 上一轮助手提出的路线A未获用户批准；继续前先核对雷旭Task最新Brief和用户确认，不提前写完整脚本。
+- 接管包仅代表已准备交接资料，不代表ChatGPT新聊天已创建、Project Sources已更新或跨聊天自动同步已部署。
