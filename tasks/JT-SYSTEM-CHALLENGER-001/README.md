@@ -84,3 +84,5 @@
 - 接管包仅代表已准备交接资料，不代表ChatGPT新聊天已创建、Project Sources已更新或跨聊天自动同步已部署。
 
 - 2026-12-05 K2双样本参考研究与失败根因复核：[增量记录](notes/2026-12-05_K2_reference_research_and_failure_root_audit.md)。详细研究保存在PRIVATE专业仓库，Blob SHA `6182056bd22827244018ab7d03b98ad73ba8bdb4`；本轮未批准创作路线、未写完整脚本、未修改A系统、未部署Project Sources。
+
+- 2026-12-05关联嘉宾Brief R5优先级校正：[增量记录](notes/2026-12-05_R5_route_priority_readback_correction.md)。完整R5原文回读确认：用户路线1「专业价值证明」继续有效，R5明确不重新开启路线选择；上一轮助手路线A/B均未获用户批准。
