@@ -1,3 +1,29 @@
+## 1.50.38 — 2026-12-05 (JCH Stage 3 architecture and MVP draft delivery)
+
+### Added
+- `tasks/JCH-CULTURE-CONTENT-SYSTEM-001/notes/2026-12-05-stage3-architecture-and-mvp-drafts-r25.md`: R25 architecture and MVP draft delivery record.
+- `tasks/JCH-CULTURE-CONTENT-SYSTEM-001/snapshots/GLOBAL_HANDOFF_JCH-CULTURE-CONTENT-SYSTEM-001_2026-12-05_R25.md`: R25 global handoff snapshot.
+
+### Updated
+- JCH Task README records R25 draft status, HC authority boundaries, acceptance coverage and next steps.
+- PROJECT_REGISTRY updated to V1.4.66 with R25 pointers.
+- PRIVATE project branch contains architecture V1.0-R1-DRAFT, MVP V0.2-DRAFT and updated source/status indexes; each file was read back.
+
+### Verified
+- PUBLIC R25 note and snapshot fetched back; Task ID and handoff markers confirmed.
+- PUBLIC Task README fetched back with R25 pointers and not-approved/not-frozen status.
+- PROJECT_REGISTRY fetched back; Blob SHA 8630a44e1dfb8ac67a168e6c09b2ef26fa8084b8; R25 pointers and local-not-synced boundary confirmed.
+- PRIVATE architecture and MVP drafts fetched back; final Blob SHAs e9fc6f832a07099b5df6f2215c82bbf31b275dfa and 2848509ae315f35a9b9a029a826bf5ddf305771b.
+- PRIVATE source index, Stage 3 README, project overview and Task README fetched back after updates.
+
+### Boundaries
+- No source code, formal SQLite database or business records changed.
+- Nine local uncommitted source files remain protected; remote documentation changes are not synced to the Mac working tree.
+- No architecture/MVP approval or freeze, no AI connection, no Bot/Skill deployment, no production deployment and no Project Sources update.
+- registry.json and PROJECTS.md remain shadow indexes; no migration was attempted.
+
+---
+
 ## 1.50.37 — 2026-12-05 (Stage56 authority-aware hybrid retrieval prototype)
 
 ### Added
