@@ -90,3 +90,5 @@
 - 2026-12-05 K2双样本逐句深拆进展：[增量记录](notes/2026-12-05_K2_deep_line_by_line_reference_dissection.md)。PRIVATE详细研究文件Blob SHA `2af6103beeeac349f4ca2ec4a141f574a734afe6`；研究仍为RESEARCH_ONLY，未冻结、未部署、未写完整脚本。
 
 - 2026-12-05 雷旭M5历史稿失败根因复盘：[增量记录](notes/2026-12-05_K2_LeiXu_M5_failure_root_review.md)。PRIVATE详细研究Blob SHA `c92051c434f86a539508a5561dcebc26b7b461ba`；研究未冻结、未部署、未写新脚本。
+
+- 2026-12-05 雷旭R5素材映射进展：[增量记录](notes/2026-12-05_R5_material_to_story_function_mapping.md)。PRIVATE详细研究Blob SHA `8b9c64728d4945b2297b6a38b09b2f6794d07641`；研究为PARTIAL_SOURCE_TRACE，未写完整脚本、未冻结、未部署。
