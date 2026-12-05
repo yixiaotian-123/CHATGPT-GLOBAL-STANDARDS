@@ -88,3 +88,5 @@
 - 2026-12-05关联嘉宾Brief R5优先级校正：[增量记录](notes/2026-12-05_R5_route_priority_readback_correction.md)。完整R5原文回读确认：用户路线1「专业价值证明」继续有效，R5明确不重新开启路线选择；上一轮助手路线A/B均未获用户批准。
 
 - 2026-12-05 K2双样本逐句深拆进展：[增量记录](notes/2026-12-05_K2_deep_line_by_line_reference_dissection.md)。PRIVATE详细研究文件Blob SHA `2af6103beeeac349f4ca2ec4a141f574a734afe6`；研究仍为RESEARCH_ONLY，未冻结、未部署、未写完整脚本。
+
+- 2026-12-05 雷旭M5历史稿失败根因复盘：[增量记录](notes/2026-12-05_K2_LeiXu_M5_failure_root_review.md)。PRIVATE详细研究Blob SHA `c92051c434f86a539508a5561dcebc26b7b461ba`；研究未冻结、未部署、未写新脚本。
