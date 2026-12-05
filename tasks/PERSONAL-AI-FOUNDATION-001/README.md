@@ -105,12 +105,13 @@
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
 
 ## Next priorities
-1. Complete the first-batch local resource manifest, license/attribution CSV and HTML preview gallery. Verify the Line MD icon count and copy its MIT LICENSE text locally.
-2. Continue with selected high-quality free 3D foundations: Poly Haven models/HDRIs, ambientCG PBR materials, representative Blender demo scenes and Mixamo character animations after checking current item/access terms.
-3. Add a focused VFX/motion-graphics batch from FX Elements and Mixkit, validating each item's license and commercial-use scope. Then cover stock footage, audio, typography, LUTs and editing/compositing templates.
-4. Keep the current Mac Downloads staging location; the user explicitly confirmed it is acceptable while the external drive remains unavailable. Do not block on external-drive recovery.
-5. Do not add packages to the formal asset index until rights/attribution records and representative visual/technical QA are reviewed. Do not claim Project Sources, Codex or Agent deployment.
-6. After the asset batches and preview work are stable, resume DES-001 design source files with read-only directory structure and file-type counts; exclude incomplete TIFF downloads and do not open or modify unfinished files.
+1. Continue 3D expansion with a deliberately selected free CC0 vegetation/environment batch and a free realistic-human route; keep photorealistic film assets separate from stylized/game-ready assets. Do not mass-download all 522 Poly Haven models.
+2. Add ambientCG PBR material samples and selected HDRI/environment assets only where they add coverage beyond existing Poly Haven materials.
+3. Expand VFX toward alpha-capable ProRes and OpenEXR sequences, then 2D motion graphics and editorial templates. Mixkit seven-clip batch already exists; FX Elements is a candidate source but each license must be checked.
+4. Complete first-batch vector/HUD/code-animation manifest, license/attribution CSV and HTML browser; verify Line MD icon count and local MIT LICENSE copy.
+5. Keep current Mac Downloads staging location; the user approved it while the external drive remains unavailable. Do not block on external-drive recovery.
+6. Do not add packages to the formal asset index until rights/attribution records and representative visual/technical QA are reviewed. Do not claim Project Sources, Codex or Agent deployment.
+7. After asset batches and preview work stabilize, resume DES-001 design source files with read-only structure/file-type counts; exclude incomplete TIFF downloads and do not open or modify unfinished files.
 5. Keep CHAR-001 image/prompt correspondence observations at OBSERVED_ONCE only; do not infer full-collection mapping. Preserve originals and do not deduplicate automatically.
 6. Evaluate broader CHAR-001 hash-based dedup separately. 707 filenames contain duplicate markers, but only three sample pairs were hash-verified; do not delete, merge or rename originals.
 7. VFX-011 is SKIPPED_BY_USER; do not resume purchase-proof recovery or preview/import work unless the user explicitly reopens it.
