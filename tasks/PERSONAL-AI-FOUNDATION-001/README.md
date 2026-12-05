@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `全领域专家`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / DOWNLOAD_STAGING_AREA_CREATED / PRIMARY_MEDIA_ROOT_FIRST_PASS_SCANNED / CANDIDATE_DIRECTORY_CATALOG_CREATED / RIGHTS_REVIEW_PENDING / BRUSH_BATCH_PAUSED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
+- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / DOWNLOAD_STAGING_AREA_CREATED / PRIMARY_MEDIA_ROOT_FIRST_PASS_SCANNED / CANDIDATE_DIRECTORY_CATALOG_CREATED / ALPHA_PRORES_FIRST_BATCH_TECHNICALLY_VERIFIED / 51_PREVIEWS_GENERATED / SOURCE_REPORTED / RIGHTS_REVIEW_PENDING / BRUSH_BATCH_PAUSED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -40,6 +40,7 @@
 - Personal Asset Library physical storage root 个人创作素材总库 was created locally with a categorized folder structure and README instructions; directory tree and README files were read back. The user explicitly authorized a first-pass read-only inventory of the primary media root. Filesystem extension counts and selected directory/codec/license checks are complete; a private directory-level candidate catalog and detailed local inventory report were created and read back. No original assets were moved, copied, renamed, modified or deleted. The formal per-asset metadata CSV remains header-only; zero individual assets indexed. Most files have not been individually viewed/listened to or rights-verified. Skill registry implementation, Agent adapters and real-task validation are not built.
 - User clarified that the previously mentioned candidate folder 1-1自用笔画整理 is an incomplete download, not a completed asset collection. It was not inspected or touched. A separate 09_下载暂存区 was created with 01_下载中, 02_下载中断待续传 and 03_下载完成待整理; its README and the storage/asset-library documentation were read back. No download was indexed or moved.
 - A different bounded candidate folder for brush/brushstroke resources was inventoried read-only. The user then clarified that this batch has not finished downloading and instructed that it not be processed yet. The earlier counts are only a snapshot of visible filenames, not evidence of a complete batch. Processing is paused: do not inspect, open, test, copy, move, rename, edit, delete or index the batch; wait until the user confirms download completion. Correction note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-brush-assets-download-incomplete-pause.md`.
+- First Alpha/ProRes VFX batch technically reviewed: 51/51 ffprobe reads succeeded; 51/51 sampled alpha planes were non-constant; 51 previews and an HTML browser page, technical CSV and contact sheets were generated locally. Candidate rows VFX-001, VFX-002 and VFX-004 are PREVIEWED / RIGHTS_PENDING. User-reported usability is SOURCE_REPORTED; Baotu purchase/license scope and FootageCrate account/project scope remain unverified. The formal asset index remains header-only; no original files were changed. Task note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-alpha-prores-candidate-technical-preview.md`.
 
 ## Latest records
 - Personal Context V0.2-R2 private save/read-back note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-personal-context-v0.2-r2-local-save-and-readback.md` (Blob `838fd31bc65e38290099cef7bc2a33d39c6e5a7a`; commit `d273052627e5ec551b8c342874189f9da268ad74`)
@@ -53,7 +54,9 @@
 - Brush assets candidate read-only inventory note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-brush-assets-candidate-readonly-inventory.md` (Blob `2dfa74d67febaf8ae95d178b9857765f391d30d3`; commit `38f12d5e757a87bb7544027ff88a76dd130664ca`).
 - Brush assets download-incomplete pause note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-brush-assets-download-incomplete-pause.md` (Blob `b2e13196ebe08f581b3eaf052f2863a9ecc041a0`; commit `f762a1eb3be987c78b7fe0e562c6b6d0b0cc9919`).
 - Primary media root first-pass inventory note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-primary-media-root-first-pass-inventory.md` (Blob `9bd3ae9b1b606fcc0bd7c35df9863b86731276fd`; commit `6deab43d9bc3bdacbd445a64ce94b441617ee19f`).
-- Latest handoff R16: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R16.md` (Blob `a4a6208bd40b08e8cb3bff780f477a461fbedab0`; commit `36e3a68beff03f384a6ac73fb2d1e8b1586a533f`).
+- Alpha/ProRes candidate technical-preview note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-alpha-prores-candidate-technical-preview.md` (Blob `43b6f224ffcafe2ae77a4a73c8c209a543d31789`; commit `34912ee23dddbdd8f9d0112cb53055eca0e6fff2`).
+- Latest handoff R17: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R17.md` (Blob `f51393efac55c54414fbe1e1d658af5a786ec4bc`; commit `e2b24ff7c6a0f9fa4ea9589c837ea4d2b386e513`).
+- Historical handoff R16: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R16.md` (Blob `a4a6208bd40b08e8cb3bff780f477a461fbedab0`; commit `36e3a68beff03f384a6ac73fb2d1e8b1586a533f`).
 - Historical handoff R15: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R15.md` (Blob `d119d3468e7c93f03b33998f37c03a41638be6e2`; commit `5b31e733fec2229775a2e2035936f5065d6a77f3`).
 - Latest handoff R14: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R14.md` (Blob `1ec14161a3c59814d3550f42b07c82376c7dc527`; commit `32cf594c4fd56703fd9a65ff8340ddd05741536a`).
 - Latest handoff R13: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R13.md` (Blob `200cb5206c1ab6e93976e83b1346f92e9b44d18e`; commit `78cd04ce931e3a5e29bac266600d60dc7e0a7127`).
@@ -69,10 +72,11 @@
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
 
 ## Next priorities
-1. Deep-review one high-value VFX/animation category at a time, starting with alpha-channel cloud elements and ProRes overlays.
-2. Verify Baotu purchase/license records, FootageCrate account/project scope and VideoHive purchase evidence. Keep LookAE learning-only resources blocked for commercial use unless an original license is produced.
-3. Add only individual assets that pass source, ownership, sensitivity and permitted-use checks to the formal asset index.
-4. Review static character-reference assets separately from animated video clips.
-5. Keep music, third-party voice samples, reference videos and company/client/project assets segregated.
-6. Leave all incomplete downloads and encrypted archives untouched; wait for user confirmation or a legitimate unlock method.
-7. Later register specialist Skills by reference and validate ChatGPT/Codex access separately.
+1. Continue with one bounded category at a time, next VFX-005/VFX-006 ink transitions, then fire/glow and AE/MOGRT templates; preserve original files.
+2. Verify Baotu purchase/license records and FootageCrate account/project scope. User-reported usability remains SOURCE_REPORTED, not independent proof of commercial or cross-project permission.
+3. Keep the formal asset index empty until each individual asset passes source, ownership, sensitivity and permitted-use checks.
+4. Keep LookAE learning-only resources blocked for commercial use unless a separate original license is produced; verify VideoHive purchase evidence before indexing its template archive.
+5. Review static character-reference assets separately from animated video clips.
+6. Keep music, third-party voice samples, reference videos and company/client/project assets segregated.
+7. Leave incomplete downloads and encrypted archives untouched; wait for user confirmation or a legitimate unlock method.
+8. Later register specialist Skills by reference and validate ChatGPT/Codex access separately.
