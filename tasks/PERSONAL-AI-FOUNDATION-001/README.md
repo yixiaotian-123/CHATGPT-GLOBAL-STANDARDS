@@ -54,6 +54,12 @@
 
 
 ## Latest records
+- Last comparison before R29 creation: 139 commits ahead / 26 behind main (DIVERGED); no merge, rebase or force-push performed.
+- Latest handoff R29: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R29.md (Blob cec055f9ff7d37b759ffc3b195bf720a9f430227; commit 2b769a1897ed147ca5e213ccc3d3da5c7bb9ec8d).
+- Poly Haven 28-asset consolidation and 3D gallery note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-polyhaven-28-asset-consolidation-and-gallery.md (Blob 5b85938a1ae30b3660dc9c07921666c884140c24; commit 318ef9cad7df2dfe9aacaf3f0ee37d774885d6b6).
+- Poly Haven 3D expansion final readback: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-polyhaven-3d-expansion-final-readback.md (Blob 63a6370d68f2fffc5518025c8a801eb86dda60b0; commit e727e9816515a982a2ee2f831f17f0f2ddbb82d9).
+- Poly Haven 3D architecture/environment expansion: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-polyhaven-3d-architecture-environment-expansion.md (Blob 5746508850ac44711cbb764d3ae743eb33b5e042; commit b3521dac3c389c28e3735344f69010897124d7b2).
+- Historical handoff R28: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R28.md (Blob 41ce064318cf9ea14b3888ab46aa29d6d3b5499b; commit 961b79a765da3537f431cd74d1f398af33c9c740).
 - Current feature branch comparison after the R28 and README updates: 129 commits ahead / 26 behind main (DIVERGED). No merge, rebase or force-push was performed.
 - Latest handoff R28: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-05_R28.md (Blob 41ce064318cf9ea14b3888ab46aa29d6d3b5499b; final content update commit 961b79a765da3537f431cd74d1f398af33c9c740).
 - Poly Haven/Quaternius/Mixkit 3D/VFX batch note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-polyhaven-quaternius-mixkit-free-asset-batch.md (Blob 3655d5b573c18b38b124b0a6656681d2a12ae675; commit 279ed3bfc48bbc559984696ea7451744260d86e3).
@@ -106,6 +112,11 @@
 - Feature branch/main divergence check: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-feature-branch-main-divergence-check.md` (Blob `513de46155b7084fe0ffeaa61dac4d9dd107d97e`)
 - Local scaffold and GitHub read-back verification note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-local-scaffold-and-github-readback-verification.md` (Blob `ad80391e9411279384261f6938527b2fa58503dd`)
 - Architecture and boundary note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-05-architecture-and-task-boundary.md`
+
+- Poly Haven first+second batch consolidated: 28 assets total (16 models, 6 PBR materials, 6 HDRIs), 149 source files, 1,280.50 MiB / 1.25 GiB. All 149 source files passed official API MD5 verification; all 28 assets have local Blender 4.3.2 previews. The second batch added five architecture/environment/transport/prop models and 55 files; four .blend projects opened directly, while the newer grandfather-clock .blend used its verified GLTF fallback. The 3D gallery contains 31 cards. Local combined report: 05_三维影视资产/PolyHaven_全部批次合并核验报告.json.
+- Quaternius free Standard packs: two base character models (male/female) and 43 actions actually imported from the free Standard animation pack; both packages CC0. The 65-bone character and animation rigs match exactly; Walk_Carry_Loop was directly assigned to the male model and frame 20 rendered. This is one action/character test, not full QA of all 43 actions; characters are stylized/game-ready, not photoreal.
+- Mixkit VFX batch: seven individual items explicitly marked Mixkit Stock Video Free License, all 1080p H.264 MP4, 429.13 MiB. SHA-256, MP4 signature and ffprobe checks passed; no Alpha/audio. Commercial use is allowed in finished projects, but raw redistribution as stock/tool/template/source package is prohibited. Raw MP4s remain private.
+- Root README/HTML, 3D README/31-card gallery, VFX README/license/CSV/report/gallery were created and read back. All new resources remain in the user-approved Downloads staging area; external-drive migration, formal asset indexing, Project Sources and Agent deployment have not occurred. Notes: polyhaven-quaternius-mixkit-free-asset-batch.md; polyhaven-3d-architecture-environment-expansion.md; polyhaven-28-asset-consolidation-and-gallery.md.
 
 ## Next priorities
 1. Continue 3D expansion with a deliberately selected free CC0 vegetation/environment batch and a free realistic-human route; keep photorealistic film assets separate from stylized/game-ready assets. Do not mass-download all 522 Poly Haven models.
