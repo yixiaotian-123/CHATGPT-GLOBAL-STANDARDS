@@ -47,3 +47,8 @@
 - 不把747份候选文件清单视为747份已审查知识。
 - 不把文件登记、Sources上传、Skill安装、Agent可访问和真实创作能力验证混为一谈。
 - 不修改或覆盖其他Task的专业Skill、原始资料、Project Instructions或工作区。
+
+
+## Latest new-chat handoff
+- Use `NEW_CHAT_HANDOFF_R35.md` for a concise fresh-chat start.
+- The cumulative full snapshot is `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R35.md` in the Task Hub branch.
