@@ -1,3 +1,20 @@
+## 1.50.47 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 review status finalized)
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.76 record the final R2 review state: `CONDITIONAL_FAIL / DO_NOT_MERGE`.
+- Software `coordination/PROJECT_STATUS.md` records the R2 branch, independently verified 9/9 tests, TypeScript and diff check, plus the remaining Windows drive-prefix absolute-path gap.
+
+### Verified
+- R2 F01-D and F01-E fixes pass GPT's independent Mac rerun, including actual temporary-filesystem calls to `collectWorkspaceSourceFiles()`.
+- A direct classifier probe still allows `C:\\Users\\demo\\file.ts` and `C:/Users/demo/file.ts`; this is a pre-existing validation gap not shown to be reachable through the current collector-generated relative-path flow, but it violates the task's absolute-path rejection acceptance criterion.
+- R2 remains pushed and preserved; no main merge or application source modification was made by GPT.
+- Detailed evidence: `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_GPT独立复审与Windows绝对路径边界发现.md`.
+
+### Next
+- If authorized, add a minimal Windows drive-prefix rejection and negative tests on the same R2 branch, then repeat independent review. Keep main unchanged until the review passes.
+
+---
+
 ## 1.50.46 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 GPT independent review)
 
 ### Added
