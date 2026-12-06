@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_CONDITIONAL_FAIL_DO_NOT_MERGE
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_VERIFIED_AWAITING_MERGE / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_NOT_IMPLEMENTED / PRODUCTION_AUTO_SYNC_DISABLED_PENDING_DATA_SCOPE_APPROVAL
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -94,23 +94,22 @@
 - 增加正反向单元测试，保留现有行为。
 - 在独立分支完成，不直接推送 `main`；GPT 审查后再由用户确认是否合并。
 
-### FIX01-R2｜路径与目录边界完整加固（用户已授权，GPT独立复审）
+### FIX01-R2｜路径过滤最终修复与真实 GitHub E2E（独立复审通过，等待合并授权）
 
-状态：`CONDITIONAL_FAIL / DO_NOT_MERGE`。
+状态：`VERIFIED / PASS / AWAITING_MAIN_MERGE_AUTHORIZATION`。
 
-- 用户于2026-12-06明确授权修复 F01-D 路径首尾空白/控制字符别名，以及 F01-E 排除目录大小写变体绕过。
 - R2任务单：软件仓库 `coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R2_SOURCE_SYNC_FILTER_HARDENING.md`；Blob SHA `08ca25958fa527f5454aea0e180c4682ff74eac3`。
-- R2分支：`fix/jt-os-source-sync-filter-r2-2026-12-06`；远程 HEAD `d733646897d661068fc0d5b4c2e06c4b42f54675`。
-- R2基线 main：`f60534c451d1e6ec73ca67ffb5a7932a45a8a665`；compare `ahead 4 / behind 0`。Commit链为承接R1代码Commit `1352e8dde514d086d1374e3e285b05314aaccd29` → `aa64976f677c35346da5e1d6fa33da3e61f3abe5` → R2代码 `eb9e33bd3e60249d2e664c3907ad128cbca66d0b` → 报告 `d733646897d661068fc0d5b4c2e06c4b42f54675`；未承接R1报告Commit。
-- R2代码Blob：`sourceSyncFilter.ts` = `a1e1460bd080f42cfa04f91ca813de98bc27fd2c`；`sourceSyncFilter.test.ts` = `ac78910781d0dff50f60172ab35941144562eafe`；R2报告Blob = `554c59b126442a94ce30e38b9cd19801de295354`。
-- GPT已在Mac独立复测：`node --import tsx --test src/lib/sourceSyncFilter.test.ts` 9/9通过；`npm run lint`退出码0；`git diff --check origin/main...HEAD`退出码0；本地HEAD与远程一致，工作区干净。
-- F01-D通过：真实临时目录6个合成文件中，仅精确白名单文件进入 `files`，5个空白变体进入 `skipped`。
-- F01-E通过：真实临时目录14个大写排除目录均在递归前跳过，仅 `src/allowed.ts`进入 `files`。
-- **新增复审发现（OBSERVED_ONCE）**：GPT在Mac直接调用 `classifyWorkspaceRelativePath()`，Windows drive-rooted路径 `C:\\Users\\demo\\file.ts` 与 `C:/Users/demo/file.ts` 均被错误返回 `allowed: true`；`C:demo.ts`也被允许。当前仅检查 `normalized.startsWith('/')`，没有拒绝 `^[A-Za-z]:` drive prefix。此为R2之前已有的分类器缺口，并非R2引入；本轮未证明它可通过当前真实collector路径生成链进入上传列表，但R2任务要求绝对路径拦截继续有效，故该验收项未满足。
-- GPT独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_GPT独立复审与Windows绝对路径边界发现.md`（Blob `6bed7f2d70560a62f1a497bade86f6d7b45bbfa0`）。
-- 建议最小增量修复：同一R2分支增加Windows drive-prefix拒绝与 `C:\\...`、`C:/...`负向测试；修复后再次独立复审。当前R2保留，不回退、不覆盖，**不得合并main**。
-- Antigravity报告中的Google Cloud Code TLS/EOF错误属于执行期间连接异常；后续远程推送已核验成功，GPT在Mac独立测试也通过。未据此判断代码失败。
-- Antigravity关于未读取真实业务数据、未调用源码上传、未启用自动同步的声明为 `SOURCE_REPORTED`；GPT独立复测仅使用临时合成目录，未调用业务上传/store读写。
+- R2分支：`fix/jt-os-source-sync-filter-r2-2026-12-06`；最终验证报告 Commit/分支 HEAD：`52cf2509601555078179c8398c29138767f9f0e8`；报告 Blob `7e042686d70a313ad5642b05c79ccd0e42eb2ab0`。
+- Windows drive-prefix 最小修复 Commit：`456a79c36f4e777866017ac6e414c77130675df8`；新增 F01-F 拒绝 `C:\\...`、`C:/...`、drive-relative 路径。
+- 最终代码 Blob：`sourceSyncFilter.ts` = `1ef7f28f500effa0fdcf571cdd49e0d0dbac03e5`；`sourceSyncFilter.test.ts` = `9f7c25983adc0fbfeed64bb38422cc6d0159e182`。
+- GPT在Mac独立验证：定向测试10/10；全项目14个测试文件69/69；`npm run lint`退出码0；`npm run build`退出码0；`git diff --check`退出码0。构建仅有非阻断Vite配置/大chunk提示。
+- 真实源码上传 E2E：直接调用真实 `pushSourceToGithub()`，使用临时合成目录和真实 GitHub API；测试分支 `test/source-sync-e2e-2026-12-06`，Commit `1a6505e045cfa06a833c6cfcdce63531b1e445ab`。3个允许合成文件成功上传并回读；8项合成敏感/禁止文件被拦截；符号链接未进入扫描。
+- 自动快照同步 E2E：使用隔离临时 store、0位嘉宾，触发真实 StoreSaveListener 与 `scheduleAutoGithubSync()`；测试分支同上，完整同步 Commit `7f7be356f48d1e386ea44c51ecde8cc034dbdbfa`，状态/registry后续 Commit `14a01f8bb91c01daffa5f60ee2abdc549e17bdc1`；`lastAutoSyncStatus=OK`，GitHub回读确认 guests=0、无真实嘉宾Task ID。
+- 详细最终报告：软件仓库 `coordination/ANTIGRAVITY_TO_GPT/2026-12-06_JT-OS-APP-001_FIX01-R2_FINAL_VERIFICATION_REPORT.md`；Task Hub独立记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_FINAL_E2E验证与自动同步边界.md`（Blob `5a39ec96e0ba104bf63d96f67291f9a6396b25ab`）。
+- 本机应用状态接口实际返回 `serverTokenConfigured=true`，Token值未读取；当前生产 `autoSyncEnabled=false`。现有自动同步是嘉宾/栏目档案快照同步，且 packager 会上传完整 `_backup/studio-store.json`；生产开启前需明确确认真实嘉宾资料、逐字稿、脚本及完整store备份的上传范围。
+- 源码一键上传与档案自动同步是两条独立链路：`pushSourceToGithub()`现有为手动按钮/接口；**源码文件变更自动 watcher 尚未实现**。不得把档案自动同步开关描述成源码自动上传。
+- main当前 HEAD `3f21573fd9f00d304ea35fbd2160e7fe76ca25a4`；R2开发基线 `f60534c451d1e6ec73ca67ffb5a7932a45a8a665`，期间 main 增加1个项目状态文档提交，R2相对main ahead 5 / behind 1。R2未合并main；原FIX01、R1分支保持原HEAD。
+- 未修改生产 `data/store.json`，未读取真实嘉宾档案，未上传真实业务数据，未开启生产自动同步，未合并main。
 
 ### 后续优先级
 
