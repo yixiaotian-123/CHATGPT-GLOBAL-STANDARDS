@@ -336,3 +336,14 @@
 - Next bounded action: create a professional source registry from the existing 747-record manifest and already reviewed high-value sources. Do not expand broad collection or create six folders. Preserve source Task ownership, rights and original files.
 - Full assessment: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-six-domain-knowledge-architecture-assessment.md`.
 - CB-04 remains PAUSED_BY_USER; this review does not reopen it.
+
+
+## Professional knowledge source registry V0.1 — 2026-12-06
+- Created and read-back-verified two local-only deliverables: `专业知识来源登记表_V0.1.csv` (5 records, 25 fields) and `专业知识来源登记规则_V0.1.md` (66 lines). The local CSV contains exact relative paths, file sizes, line counts and SHA-256; private absolute paths and raw source content are not published to Task Hub.
+- Five initial records: three COMMERCIAL-FILM-CONTENT-001 Task research artifacts (story discovery; concept-to-story; AV Script), one JT-CAPABILITY-CASE-001 specialist source (partial review; handoff only, not edit-ready), and one collected film-writing R6 Skill (partial review; author/provenance/license unverified).
+- All five primary source files were rechecked locally: file existence, byte size, line count and SHA-256 matched 5/5. JT installed Skill mirror copy matches the deployment-package source hash and is recorded as a mirror, not a second source.
+- The three commercial research artifacts were fully read in this execution; each remains PROPOSED and Task-owned. Registry permits reference-only access; no content copied into the generic personal corpus. R6 remains personal internal review only pending provenance/license verification.
+- Existing 747-record bounded manifest and 639-distinct-hash / 73-duplicate-group report were reused; no broad rescan, download, original-file edit, move, rename, merge or deletion.
+- Full non-sensitive execution record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-professional-source-registry-v0-1.md`.
+- Not deployed: semantic retrieval, Project Sources, Codex/Agent adapters or any universal creative method.
+- Next: verify R6 provenance/license; decide whether JT source needs full-body review; inspect a small number of existing manifest candidates for original advertising copy, social-video narrative and rhetoric/expression, chosen by content rather than filename.
