@@ -38,12 +38,12 @@
 
 ### 软件仓库
 
-- GitHub 主分支当前 HEAD：`817cdc92b3be0900fef8649095e5500573862c31`。
+- GitHub 软件仓库 main 当前 HEAD（最近回读）：`f60534c451d1e6ec73ca67ffb5a7932a45a8a665`；R2 任务单及项目状态发布均已写入 main。
 - 源码过滤器：`src/lib/sourceSyncFilter.ts`，当前 Blob `fa7fc5b9f6d4ff9cadd09886e73ad3d02fd63125`。
 - 源码过滤器测试：`src/lib/sourceSyncFilter.test.ts`，当前 Blob `4a1718727fdefb56055ec4990b1f6b4a7667c80f`。
 - `.gitignore`：Blob `72f8f44ce8efc6c6b7b034749cc380c55e316f81`。
 - `server/githubSync.ts`：Blob `441d5c0ea6468b1e40ef25f85d1145ef88a1939f`。
-- Mac 本地最后一次已核验 HEAD：`42de4377e92f245b06df6215c3951ca6e1011172`，工作区干净；随后拉取新管理记录的远程操作超时，故本地镜像相对 GitHub main 的最新状态为 `UNVERIFIED / STALE`，开始修改前必须重新拉取并核验。
+- Mac 本地最近一次已核验：当前分支 `fix/jt-os-source-sync-filter-r1-2026-12-06`，HEAD `c3470a83ee5ba0657f79855b3a8ec80a834504de`，工作区干净；本地 main 仍为 `44fc996070c36c16a17c4ee71432272a4e21ce72`，落后于远程 main。开始 R2 前必须 fetch、switch main 并 `git pull --ff-only origin main`，不得直接在 R1 分支修改。
 
 ### 当前已发现的源码同步风险
 
