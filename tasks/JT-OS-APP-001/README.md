@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_VERIFIED_AWAITING_MERGE / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_NOT_IMPLEMENTED / PRODUCTION_AUTO_SYNC_DISABLED_PENDING_DATA_SCOPE_APPROVAL
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_VERIFIED_AWAITING_MERGE / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_AWAITING_MERGE / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -110,6 +110,20 @@
 - 源码一键上传与档案自动同步是两条独立链路：`pushSourceToGithub()`现有为手动按钮/接口；**源码文件变更自动 watcher 尚未实现**。不得把档案自动同步开关描述成源码自动上传。
 - main当前 HEAD `3f21573fd9f00d304ea35fbd2160e7fe76ca25a4`；R2开发基线 `f60534c451d1e6ec73ca67ffb5a7932a45a8a665`，期间 main 增加1个项目状态文档提交，R2相对main ahead 5 / behind 1。R2未合并main；原FIX01、R1分支保持原HEAD。
 - 未修改生产 `data/store.json`，未读取真实嘉宾档案，未上传真实业务数据，未开启生产自动同步，未合并main。
+
+### 源码改动自动上传｜独立功能分支（已实现并通过真实 GitHub E2E，等待合并）
+
+状态：`IMPLEMENTED / REAL_GITHUB_E2E_PASS / NOT_MERGED / NOT_ENABLED_IN_PRODUCTION`。
+
+- 用户要求 Antigravity 修改源码后自动上传 GitHub，不再依赖手动点击。经代码检查，旧实现只有手动 `pushSourceToGithub()`；原 `autoSyncEnabled` 只控制嘉宾/栏目档案快照同步。
+- 独立分支：`feat/jt-source-auto-sync-2026-12-06`；功能 Commit / HEAD `7f6d81da2e8b7a12e5dd2b2ff82f5ee32d0c1b23`；以 R2 最终验证分支为基础。
+- 实现：文件系统 watcher、source filter 白名单、10秒防抖合并、SHA-256指纹去重、上传串行化与待处理事件排队、SYNCING/OK/ERROR状态、UI独立开关和状态轮询。默认关闭。
+- UI明确提示自动上传会直接提交到指定分支，不创建PR；未审核开发版本不要将目标分支设为main。
+- 真实GitHub自动监听 E2E：测试分支 `test/source-auto-watch-e2e-2026-12-06`，Commit `ee0575a5f7b7141ea31520d82a29828ee84cc1e3`；两个允许合成源码文件成功上传，GitHub Commit API回读确认仅包含这两个文件；.env、data、coordination、node_modules、未审核AI Studio资产及Windows盘符路径均未上传。随后只修改排除目录，Commit SHA未变化。
+- 全项目70/70测试通过；`npm run lint`、`npm run build`、`git diff --check`全部通过。
+- 最终软件报告：`coordination/ANTIGRAVITY_TO_GPT/2026-12-06_JT-OS-APP-001_SOURCE_AUTO_SYNC_REPORT.md`；Task Hub记录：`tasks/JT-OS-APP-001/notes/2026-12-06_SOURCE_AUTO_SYNC源码自动上传功能分支与真实E2E.md`（Blob `74ce12c628630a55b460442b7c89c84e016dc68a`）。
+- 生产sourceRepo自动上传开关仍关闭；当前运行中的服务未重启，新watcher尚未加载；未合并main，未读取或上传真实嘉宾资料。
+- 合并顺序：先合并R2安全修复；再将本功能分支更新到最新main并复审；部署/重启后由用户决定目标分支并在界面明确开启。
 
 ### 后续优先级
 
