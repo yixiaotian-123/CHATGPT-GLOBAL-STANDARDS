@@ -210,3 +210,12 @@
 - Route ranking: MetaHuman 5.9 face-first Mac benchmark; CC5+iClone if Windows 11 + RTX is available (paid, Windows-only, strong Blender bridge); scan + KeenTools/Audio2Face-3D as higher-effort modular alternative; retain MakeHuman/Ara and DLR Isabella as test assets only.
 - Blender interoperability caveat: Epic's documented MetaHuman DCC export targets Maya/Houdini; do not assume full rig/groom/material/animation round-trip into Blender. MetaHuman must pass an explicit Blender interchange test, or be rendered in Unreal. CC5+iClone is the more direct documented Blender bridge.
 - Branch after note: 158 ahead / 85 behind main, DIVERGED. No merge/rebase/force-push. R32 remains latest handoff; this is an incremental correction note.
+
+
+## Text and knowledge assets — preliminary inventory (2026-12-06)
+- Preliminary read-only inventory note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-text-and-knowledge-assets-first-pass-inventory.md` (Commit `fcc67744bdee746c27363e94d6c335c32f97e5e3`; Blob verified after read-back: `1bd9bc69fc1fbd421a4d99a3215f5f6bd1e08392`).
+- Downloads filename scan: 431 broad candidate files; not a unique or content-verified document count.
+- `.agents/skills` filename scan: 76 writing/story/script/prompt/content-related matches; preserve source Task ownership and avoid copying Skill bodies into the generic library.
+- Existing HQ materials include COMMERCIAL-FILM-CONTENT-001 research, AI画面提示词智能体 knowledge and Skills, AIVP-FILM-TEAWARE-001 project prompts, and 匠心Talk source materials. Treat employer/client/project-specific materials as segregated, not personal generic assets by default.
+- The removable media volume was NOT_FOUND at the time of scan; inventory is incomplete. No file-level manifest, semantic dedup, rights audit, formal asset-index entry, migration or Project Sources deployment has been performed.
+- Next: bounded file-level manifest, source/ownership classification, then sample content and provenance review. Preserve all originals.
