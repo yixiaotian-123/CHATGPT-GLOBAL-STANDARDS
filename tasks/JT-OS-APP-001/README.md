@@ -65,7 +65,22 @@
 - GPT 已在 Mac 独立复测：单元测试4/4、`npm run lint`、`git diff --check` 全部通过；本地工作区干净，分支与origin一致。
 - GPT额外路径探针发现 F01-A 大小写目录变体 `public/assets/AISTUDIO/unreviewed.md` 被错误放行；随后在 Mac 临时目录真实创建该大小写目录并由 `path.relative()` 生成同一路径，分类器仍返回 allowed=true（文件系统路径与分类器放行均 `OBSERVED_ONCE`）。F01-B 重复前导 `./` 路径 `././public/assets/aistudio/unreviewed.md` 被错误放行。F01-C 白名单Set不必要地导出为可变对象。
 - 独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_GPT独立复审与边界缺陷.md`；F01-A本机文件系统复现：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_F01-A大小写目录文件系统复现.md`。
-- 当前禁止合并 main；等待用户确认是否执行 FIX01-R1 最小边界修复。原分支、Commit和报告均保留。
+- 当前禁止合并 main；原分支、Commit和报告均保留。
+
+### FIX01-R1｜边界加固（用户已授权）
+
+状态：`AUTHORIZED / TASK_PUBLISHED / AWAITING_ANTIGRAVITY_EXECUTION`。
+
+- 用户于2026-12-06明确授权修复 F01-A 大小写目录变体、F01-B 点路径段/重复 `./` 别名、F01-C 白名单Set外部可变性。
+- 用户调整执行节奏：相关步骤合并为一个完整工作单元，Antigravity可连续完成代码、测试、差异审查、执行报告和分支推送；完成后由GPT统一独立审查，不逐微小操作停顿。
+- R1任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R1_SOURCE_SYNC_FILTER_HARDENING.md`。
+- 任务单 Blob：`304c03646c675d0f38a7e6d319245b2608382bfa`；任务单 Commit：`e5317f4a54b2cb42f9b0aff2594b6080326814a5`。
+- 软件仓库随后更新项目状态的 Commit：`44fc996070c36c16a17c4ee71432272a4e21ce72`；该提交后 main HEAD 为 `44fc996070c36c16a17c4ee71432272a4e21ce72`。
+- 新分支：`fix/jt-os-source-sync-filter-r1-2026-12-06`，必须从包含 R1 任务单的最新 main 创建；仅承接原 FIX01 代码 Commit `7e8e682c65c7d36a8b4320036fb54a6fced83402`，不得承接原执行报告 Commit。
+- 原 FIX01 分支 `fix/jt-os-source-sync-filter-2026-12-06` 只读保留，禁止修改、合并或删除。
+- R1代码和测试仍只允许修改原两个文件，另新增独立执行报告；不得调用真实源码上传接口或开启业务自动同步。
+- 当前 Antigravity 执行、R1代码提交、测试报告及 GPT 复审均为 `PENDING`。R1 完成后仍不得合并 main，须另行审查和授权。
+
 
 - Antigravity 任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01_SOURCE_SYNC_FILTER.md`。
 - 任务单 Blob：`c7ead84089c2381781f710c81ed53b8392898856`；任务单已写入软件仓库 main。
