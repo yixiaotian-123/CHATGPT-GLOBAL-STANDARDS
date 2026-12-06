@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_BRANCH_REVIEW_CONDITIONAL_FAIL_DO_NOT_MERGE
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -69,17 +69,17 @@
 
 ### FIX01-R1｜边界加固（用户已授权）
 
-状态：`AUTHORIZED / TASK_PUBLISHED / AWAITING_ANTIGRAVITY_EXECUTION`。
+状态：`CONDITIONAL_FAIL / DO_NOT_MERGE`。
 
-- 用户于2026-12-06明确授权修复 F01-A 大小写目录变体、F01-B 点路径段/重复 `./` 别名、F01-C 白名单Set外部可变性。
-- 用户调整执行节奏：相关步骤合并为一个完整工作单元，Antigravity可连续完成代码、测试、差异审查、执行报告和分支推送；完成后由GPT统一独立审查，不逐微小操作停顿。
-- R1任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R1_SOURCE_SYNC_FILTER_HARDENING.md`。
-- 任务单 Blob：`304c03646c675d0f38a7e6d319245b2608382bfa`；任务单 Commit：`e5317f4a54b2cb42f9b0aff2594b6080326814a5`。
-- 软件仓库随后更新项目状态的 Commit：`44fc996070c36c16a17c4ee71432272a4e21ce72`；该提交后 main HEAD 为 `44fc996070c36c16a17c4ee71432272a4e21ce72`。
-- 新分支：`fix/jt-os-source-sync-filter-r1-2026-12-06`，必须从包含 R1 任务单的最新 main 创建；仅承接原 FIX01 代码 Commit `7e8e682c65c7d36a8b4320036fb54a6fced83402`，不得承接原执行报告 Commit。
-- 原 FIX01 分支 `fix/jt-os-source-sync-filter-2026-12-06` 只读保留，禁止修改、合并或删除。
-- R1代码和测试仍只允许修改原两个文件，另新增独立执行报告；不得调用真实源码上传接口或开启业务自动同步。
-- 当前 Antigravity 执行、R1代码提交、测试报告及 GPT 复审均为 `PENDING`。R1 完成后仍不得合并 main，须另行审查和授权。
+- R1分支：`fix/jt-os-source-sync-filter-r1-2026-12-06`，相对main基线 `44fc996070c36c16a17c4ee71432272a4e21ce72` ahead 3 / behind 0。
+- R1代码Commit：`3f4bb0f121f41598f46ec25bf655b197aa4b702a`；R1报告Commit / 分支HEAD：`c3470a83ee5ba0657f79855b3a8ec80a834504de`。
+- GPT已在Mac独立复测：5/5单测通过、`npm run lint`通过、`git diff --check`通过；本地分支与origin一致，工作区干净。
+- R1原定F01-A/B/C修复均已实现，但GPT进一步独立复审发现两个新的真实扫描边界绕过，故当前不得合并：
+  - F01-D：`classifyWorkspaceRelativePath()` 对路径整体执行 `.trim()`，导致真实文件名尾随空格、换行或制表符被清理后匹配六文件白名单。GPT在Mac临时目录创建三种真实文件，并调用真实 `collectWorkspaceSourceFiles()`，未审核内容实际进入扫描结果（`OBSERVED_ONCE`）。
+  - F01-E：`EXCLUDED_DIRS` 和 `isExcludedSourceDir()` 大小写敏感。GPT在Mac大小写不敏感文件系统上创建 `.ANTIGRAVITY`、`BUILD`、`COORDINATION`、`DATA`、`WORKSPACE` 等目录，真实扫描函数将全部文件收集，包含测试用的 `PRIVATE GUEST DATA`（`OBSERVED_ONCE`）。
+- 独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R1_GPT独立复审与新增边界缺陷.md`。
+- 当前没有调用真实上传接口、没有启用业务自动同步；未触碰真实嘉宾或生产数据。原FIX01、R1分支、Commit和报告均保留，不合并main。
+- 下一步建议新增完整修复工作单元，修复F01-D与F01-E，并增加真实扫描函数回归测试；等待用户单独授权。
 
 
 - Antigravity 任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01_SOURCE_SYNC_FILTER.md`。
