@@ -25,10 +25,10 @@
 
 ## 当前可验证状态
 
-- GitHub Task Hub：已有Task README、R33快照、专业来源登记和本轮纠偏记录。
-- Mac Remote：MacBook-Pro.local 当前列为 Online。
+- GitHub Task Hub：已有Task README、R36快照、专业来源登记和本轮纠偏记录。
+- Mac Remote：设备曾显示Online，但本轮后续请求超时；最新调用返回当前无设备在线，最后心跳约16分钟前。
 - Antigravity规则：官方文档确认工作区可读取根目录 `AGENTS.md`；本部署包提供该文件，但尚未在Antigravity应用中打开工作区或确认规则加载。
-- 本地工作区目录创建请求已发出；Remote执行结果尚待回读，不得据此宣称本地部署完成。
+- 本地工作区目录创建请求超时，目录存在性及文件写入均未验证；不得据此宣称本地部署完成。
 - ChatGPT原生Project：当前连接没有创建Project、编辑Project Instructions或添加Project Sources的专用操作；必须由用户在ChatGPT界面完成这些步骤。
 - Project Sources：尚未部署。
 - 个人上下文V0.2-R3：历史Task记录报告已批准冻结，但本轮在可访问的Mac目录和当前Library搜索中未找到原文件；不得用记忆重建替代原件。
@@ -39,7 +39,7 @@
 2. 将 `PROJECT_INSTRUCTIONS_V0.1.md` 完整粘贴到Project Instructions。
 3. 按 `PROJECT_SOURCES_INDEX_V0.1.md` 添加核心Sources；只添加已可取得且权限清楚的文件。
 4. 将本工作区目录作为Antigravity workspace打开，确认根目录 `AGENTS.md` 已加载。
-5. 在新Project的第一个聊天中粘贴 `NEW_CHAT_HANDOFF_R34.md` 或让GPT按Task ID动态接管。
+5. 在新Project的第一个聊天中粘贴 `NEW_CHAT_HANDOFF_R35.md` 或让GPT按Task ID动态接管。
 6. 逐项完成验收清单。任何未做的步骤保持 NOT_DEPLOYED / BLOCKED。
 
 ## 重要边界
@@ -52,4 +52,4 @@
 
 ## Latest new-chat handoff
 - Use `NEW_CHAT_HANDOFF_R35.md` for a concise fresh-chat start.
-- The cumulative full snapshot is `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R35.md` in the Task Hub branch.
+- The cumulative full snapshot is `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R36.md` in the Task Hub branch.
