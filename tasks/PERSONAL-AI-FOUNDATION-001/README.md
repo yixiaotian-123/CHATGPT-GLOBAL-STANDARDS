@@ -184,3 +184,10 @@
 - DLR Isabella 180 MB package was already downloaded/extracted. It has a 25,219-vertex mesh, 67-bone rig and connected PBR maps, but no animation actions. Corrected R4/R5 Blender renders were produced; current face quality does not pass film-grade close-up acceptance.
 - R3 Cube-only DLR renders are invalid; R4/R5 are the corrected outputs. Original R2 .blend, source FBX/ZIP and textures were not overwritten.
 - Current branch comparison: 151 commits ahead / 78 behind main, status DIVERGED. No merge, rebase or force-push. Recheck before integration.
+
+## Latest verified update — 2026-12-06 (DLR Head PBR source clarification)
+- Official source research: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-dlr-head-pbr-sample-rig-licence-clarification.md` (Blob `9380192592621ca07dcbc2c7706a0fe59645f877`; commit `8b9c37bf65a604568a15cedfecc8ce043c83b8b7`).
+- DLR Head PBR Scan Sample is listed as 870 MB with 16K PBR textures, separate eyes/facial hair and “animation ready topology”. The official FAQ defines an animation-ready asset as having a rig in place; the listing does not establish that this sample itself includes a rig, facial blendshapes or actions.
+- Official sample licence permits personal/commercial use with credit on social media and prohibits resale/free distribution of original or derivative models. AI upload/training permission is not specified.
+- No download or local file change was performed. Treat it only as a possible static face-detail test, gated by explicit acceptance criteria and need.
+- Branch comparison immediately after the research-note commit and before this README pointer update: 154 ahead / 78 behind main; status DIVERGED. No merge/rebase/force-push.
