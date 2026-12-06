@@ -1,3 +1,27 @@
+## 1.50.46 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 GPT independent review)
+
+### Added
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_GPT独立复审与Windows绝对路径边界发现.md`: records remote commit/blob verification, Mac independent test rerun, and the additional Windows drive-prefix path-validation gap.
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.75 mark FIX01-R2 as `CONDITIONAL_FAIL / DO_NOT_MERGE`.
+- F01-D whitespace/control-character path rejection and F01-E case-insensitive excluded-directory scanning are independently verified on Mac with 9/9 tests, TypeScript, and diff check passing.
+- A pre-existing gap remains in `classifyWorkspaceRelativePath()`: Windows drive-prefixed paths such as `C:\\Users\\demo\\file.ts` and `C:/Users/demo/file.ts` return `allowed: true`. Current collector-generated relative paths were not shown to expose this input, but the task's absolute-path rejection criterion is incomplete.
+- Recommended next step: a minimal incremental guard and negative tests on the same R2 branch; do not merge main before review passes.
+
+### Verified
+- R2 branch HEAD `d733646897d661068fc0d5b4c2e06c4b42f54675`; ahead 4 / behind 0 from main.
+- GPT independently reran the 9 unit/integration tests, TypeScript check, and `git diff --check` on Mac; all exited 0.
+- Original FIX01, R1 and main refs remain unchanged.
+- R2 report and code blobs were read directly from GitHub.
+
+### Boundaries
+- No application source code was modified by GPT during review.
+- No main merge, source upload, business store read/write, or auto-sync was performed.
+- Antigravity's declaration about not accessing real business data remains `SOURCE_REPORTED`; GPT's independent rerun used only temporary synthetic directories.
+
+---
+
 ## 1.50.45 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 authorized and published)
 
 ### Added
