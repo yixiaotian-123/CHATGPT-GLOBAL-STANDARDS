@@ -1,3 +1,32 @@
+## 1.50.45 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 authorized and published)
+
+### Added
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2用户授权与任务发布.md`: records explicit user authorization, software task release, branch inheritance, and execution boundaries.
+- Software repository task: `coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R2_SOURCE_SYNC_FILTER_HARDENING.md`.
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.74 mark FIX01-R2 as `AUTHORIZED / TASK_PUBLISHED / AWAITING_ANTIGRAVITY_EXECUTION`.
+- FIX01-R2 consolidates F01-D whitespace/control-character path alias protection and F01-E case-insensitive excluded-directory protection.
+- Execution cadence remains one complete work unit: code, real filesystem collector integration tests, type checks, report, and branch push before GPT milestone review.
+- Original FIX01 and R1 branches remain read-only and `CONDITIONAL_FAIL / DO_NOT_MERGE`.
+
+### Verified
+- Software task file written to main and read back exactly.
+- Task Blob SHA: `08ca25958fa527f5454aea0e180c4682ff74eac3`; task creation Commit: `5312b20f2f9d8b73ea426f4b51479b23506df3e8`.
+- Software project status update Commit: `a7e53c122a3e5e0785be8d4738f71e218aa1f416`; status Blob SHA: `cb5036a8d45081c14c053887a860c595ce372af6`.
+- Task Hub note Commit: `12b3101084d5204d115f3f78e3b5f7104425902e`; note Blob SHA: `bf167338254ec22e0209a33e50e8a9e473af07c7`.
+- Task README Commit: `97912470f10367d579558e77d2e0896931b03a09`; Blob SHA: `d015da21c4e2a9efcccc4fc97bbc9f9927dbb742`.
+- PROJECT_REGISTRY Commit: `472521a1e735e2882fd7a51a47984a5210dfcb55`; Blob SHA: `82c89a306121556aafb28f446f36509304074d71`.
+- R2 branch did not exist at release time; Antigravity execution has not started.
+
+### Boundaries
+- No application source code was modified in this release.
+- No R1 or original FIX01 branch/commit/report was modified, merged, or deleted.
+- No real source upload, store read/write, business data access, or auto-sync was performed.
+- R2 code execution and GPT review remain pending; main merge is not authorized.
+
+---
+
 ## 1.50.44 — 2026-12-06 (JT-OS-APP-001 FIX01-R1 independent review findings)
 
 ### Added
