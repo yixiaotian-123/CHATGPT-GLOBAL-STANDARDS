@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_AUTHORIZED_TASK_PUBLISHED_AWAITING_ANTIGRAVITY
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -79,7 +79,7 @@
   - F01-E：`EXCLUDED_DIRS` 和 `isExcludedSourceDir()` 大小写敏感。GPT在Mac大小写不敏感文件系统上创建 `.ANTIGRAVITY`、`BUILD`、`COORDINATION`、`DATA`、`WORKSPACE` 等目录，真实扫描函数将全部文件收集，包含测试用的 `PRIVATE GUEST DATA`（`OBSERVED_ONCE`）。
 - 独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R1_GPT独立复审与新增边界缺陷.md`。
 - 当前没有调用真实上传接口、没有启用业务自动同步；未触碰真实嘉宾或生产数据。原FIX01、R1分支、Commit和报告均保留，不合并main。
-- 下一步建议新增完整修复工作单元，修复F01-D与F01-E，并增加真实扫描函数回归测试；等待用户单独授权。
+- R2完整修复工作单元已获用户授权并发布，详见下方 FIX01-R2；R1分支继续只读保留，不合并main。
 
 
 - Antigravity 任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01_SOURCE_SYNC_FILTER.md`。
@@ -93,6 +93,21 @@
 - 将 `.antigravity`、`build`、`coordination`、`workspace` 加入源码扫描目录排除规则。
 - 增加正反向单元测试，保留现有行为。
 - 在独立分支完成，不直接推送 `main`；GPT 审查后再由用户确认是否合并。
+
+### FIX01-R2｜路径与目录边界完整加固（用户已授权）
+
+状态：`AUTHORIZED / TASK_PUBLISHED / AWAITING_ANTIGRAVITY_EXECUTION`。
+
+- 用户于2026-12-06明确授权修复 F01-D 路径首尾空白/控制字符别名，以及 F01-E 排除目录大小写变体绕过。
+- R2任务单：`jiangxintalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R2_SOURCE_SYNC_FILTER_HARDENING.md`。
+- 任务单 Blob SHA：`08ca25958fa527f5454aea0e180c4682ff74eac3`；创建 Commit：`5312b20f2f9d8b73ea426f4b51479b23506df3e8`。
+- 软件仓库项目状态更新 Commit：`a7e53c122a3e5e0785be8d4738f71e218aa1f416`；更新后的 main HEAD 同为 `a7e53c122a3e5e0785be8d4738f71e218aa1f416`。
+- 新分支：`fix/jt-os-source-sync-filter-r2-2026-12-06`，执行前必须从包含任务单和最新状态的 origin/main 创建。
+- R2只承接R1代码Commit `05c70570292e7ddd931838a79690aa41e3cdd3e6` 与 `3f4bb0f121f41598f46ec25bf655b197aa4b702a`；不得承接R1报告Commit `c3470a83ee5ba0657f79855b3a8ec80a834504de`，不得合并R1分支。
+- 代码和测试只允许修改 `src/lib/sourceSyncFilter.ts`、`src/lib/sourceSyncFilter.test.ts`，另新增R2执行报告。
+- 测试须在系统临时目录创建合成文件，并直接调用真实 `collectWorkspaceSourceFiles()`；不得读取真实嘉宾、`data/store.json` 或生产数据。
+- 用户确认执行节奏为完整工作单元连续推进；Antigravity完成代码、集成测试、类型检查、报告和分支推送后统一停止，交由GPT独立复审。
+- 当前Antigravity执行、R2代码提交、测试报告及GPT复审均为 `PENDING`；R2不得合并main。
 
 ### 后续优先级
 
