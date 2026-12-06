@@ -1,3 +1,22 @@
+## 1.50.51 — 2026-12-06 (JT-OS-APP-001 F01-G authorization and Antigravity execution blocker)
+
+### Added
+- Task note `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2-F01-G用户授权_任务单发布_执行启动与Remote阻断.md` records the user's explicit authorization, R2 work order, scope correction, and current Mac Remote execution blocker.
+
+### Verified
+- F01-G work order created on existing R2 branch: Commit `df541182468b7c68c0de6198ee2aa0540b9765b0`, Blob `c615cada9f836117f93b013e155d1c9e38076394`.
+- R2 scope correction appended and read back: Commit `47f43fcb37b26a993e2e18a305a5130cb516b449`, Blob `203d06d5400cf37283d7cd1ea5804d9e56238bab`.
+- R2 branch HEAD is `47f43fcb37b26a993e2e18a305a5130cb516b449`; source filter and test blobs remain unchanged.
+- R2 does not contain `server/sourceAutoSync.ts` or `server/sourceAutoSync.test.ts`; actual Watcher tests are deferred until the feature branch is updated after an authorized R2 merge.
+
+### Blocked
+- Antigravity was started in a dedicated conversation, but subsequent Mac Remote calls timed out with `Timeout - no response from device`; last device heartbeat was stale.
+- No R2 source-code modification or test result is currently verified. Local post-correction worktree state is UNVERIFIED.
+
+### Boundaries
+- No main merge, deployment, restart, or production auto-sync activation.
+- No production store, real guest data, credentials, or knowledge originals were modified or uploaded.
+
 ## 1.50.50 — 2026-12-06 (JT-OS-APP-001 R2 pre-merge security review)
 
 ### Added
