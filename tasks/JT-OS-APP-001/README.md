@@ -63,8 +63,8 @@
 - Antigravity 已在独立分支完成主体修改和自测；分支 `fix/jt-os-source-sync-filter-2026-12-06` 相对基线 `d37ae2e` ahead 2 / behind 0。
 - 代码 Commit：`7e8e682c65c7d36a8b4320036fb54a6fced83402`；报告 Commit：`06b22e1023475e981fbba30978a9c1f6f50c7c14`。
 - GPT 已在 Mac 独立复测：单元测试4/4、`npm run lint`、`git diff --check` 全部通过；本地工作区干净，分支与origin一致。
-- GPT额外路径探针发现 F01-A 大小写目录变体 `public/assets/AISTUDIO/unreviewed.md` 被错误放行；F01-B 重复前导 `./` 路径 `././public/assets/aistudio/unreviewed.md` 被错误放行。F01-C 白名单Set不必要地导出为可变对象。
-- 独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_GPT独立复审与边界缺陷.md`。
+- GPT额外路径探针发现 F01-A 大小写目录变体 `public/assets/AISTUDIO/unreviewed.md` 被错误放行；随后在 Mac 临时目录真实创建该大小写目录并由 `path.relative()` 生成同一路径，分类器仍返回 allowed=true（文件系统路径与分类器放行均 `OBSERVED_ONCE`）。F01-B 重复前导 `./` 路径 `././public/assets/aistudio/unreviewed.md` 被错误放行。F01-C 白名单Set不必要地导出为可变对象。
+- 独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_GPT独立复审与边界缺陷.md`；F01-A本机文件系统复现：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_F01-A大小写目录文件系统复现.md`。
 - 当前禁止合并 main；等待用户确认是否执行 FIX01-R1 最小边界修复。原分支、Commit和报告均保留。
 
 - Antigravity 任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01_SOURCE_SYNC_FILTER.md`。
