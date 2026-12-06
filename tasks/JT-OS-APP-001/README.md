@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_AUTHORIZED_TASK_PUBLISHED_AWAITING_ANTIGRAVITY
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_CONDITIONAL_FAIL_DO_NOT_MERGE
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -94,20 +94,23 @@
 - 增加正反向单元测试，保留现有行为。
 - 在独立分支完成，不直接推送 `main`；GPT 审查后再由用户确认是否合并。
 
-### FIX01-R2｜路径与目录边界完整加固（用户已授权）
+### FIX01-R2｜路径与目录边界完整加固（用户已授权，GPT独立复审）
 
-状态：`AUTHORIZED / TASK_PUBLISHED / AWAITING_ANTIGRAVITY_EXECUTION`。
+状态：`CONDITIONAL_FAIL / DO_NOT_MERGE`。
 
 - 用户于2026-12-06明确授权修复 F01-D 路径首尾空白/控制字符别名，以及 F01-E 排除目录大小写变体绕过。
-- R2任务单：`jiangxintalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R2_SOURCE_SYNC_FILTER_HARDENING.md`。
-- 任务单 Blob SHA：`08ca25958fa527f5454aea0e180c4682ff74eac3`；创建 Commit：`5312b20f2f9d8b73ea426f4b51479b23506df3e8`。
-- 软件仓库项目状态更新 Commit：`a7e53c122a3e5e0785be8d4738f71e218aa1f416`；更新后的 main HEAD 同为 `a7e53c122a3e5e0785be8d4738f71e218aa1f416`。
-- 新分支：`fix/jt-os-source-sync-filter-r2-2026-12-06`，执行前必须从包含任务单和最新状态的 origin/main 创建。
-- R2只承接R1代码Commit `05c70570292e7ddd931838a79690aa41e3cdd3e6` 与 `3f4bb0f121f41598f46ec25bf655b197aa4b702a`；不得承接R1报告Commit `c3470a83ee5ba0657f79855b3a8ec80a834504de`，不得合并R1分支。
-- 代码和测试只允许修改 `src/lib/sourceSyncFilter.ts`、`src/lib/sourceSyncFilter.test.ts`，另新增R2执行报告。
-- 测试须在系统临时目录创建合成文件，并直接调用真实 `collectWorkspaceSourceFiles()`；不得读取真实嘉宾、`data/store.json` 或生产数据。
-- 用户确认执行节奏为完整工作单元连续推进；Antigravity完成代码、集成测试、类型检查、报告和分支推送后统一停止，交由GPT独立复审。
-- 当前Antigravity执行、R2代码提交、测试报告及GPT复审均为 `PENDING`；R2不得合并main。
+- R2任务单：软件仓库 `coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R2_SOURCE_SYNC_FILTER_HARDENING.md`；Blob SHA `08ca25958fa527f5454aea0e180c4682ff74eac3`。
+- R2分支：`fix/jt-os-source-sync-filter-r2-2026-12-06`；远程 HEAD `d733646897d661068fc0d5b4c2e06c4b42f54675`。
+- R2基线 main：`f60534c451d1e6ec73ca67ffb5a7932a45a8a665`；compare `ahead 4 / behind 0`。Commit链为承接R1代码Commit `1352e8dde514d086d1374e3e285b05314aaccd29` → `aa64976f677c35346da5e1d6fa33da3e61f3abe5` → R2代码 `eb9e33bd3e60249d2e664c3907ad128cbca66d0b` → 报告 `d733646897d661068fc0d5b4c2e06c4b42f54675`；未承接R1报告Commit。
+- R2代码Blob：`sourceSyncFilter.ts` = `a1e1460bd080f42cfa04f91ca813de98bc27fd2c`；`sourceSyncFilter.test.ts` = `ac78910781d0dff50f60172ab35941144562eafe`；R2报告Blob = `554c59b126442a94ce30e38b9cd19801de295354`。
+- GPT已在Mac独立复测：`node --import tsx --test src/lib/sourceSyncFilter.test.ts` 9/9通过；`npm run lint`退出码0；`git diff --check origin/main...HEAD`退出码0；本地HEAD与远程一致，工作区干净。
+- F01-D通过：真实临时目录6个合成文件中，仅精确白名单文件进入 `files`，5个空白变体进入 `skipped`。
+- F01-E通过：真实临时目录14个大写排除目录均在递归前跳过，仅 `src/allowed.ts`进入 `files`。
+- **新增复审发现（OBSERVED_ONCE）**：GPT在Mac直接调用 `classifyWorkspaceRelativePath()`，Windows drive-rooted路径 `C:\\Users\\demo\\file.ts` 与 `C:/Users/demo/file.ts` 均被错误返回 `allowed: true`；`C:demo.ts`也被允许。当前仅检查 `normalized.startsWith('/')`，没有拒绝 `^[A-Za-z]:` drive prefix。此为R2之前已有的分类器缺口，并非R2引入；本轮未证明它可通过当前真实collector路径生成链进入上传列表，但R2任务要求绝对路径拦截继续有效，故该验收项未满足。
+- GPT独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_GPT独立复审与Windows绝对路径边界发现.md`（Blob `6bed7f2d70560a62f1a497bade86f6d7b45bbfa0`）。
+- 建议最小增量修复：同一R2分支增加Windows drive-prefix拒绝与 `C:\\...`、`C:/...`负向测试；修复后再次独立复审。当前R2保留，不回退、不覆盖，**不得合并main**。
+- Antigravity报告中的Google Cloud Code TLS/EOF错误属于执行期间连接异常；后续远程推送已核验成功，GPT在Mac独立测试也通过。未据此判断代码失败。
+- Antigravity关于未读取真实业务数据、未调用源码上传、未启用自动同步的声明为 `SOURCE_REPORTED`；GPT独立复测仅使用临时合成目录，未调用业务上传/store读写。
 
 ### 后续优先级
 
