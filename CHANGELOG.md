@@ -1,3 +1,21 @@
+## 1.50.49 — 2026-12-06 (JT-OS-APP-001 source auto-sync feature E2E)
+
+### Added
+- Software feature branch `feat/jt-source-auto-sync-2026-12-06`, Commit `7f6d81da2e8b7a12e5dd2b2ff82f5ee32d0c1b23`: opt-in source file watcher with source allowlist filtering, 10-second debounce, SHA-256 no-op fingerprinting, serialized uploads, persisted status, and UI toggle/status polling.
+- Task Hub note `tasks/JT-OS-APP-001/notes/2026-12-06_SOURCE_AUTO_SYNC源码自动上传功能分支与真实E2E.md`.
+
+### Verified
+- Real GitHub API source watcher E2E with a synthetic temp store (zero guests): two allowed source files uploaded in Commit `ee0575a5f7b7141ea31520d82a29828ee84cc1e3`; GitHub readback confirmed exactly those two files.
+- Synthetic `.env`, data, coordination, node_modules, unreviewed AI Studio assets, and Windows drive-prefix paths were not uploaded; excluded-only changes did not create another commit.
+- Full project tests 70/70, TypeScript, production build, and diff check all passed.
+- Production source auto-sync remains disabled; feature branch is not merged and current server was not restarted. No real guest/store data was read or uploaded.
+
+### Boundaries
+- Source auto-sync is separate from the existing guest/knowledge snapshot auto-sync. The new source watcher is opt-in and writes directly to the configured branch, not a PR.
+- Merge R2 security fix first, then update/review the source watcher feature branch against latest main. Do not enable production source sync until the target branch is chosen and the feature is deployed.
+
+---
+
 ## 1.50.48 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 final repair and real GitHub E2E)
 
 ### Fixed
