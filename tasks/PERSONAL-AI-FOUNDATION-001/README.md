@@ -311,3 +311,11 @@
 - No real brand or customer materials used. No external TVC/image references collected. No Mid-Autumn campaign materials inspected. No image/video generation, external upload, paid tool use, Skill installation or source-file modification.
 - Status: PROPOSED / CONTROLLED SYNTHETIC BENCHMARK / NOT FROZEN. Creative work has not begun; no route has been selected and no quality result is claimed.
 - Next: review and freeze the benchmark brief, then run Stage 1 (three distinct creative territories) under baseline and specialist-routed conditions with identical constraints.
+
+
+## CB-04-BENCH-001 Stage 1 specialist concept exploration — 2026-12-06
+- Created three materially different concept territories for the fictional LUMA/01 challenge: “The Edge of Enough” (calibrated light/attention), “The Quiet Instrument” (tactile ring + three-step interaction + sound-image rhythm), and “A Small Architecture” (object geometry organizing surrounding space).
+- Specialist-route recommendation: “The Quiet Instrument”, because it integrates the product's specific knurled brass ring, three-step touch dimming and material contrasts into one image-and-sound mechanism; it also exposes demanding macro/contact/continuity challenges.
+- Full record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-bench-001-stage1-specialist-concepts-v0-1.md`.
+- Important comparison limitation: this is a specialist-routed concept exploration, NOT a blind baseline-vs-specialist experiment. The current conversation has seen the concepts; preserve as a sealed specialist output and do not feed to a future baseline condition. A clean baseline requires a separate context that has not seen this output.
+- No concept approved/frozen by user; no script, shot list, prompt, reference board or generated image/video created. No real brand assets or external references collected.
