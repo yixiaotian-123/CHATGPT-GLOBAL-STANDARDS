@@ -219,3 +219,12 @@
 - Existing HQ materials include COMMERCIAL-FILM-CONTENT-001 research, AI画面提示词智能体 knowledge and Skills, AIVP-FILM-TEAWARE-001 project prompts, and 匠心Talk source materials. Treat employer/client/project-specific materials as segregated, not personal generic assets by default.
 - The removable media volume was NOT_FOUND at the time of scan; inventory is incomplete. No file-level manifest, semantic dedup, rights audit, formal asset-index entry, migration or Project Sources deployment has been performed.
 - Next: bounded file-level manifest, source/ownership classification, then sample content and provenance review. Preserve all originals.
+
+
+## Text/knowledge file manifest V0.1 — 2026-12-06
+- Local CSV: `Downloads/个人AI基础设施盘点/文字与知识资产候选清单_2026-12-06.csv` (748 lines including header; 747 records; 169 KB; SHA-256 `6b43ce13b323c9692e7cc9cf4b4821c45b43709208308eb2339121ce7e839a67`).
+- Bounded read-only scan: Downloads 434 records; Desktop/HQ 113; local `.agents/skills` tree 200; total 747. Depth <=6, selected text/office extensions; not a whole-computer scan.
+- Heuristic path/name categories: AI prompts/character prompts 219; tutorials/research/pro knowledge 185; professional Task/film materials (segregate) 91; other text candidates 39; company/client/brand/column (segregate) 7; direct copy/story/script filename candidates 6; Skill/reference tree 200. Categories overlap conceptually and are not content-verified.
+- Correction: prior 76 Skill filename matches was a keyword-filtered count; 200 is the broader document-like file count under the Skill tree. Do not treat either as unique Skill count.
+- GitHub summary report: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-text-knowledge-file-manifest-v0-1.md`. Detailed CSV stays local to avoid publishing private filenames and local paths.
+- No original files changed; no content audit, dedup, rights review, formal indexing or Project Sources deployment yet.
