@@ -301,3 +301,13 @@
 - The earlier reported commit `20a3a456e02f94a25fbd2c9364b1b06d4697043c` contains the CB-04 evaluation protocol file in its commit metadata, but the file was not retrievable from the active feature branch ref during this execution. Do not treat that earlier file as verified on the active branch.
 - The reviewer score sheet and director-intent audit templates were created on the active feature branch and successfully fetched back by exact path. Their current Blob SHAs are recorded in the current execution report.
 - The evaluation protocol's active-branch presence remains UNVERIFIED / branch visibility discrepancy; reconcile in a separate controlled step. No force update, reset, merge or history rewrite performed.
+
+
+## CB-04-BENCH-001 synthetic high-end TVC challenge — 2026-12-06
+- Created a controlled fictional benchmark task: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-benchmark-task-premium-portable-lamp-v0-1.md`.
+- Test object: fictional LUMA/01 premium rechargeable table lamp. It is a synthetic benchmark fixture only, not a real brand/client/campaign. Fixed product geometry/material/function facts and explicit unknown/prohibited claims are defined in the brief.
+- Challenge: 30-second 16:9 premium product-led TVC. Requires three materially different creative territories, comparative selection, director's treatment, shot-level AV script, production plan, high-risk visual stress tests and fair baseline-vs-specialist comparison.
+- Main stress areas: opal-glass light diffusion; brushed champagne-anodized aluminum; knurled brass control ring; emitted-light physics; camera choreography; three-step touch dimming; believable portability and contact.
+- No real brand or customer materials used. No external TVC/image references collected. No Mid-Autumn campaign materials inspected. No image/video generation, external upload, paid tool use, Skill installation or source-file modification.
+- Status: PROPOSED / CONTROLLED SYNTHETIC BENCHMARK / NOT FROZEN. Creative work has not begun; no route has been selected and no quality result is claimed.
+- Next: review and freeze the benchmark brief, then run Stage 1 (three distinct creative territories) under baseline and specialist-routed conditions with identical constraints.
