@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_SOURCE_SYNC_FILTER_PENDING
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_BRANCH_REVIEW_CONDITIONAL_FAIL_DO_NOT_MERGE
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -58,7 +58,14 @@
 
 ### FIX01｜源码同步过滤器安全收口
 
-状态：`REQUESTED / NOT_IMPLEMENTED`。
+状态：`CONDITIONAL_FAIL / DO_NOT_MERGE`。
+
+- Antigravity 已在独立分支完成主体修改和自测；分支 `fix/jt-os-source-sync-filter-2026-12-06` 相对基线 `d37ae2e` ahead 2 / behind 0。
+- 代码 Commit：`7e8e682c65c7d36a8b4320036fb54a6fced83402`；报告 Commit：`06b22e1023475e981fbba30978a9c1f6f50c7c14`。
+- GPT 已在 Mac 独立复测：单元测试4/4、`npm run lint`、`git diff --check` 全部通过；本地工作区干净，分支与origin一致。
+- GPT额外路径探针发现 F01-A 大小写目录变体 `public/assets/AISTUDIO/unreviewed.md` 被错误放行；F01-B 重复前导 `./` 路径 `././public/assets/aistudio/unreviewed.md` 被错误放行。F01-C 白名单Set不必要地导出为可变对象。
+- 独立复审记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_GPT独立复审与边界缺陷.md`。
+- 当前禁止合并 main；等待用户确认是否执行 FIX01-R1 最小边界修复。原分支、Commit和报告均保留。
 
 - Antigravity 任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01_SOURCE_SYNC_FILTER.md`。
 - 任务单 Blob：`c7ead84089c2381781f710c81ed53b8392898856`；任务单已写入软件仓库 main。
