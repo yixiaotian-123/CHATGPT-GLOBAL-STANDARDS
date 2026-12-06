@@ -19,8 +19,9 @@
 3. `AGENTS.md`：Antigravity / Codex 项目工作区共享规则。
 4. `AGENT_COLLABORATION_PROTOCOL_V0.1.md`：GPT、Antigravity、Codex协作职责与交接方式。
 5. `PROJECT_SOURCES_INDEX_V0.1.md`：Project Sources建议清单、来源状态及缺口。
-6. `NEW_CHAT_HANDOFF_R34.md`：新聊天完整接管资料。
-7. `DEPLOYMENT_CHECKLIST_V0.1.md`：ChatGPT Project与本地Agent部署验收清单。
+6. `NEW_CHAT_HANDOFF_R34.md`：历史新聊天接管资料，保留不覆盖。
+7. `NEW_CHAT_HANDOFF_R35.md`：最新新聊天接管资料。
+8. `DEPLOYMENT_CHECKLIST_V0.1.md`：ChatGPT Project与本地Agent部署验收清单。
 
 ## 当前可验证状态
 
