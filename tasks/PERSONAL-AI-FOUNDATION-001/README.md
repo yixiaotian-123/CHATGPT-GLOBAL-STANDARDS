@@ -271,3 +271,12 @@
 - Source validation and pilot brief boundaries: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-rushanming-pilot-source-validation.md`.
 - Key contamination control: keep V1/V2 plans out of both generation conditions; use only as sealed evaluator references, so the benchmark tests independent creative capability rather than imitation.
 - CB-04 pilot remains provisional pending current campaign aspect ratio/platform/CTA, exact product configuration and naming, audience/objective confirmation, and external-AI upload rights. No script or prompts generated.
+
+
+## CB-04 pilot reset — user rejected Mid-Autumn campaign (2026-12-06)
+- User explicitly said: “中秋广告那个不行，不要收集”.
+- 汝山明中秋礼盒广告 is NOT a CB-04 benchmark case. Stop all further collection, retrieval, copying, cataloguing, indexing or inspection of materials for that campaign. Historical source-validation notes remain unchanged as history only; they do not authorize further use.
+- CB-04 High-end TVC remains an independent benchmark category. No replacement brand/campaign is selected.
+- Case-agnostic challenge specification created: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-case-agnostic-challenge-spec-v0-1.md`. Defines four possible task classes, minimum brief input contract, deliverables, evaluation gates, proposed scorecard and fair baseline-vs-routed comparison. PROPOSED / NOT FROZEN.
+- Reset record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-pilot-reset-no-mid-autumn-case.md`.
+- No brand assets or external case studies collected; no replacement case guessed; no script or prompt generated; no benchmark run.
