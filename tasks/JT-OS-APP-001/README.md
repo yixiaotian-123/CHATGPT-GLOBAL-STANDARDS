@@ -1,0 +1,87 @@
+# JT-OS-APP-001｜匠心Talk栏目制片操作系统
+
+- **Task ID：** `JT-OS-APP-001`
+- **所属 ChatGPT Project：** 全领域专家
+- **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
+- **原始对话标题：** NOT PROVIDED
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_SOURCE_SYNC_FILTER_PENDING
+- **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
+- **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
+- **任务协作入口：** 软件仓库 `coordination/`
+- **最后核验：** 2026-12-06
+
+## 一、背景与最终目标
+
+维护《匠心Talk｜栏目制片操作系统》，让 GPT 负责需求理解、专业方法、技术方案、任务拆解和独立验收，让 Antigravity 负责本地工程读取、代码修改、命令执行、测试和调试；双方通过同一 GitHub 软件仓库中的协作目录进行明确的任务文件交接。
+
+最终目标不是只完成源码迁移，而是让软件安全、可恢复地运行，并能按版本加载经批准的栏目专业知识，最后通过真实嘉宾资料验证个人高端名片片等内容产品的实际文案质量。
+
+## 二、任务边界
+
+1. 本 Task 只负责栏目制片软件本身的维护、源码同步安全、GitHub 集成、知识加载机制和软件内真实任务质量验证。
+2. `jiangxintalk-grok-knowledge` 保存专业方法原件；软件仓库只保存经批准、明确版本化的运行副本或索引。不能把 B 挑战者 Task 的候选方法自动视为 A 软件的正式规范。
+3. 不与 `JT-METHOD-PRODUCT-001`、`JT-SYSTEM-CHALLENGER-001` 或单个嘉宾 Task 合并；只通过经批准的知识版本和交付接口协作。
+4. 原生 GPT / Antigravity 聊天不会自动同步。只有写入协作目录并推送的任务或报告才是共享记录。
+5. 不上传密码、Token、API Key、Cookie、`.env`、运行数据库或未经授权的嘉宾资料。
+6. 栏目业务存档自动同步保持关闭，除非另行完成数据范围审查并取得用户批准。
+
+## 三、已验证基线
+
+### 双向协作
+
+- GPT → Antigravity：任务文件已从 GitHub 拉取到 Mac 本地，Blob SHA 一致。
+- Antigravity → GPT：执行报告已推送，GPT 从 GitHub 回读正文并核验 Commit / Blob SHA。
+- 握手报告 Commit：`42de4377e92f245b06df6215c3951ca6e1011172`。
+- 握手报告 Blob：`8f41853468173b0b3515c5451c9772c4b23c71c2`。
+- 双向文件交接：`VERIFIED`。
+- 该结论仅覆盖明确写入 GitHub 的任务和报告，不代表原生聊天自动捕获或后台监听已实现。
+
+### 软件仓库
+
+- GitHub 主分支当前 HEAD：`817cdc92b3be0900fef8649095e5500573862c31`。
+- 源码过滤器：`src/lib/sourceSyncFilter.ts`，当前 Blob `fa7fc5b9f6d4ff9cadd09886e73ad3d02fd63125`。
+- 源码过滤器测试：`src/lib/sourceSyncFilter.test.ts`，当前 Blob `4a1718727fdefb56055ec4990b1f6b4a7667c80f`。
+- `.gitignore`：Blob `72f8f44ce8efc6c6b7b034749cc380c55e316f81`。
+- `server/githubSync.ts`：Blob `441d5c0ea6468b1e40ef25f85d1145ef88a1939f`。
+- Mac 本地最后一次已核验 HEAD：`42de4377e92f245b06df6215c3951ca6e1011172`，工作区干净；随后拉取新管理记录的远程操作超时，故本地镜像相对 GitHub main 的最新状态为 `UNVERIFIED / STALE`，开始修改前必须重新拉取并核验。
+
+### 当前已发现的源码同步风险
+
+- `classifyWorkspaceRelativePath()` 按扩展名和体积放行 Markdown、PNG 等文件。
+- `collectWorkspaceSourceFiles()` 使用该过滤器扫描工程；`pushSourceToGithub()` 将扫描结果上传。
+- 该扫描器不读取 Git 的 `.gitignore`，所以 `.gitignore` 对 `public/assets/aistudio/` 的5份 Markdown + 1张 PNG 精确白名单，不会自动约束软件自己的源码上传器。
+- 当前未审核 Markdown 和小图片可能被扫描并上传：`VERIFIED`（代码静态读取）。
+- `coordination/` 是 GPT/Antigravity 协作记录；`workspace/` 是栏目业务存档目标，不应由源码同步上传器打包。
+- `build/` 与 `.antigravity/` 已在 `.gitignore` 排除，但当前源码扫描器的目录排除列表未覆盖它们。
+
+## 四、当前阶段与下一步
+
+### FIX01｜源码同步过滤器安全收口
+
+状态：`PROPOSED / NOT_IMPLEMENTED`。
+
+- 只允许 `public/assets/aistudio/` 中与当前 `.gitignore` 完全一致的5份 Markdown 和1张 PNG。
+- 该目录中其他文件一律拒绝，包括小图片、Markdown、JSON 和嵌套目录文件。
+- 将 `.antigravity`、`build`、`coordination`、`workspace` 加入源码扫描目录排除规则。
+- 增加正反向单元测试，保留现有行为。
+- 在独立分支完成，不直接推送 `main`；GPT 审查后再由用户确认是否合并。
+
+### 后续优先级
+
+1. FIX01 源码同步过滤器安全收口。
+2. FIX02 软件内 GitHub 同步接口异常定位与修复（此前观察到应用路由返回 `fetch failed`；尚未解决）。
+3. FIX03 专业知识版本化加载机制。
+4. FIX04 个人高端名片片真实嘉宾文案质量验证。
+
+## 五、修改保护与验收
+
+- 不执行 `git reset`、`git clean`、force push、分支删除或历史改写。
+- 不覆盖历史知识文件、嘉宾档案、协作报告和既有规范。
+- FIX01 未经单独授权不得修改 `.gitignore`、`server.ts`、`server/githubSync.ts`、登录/鉴权、`.env`、`data/store.json`、业务数据或知识原件。
+- 不调用真实 GitHub 源码推送接口进行测试；只做本地分类器测试与 TypeScript 检查。
+- 必须报告精确变更文件、测试命令与结果、分支、Commit SHA、Blob SHA。
+- 首轮代码只推送独立分支，不合并 main。
+
+## 六、动态接管要求
+
+继续本 Task 的新聊天必须先读取当前 GitHub main 的本 README、最新 notes 和软件仓库 `coordination/PROJECT_STATUS.md`，再核验软件仓库 main、分支、工作区及本地镜像状态。以最新可验证证据为准；历史报告不得替代当前状态。
