@@ -228,3 +228,11 @@
 - Correction: prior 76 Skill filename matches was a keyword-filtered count; 200 is the broader document-like file count under the Skill tree. Do not treat either as unique Skill count.
 - GitHub summary report: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-text-knowledge-file-manifest-v0-1.md`. Detailed CSV stays local to avoid publishing private filenames and local paths.
 - No original files changed; no content audit, dedup, rights review, formal indexing or Project Sources deployment yet.
+
+
+## Text knowledge duplicate and sample review — 2026-12-06
+- Exact SHA-256 check across 747 manifest records: 639 distinct hashes; 73 exact duplicate groups covering 181 records; zero hash read errors. No source files changed.
+- Local duplicate CSV: `Downloads/个人AI基础设施盘点/文字与知识资产SHA256重复报告_2026-12-06.csv` (182 lines; SHA-256 `03c987bd0c9481e0cade7b8aa5c46c7581026ec7b777647c2cdb06967c2ab30e`).
+- Four actual sample reads: COMMERCIAL-FILM-CONTENT-001 AV Script research R0.1 (447 lines; first 80 + heading map), story discovery research R0.1 (264 lines; first 80 + heading map), JT人物故事策划与编剧方法 V0.1.2 (580 lines; first 80 + heading map), and 电影编剧一体版 R6 Skill (761 lines; first 80 + heading map). Preliminary findings and boundaries: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-text-knowledge-duplicate-and-content-review.md`.
+- High-value material is distributed across specialist Tasks. Do not copy entire Task-owned sources into a generic personal corpus; register by reference and preserve source ownership. No source is approved as a universal standard.
+- R6 Skill provenance/license and version-specific Seedance assumptions remain UNVERIFIED. No deletion, consolidation, migration, formal indexing or Project Sources deployment.
