@@ -366,3 +366,11 @@
 - Full note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-independent-project-bootstrap-package.md`.
 - Latest cumulative handoff: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R34.md`.
 - Next: recover Mac Remote and verify local workspace; user creates ChatGPT Project; add Sources and read-test; open workspace in Antigravity and verify AGENTS.md; continue overall six-module implementation.
+
+
+## Main registry registration — 2026-12-06
+- `PERSONAL-AI-FOUNDATION-001` is now registered in authoritative main `PROJECT_REGISTRY.md` version 1.4.80; main Commit `d9009ef52e179c242678351a10858351531a7ab1`, Blob `206a657912aff939067b934e33c23fda0334a248`.
+- Main `CHANGELOG.md` version 1.50.52 records the registration; Commit/main HEAD `c4eabf53cc17341fe5c62495170338ce8aac6613`, Blob `d51c407bd1d266f81013ee2f2741ab62aa0b502b`.
+- Both main files were read back and verified. Registry records the current Project as 全领域专家 and target independent Project as pending creation.
+- Registration note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-main-registry-registration.md`.
+- Latest cumulative handoff: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R35.md`.
