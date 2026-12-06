@@ -319,3 +319,11 @@
 - Full record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-bench-001-stage1-specialist-concepts-v0-1.md`.
 - Important comparison limitation: this is a specialist-routed concept exploration, NOT a blind baseline-vs-specialist experiment. The current conversation has seen the concepts; preserve as a sealed specialist output and do not feed to a future baseline condition. A clean baseline requires a separate context that has not seen this output.
 - No concept approved/frozen by user; no script, shot list, prompt, reference board or generated image/video created. No real brand assets or external references collected.
+
+
+## CB-04 pause — user direction 2026-12-06
+- User judged the current advertising-content approach too simple and unusable for their needs, and instructed that CB-04 be preserved while other tasks are handled first.
+- CB-04 and CB-04-BENCH-001 are now PAUSED_BY_USER. No further creative development, scripts, storyboards, prompts, visual generation, asset collection, scoring or Skill work until explicitly reopened.
+- Preserve all CB-04 documents and the fictional LUMA/01 challenge. “The Quiet Instrument” remains assistant recommendation only, not user-approved.
+- Pause record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-paused-user-direction.md`.
+- No actual advertising film, benchmark execution, blind comparison or capability validation has been completed.
