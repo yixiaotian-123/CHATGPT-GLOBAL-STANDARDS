@@ -191,3 +191,12 @@
 - Official sample licence permits personal/commercial use with credit on social media and prohibits resale/free distribution of original or derivative models. AI upload/training permission is not specified.
 - No download or local file change was performed. Treat it only as a possible static face-detail test, gated by explicit acceptance criteria and need.
 - Branch comparison immediately after the research-note commit and before this README pointer update: 154 ahead / 78 behind main; status DIVERGED. No merge/rebase/force-push.
+
+
+## Latest research note — 2026-12-06 (MetaHuman / Reallusion feasibility)
+- Research note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-metahuman-reallusion-macos-feasibility-research.md` (Blob `781a18c0d2590d4c1316b304802fa084bc71f17b`; commit `51cd69f3cb5d10d23d62d1d42cd975e7fe34c4a8`).
+- MetaHuman UE 5.6+ is the strongest first benchmark candidate on the current Mac for face-first work: Full Rig includes joints and blendshapes; UE 5.9 supports facial MetaHuman Animator workflows on macOS/Linux, while body capture remains Windows-only.
+- Current Mac is Apple M2 Max / 64 GB and below Epic's recommended MetaHuman hardware tier; Unreal is not installed. No installation or large download was started.
+- Character Creator 5 + iClone 8 is a strong Windows alternative, with HD facial profile controls and integrated face/body animation, but is not a native Mac workflow.
+- MetaHuman EULA restrictions on AI training/testing datasets and third-party scan upload permissions must be respected. No DLR asset was uploaded to a cloud service.
+- Latest handoff remains R32; this is an incremental research note, not a new snapshot. Next decision: confirm whether a Windows 11 + RTX workstation is available.
