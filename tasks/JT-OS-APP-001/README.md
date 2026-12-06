@@ -116,12 +116,12 @@
 状态：`IMPLEMENTED / REAL_GITHUB_E2E_PASS / NOT_MERGED / NOT_ENABLED_IN_PRODUCTION`。
 
 - 用户要求 Antigravity 修改源码后自动上传 GitHub，不再依赖手动点击。经代码检查，旧实现只有手动 `pushSourceToGithub()`；原 `autoSyncEnabled` 只控制嘉宾/栏目档案快照同步。
-- 独立分支：`feat/jt-source-auto-sync-2026-12-06`；功能 Commit / HEAD `7f6d81da2e8b7a12e5dd2b2ff82f5ee32d0c1b23`；以 R2 最终验证分支为基础。
+- 独立分支：`feat/jt-source-auto-sync-2026-12-06`；功能代码 Commit `7f6d81da2e8b7a12e5dd2b2ff82f5ee32d0c1b23`；最终报告 Commit / 当前 HEAD `987609a8ab228d4efb803014e7504ec0132d6aa7`（报告 Blob `295b22fe145b7fec0abe5a74c1afecdbb15570c9`）；以 R2 最终验证分支为基础。
 - 实现：文件系统 watcher、source filter 白名单、10秒防抖合并、SHA-256指纹去重、上传串行化与待处理事件排队、SYNCING/OK/ERROR状态、UI独立开关和状态轮询。默认关闭。
 - UI明确提示自动上传会直接提交到指定分支，不创建PR；未审核开发版本不要将目标分支设为main。
 - 真实GitHub自动监听 E2E：测试分支 `test/source-auto-watch-e2e-2026-12-06`，Commit `ee0575a5f7b7141ea31520d82a29828ee84cc1e3`；两个允许合成源码文件成功上传，GitHub Commit API回读确认仅包含这两个文件；.env、data、coordination、node_modules、未审核AI Studio资产及Windows盘符路径均未上传。随后只修改排除目录，Commit SHA未变化。
 - 全项目70/70测试通过；`npm run lint`、`npm run build`、`git diff --check`全部通过。
-- 最终软件报告：`coordination/ANTIGRAVITY_TO_GPT/2026-12-06_JT-OS-APP-001_SOURCE_AUTO_SYNC_REPORT.md`；Task Hub记录：`tasks/JT-OS-APP-001/notes/2026-12-06_SOURCE_AUTO_SYNC源码自动上传功能分支与真实E2E.md`（Blob `74ce12c628630a55b460442b7c89c84e016dc68a`）。
+- 最终软件报告：`coordination/ANTIGRAVITY_TO_GPT/2026-12-06_JT-OS-APP-001_SOURCE_AUTO_SYNC_REPORT.md`；Task Hub记录：`tasks/JT-OS-APP-001/notes/2026-12-06_SOURCE_AUTO_SYNC源码自动上传功能分支与真实E2E.md`（当前 Blob `f00980600f90ad30bace5f48e3578a7e73990f5d`）。
 - 生产sourceRepo自动上传开关仍关闭；当前运行中的服务未重启，新watcher尚未加载；未合并main，未读取或上传真实嘉宾资料。
 - 合并顺序：先合并R2安全修复；再将本功能分支更新到最新main并复审；部署/重启后由用户决定目标分支并在界面明确开启。
 
