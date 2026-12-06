@@ -1,3 +1,21 @@
+## 1.50.50 — 2026-12-06 (JT-OS-APP-001 R2 pre-merge security review)
+
+### Added
+- Task note `tasks/JT-OS-APP-001/notes/2026-12-06_R2_PREMERGE_SECURITY_REVIEW_NESTED_SECRET_DIRECTORY_BYPASS.md` records the live branch/local state and a newly reproduced nested sensitive-directory source-filter bypass.
+
+### Verified
+- Mac path-classifier and watcher probes accepted synthetic `.env/secret.ts`, `.env.local/credentials.md`, `.ENV/API_KEY.ts`, and `secrets/token.ts`.
+- The real `collectWorkspaceSourceFiles()` function collected synthetic `.env/secret.ts` and `.env.local/credentials.md` from an isolated temporary directory; `skipped=[]`.
+- GitHub main's four commits since the shared development base only changed `coordination/PROJECT_STATUS.md`; no path-level conflict was found with the R2 or source auto-sync branches.
+
+### Corrected
+- R2 status changed to `CONDITIONAL_FAIL / DO_NOT_MERGE` pending directory-segment filtering and integration tests.
+- Source auto-sync feature remains E2E-tested but is blocked from merge/deployment until the shared filter is corrected.
+
+### Boundaries
+- No application source code, production store, credentials, guest data, or knowledge originals were modified or uploaded.
+- No branch merge, deployment, restart, or production auto-sync activation occurred.
+
 ## 1.50.49 — 2026-12-06 (JT-OS-APP-001 source auto-sync feature E2E)
 
 ### Added
