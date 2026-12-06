@@ -288,3 +288,10 @@
 - Evaluation protocol: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-evaluation-protocol-v0-2.md`. Includes a 100-point proposed scorecard across idea/brand appropriateness, film-craft integration, actual execution, and audience/brand effect; fatal gates; stage-specific evidence; independent reviewer/calibration process; baseline-vs-specialist comparison; and limits on claims.
 - External sources: Cannes Lions Film Craft 2026 (https://www.canneslions.com/awards/lions/film-craft/lion-factsheets); Cannes Film (https://www.canneslions.com/awards/lions/film); Cannes judging process (https://www.canneslions.com/awards/awards-support/how-judging-works); Rosengren et al., Journal of Marketing (2020) (https://journals.sagepub.com/doi/full/10.1177/0022242920929288).
 - No brand case selected, no campaign assets collected, no visual generation, no benchmark execution. Protocol is PROPOSED / NOT FROZEN; score weights and bands require calibration with independent reviewers.
+
+
+## CB-04 execution instruments V0.1 — 2026-12-06
+- Added independent reviewer score sheet: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-reviewer-score-sheet-v0-1.md`. One sheet per anonymous work/reviewer; captures unaided first impressions, weighted criterion evidence, non-compensatory failure gates, shot/timecode defect log, confidence and calibration. PROPOSED / PILOT TEMPLATE / NOT FROZEN.
+- Added director-intent-to-final-film audit: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-director-intent-to-final-film-audit-v0-1.md`. Traces each planned beat to actual output, logs continuity, image/motion/sound craft, root-cause hypotheses and repair decisions. PROPOSED / PILOT TEMPLATE / NOT FROZEN.
+- No campaign case selected, no brand assets collected, no script/prompt generated, no image/video generation or human scoring performed.
+- Next: reconcile the evaluation protocol file's branch visibility and then obtain/choose a real authorized brief only when the user explicitly authorizes it. The two instruments are templates, not evidence that CB-04 has been run.
