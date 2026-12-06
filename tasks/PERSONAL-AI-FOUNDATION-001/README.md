@@ -244,3 +244,12 @@
 - Review note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-copywriting-social-video-source-review.md`.
 - Professional boundary: keep writing craft separate from content intelligence, automation, platform distribution and model-specific prompt assets. Do not merge all into one universal copywriting library.
 - Next: inspect source metadata/ownership and build a source registry before designing final taxonomy or migrating any material.
+
+
+## Creative capability correction and benchmark plan — 2026-12-06
+- User clarified the intended quality target: top-tier creative capability, not superficial collection of writing documents. Recent work had over-weighted file discovery and indexing; this direction is corrected.
+- Actual source inspection and independent diagnosis: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-creative-capability-gap-review-and-benchmark-plan.md`.
+- Strongest currently inspected source families: COMMERCIAL-FILM-CONTENT-001 insight/story + AV Script research (still PROPOSED and Task-owned); JT人物故事策划与编剧方法 V0.1.2 (specialist, handoff-ready not frozen); 电影编剧一体版 R6 (rich process/logic/emotion audit, but monolithic and Seedance 2.5 assumptions need validation); downloaded social-video automation Skills are mainly workflow/integration examples, not deep craft.
+- Key diagnosis: no integrated research→insight→strategy→concept→story→AV execution→independent review→audience learning loop; no hard benchmark proves any Skill improves creative output.
+- Proposed capability map and three-task benchmark protocol are PROPOSED / NOT FROZEN. Next priority is benchmark specification and one challenging real pilot, not more broad file collection.
+- No source files changed; no Skills installed; no architecture frozen; no Project Sources or Agent integration deployed.
