@@ -1,3 +1,24 @@
+## 1.50.42 — 2026-12-06 (JT-OS-APP-001 F01-A filesystem-path reproduction)
+
+### Added
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_F01-A大小写目录文件系统复现.md`: reproduces the case-variant path on the user's Mac filesystem and records the evidence boundary.
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.71 now record F01-A as reproduced at the filesystem-path generation and classifier stages.
+- FIX01 remains `CONDITIONAL_FAIL / DO_NOT_MERGE`; no application source change was made.
+
+### Verified
+- A temporary directory containing `public/assets/AISTUDIO/unreviewed.md` produced that exact relative path through Node `path.relative()`; the current classifier returned `allowed: true`.
+- Mac Git `core.ignorecase=true` was observed.
+- The application collector source uses `path.relative()` and passes the resulting relative path into the classifier. The full upload routine was not executed.
+
+### Boundaries
+- No real GitHub source-upload endpoint was called.
+- No business data, guest records, credentials, or production files were accessed or changed.
+- Await user approval before FIX01-R1 code changes.
+
+---
+
 ## 1.50.41 — 2026-12-06 (JT-OS-APP-001 FIX01 independent review)
 
 ### Added
