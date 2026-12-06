@@ -354,3 +354,15 @@
 - R33 inherits the full R32 handoff and adds the user-directed CB-04 pause, six-domain writing/knowledge architecture assessment, local professional source registry V0.1 verification and next priorities.
 - Latest source registry note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-professional-source-registry-v0-1.md`.
 - R33 preserves all prior asset, personal-context, Task-boundary and branch-protection requirements. Current branch remains DIVERGED; no merge/rebase/force-push performed.
+
+
+## Independent ChatGPT Project bootstrap — 2026-12-06
+- User confirmed the independent Project must represent the whole PERSONAL-AI-FOUNDATION-001 goal, not a copywriting-only or creative-only subproject. Target Project name: `个人AI上下文与创作资产基础系统`; original Task ID retained.
+- Six top-level modules are user-confirmed: personal context/preferences; personal film/media asset library; professional knowledge/creative methods; Skill registry/routing; GPT/Codex/Antigravity access; real creative-task validation.
+- Bootstrap package: `tasks/PERSONAL-AI-FOUNDATION-001/project-bootstrap/` (8 files: README, Project Instructions, Charter/Architecture, AGENTS.md, Agent Collaboration Protocol, Sources Index, New Chat Handoff R34, Deployment Checklist).
+- Bootstrap package and its eight files were read back from the Task branch. Detailed architecture is PROPOSED; Project Instructions not yet saved in ChatGPT settings.
+- Target ChatGPT Project is NOT_CREATED; current tool connection has no native Project create/update-Instructions/add-Sources operation. User must create the Project in UI and paste the prepared Instructions. Existing Project identity remains `全领域专家` until the new Project is verified.
+- Antigravity workspace rule `AGENTS.md` prepared. Official docs support workspace-root AGENTS.md, but Mac Remote directory creation timed out; local workspace existence and rule loading are UNVERIFIED.
+- Full note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-independent-project-bootstrap-package.md`.
+- Latest cumulative handoff: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R34.md`.
+- Next: recover Mac Remote and verify local workspace; user creates ChatGPT Project; add Sources and read-test; open workspace in Antigravity and verify AGENTS.md; continue overall six-module implementation.
