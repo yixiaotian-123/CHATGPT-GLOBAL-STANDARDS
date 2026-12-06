@@ -1,3 +1,27 @@
+## 1.50.40 — 2026-12-06 (JT-OS-APP-001 registration and FIX01 source-sync audit)
+
+### Added
+- `tasks/JT-OS-APP-001/README.md`: independent Task entry for 匠心Talk栏目制片操作系统 maintenance and knowledge integration.
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01源码同步过滤器只读审查.md`: read-only source-sync filter audit and minimal FIX01 proposal.
+
+### Updated
+- `PROJECT_REGISTRY.md` advanced to V1.4.69 and registers `JT-OS-APP-001` under the 全领域专家 Project.
+- `registry.json` and `PROJECTS.md` remain shadow indexes; no silent migration or rewrite was performed.
+
+### Verified
+- Task README and FIX01 audit note were fetched back with exact content and Blob SHA.
+- `PROJECT_REGISTRY.md` was fetched back; version 1.4.69 and the unique Task entry were confirmed.
+- Software source filter, tests, `.gitignore`, `server/githubSync.ts`, and `server.ts` were read from the private app repository's current main. The scanner's failure to apply the `.gitignore` asset whitelist was confirmed by code inspection.
+- No application source code, configuration, credentials, guest records, or production data changed in this stage.
+
+### Boundaries
+- FIX01 remains NOT_IMPLEMENTED. The next step is a two-file change on an isolated app-repository branch, followed by focused tests and GPT review.
+- Mac local mirror was last verified at `42de437`; a subsequent pull toward current main `817cdc9` timed out. Antigravity must safely pull and verify the latest main before editing.
+- No merge to main, business-data sync, GitHub permission change, or auto-sync activation.
+- App-level GitHub sync endpoint issue and versioned knowledge loading remain separate later tasks.
+
+---
+
 ## 1.50.39 — 2026-12-05 (JCH Stage 2 methodology and HC source audit)
 
 ### Added
