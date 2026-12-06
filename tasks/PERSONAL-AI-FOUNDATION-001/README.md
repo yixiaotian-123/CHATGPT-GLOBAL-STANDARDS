@@ -253,3 +253,12 @@
 - Key diagnosis: no integrated research→insight→strategy→concept→story→AV execution→independent review→audience learning loop; no hard benchmark proves any Skill improves creative output.
 - Proposed capability map and three-task benchmark protocol are PROPOSED / NOT FROZEN. Next priority is benchmark specification and one challenging real pilot, not more broad file collection.
 - No source files changed; no Skills installed; no architecture frozen; no Project Sources or Agent integration deployed.
+
+
+## Four-track creative benchmark — 2026-12-06
+- Added independent benchmark CB-04 High-end TVC alongside CB-01 commercial brand film, CB-02 documentary/real-person story, and CB-03 short-form/personal IP.
+- CB-04 tests premium brand expression, original advertising concept, product-as-hero, art direction, cinematography/camera choreography, lighting/material rendering, sound, brand memory, production feasibility and factual/rights control.
+- Proposed 100-point CB-04 rubric and required deliverables: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-four-track-creative-benchmark-spec-v0-1.md`.
+- Preliminary pilot candidate: 汝山明 45-second image-led premium product film (SOURCE_REPORTED; prior brief says no VO, product-as-art, 青+金, not conventional 国风). Original brand manual/product sources were not reopened in this execution; authorized local filename search found no matching file. Candidate is NOT selected/frozen until source package is retrieved and verified.
+- Existing skincare reference-film reverse-analysis package is a secondary visual-craft calibration source, not a substitute for a rights-cleared original brand brief.
+- No creative output generated; no source files changed; CB-04 and its scoring rubric remain PROPOSED / NOT FROZEN.
