@@ -1,3 +1,29 @@
+## 1.50.44 — 2026-12-06 (JT-OS-APP-001 FIX01-R1 independent review findings)
+
+### Added
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R1_GPT独立复审与新增边界缺陷.md`: records remote/local verification, independent test rerun, and two additional scanner bypasses.
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.73 mark FIX01-R1 as `CONDITIONAL_FAIL / DO_NOT_MERGE`.
+- F01-D records a whitespace-normalization alias that caused real unreviewed files to be collected.
+- F01-E records case-variant excluded directories being collected on the Mac case-insensitive filesystem, including test fixtures for WORKSPACE and DATA.
+
+### Verified
+- R1 remote branch is ahead 3 / behind 0 from main; only two authorized code/test files plus the execution report changed.
+- Mac local R1 branch equals origin and the worktree is clean.
+- Independent rerun: 5/5 tests passed, TypeScript check passed, and `git diff --check` passed.
+- A real temporary file whose allowlisted basename had a trailing space, newline, or tab was included by `collectWorkspaceSourceFiles()` because the classifier applies `.trim()`.
+- On the Mac case-insensitive filesystem, temporary uppercase directories `.ANTIGRAVITY`, `BUILD`, `COORDINATION`, `DATA`, and `WORKSPACE` were not excluded; their files were included by `collectWorkspaceSourceFiles()`.
+- Original FIX01 branch still exactly matches its prior report commit; main remains unchanged at `44fc996070c36c16a17c4ee71432272a4e21ce72`.
+
+### Boundaries
+- No application source code was modified during GPT review.
+- No real GitHub source-upload endpoint was called; no business auto-sync was enabled.
+- No real guest data or production data was accessed; all reproduced content was synthetic and held in temporary directories.
+- Both FIX01 and FIX01-R1 remain unmerged. Await user authorization for a consolidated follow-up hardening task.
+
+---
+
 ## 1.50.43 — 2026-12-06 (JT-OS-APP-001 FIX01-R1 authorized and published)
 
 ### Added
