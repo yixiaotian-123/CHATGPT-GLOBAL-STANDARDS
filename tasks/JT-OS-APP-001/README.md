@@ -58,7 +58,13 @@
 
 ### FIX01｜源码同步过滤器安全收口
 
-状态：`PROPOSED / NOT_IMPLEMENTED`。
+状态：`REQUESTED / NOT_IMPLEMENTED`。
+
+- Antigravity 任务单：`yixiaotalk-os-app/coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01_SOURCE_SYNC_FILTER.md`。
+- 任务单 Blob：`c7ead84089c2381781f710c81ed53b8392898856`；任务单已写入软件仓库 main。
+- 软件仓库 main 当前 HEAD：`d37ae2ea7c047463711a170b42eac855eeccaaf8`。
+- Mac 本地最后已核验 HEAD：`42de4377e92f245b06df6215c3951ca6e1011172`；开始执行前须先拉取最新 main。
+
 
 - 只允许 `public/assets/aistudio/` 中与当前 `.gitignore` 完全一致的5份 Markdown 和1张 PNG。
 - 该目录中其他文件一律拒绝，包括小图片、Markdown、JSON 和嵌套目录文件。
