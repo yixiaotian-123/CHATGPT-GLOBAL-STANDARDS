@@ -1,3 +1,27 @@
+## 1.50.41 — 2026-12-06 (JT-OS-APP-001 FIX01 independent review)
+
+### Added
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01_GPT独立复审与边界缺陷.md`: records independent GitHub/code review, local rerun, and two path-boundary findings.
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.70 record FIX01 as `CONDITIONAL_FAIL / DO_NOT_MERGE`.
+- Original feature branch, commits, and execution report remain intact; no code was changed during review.
+
+### Verified
+- Feature branch is ahead of the approved main baseline by two commits and behind by zero; exactly two code/test files plus one execution report changed.
+- Mac local feature branch equals origin and worktree is clean.
+- Independent rerun: 4/4 source-filter tests passed, TypeScript `npm run lint` passed, and `git diff --check` passed.
+- Additional probes observed that `public/assets/AISTUDIO/unreviewed.md` and `././public/assets/aistudio/unreviewed.md` are incorrectly allowed by the current classifier.
+- Mac Git `core.ignorecase=true` was observed. The case-variant directory's end-to-end filesystem traversal was not separately reproduced; its scanner bypass is an inference from the collector passing relative paths to the classifier.
+- Repeated leading dot-segment input was directly tested against the classifier; normal `path.relative()` scanner output does not ordinarily produce that form.
+
+### Boundaries
+- FIX01 is not approved for merge. Wait for user authorization before a minimal FIX01-R1 hardening pass.
+- No application source code, credentials, guest records, or production data changed during GPT review.
+- No branch merge, force push, cleanup, or business auto-sync activation.
+
+---
+
 ## 1.50.40 — 2026-12-06 (JT-OS-APP-001 registration and FIX01 source-sync audit)
 
 ### Added
