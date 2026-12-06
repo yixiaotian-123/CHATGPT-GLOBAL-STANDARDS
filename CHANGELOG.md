@@ -1,3 +1,27 @@
+## 1.50.52 — 2026-12-06 (PERSONAL-AI-FOUNDATION-001 independent Project bootstrap)
+
+### Added
+- Registered `PERSONAL-AI-FOUNDATION-001` in the authoritative main `PROJECT_REGISTRY.md` as the whole personal AI creation infrastructure Task. Current ChatGPT Project remains 全领域专家; target independent Project creation is explicitly pending.
+- Added an eight-file bootstrap package on the Task-specific feature branch: Project Instructions, whole-project charter/architecture, workspace `AGENTS.md`, GPT × Antigravity × Codex collaboration protocol, Project Sources index, new-chat handoff R34, deployment checklist and package README.
+- Added Task note `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-independent-project-bootstrap-package.md` and cumulative handoff R34.
+
+### Verified
+- All eight bootstrap package files, the Task note and R34 were fetched back from the exact feature branch; Task ID and file paths were checked.
+- Main registry row and changelog update are written separately from the diverged Task branch. The Task branch remains unmerged.
+
+### Blocked
+- Native ChatGPT Project creation, Project Instructions saving and Project Sources deployment require the user's ChatGPT UI; current tools do not expose those native Project operations.
+- Mac Remote became unavailable after earlier timeouts; local workspace creation and file readback are UNVERIFIED. Antigravity workspace rule loading is NOT_VERIFIED.
+- Personal Context V0.2-R3 is SOURCE_REPORTED as approved/frozen but the original file was not located in current accessible sources. Do not reconstruct from memory.
+
+### Boundaries
+- No Task branch merge/rebase/force-push.
+- No personal context, private local paths, detailed asset manifests or raw source assets uploaded to public Task Hub.
+- No global Antigravity/Codex settings or other Task workspaces modified.
+- CB-04 remains PAUSED_BY_USER; incomplete brush downloads untouched; VFX-011 remains SKIPPED_BY_USER.
+
+---
+
 ## 1.50.51 — 2026-12-06 (JT-OS-APP-001 F01-G authorization and Antigravity execution blocker)
 
 ### Added
