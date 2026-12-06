@@ -295,3 +295,9 @@
 - Added director-intent-to-final-film audit: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-director-intent-to-final-film-audit-v0-1.md`. Traces each planned beat to actual output, logs continuity, image/motion/sound craft, root-cause hypotheses and repair decisions. PROPOSED / PILOT TEMPLATE / NOT FROZEN.
 - No campaign case selected, no brand assets collected, no script/prompt generated, no image/video generation or human scoring performed.
 - Next: reconcile the evaluation protocol file's branch visibility and then obtain/choose a real authorized brief only when the user explicitly authorizes it. The two instruments are templates, not evidence that CB-04 has been run.
+
+
+## GitHub branch visibility correction — 2026-12-06
+- The earlier reported commit `20a3a456e02f94a25fbd2c9364b1b06d4697043c` contains the CB-04 evaluation protocol file in its commit metadata, but the file was not retrievable from the active feature branch ref during this execution. Do not treat that earlier file as verified on the active branch.
+- The reviewer score sheet and director-intent audit templates were created on the active feature branch and successfully fetched back by exact path. Their current Blob SHAs are recorded in the current execution report.
+- The evaluation protocol's active-branch presence remains UNVERIFIED / branch visibility discrepancy; reconcile in a separate controlled step. No force update, reset, merge or history rewrite performed.
