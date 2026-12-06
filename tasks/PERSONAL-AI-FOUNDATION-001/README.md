@@ -208,4 +208,5 @@
 - UE 5.9 supports facial MetaHuman Animator on macOS/Linux; body animation remains Windows-only. The legacy web Creator retired 2026-11-05; new creation uses in-editor MetaHuman Creator in UE 5.6+.
 - Mac observed in this chat: M2 Max, 12 CPU cores (8 performance + 4 efficiency), 38 GPU cores, 64 GB unified memory. Below Epic's published recommended MetaHuman hardware tier; performance untested. No installation performed.
 - Route ranking: MetaHuman 5.9 face-first Mac benchmark; CC5+iClone if Windows 11 + RTX is available (paid, Windows-only, strong Blender bridge); scan + KeenTools/Audio2Face-3D as higher-effort modular alternative; retain MakeHuman/Ara and DLR Isabella as test assets only.
+- Blender interoperability caveat: Epic's documented MetaHuman DCC export targets Maya/Houdini; do not assume full rig/groom/material/animation round-trip into Blender. MetaHuman must pass an explicit Blender interchange test, or be rendered in Unreal. CC5+iClone is the more direct documented Blender bridge.
 - Branch after note: 158 ahead / 85 behind main, DIVERGED. No merge/rebase/force-push. R32 remains latest handoff; this is an incremental correction note.
