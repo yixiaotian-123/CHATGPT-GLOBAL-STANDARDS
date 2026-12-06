@@ -236,3 +236,11 @@
 - Four actual sample reads: COMMERCIAL-FILM-CONTENT-001 AV Script research R0.1 (447 lines; first 80 + heading map), story discovery research R0.1 (264 lines; first 80 + heading map), JT人物故事策划与编剧方法 V0.1.2 (580 lines; first 80 + heading map), and 电影编剧一体版 R6 Skill (761 lines; first 80 + heading map). Preliminary findings and boundaries: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-text-knowledge-duplicate-and-content-review.md`.
 - High-value material is distributed across specialist Tasks. Do not copy entire Task-owned sources into a generic personal corpus; register by reference and preserve source ownership. No source is approved as a universal standard.
 - R6 Skill provenance/license and version-specific Seedance assumptions remain UNVERIFIED. No deletion, consolidation, migration, formal indexing or Project Sources deployment.
+
+
+## Copywriting/social-video source review — 2026-12-06
+- Expanded read of COMMERCIAL-FILM-CONTENT-001 commercial AV Script research: 447-line source reviewed across opening, body and final workflow/checklist sections. It remains a Task-owned PROPOSED method, not a universal approved standard.
+- Sampled `video-script-generator-workflow` (full 78 lines), `youtube-content-pipeline` (full 86 lines), and `auto-content-creation-pipeline` (first 100/147 lines). They are mainly workflow/automation references, not deep copywriting craft; third-party integrations, licenses and operational assumptions remain UNVERIFIED.
+- Review note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-copywriting-social-video-source-review.md`.
+- Professional boundary: keep writing craft separate from content intelligence, automation, platform distribution and model-specific prompt assets. Do not merge all into one universal copywriting library.
+- Next: inspect source metadata/ownership and build a source registry before designing final taxonomy or migrating any material.
