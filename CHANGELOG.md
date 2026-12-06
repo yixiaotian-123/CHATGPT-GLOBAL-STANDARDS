@@ -14,8 +14,11 @@
 - Software task file written to main and read back exactly.
 - Task Blob SHA: `08ca25958fa527f5454aea0e180c4682ff74eac3`; task creation Commit: `5312b20f2f9d8b73ea426f4b51479b23506df3e8`.
 - Software project status update Commit: `a7e53c122a3e5e0785be8d4738f71e218aa1f416`; status Blob SHA: `cb5036a8d45081c14c053887a860c595ce372af6`.
+- Software status clarification Commit: `f60534c451d1e6ec73ca67ffb5a7932a45a8a665`; Blob SHA: `920981b7acbf7b87887b1225c66c50ba95c60133`; this is the latest software repository main HEAD at verification time.
 - Task Hub note Commit: `12b3101084d5204d115f3f78e3b5f7104425902e`; note Blob SHA: `bf167338254ec22e0209a33e50e8a9e473af07c7`.
+- Final Task Hub note evidence update Commit: `b7109617e9ca2c32c265d01e7e5a92da4166b03e`; Blob SHA: `852ecdcaa9f151ab9cce51a3a95862dfc686446a`.
 - Task README Commit: `97912470f10367d579558e77d2e0896931b03a09`; Blob SHA: `d015da21c4e2a9efcccc4fc97bbc9f9927dbb742`.
+- Task README baseline refresh Commit: `f2d20dafd16d9935f16b53ff8514a75d088dfa17`; Blob SHA: `368eb7b3ef8b6de8449cab01dfbfeec510df9981`.
 - PROJECT_REGISTRY Commit: `472521a1e735e2882fd7a51a47984a5210dfcb55`; Blob SHA: `82c89a306121556aafb28f446f36509304074d71`.
 - R2 branch did not exist at release time; Antigravity execution has not started.
 
