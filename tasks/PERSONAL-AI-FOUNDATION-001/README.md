@@ -380,3 +380,9 @@
 - Cumulative handoff R36: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R36.md`.
 - Latest concise new-chat package: `tasks/PERSONAL-AI-FOUNDATION-001/project-bootstrap/NEW_CHAT_HANDOFF_R35.md`.
 - Deployment package index now lists nine files; historical R34 handoff is preserved.
+
+
+## Latest handoff R37 — 2026-12-06
+- Cumulative snapshot R37: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R37.md`.
+- Latest status correction note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-bootstrap-status-correction-remote-offline.md`.
+- Bootstrap README now points to R36 and instructs the new Project chat to use NEW_CHAT_HANDOFF_R35. Mac Remote is currently unavailable; local workspace remains unverified.
