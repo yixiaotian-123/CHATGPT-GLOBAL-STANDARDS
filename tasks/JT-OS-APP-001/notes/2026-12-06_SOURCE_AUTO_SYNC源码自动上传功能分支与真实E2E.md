@@ -73,3 +73,5 @@
 
 - 软件仓库 `coordination/PROJECT_STATUS.md` 最终补充源码自动上传报告 Commit/HEAD 的更新 Commit：`b6d1da64325d524b933b464529fd6d7c393abc23`；Blob：`e25d83ded150d702997d5b3e23e2c4705ddce390`。
 - Task Hub 本记录最后一次回读 Blob：`fdc1e41b2f49adbdbab6f2d8640ea484816bc7af`（后续本次补充后会生成新 Blob）。
+
+- 本轮最后一次 Mac Remote 本地分支/工作区回读因设备无响应超时（`BLOCKED`）；GitHub 远程功能分支 HEAD、报告文件、Commit 与 Blob 已独立回读验证。由于未重启应用服务，当前运行实例未确认加载新 watcher；生产开关仍未更改。
