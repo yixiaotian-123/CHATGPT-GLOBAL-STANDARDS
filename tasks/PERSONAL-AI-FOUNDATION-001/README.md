@@ -327,3 +327,12 @@
 - Preserve all CB-04 documents and the fictional LUMA/01 challenge. “The Quiet Instrument” remains assistant recommendation only, not user-approved.
 - Pause record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-paused-user-direction.md`.
 - No actual advertising film, benchmark execution, blind comparison or capability validation has been completed.
+
+
+## Six-domain writing/creative knowledge architecture review — 2026-12-06
+- User supplied a six-area proposal: advertising/brand copy; short-video/social copy; screenplay/story; documentary/human stories; creativity/rhetoric; excellent works/case library.
+- Assessment: retain as candidate domain tags, but do not implement as the final top-level architecture. It mixes task domains (1–4), cross-domain craft capability (5) and knowledge/evidence object type (6).
+- Recommended design separates task/domain routes, cross-domain creative workflow capabilities, and knowledge/evidence object types. The seven-stage capability model in the creative-gap review remains a PROPOSED candidate, not frozen.
+- Next bounded action: create a professional source registry from the existing 747-record manifest and already reviewed high-value sources. Do not expand broad collection or create six folders. Preserve source Task ownership, rights and original files.
+- Full assessment: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-six-domain-knowledge-architecture-assessment.md`.
+- CB-04 remains PAUSED_BY_USER; this review does not reopen it.
