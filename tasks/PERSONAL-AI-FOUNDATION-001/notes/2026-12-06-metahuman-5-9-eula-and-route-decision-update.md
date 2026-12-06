@@ -84,3 +84,17 @@ Do not decide from marketing renders. Any candidate must pass the same test:
 The current connected workstation is Mac-only and below Epic's published recommended MetaHuman tier. The single material environment question is whether a Windows 11 + RTX workstation is available. If yes, run a controlled CC5/iClone vs MetaHuman benchmark before buying anything. If no, run the MetaHuman 5.9 face-first benchmark on the M2 Max only after confirming available disk space and approving the Unreal Engine installation/download.
 
 No software was installed, no asset was purchased or downloaded, no DLR scan was uploaded to any cloud/AI service, no original asset was changed, and no Git branch integration was performed.
+
+
+## 8. Blender interoperability qualification
+
+Epic's current MetaHuman Export Tool documentation describes its supported DCC export path for applications such as Maya and Houdini. It exports geometry, DNA, materials and textures, but the official documentation does not establish a supported native Blender/RigLogic round-trip workflow. A generic geometry export/import may be possible, but retaining the complete facial rig, groom, materials and animation in Blender must be demonstrated, not assumed.
+
+Therefore:
+- If final rendering stays in Blender, MetaHuman must pass an explicit export/interchange test before it can be selected as the production route.
+- If MetaHuman is retained in Unreal Engine for final rendering, the interchange risk is lower.
+- CC5/iClone remains the more direct documented Blender bridge, subject to Windows availability and purchase/benchmark.
+
+Official source:
+- https://dev.epicgames.com/documentation/metahuman/metahuman-creator-export-tool-in-unreal-engine
+- https://dev.epicgames.com/documentation/metahuman/metahuman-for-maya
