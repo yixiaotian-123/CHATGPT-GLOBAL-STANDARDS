@@ -280,3 +280,11 @@
 - Case-agnostic challenge specification created: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-case-agnostic-challenge-spec-v0-1.md`. Defines four possible task classes, minimum brief input contract, deliverables, evaluation gates, proposed scorecard and fair baseline-vs-routed comparison. PROPOSED / NOT FROZEN.
 - Reset record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-pilot-reset-no-mid-autumn-case.md`.
 - No brand assets or external case studies collected; no replacement case guessed; no script or prompt generated; no benchmark run.
+
+
+## CB-04 evaluation protocol V0.2 — 2026-12-06
+- Researched official Cannes Lions 2026 Film Craft criteria, Cannes Film idea/execution/impact lens, official jury calibration process, and Rosengren et al. (2020) Journal of Marketing meta-analysis (67 papers, 93 datasets, 878 effect sizes).
+- Key design correction: do not collapse idea, craft, execution and audience/brand effect into a single compensatory score. Use sequential gates and independent failure conditions.
+- Evaluation protocol: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-evaluation-protocol-v0-2.md`. Includes a 100-point proposed scorecard across idea/brand appropriateness, film-craft integration, actual execution, and audience/brand effect; fatal gates; stage-specific evidence; independent reviewer/calibration process; baseline-vs-specialist comparison; and limits on claims.
+- External sources: Cannes Lions Film Craft 2026 (https://www.canneslions.com/awards/lions/film-craft/lion-factsheets); Cannes Film (https://www.canneslions.com/awards/lions/film); Cannes judging process (https://www.canneslions.com/awards/awards-support/how-judging-works); Rosengren et al., Journal of Marketing (2020) (https://journals.sagepub.com/doi/full/10.1177/0022242920929288).
+- No brand case selected, no campaign assets collected, no visual generation, no benchmark execution. Protocol is PROPOSED / NOT FROZEN; score weights and bands require calibration with independent reviewers.
