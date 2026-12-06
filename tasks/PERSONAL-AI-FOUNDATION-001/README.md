@@ -374,3 +374,9 @@
 - Both main files were read back and verified. Registry records the current Project as 全领域专家 and target independent Project as pending creation.
 - Registration note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-main-registry-registration.md`.
 - Latest cumulative handoff: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R35.md`.
+
+
+## Latest handoff R36 — 2026-12-06
+- Cumulative handoff R36: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R36.md`.
+- Latest concise new-chat package: `tasks/PERSONAL-AI-FOUNDATION-001/project-bootstrap/NEW_CHAT_HANDOFF_R35.md`.
+- Deployment package index now lists nine files; historical R34 handoff is preserved.
