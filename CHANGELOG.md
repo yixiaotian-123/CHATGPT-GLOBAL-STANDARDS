@@ -1,3 +1,23 @@
+## 1.50.48 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 final repair and real GitHub E2E)
+
+### Fixed
+- R2 F01-F: reject Windows drive-prefixed absolute and drive-relative paths in `classifyWorkspaceRelativePath()`; commit `456a79c36f4e777866017ac6e414c77130675df8`.
+
+### Verified
+- Mac targeted filter tests 10/10; full project tests 69/69; TypeScript check, production build and diff check all exit 0.
+- Real `pushSourceToGithub()` E2E with a synthetic temp directory and real GitHub API succeeded: 3 allowed synthetic files uploaded and read back; 8 forbidden synthetic fixtures blocked; no production source/data used.
+- Real debounced StoreSaveListener → `scheduleAutoGithubSync()` → `pushStoreToGithub()` E2E with a synthetic store succeeded; `lastAutoSyncStatus=OK`; synthetic guests=0 and no real guest identifiers in the GitHub backup.
+- R2 final report: software branch Commit `52cf2509601555078179c8398c29138767f9f0e8`, Blob `7e042686d70a313ad5642b05c79ccd0e42eb2ab0`.
+- Task Hub note: `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_FINAL_E2E验证与自动同步边界.md`.
+
+### Clarified
+- Local app server reports `GITHUB_TOKEN` configured, but production `autoSyncEnabled=false`.
+- Existing auto-sync checkbox uploads cross-AI guest/knowledge snapshots and full `_backup/studio-store.json`; it is not source-code auto-sync. Do not enable production sync without explicit agreement on uploading guest data and full store backups.
+- Source code upload remains a manual button/API; a filesystem watcher for automatic code uploads has not been implemented.
+- R2 remains unmerged; no main source changes, production store upload, or real guest data upload occurred.
+
+---
+
 ## 1.50.47 — 2026-12-06 (JT-OS-APP-001 FIX01-R2 review status finalized)
 
 ### Updated
