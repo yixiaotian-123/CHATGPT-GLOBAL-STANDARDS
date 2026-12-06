@@ -58,3 +58,14 @@
 3. 重启应用，确认 UI 开关和服务端 watcher 正常加载。
 4. 由用户决定目标分支；建议先使用独立开发分支。
 5. 生产源码自动上传保持关闭，直到用户明确开启。
+
+## 7. 最终归档与回读（VERIFIED）
+
+- 软件功能分支报告：`coordination/ANTIGRAVITY_TO_GPT/2026-12-06_JT-OS-APP-001_SOURCE_AUTO_SYNC_REPORT.md`；Commit `987609a8ab228d4efb803014e7504ec0132d6aa7`；Blob `295b22fe145b7fec0abe5a74c1afecdbb15570c9`。
+- 软件功能分支最终 HEAD：`987609a8ab228d4efb803014e7504ec0132d6aa7`；相对当时 main ahead 8 / behind 3（main 后续新增项目状态/治理文档提交；功能分支未合并）。
+- Task README 更新 Commit：`606467703bc691fbf62e0d0387014e25899b59dc`；Blob `d0047acd2f133dfe9d741a826acf56811b4c83cb`。
+- PROJECT_REGISTRY V1.4.78 Commit：`d92bca41529e2a52f1b363bcf6d03f2ad78eff3b`；Blob `3fdb3a56670a6c1835066eb0498aa308ab116f92`。
+- CHANGELOG 1.50.49 Commit：`37840bf979b7c31b12725ac51739f49ccd47d272`；Blob `b4024b3bd760ee3b24389ec4ed5632300c8cdc0c`。
+- 软件仓库 `coordination/PROJECT_STATUS.md` 更新 Commit：`bba813dcd38bbee3597a8e66efc03972c4626f9c`；Blob `eb7270c496644233c66749fa1967b0506633d94e`。
+- 本记录初始 Commit：`c63a7c43b8c16818d4887b5986d77a3caae27977`；初始 Blob：`74ce12c628630a55b460442b7c89c84e016dc68a`。本次补充后重新回读核验。
+
