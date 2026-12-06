@@ -1,3 +1,28 @@
+## 1.50.43 — 2026-12-06 (JT-OS-APP-001 FIX01-R1 authorized and published)
+
+### Added
+- `tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R1用户授权与任务发布.md`: records the user's authorization and the R1 execution package.
+- Software repository task: `coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R1_SOURCE_SYNC_FILTER_HARDENING.md`.
+
+### Updated
+- Task README and PROJECT_REGISTRY V1.4.72 mark FIX01-R1 as `AUTHORIZED / TASK_PUBLISHED / AWAITING_ANTIGRAVITY_EXECUTION`.
+- Execution cadence updated per user preference: one coherent work package may include code changes, regression tests, review, report, and branch push; GPT reviews at the completed milestone.
+- Original FIX01 branch remains read-only and `CONDITIONAL_FAIL / DO_NOT_MERGE`.
+
+### Verified
+- R1 task file written to software repository main and read back exactly.
+- R1 task Blob SHA: `304c03646c675d0f38a7e6d319245b2608382bfa`; task Commit: `e5317f4a54b2cb42f9b0aff2594b6080326814a5`.
+- Software project status update Commit: `44fc996070c36c16a17c4ee71432272a4e21ce72`; main HEAD at that point: same SHA.
+- R1 branch name: `fix/jt-os-source-sync-filter-r1-2026-12-06`; execution has not started.
+
+### Boundaries
+- No software source code was modified for this release.
+- No original FIX01 branch or commit was changed, rebased, merged, or deleted.
+- No real source-upload endpoint or business auto-sync was invoked.
+- R1 completion and GPT review remain pending; main merge requires separate approval.
+
+---
+
 ## 1.50.42 — 2026-12-06 (JT-OS-APP-001 F01-A filesystem-path reproduction)
 
 ### Added
