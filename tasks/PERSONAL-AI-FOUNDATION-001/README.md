@@ -262,3 +262,12 @@
 - Preliminary pilot candidate: 汝山明 45-second image-led premium product film (SOURCE_REPORTED; prior brief says no VO, product-as-art, 青+金, not conventional 国风). Original brand manual/product sources were not reopened in this execution; authorized local filename search found no matching file. Candidate is NOT selected/frozen until source package is retrieved and verified.
 - Existing skincare reference-film reverse-analysis package is a secondary visual-craft calibration source, not a substitute for a rights-cleared original brand brief.
 - No creative output generated; no source files changed; CB-04 and its scoring rubric remain PROPOSED / NOT FROZEN.
+
+
+## CB-04 provisional pilot source validation — 2026-12-06
+- Library sources were subsequently located and reopened; this corrects the earlier local-path-only search limitation.
+- Provisional first CB-04 pilot: 汝山明中秋礼盒45-second product film.
+- Reopened source package: user-provided 44-page brand manual (pages 1–12 inspected); full `01_产品资产总表.md` (69 valid images, A00–A68 mapping, with explicit mooncake/product evidence gaps); `02_45秒白模镜头规划_v1.md`; `02_45秒白模镜头规划_v2.md` (526 lines; director plans only, no actual white-model or generated-film validation evidenced).
+- Source validation and pilot brief boundaries: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-cb04-rushanming-pilot-source-validation.md`.
+- Key contamination control: keep V1/V2 plans out of both generation conditions; use only as sealed evaluator references, so the benchmark tests independent creative capability rather than imitation.
+- CB-04 pilot remains provisional pending current campaign aspect ratio/platform/CTA, exact product configuration and naming, audience/objective confirmation, and external-AI upload rights. No script or prompts generated.
