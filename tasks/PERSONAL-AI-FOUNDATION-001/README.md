@@ -2,23 +2,27 @@
 
 ## Task identity
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
-- **ChatGPT Project:** `全领域专家`
+- **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `ARCHITECTURE_V0.1_CREATED / PERSONAL_CONTEXT_V0.2-R3_APPROVED_AND_FROZEN / R2_ARCHIVED_AND_PRESERVED / PERSONAL_ASSET_STORAGE_ROOT_CREATED / DOWNLOAD_STAGING_AREA_CREATED / PRIMARY_MEDIA_ROOT_FIRST_PASS_SCANNED / CANDIDATE_DIRECTORY_CATALOG_CREATED / ALPHA_PRORES_FIRST_BATCH_TECHNICALLY_VERIFIED / 51_PREVIEWS_GENERATED / INK_TRANSITIONS_SECOND_BATCH_TECHNICALLY_VERIFIED / 76_INK_PREVIEWS_GENERATED / GLOW_TRANSITIONS_THIRD_BATCH_TECHNICALLY_VERIFIED / 15_GLOW_PREVIEWS_GENERATED / 450_ALPHA_FRAMES_SCANNED / FIRE_EFFECTS_FOURTH_BATCH_TECHNICALLY_SCANNED / 101_FIRE_PREVIEWS_GENERATED / VFX010_FILM_FRAME_OVERLAYS_TECHNICALLY_VERIFIED / 25_VFX010_PREVIEWS_GENERATED / VFX013_SPACE_BACKGROUND_TECHNICALLY_VERIFIED / 3_VFX013_ACCURATE_PREVIEWS_GENERATED / VFX011_SKIPPED_BY_USER / CHAR001_STRUCTURE_INVENTORIED / CHAR001_11_SAMPLE_PREVIEWS_GENERATED / CHAR001_4_PROMPT_SAMPLES_REVIEWED / CHAR001_3_DUPLICATE_PAIRS_HASH_VERIFIED / CHAR001_CATEGORY_MAP_CREATED_60_DIRS / FREE_VECTOR_CODE_ANIMATION_ASSETS_DOWNLOADED / FIRST_2D_BATCH_SCOPE_LIMITED_TO_VECTOR_UI_HUD_CODE_ANIMATION / POLYHAVEN_28_ASSETS_DOWNLOADED_AND_BLENDER_PREVIEWED / POLYHAVEN_149_SOURCE_FILES_MD5_VERIFIED / POLYHAVEN_SECOND_BATCH_5_MODELS_55_FILES_MD5_VERIFIED / SECOND_BATCH_5_BLENDER_PREVIEWS_RENDERED / NATURE_17_DISTINCT_ASSETS_FOUND / FLOWER_GAZANIA_9_TEXTURES_MISSING / GRAB3D_JUNGLE_EXPLORER_GLB_IMPORTED_RENDERED_NOT_PHOTOREALISTIC / MAKEHUMAN_SYSTEM_ASSET_ZIP_VALIDATED / ARA_BUILD_ASSETS_PASS / ARA_FEMALE_EXECUTIVE_EXPORT_CREATED / BLENDER_70_BONE_35_SHAPEKEYS_VERIFIED / MAKEHUMAN_CLEAN_RENDER_VERIFIED / MAKEHUMAN_FACE_QA_R32_RENDERED / MAKEHUMAN_ANIMATION_QA_R31_RENDERED / MAKEHUMAN_NOT_PHOTOREALISTIC / DLR_ISABELLA_DOWNLOADED_EXTRACTED / DLR_ISABELLA_R4_R5_RENDERED / DLR_ISABELLA_NO_ACTIONS / DLR_ISABELLA_NOT_PHOTOREALISTIC / MAC_REMOTE_ONLINE / PHOTOREALISTIC_HUMAN_NOT_YET_VERIFIED / QUATERNIUS_2_FREE_STANDARD_PACKS_DOWNLOADED / UAL2_43_ACTIONS_IMPORTED / 65_BONE_RIG_COMPATIBILITY_TESTED / MIXKIT_7_VFX_1080P_DOWNLOADED_AND_LICENSE_CHECKED / LOCAL_ROOT_3D_VFX_GALLERIES_CREATED / DOWNLOADS_STAGING_ONLY / FIRST_2D_BATCH_VISUAL_QA_PENDING / FULL_VIDEO_ASSET_LIBRARY_INCOMPLETE / EXTERNAL_ASSET_ROOT_NOT_MOUNTED / 303_SAMPLE_FRAMES_REVIEWED / BLACK_BACKGROUND_OBSERVED / SCREEN_BLEND_RECOMMENDED / SOURCE_AND_RIGHTS_PENDING / RIGHTS_REVIEW_PENDING / BRUSH_BATCH_PAUSED / NO_ASSETS_INDEXED / NOT_DEPLOYED / FEATURE_BRANCH_DIVERGED_FROM_MAIN`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / SKILL_REGISTRY_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_WORKSPACE_CREATED_AGENTS_READBACK_VERIFIED_LOADING_PENDING / CODEX_NOT_VERIFIED / ROOT_DIRECTORY_REORGANIZED_2026-12-07 / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
 - **Base:** 当前main（创建分支时读取的main HEAD：`3a6c70c0644df3448e7e296b59195be5bca64832`）
-- **Last verified:** 2026-12-06
+- **Last verified:** 2026-12-07
 
 ## Goal
 建设本地优先、跨Agent可调用、由用户控制的个人AI基础设施，为不同AI Agent按需提供个人上下文、个人素材资产检索入口，以及由专业Task独立维护的Skill目录和调用路由；通过标准接口供GPT-Codex工作台及其他Agent调用。
 
 ## Architecture
-1. **Personal Context Library：** 个人长期背景、专业经历、兴趣、审美、目标和协作偏好；事实保留来源、日期和可信状态。
-2. **Personal Asset Library：** 个人可复用素材的元数据索引和检索入口；保留原件、原路径、来源与使用权限。
-3. **Skill Registry & Routing：** 登记专业Skill的Task归属、适用范围、输入输出、触发条件、版本和验证状态；不复制专业Skill正文。
-4. **Agent Access：** 为ChatGPT、Codex及其他Agent分别建立访问适配和权限；逐个验证，不假定自动共享。
+1. **Personal Context & Creative Preferences:** long-term user context, preferences, constraints, provenance and sensitivity.
+2. **Personal Film/Media Asset Library:** source-preserving asset metadata, technical/visual/right-status review and retrieval.
+3. **Professional Knowledge & Creative Methods:** traceable source records, method conditions, evidence and specialist Task ownership.
+4. **Skill Registry & Routing:** stable Skill identity, owner Task, triggers, inputs/outputs, permissions, versions and validation state.
+5. **Agent Access & Collaboration:** separate GPT, Codex and Antigravity adapters, workspace rules, permissions and single-writer control.
+6. **Real Creative-Task Validation:** challenging real tasks, independent quality review, failure diagnosis, repair and regression.
+
+Cross-cutting controls include privacy, copyright, permissions, Task ownership, source provenance, version history, evidence labels and failure recovery. The final architecture and runtime technology remain subject to real retrieval and task validation.
 
 ## Task boundaries
 - 独立于 `GPT-CODEX-WORKBENCH-001`；工作台是执行与编排入口，只通过接口调用，不拥有本系统的唯一资料管理权。
@@ -393,3 +397,14 @@
 - 独立 ChatGPT Project「个人AI上下文与创作资产基础系统」已确认存在，任务继续沿用 `PERSONAL-AI-FOUNDATION-001`。
 - GitHub 部署包 9/9 原件及找回的 7/7 本地原件已在 Mac 核对。冻结的个人上下文 V0.2-R3、影视素材库与原索引均已找回。正式素材索引仍为 0 条数据记录。
 - 浏览器访问限制使既有设置检查、Instructions 保存、Project Sources 上传与项目内读取验收处于 BLOCKED。本轮项目写入为 0。Task 分支继续独立，未执行分支整合。
+
+
+## Current state after R38 — 2026-12-07
+
+- Current Project identity is `个人AI上下文与创作资产基础系统`; older references to `全领域专家` are historical.
+- Current Project Sources: 8/8 files are readable in the active Project. Project Instructions are visible in the active chat context; settings-page saved state and cross-chat persistence remain UNVERIFIED.
+- Local media root first-level organization completed; 19 directories and 3 files relocated within the same volume, two byte-identical duplicate files removed after SHA-256 verification, three paused brush-download directories preserved. Details: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-07-root-directory-reorganization-and-workspace-bootstrap.md`.
+- Antigravity workspace created; root AGENTS.md written and read back; Antigravity application loading not yet verified.
+- PAI-WP-001 local metadata search and permission-routing MVP is prepared for Antigravity; not started.
+- Formal asset index remains empty; 28 candidate directories and 5 professional knowledge source records remain as the current baseline. No Skill is yet verified as callable.
+- Main PROJECT_REGISTRY remains historically stale on the Project name. It is not updated in this stage; Task branch remains DIVERGED and no integration operation was performed.
