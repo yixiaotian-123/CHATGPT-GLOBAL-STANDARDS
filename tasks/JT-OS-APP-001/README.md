@@ -250,3 +250,18 @@
 - 本地分支 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；17 tracked modified + 6 untracked + 0 staged；本轮无源码变更。
 - 软件源码未提交/推送；整体仍 `LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
 - 下一步：审查剩余 P1 发布门禁，尤其知识内容实际注入证据与 Token/本地-only 边界；任何真实服务重启先取得用户明确授权。
+
+
+## 2026-12-07 P1 最终发布门禁审查（RELEASE_BLOCKED）
+
+- 最新审查记录：[P1 最终发布门禁审查与阻断项](notes/2026-12-07_P1最终发布门禁审查与阻断项.md)。
+- 当前 GitHub 软件仓库 main 最新提交为 `c26628649778e921c533b2986bbac85800a57306`；Mac 本机 `origin/main` 为 `7871196f3d62a206d4780b6726fb4e0c9cb62125`，本机 ref 落后 1 个文档提交。
+- Mac 当前候选分支 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；相对本机 origin/main 落后 20、领先 1；工作区 17 tracked modified + 6 untracked + 0 staged。
+- 发现发布阻断：当前候选源码过滤器允许合成 `secrets/token.ts`、`.env/secret.ts`、`.env.local/credentials.md`、`.ENV/API_KEY.ts`；真实 Collector 合成临时目录测试确认会收集这些路径。GitHub main 的 R2 修复已合并，但当前候选未继承；禁止从当前候选执行手动源码推送。
+- 当前候选依赖 untracked `src/defaults/studioSeed.ts`；GitHub main 仍引用被 `.gitignore` 忽略且未 tracked 的 `src/data/seedStore.ts`；干净检出不可复现。
+- Product C R5 的 `generateFourCamTimelineJson()` 合成测试确认丢失 `shotAuthenticity`、`shotFunction`、`visualEvidence`、`aiRiskOrFallback` 四字段。
+- 知识注入代码路径存在，但文件存在性不等于 Markdown 自动加载；Product C 主控正文位于请求 `contents`，现有哈希仅覆盖 `systemInstruction`，完整请求指纹未建立。
+- 当前运行进程 PID 78631 于 13:22 启动，候选关键源码在 14:07–14:29 后续修改；当前进程未加载全部候选修改。当前 lsof 观察为 127.0.0.1:3000；本轮未重启。
+- 档案自动同步 false；源码自动上传 watcher 未在当前实例启用；`GITHUB_TOKEN` 已配置，手动源码推送路由存在。继续保持档案同步和源码自动上传关闭。
+- 本轮未修改软件源码/数据、未调用真实 Gemini、未执行 GitHub 软件源码上传；现有工作区成果全部保留。
+- 当前结论：`P1_FINAL_RELEASE_GATE_BLOCKED`。下一步在独立 worktree 中基于最新 main 建立发布候选，不直接 rebase/push 当前脏工作区；先整合 R2 安全过滤，再修复干净检出与 R5 时间线字段保留。
