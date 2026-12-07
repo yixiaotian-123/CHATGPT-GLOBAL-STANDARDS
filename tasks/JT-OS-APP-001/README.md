@@ -180,3 +180,13 @@
 - 本机运行服务已重启，仍只监听 `127.0.0.1:3000`；知识源状态 7/7 loaded。
 - 本地 `data/store.json` 与忽略的旧私有种子文件 SHA-256 均未变化。
 - **重要状态边界：** 当前 Product C 分支仍有 15 个已修改跟踪文件和 4 个未跟踪文件；未 commit/push/merge。GitHub 软件仓库 main 仍为旧版本，缺失种子依赖尚未发布修复。不得将本地候选验收描述为远端 main 已修复。
+
+
+## 2026-12-07 P1 发布前差异审查（RELEASE_BLOCKED）
+
+- 完整审查记录：[P1 发布前差异审查与阻断项](notes/2026-12-07_JT-OS-APP-001_P1发布前差异审查与阻断项.md)。
+- 已重建 P1 前基线：15 个 tracked 修改均在 P1 前存在；P1 实际增量为 5 个 tracked 文件、2 个既有 untracked 文件修改和 2 个新增测试/夹具文件。
+- 当前 Git 投影（HEAD + 当前 tracked diff + 4 个 untracked，排除所有 ignored 文件）全新 `npm ci` 成功，195 packages；TypeScript PASS、67/67 单测、生产 build PASS；七项知识清单目标文件存在，空白数据库 0 嘉宾且自动同步关闭。
+- 发布审查确认阻断项：损坏数据库恢复可能覆盖有效 last-good 备份（512 字节隔离复现）；知识来源 SHA-1 只证明文件存在/指纹，不证明 Markdown 内容实际注入模型；可选 `STUDIO_ACCESS_TOKEN` 与浏览器请求不兼容；共用提示词仍含案例专属标识。
+- 当前本地分支仍为 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`，15 tracked modified + 4 untracked；未 commit/push。实际 GitHub main 为 `c26628649778e921c533b2986bbac85800a57306`，比本地分支基线 `f60534c` 前进 21 commits；本地 origin/main tracking ref 过期。
+- 当前结论：`LOCAL_P1_CANDIDATE_PASS / RELEASE_BLOCKED`。先修复数据库恢复、知识版本真实注入证据、Token 前后端兼容及案例标识隔离，再从最新 GitHub main 建立独立发布分支。软件源码仍 `NOT SYNCED`；Mac AUTO-MIRROR 本轮 `UNVERIFIED`。
