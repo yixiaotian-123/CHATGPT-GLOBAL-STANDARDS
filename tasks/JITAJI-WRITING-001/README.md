@@ -24,5 +24,5 @@
 - Codex只读环境核查已执行且未修改本地文件；Antigravity应用运行，但本聊天无法直接派发Agent，当前工作区属于其他Task，需独立会话。
 - 本轮正式接管与论文原始来源复核记录：[2026-12-07正式接管与原始来源复核](notes/2026-12-07-takeover-and-primary-source-verification.md)；GitHub已写入并回读验证。
 - Codex CLI 0.167.0只读环境审计已由gpt-6.1-terra/high完成：[Codex只读审计结果](notes/2026-12-07-codex-readonly-audit-result.md)。确认本地Task档案仅为Markdown交接记录、无源码/benchmark harness/tests；HQ非Git仓库；识别到若干其他Task的相关Skill，但未执行或复制。审计无文件改动。
-- GitHub Task分支与main实时比较为DIVERGED，ahead 7 / behind 15；禁止未经审查merge/rebase/force-push。Antigravity Agent尚未派发，当前聊天没有对应消息接口；需在其独立会话中执行挑战任务单。
+- GitHub Task分支与main为DIVERGED；每次接管以GitHub实时比较为准，禁止未经审查merge/rebase/force-push。Antigravity Agent尚未派发，当前聊天没有对应消息接口；需在其独立会话中执行挑战任务单。
 - Task分支当前与main DIVERGED；精确ahead/behind差异以GitHub实时比较为准。禁止未经审查merge/rebase/force-push。
