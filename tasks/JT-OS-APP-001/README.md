@@ -214,3 +214,14 @@
 - 本轮未重启服务、未调用真实模型、未commit/push/merge。软件仓库仍为本地候选。
 - 当前本地工作区：分支`feat/product-c-master-kb-upgrade`，HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；16个tracked修改、5个untracked条目、0 staged。
 - 当前状态：`LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
+
+
+## 2026-12-07 案例隔离与后台任务重启恢复（本地候选，未发布）
+
+- 最新增量记录：`tasks/JT-OS-APP-001/notes/2026-12-07_P1案例隔离与后台任务重启恢复修复.md`。
+- Product C共享提示词已将两套参考样本改为匿名样本A/B，保留可迁移机制，删除样本专属姓名、产品、业绩与个人事实；测试防止其回流。
+- 后台任务缓存改为metadata-only；进度更新立即落盘；旧缓存启动时剥离partialData/result；RUNNING重启后安全FAILED；COMPLETED无result时由`GET /api/jobs/:jobId`按taskId从权威嘉宾档案恢复。
+- 后台任务专项3/3、last-good专项2/2、全项目74/74测试通过；TypeScript、build、diff check通过。
+- 当前Token门禁未启用（受保护知识状态API HTTP 200）；未实现浏览器Token登录，保持未配置。
+- 当前分支`feat/product-c-master-kb-upgrade`，HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；17个tracked修改、6个untracked条目、0 staged。未提交/推送/合并。
+- 本轮未重启服务、未触碰真实业务数据库、未调用真实模型；仍为`LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
