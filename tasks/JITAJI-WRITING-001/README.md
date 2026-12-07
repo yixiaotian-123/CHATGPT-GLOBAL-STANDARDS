@@ -22,4 +22,4 @@
 - 首轮全球研究、开源方案/许可/安全审查、Mac/Codex只读环境核查已完成；具体证据见 [2026-12-07首轮研究与环境核验记录](notes/2026-12-07-initial-research-and-environment-audit.md)。
 - 当前状态：研究已启动；高难度构造基准BENCH-01仅为候选，尚未冻结、生成或正式验收；尚未完成模型对照、Skill实现、平台集成。
 - Codex只读环境核查已执行且未修改本地文件；Antigravity应用运行，但本聊天无法直接派发Agent，当前工作区属于其他Task，需独立会话。
-- Task分支当前与main DIVERGED；最近核验为ahead 2 / behind 12。禁止未经审查merge/rebase/force-push。
+- Task分支当前与main DIVERGED；精确ahead/behind差异以GitHub实时比较为准。禁止未经审查merge/rebase/force-push。
