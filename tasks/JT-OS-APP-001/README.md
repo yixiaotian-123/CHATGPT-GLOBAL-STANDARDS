@@ -4,7 +4,7 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_MERGED_MAIN_2026-12-07 / R2_CORE_FILTER_COLLECTOR_VERIFIED / WATCHER_ENV_EXAMPLE_EDGE_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_MERGED_MAIN_2026-12-07 / R2_CORE_FILTER_COLLECTOR_VERIFIED / WATCHER_ENV_EXAMPLE_EDGE_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING / P1_SCHEMA_COMPATIBILITY_VERIFIED / P1_ISOLATED_SERVICE_API_UI_E2E_PASS / RELEASE_BLOCKED
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
@@ -237,3 +237,16 @@
 - 当前本地分支 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；17 tracked modified + 6 untracked + 0 staged；原有未提交成果全部保留。
 - 软件源码未提交/推送；状态仍为 `LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
 - 下一步：隔离环境服务/API 集成与浏览器 UI E2E，重点验证后台任务重启后从权威嘉宾档案恢复结果；Token 门禁当前未启用，不默认引入登录系统。
+
+
+## 2026-12-07 P1 隔离环境服务/API 与浏览器 E2E 验收（本地通过，未发布）
+
+- 最新阶段记录：[P1 隔离环境服务/API 集成与浏览器 E2E 验收](notes/2026-12-07_P1隔离环境服务API集成与浏览器E2E验收.md)。
+- 使用独立临时数据库、合成嘉宾和 127.0.0.1:4317 隔离服务；原本地服务 PID 78631 / 127.0.0.1:3000 未停止或重启。
+- API 验证：已完成任务按 taskId 从权威 Store 恢复；RUNNING 任务启动后安全 FAILED；缺失嘉宾 409、未知任务 404；metadata-only cache；新建合成嘉宾持久化；无逐字稿生成请求返回 400。
+- Chromium Headless / Playwright Core 浏览器 E2E：前端提交请求由测试桩返回 202，后续真实轮询隔离 API；Product C 旁白编辑框实际显示从 Store 恢复的合成标记；重启失败状态正确显示并刷新 Store；0 Console Error、0 页面异常、0 Gemini API 请求。
+- 真实 Gemini 生成、真实本地服务重启、浏览器登录认证均未测试；Token 保持未配置。
+- 临时测试服务已终止，临时目录已清理；真实 `data/store.json` 与旧种子 SHA-256 未变化。
+- 本地分支 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；17 tracked modified + 6 untracked + 0 staged；本轮无源码变更。
+- 软件源码未提交/推送；整体仍 `LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
+- 下一步：审查剩余 P1 发布门禁，尤其知识内容实际注入证据与 Token/本地-only 边界；任何真实服务重启先取得用户明确授权。
