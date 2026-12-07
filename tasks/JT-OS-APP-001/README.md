@@ -202,3 +202,15 @@
 - 修改前保护副本位于Downloads：`JT-OS-APP-001_P1_last-good_2026-12-07_before/storeDb.ts`，SHA-256 `ed449e11cfd8a27071d92e99d26387528db856e492e329e56cec36351d42fa28`。
 - 本轮未读写真实业务数据库、未重启服务、未启用任何自动同步、未commit/push/merge。软件仓库main尚未包含本轮修复。
 - 当前状态：`P1_LAST_GOOD_FIX_LOCAL_VERIFIED / RELEASE_BLOCKED`。
+
+
+## 2026-12-07 知识请求指纹与Token门禁审查（本地候选，未发布）
+
+- 最新增量记录：`tasks/JT-OS-APP-001/notes/2026-12-07_P1_知识源文件与实际请求指纹修复及Token门禁审查.md`。
+- last-good恢复保护已在本地修复；知识追踪已区分登记文件存在性、运行时TS提供者文件SHA-1、实际提交systemInstruction的SHA-256。
+- UI已将“实时挂载/已挂载”改为登记文件存在性表述；回执只把文件SHA-1称为文件校验，并单独显示已提交请求systemInstruction SHA-256。
+- 本轮全项目71/71测试通过，TypeScript、build、diff check通过。
+- 当前运行实例只读探测`/api/knowledge-status`返回HTTP 200，表明`STUDIO_ACCESS_TOKEN`门禁当前未启用；不要配置该变量，除非先实现浏览器安全登录会话。
+- 本轮未重启服务、未调用真实模型、未commit/push/merge。软件仓库仍为本地候选。
+- 当前本地工作区：分支`feat/product-c-master-kb-upgrade`，HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；16个tracked修改、5个untracked条目、0 staged。
+- 当前状态：`LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
