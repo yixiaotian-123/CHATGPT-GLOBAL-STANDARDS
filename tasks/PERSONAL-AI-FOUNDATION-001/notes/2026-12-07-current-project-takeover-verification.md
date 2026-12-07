@@ -12,7 +12,7 @@
 - VERIFIED：`PROJECT_REGISTRY.md` 是当前权威人工登记表；该Task已登记，但表内Project字段和部署状态仍是旧状态“当前归属全领域专家、目标独立Project待验收”。
 - VERIFIED：`PROJECTS.md` 标明是非权威导航/过渡文件，当前没有本Task条目；`registry.json` 是shadow registry，updated_at为2026-12-03、11条记录，当前没有本Task条目。不得以二者替代PROJECT_REGISTRY，也不在本记录中擅自更新main。
 - VERIFIED：当前Task分支为 `feat/personal-ai-foundation-001-2026-12-05`。与main比较为DIVERGED，领先226、落后128；本次比较的main HEAD为 `2fe5e63c7ca16adbb994dc650a63e309554b1f9c`，merge-base为 `dafcb23521143feb186fb81784a6a1ed033b4fab`。未执行merge、rebase、force-push或历史重写。
-- VERIFIED：读取当前Task README（Blob `33c5bd09d893315b03efd2e3baf260c4dc056516`）、指定R37完整交接（Blob `未在本记录中复写`）、R38完整交接（Blob `98301555233b307228cd0908f8ef5cad4032e1a1`）及R38后续UI接管记录（Blob `0a21f6577f361b280d022f7f67b70e2593bdfb2c`）。R38仍为最新完整快照；R37保留为历史依据。
+- VERIFIED：读取当前Task README（Blob `33c5bd09d893315b03efd2e3baf260c4dc056516`）、指定R37完整交接（Blob `b05cad43a2ff5ffe9e6f8be7de52fc2e4bbfc43e`）、R38完整交接（Blob `98301555233b307228cd0908f8ef5cad4032e1a1`）及R38后续UI接管记录（Blob `0a21f6577f361b280d022f7f67b70e2593bdfb2c`）。R38仍为最新完整快照；R37保留为历史依据。
 
 ## 2. 当前ChatGPT Project Instructions与Sources
 
