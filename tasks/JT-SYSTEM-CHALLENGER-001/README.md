@@ -138,3 +138,12 @@
 ## 最新当前聊天核验（2026-12-06）
 
 - [当前聊天接管与Project Sources部署前核验](notes/2026-12-06_current_chat_takeover_and_project_sources_preflight.md)：本轮读取PRIVATE最新R5 HANDOFF/阶段记录并实际枚举当前B Project文件清单；24项Project-backed来源、另有1项用户上传截图；R5/R6候选Sources尚未出现在当前Project来源列表。Project Instructions增量合并及保存后全文回读仍待完成，Project Sources仍NOT_DEPLOYED。A系统未修改。
+
+## 2026-12-07 GPT GitHub与Antigravity部署差距核验（最新）
+
+- PRIVATE专业方法仓库本轮通过GitHub Connector读取、创建增量Note并写后回读成功；读取/写入通道均为VERIFIED。
+- R5候选分支：`feat/jt-system-challenger-k1-method-v0-2-r2-2026-12-04`；核验时HEAD `b4c3a8a45fce237df0acdb499c716150a65253df`，与main比较diverged（ahead 133 / behind 3），禁止整体合并。
+- 最新PRIVATE增量：`04_任务档案/JT-SYSTEM-CHALLENGER-001/notes/2026-12-07_GPT_GitHub同步与Antigravity部署差距核验.md`；已写入并回读。
+- Antigravity App当前尚未部署R5 Skill：官方全局路径下未发现`jiangxintalk-master`；现有Codex本地Skill仍为V0.1，不能视为Antigravity已加载。B Project的R5 Project Sources与Project Instructions部署亦未完成（最新Sources清单状态沿用2026-12-06观察，非本轮重新枚举）。
+- 用户本轮要求优先升级Product C个人高端名片片并尽快转入使用。建议以现有R5作为唯一部署候选，不再另起理论版本；部署后只做一次真实Product C实战验证，再进入常规使用。
+- 关联独立Task：`JT-METHOD-PRODUCT-001`个人高端名片片方法V1.0仍为READY_FOR_REVIEW / NOT_FROZEN；`JT-GUEST-LX-001`雷旭历史样本不因本次系统升级而重开整篇重写。
