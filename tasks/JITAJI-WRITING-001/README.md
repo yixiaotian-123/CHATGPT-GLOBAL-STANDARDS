@@ -32,9 +32,11 @@
 
 
 - 2026-12-07深度研究R01已完成并归档：[写作评价、专业编辑与叙事控制深度研究](notes/2026-12-07-deep-research-writing-evaluation-editing-narrative.md)。本轮实际阅读WritingBench、WritingPreferenceBench、LitBench、LAMP、Help Me Write a Story、DOC/PerSE论文/官方仓库及许可边界，并核验Flower-Hayes原始写作过程理论。研究结论明确区分SOURCE_REPORTED与本Task实测；未开发Skill、未运行benchmark、未宣称能力通过。
-- 当前Task分支与main实时比较为DIVERGED；2026-12-07本轮检查ahead 18 / behind 19，main基准Commit `2f3a88ea8d1c18eee541dab7bd614f7c32a6e9f4`。该数字仅为本轮快照，后续每次接管重新比较；禁止未经审查merge/rebase/force-push。
+- 2026-12-07独立审美、CAT与专家盲评方法研究R02已归档：[CAT与专家盲评方法研究](notes/2026-12-07-CAT-expert-aesthetic-evaluation-research-R02.md)。研究确认CAT可作为领域专家整体创造性判断的基础，但不能独立覆盖事实、任务效果、专项标准和受众反应；跨文体必须使用专项专家与独立评价，不得把相对分数包装成跨领域绝对分数。Amabile 1982原论文全文尚未取得；7—10专家仅为待校准候选。未建立正式专家组、未开展盲评/修改增益、未开发Skill。
+- 最新接管快照R02已写入并回读：[HANDOFF R02](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-07_R02.md)（Blob 4c5e972efd7a8238995a6a63de3c2ebcfd3824bf）。
+- 当前Task分支与main仍为DIVERGED；此前ahead 18 / behind 19及main基准Commit 2f3a88ea8d1c18eee541dab7bd614f7c32a6e9f4属于旧快照，已过期。每次接管必须重新实时比较；禁止未经审查merge/rebase/force-push。
 
 ## 最新接管快照 R01 — 2026-12-07
 - 当前状态快照：`tasks/JITAJI-WRITING-001/snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-07_R01.md`（Blob `f5f4fd91f4e79508053ad9e52da6383c8bc398ae`）。该快照纠正此前把当前Project/四份Sources误判为未创建/未部署，以及遗漏2026-12-07首轮研究、BENCH-01单次基线、Codex只读审计等问题。
 - 来源04保留为2026-12-06历史快照，不覆盖；当前进度以本README最新进展及R01为准。
-- 新聊天不得重新创建Project、重新上传01—04或重做已完成的首轮研究/基线；先核对原始记录，再继续Antigravity独立挑战、有效第二模型基线和盲评准备。
+- 新聊天不得重新创建Project、重新上传01—04或重做R01、R02、BENCH-01单次基线及Codex只读审计；先核对最新交接，再继续Antigravity对R02的独立挑战、专业创作方法研究（十二学科、大师方法、优秀作品机制、重大修改、八专项标准），随后恢复有效第二模型基线和正式盲评/修改增益准备。
