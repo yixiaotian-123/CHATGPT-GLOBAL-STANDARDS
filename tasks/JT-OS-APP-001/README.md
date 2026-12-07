@@ -4,13 +4,13 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_F01_G_CORE_FILTER_COLLECTOR_REVIEW_PASS / WATCHER_INTEGRATION_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_MERGED_MAIN_2026-12-07 / R2_CORE_FILTER_COLLECTOR_VERIFIED / WATCHER_ENV_EXAMPLE_EDGE_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
 - **最后核验：** 2026-12-07
-- **F01-G 最新记录：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；R2共享过滤器与真实Collector测试已由GPT独立复审通过；Watcher根目录`.env.example`事件误拦截列为后续功能分支修复项；R2未合并。
-- **最新安全复审：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；F01-G已修复并通过Collector独立复审；源码自动上传Watcher仍有`.env.example`文件事件判断边界待修复，实际Watcher测试延期。
+- **F01-G 最新记录：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；R2共享过滤器与真实Collector测试已由GPT独立复审通过，并于2026-12-07通过PR #1合并main（Merge Commit `57659a8de49fea06a2de9da207cf6acdf0993224`）；Watcher根目录`.env.example`事件误拦截列为后续功能分支修复项。
+- **最新安全复审：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；F01-G已修复并通过Collector独立复审；R2已通过PR #1合并main；源码自动上传Watcher仍有`.env.example`文件事件判断边界待修复，实际Watcher测试延期。
 
 ## 一、背景与最终目标
 
@@ -96,9 +96,9 @@
 - 增加正反向单元测试，保留现有行为。
 - 在独立分支完成，不直接推送 `main`；GPT 审查后再由用户确认是否合并。
 
-### FIX01-R2｜路径过滤最终修复与真实 GitHub E2E（独立复审通过，等待合并授权）
+### FIX01-R2｜路径过滤最终修复与真实 GitHub E2E（独立复审通过，已合并 main）
 
-状态：`VERIFIED / PASS / AWAITING_MAIN_MERGE_AUTHORIZATION`。
+状态：`VERIFIED / PASS / MERGED_TO_MAIN`。
 
 - R2任务单：软件仓库 `coordination/GPT_TO_ANTIGRAVITY/2026-12-06_JT-OS-APP-001_FIX01-R2_SOURCE_SYNC_FILTER_HARDENING.md`；Blob SHA `08ca25958fa527f5454aea0e180c4682ff74eac3`。
 - R2分支：`fix/jt-os-source-sync-filter-r2-2026-12-06`；最终验证报告 Commit/分支 HEAD：`52cf2509601555078179c8398c29138767f9f0e8`；报告 Blob `7e042686d70a313ad5642b05c79ccd0e42eb2ab0`。
@@ -110,7 +110,7 @@
 - 详细最终报告：软件仓库 `coordination/ANTIGRAVITY_TO_GPT/2026-12-06_JT-OS-APP-001_FIX01-R2_FINAL_VERIFICATION_REPORT.md`；Task Hub独立记录：`tasks/JT-OS-APP-001/notes/2026-12-06_FIX01-R2_FINAL_E2E验证与自动同步边界.md`（Blob `5a39ec96e0ba104bf63d96f67291f9a6396b25ab`）。
 - 本机应用状态接口实际返回 `serverTokenConfigured=true`，Token值未读取；当前生产 `autoSyncEnabled=false`。现有自动同步是嘉宾/栏目档案快照同步，且 packager 会上传完整 `_backup/studio-store.json`；生产开启前需明确确认真实嘉宾资料、逐字稿、脚本及完整store备份的上传范围。
 - 源码一键上传与档案自动同步是两条独立链路：`pushSourceToGithub()`现有为手动按钮/接口；**源码文件变更自动 watcher 尚未实现**。不得把档案自动同步开关描述成源码自动上传。
-- main当前 HEAD `3f21573fd9f00d304ea35fbd2160e7fe76ca25a4`；R2开发基线 `f60534c451d1e6ec73ca67ffb5a7932a45a8a665`，期间 main 增加1个项目状态文档提交，R2相对main ahead 5 / behind 1。R2未合并main；原FIX01、R1分支保持原HEAD。
+- 合并前 main HEAD `4226d1ff58c6b97f6fba142f69dc95c449c5f2bc`；R2 HEAD `11fc384ffda3bd0a4dffa11c73357c00f5b95ed7`。R2已通过PR #1以Merge Commit合并；原FIX01、R1分支保持原HEAD。
 - 未修改生产 `data/store.json`，未读取真实嘉宾档案，未上传真实业务数据，未开启生产自动同步，未合并main。
 
 ### 源码改动自动上传｜独立功能分支（已实现并通过真实 GitHub E2E，等待合并）
@@ -157,3 +157,15 @@
 - 复审结论：`R2_CORE_FILTER_COLLECTOR_REVIEW_PASS`。实际Watcher单测尚未执行；静态复审发现功能分支 `isEligibleSourceWatchPath()` 对最后一段文件名也调用目录排除规则，导致根目录 `.env.example` 文件事件可能被拒绝。后续应在功能分支仅检查父目录段，并补充正反向Watcher测试。
 - 执行报告Commit：`11fc384ffda3bd0a4dffa11c73357c00f5b95ed7`；报告Blob：`1f8706d6eef0e843a655a1236ea224ad474ab47d`。
 - 未合并main、未部署/重启、未开启生产自动同步；未读取或上传真实凭据、生产数据库或嘉宾资料。完整独立复审记录见上述F01-G Task note。
+
+## 2026-12-07 FIX01-R2 合并 main 完成
+
+- 用户明确授权合并 R2 至 main。
+- PR #1：`https://github.com/yixiaotian-123/jiangxintalk-os-app/pull/1`；状态 `closed / merged=true`。
+- Merge Commit：`57659a8de49fea06a2de9da207cf6acdf0993224`；父提交为 main `4226d1ff58c6b97f6fba142f69dc95c449c5f2bc` 与 R2 `11fc384ffda3bd0a4dffa11c73357c00f5b95ed7`。
+- 合并后 main HEAD 已回读为 `57659a8de49fea06a2de9da207cf6acdf0993224`；核心代码 Blob 与复审通过版本一致：`sourceSyncFilter.ts` = `3fd8ca81ca03ada58c72f0c25a6fa1b0369697a1`，`sourceSyncFilter.test.ts` = `94011cc59ab70dcfaadf81a8fcc9b7554b76c37c`。
+- Mac Remote fetch origin/main 成功；当前检出 R2 分支仍干净，R2 HEAD 是新 main 的祖先。
+- 复审测试：定向12/12，全库71/71，`npm run lint` 与 `git diff --check`退出码0。F01-G后未重新运行build。
+- 源码自动上传功能分支 `feat/jt-source-auto-sync-2026-12-06` HEAD `987609a8ab228d4efb803014e7504ec0132d6aa7` 保持未合并。
+- 后续待办：更新功能分支并修复 Watcher 对根目录 `.env.example` 文件事件的误拦截，补实际 Watcher 单测；完成前生产源码自动上传保持关闭。
+- 完整执行与SHA记录：`tasks/JT-OS-APP-001/notes/2026-12-07_FIX01-R2合并main_授权执行与写后核验.md`。
