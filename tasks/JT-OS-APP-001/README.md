@@ -225,3 +225,15 @@
 - 当前Token门禁未启用（受保护知识状态API HTTP 200）；未实现浏览器Token登录，保持未配置。
 - 当前分支`feat/product-c-master-kb-upgrade`，HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；17个tracked修改、6个untracked条目、0 staged。未提交/推送/合并。
 - 本轮未重启服务、未触碰真实业务数据库、未调用真实模型；仍为`LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
+
+
+## 2026-12-07 P1 历史数据库迁移兼容性审查（本地验证通过，未发布）
+
+- 最新阶段记录：[P1 历史数据库迁移兼容性审查与修复](notes/2026-12-07_P1历史数据库迁移兼容性审查与修复.md)。
+- 本地仅修改既有 `server/storeDb.ts` 与 `server/storeDb.test.ts`：显式空集合不再被默认值覆盖；干净种子迁移幂等；合法 JSON 的不兼容嵌套结构归档后 fail-closed，不再静默重置空白库。
+- 合成旧版本数据库迁移验证：缺失的可选字段自动补齐，既有嘉宾资料、逐字稿、旁白和仓库配置保留；迁移前原文件作为 last-good；第二次启动不重复写入。
+- 数据库专项5/5、全项目77/77、TypeScript、生产 build、`git diff --check` 全部通过。
+- 未读取/修改真实 `data/store.json`；未重启服务、未执行真实 UI E2E、未调用真实模型。
+- 当前本地分支 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`；17 tracked modified + 6 untracked + 0 staged；原有未提交成果全部保留。
+- 软件源码未提交/推送；状态仍为 `LOCAL_P1_CANDIDATE / RELEASE_BLOCKED`。
+- 下一步：隔离环境服务/API 集成与浏览器 UI E2E，重点验证后台任务重启后从权威嘉宾档案恢复结果；Token 门禁当前未启用，不默认引入登录系统。
