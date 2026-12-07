@@ -1,8 +1,8 @@
 # JITAJI-WRITING-001｜吉他吉写作智能体
-- ChatGPT Project：吉他吉写作智能体（用户明确要求新建；UI创建及Sources部署待核验）。
+- ChatGPT Project：吉他吉写作智能体 V0.1（当前Project上下文 OBSERVED_ONCE）；Project Sources 01—04均以 source_kind=project 出现且本轮可读取，4/4 VERIFIED；设置页保存及跨新聊天持久性 UNVERIFIED。不得另建重复Project或重复上传来源。
 - Task ID：JITAJI-WRITING-001。新独立专业研发Task，继承上游 PERSONAL-AI-FOUNDATION-001 的写作能力分支，不覆盖历史、不替换上游总项目、不恢复旧暂停路线。
 - Task分支：feat/jitaji-writing-001-2026-12-06。Task Hub为公开非敏感治理记录；专业原件、客户资料和私有成果另按授权保管。
-- 日期：2026-12-06；原对话标题未提供。
+- 日期：2026-12-07；原始对话标题未提供。
 ## 不变目标
 尽可能全球领先、可运行的专业创作能力；八大核心能力（思维与洞察、原创创意、专业知识、叙事与结构、语言表达、审美判断、批判与修正、经验积累）、十二个学科（哲学、心理学、社会学、历史学、人类学、美学、传播学、经济学、符号学、逻辑学、叙事学、戏剧理论）、四通用模块（创作思维、专业写作、审美与总编辑、修正与经验学习）、八专项（影视编剧、广告文案、文学创作、品牌叙事、短视频编剧、文化纪录片、商业表达、编辑审稿）及六/八类知识资源、大师方法、优秀与失败对照、独立审稿和定向重写完整继承。架构、Skill数量不冻结。原始范围以以下锁定记录为依据。
 ## 上游原始记录（当前已重新读取，保留原路径）
@@ -29,3 +29,9 @@
 - Codex CLI 0.167.0只读环境审计已由gpt-6.1-terra/high完成：[Codex只读审计结果](notes/2026-12-07-codex-readonly-audit-result.md)。确认本地Task档案仅为Markdown交接记录、无源码/benchmark harness/tests；HQ非Git仓库；识别到若干其他Task的相关Skill，但未执行或复制。审计无文件改动。
 - GitHub Task分支与main为DIVERGED；每次接管以GitHub实时比较为准，禁止未经审查merge/rebase/force-push。Antigravity Agent尚未派发，当前聊天没有对应消息接口；需在其独立会话中执行挑战任务单。
 - Task分支当前与main DIVERGED；精确ahead/behind差异以GitHub实时比较为准。禁止未经审查merge/rebase/force-push。
+
+
+## 最新接管快照 R01 — 2026-12-07
+- 当前状态快照：`tasks/JITAJI-WRITING-001/snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-07_R01.md`（Blob `f5f4fd91f4e79508053ad9e52da6383c8bc398ae`）。该快照纠正此前把当前Project/四份Sources误判为未创建/未部署，以及遗漏2026-12-07首轮研究、BENCH-01单次基线、Codex只读审计等问题。
+- 来源04保留为2026-12-06历史快照，不覆盖；当前进度以本README最新进展及R01为准。
+- 新聊天不得重新创建Project、重新上传01—04或重做已完成的首轮研究/基线；先核对原始记录，再继续Antigravity独立挑战、有效第二模型基线和盲评准备。
