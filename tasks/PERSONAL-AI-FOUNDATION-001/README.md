@@ -386,3 +386,10 @@
 - Cumulative snapshot R37: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-06_R37.md`.
 - Latest status correction note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-bootstrap-status-correction-remote-offline.md`.
 - Bootstrap README now points to R36 and instructs the new Project chat to use NEW_CHAT_HANDOFF_R35. Mac Remote is currently unavailable; local workspace remains unverified.
+
+## Latest handoff R38 — 2026-12-07
+
+- [R38 独立 Project 部署交接与原件恢复](snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-07_R38.md)（Commit `f05aae0d01140e48f4ca854c65301e5808b64eb7`，Blob `98301555233b307228cd0908f8ef5cad4032e1a1`）。R38 更新此前的 Project 创建、Mac Remote 和原件查找状态，R37 保留作历史。
+- 独立 ChatGPT Project「个人AI上下文与创作资产基础系统」已确认存在，任务继续沿用 `PERSONAL-AI-FOUNDATION-001`。
+- GitHub 部署包 9/9 原件及找回的 7/7 本地原件已在 Mac 核对。冻结的个人上下文 V0.2-R3、影视素材库与原索引均已找回。正式素材索引仍为 0 条数据记录。
+- 浏览器访问限制使既有设置检查、Instructions 保存、Project Sources 上传与项目内读取验收处于 BLOCKED。本轮项目写入为 0。Task 分支继续独立，未执行分支整合。
