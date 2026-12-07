@@ -1,3 +1,20 @@
+## 1.50.52 — 2026-12-07 (JT-OS-APP-001 Remote restored; Antigravity auth/model blocker diagnosed)
+
+### Verified
+- Mac Remote device 192.168.2.220 is online and remote command execution works again.
+- Local R2 branch fast-forwarded from df541182468b7c68c0de6198ee2aa0540b9765b0 to 47f43fcb37b26a993e2e18a305a5130cb516b449; worktree is clean.
+- Antigravity language_server.log repeatedly reports missing Antigravity token source (not logged in) and unresolved model key MODEL_PLACEHOLDER_M437; executor construction fails.
+- Google API endpoints succeed through the configured local HTTP proxy; direct curl without the proxy times out. This is not a total Mac network outage.
+- Running Antigravity App is v2.36.0 from read-only /Volumes/Antigravity; /Applications contains old v2.0.6. AutoUpdater logs the read-only-volume update failure. Official download currently offers v2.38.0 for Apple Silicon.
+
+### Not done
+- No Antigravity sign-out/sign-in, app replacement, cache reset, or restart was performed.
+- F01-G source code and tests remain unmodified; no implementation, test, commit, or push has been verified.
+- No main merge, deployment, or production auto-sync activation.
+
+### Task note
+- `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_Antigravity日志诊断_Remote恢复_认证与模型目录阻断.md` (GitHub read-back verified).
+
 ## 1.50.52 — 2026-12-06 (PERSONAL-AI-FOUNDATION-001 independent Project bootstrap)
 
 ### Added
