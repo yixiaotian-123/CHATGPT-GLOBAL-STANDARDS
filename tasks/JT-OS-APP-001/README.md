@@ -265,3 +265,6 @@
 - 档案自动同步 false；源码自动上传 watcher 未在当前实例启用；`GITHUB_TOKEN` 已配置，手动源码推送路由存在。继续保持档案同步和源码自动上传关闭。
 - 本轮未修改软件源码/数据、未调用真实 Gemini、未执行 GitHub 软件源码上传；现有工作区成果全部保留。
 - 当前结论：`P1_FINAL_RELEASE_GATE_BLOCKED`。下一步在独立 worktree 中基于最新 main 建立发布候选，不直接 rebase/push 当前脏工作区；先整合 R2 安全过滤，再修复干净检出与 R5 时间线字段保留。
+
+
+- 勘误：[P1 发布门禁审查纪要勘误](notes/2026-12-07_P1发布门禁审查纪要勘误.md)：更正 untracked 条目路径清单，不改变 RELEASE_BLOCKED 结论。
