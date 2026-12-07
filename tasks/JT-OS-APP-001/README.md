@@ -268,3 +268,17 @@
 
 
 - 勘误：[P1 发布门禁审查纪要勘误](notes/2026-12-07_P1发布门禁审查纪要勘误.md)：更正 untracked 条目路径清单，不改变 RELEASE_BLOCKED 结论。
+
+
+## 2026-12-07 P1 独立发布 Worktree 三项修复与验证（本地通过，未发布）
+
+- 最新阶段记录：[P1 独立发布 Worktree 三项修复与验证](notes/2026-12-07_P1独立发布Worktree三项修复与验证.md)。
+- 基于 GitHub main `c26628649778e921c533b2986bbac85800a57306` 建立独立 worktree：`/Users/jitaji/antigravity/JT-OS-APP-001-P1-Release-2026-12-07`，分支 `feat/jt-os-p1-release-fix-2026-12-07`。
+- R2 敏感目录过滤已在最新 main；F01-G classifier + Collector 临时目录集成测试验证 secrets、.env、大小写变体等敏感路径被跳过，根 .env.example 和正常源码允许；本轮未改过滤器代码。
+- 新增通用 `src/defaults/studioSeed.ts`（空 guests/referenceCases/publishRecords，不含真实嘉宾资料），修复 storeDb import；迁入 last-good/fail-closed/schema migration 保护；增加 synthetic fixtures 和 Store 测试。相关测试文件不再引用被忽略的 `src/data/seedStore`。
+- Product C R5 的 TRACK_B 时间线 JSON 现在保留 `shotAuthenticity`、`shotFunction`、`visualEvidence`、`aiRiskOrFallback`，schema `jxt-timeline-1.1`；新增字段完整性及旧数据兼容测试。
+- 离线安装依赖成功；全套测试 78/78 PASS；TypeScript PASS；production build PASS；`git diff --check` PASS。Build 有既存 Vite `__dirname` 与大 chunk 警告。
+- 原旧候选工作区完整保留（17 tracked modified + 6 untracked）；新 worktree 当前 6 tracked modified + 3 untracked，未提交。
+- Codex CLI 任务请求超时（reconnect 2/5、3/5），未执行代码修改；为避免拖延，本轮由 GPT 在新 worktree 直接完成受控最小修改。
+- 未读取真实 Store / .env 内容，未调用 Gemini、GitHub 上传，未重启 PID 78631 / 127.0.0.1:3000。
+- 仍未通过：完整 request contents + systemInstruction SHA-256 指纹、新 worktree 隔离 API/浏览器 E2E、真实 Gemini/嘉宾质量验证；软件源码未提交/推送。状态仍 `P1_FINAL_RELEASE_GATE_BLOCKED`。
