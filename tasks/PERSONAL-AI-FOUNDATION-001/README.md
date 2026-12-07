@@ -391,7 +391,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Latest status correction note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-06-bootstrap-status-correction-remote-offline.md`.
 - Bootstrap README now points to R36 and instructs the new Project chat to use NEW_CHAT_HANDOFF_R35. Mac Remote is currently unavailable; local workspace remains unverified.
 
-## Latest handoff R38 — 2026-12-07
+## Previous handoff R38 — 2026-12-07
 
 - [R38 独立 Project 部署交接与原件恢复](snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-07_R38.md)（Commit `f05aae0d01140e48f4ca854c65301e5808b64eb7`，Blob `98301555233b307228cd0908f8ef5cad4032e1a1`）。R38 更新此前的 Project 创建、Mac Remote 和原件查找状态，R37 保留作历史。
 - 独立 ChatGPT Project「个人AI上下文与创作资产基础系统」已确认存在，任务继续沿用 `PERSONAL-AI-FOUNDATION-001`。
@@ -408,3 +408,13 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - PAI-WP-001 local metadata search and permission-routing MVP is prepared for Antigravity; not started.
 - Formal asset index remains empty; 28 candidate directories and 5 professional knowledge source records remain as the current baseline. No Skill is yet verified as callable.
 - Main PROJECT_REGISTRY remains historically stale on the Project name. It is not updated in this stage; Task branch remains DIVERGED and no integration operation was performed.
+
+
+## Latest handoff R39 — 2026-12-07
+
+- Cumulative snapshot R39: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-07_R39.md` (Commit `01c192e8181d4f0a65d1ad40a95460bd7af2cf6b`).
+- Root reorganization and Antigravity workspace bootstrap note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-07-root-directory-reorganization-and-workspace-bootstrap.md`.
+- Current Project Sources: 8/8 readable. Project Instructions are visible in active chat context; settings-page saved state/cross-chat persistence remain UNVERIFIED.
+- Antigravity workspace and root AGENTS.md prepared/read back; application rule loading pending user opening the workspace.
+- First implementation work package PAI-WP-001 is READY_FOR_ANTIGRAVITY / NOT_STARTED. Antigravity is sole writer; GPT reviewer; Codex not active.
+- Main registry remains historically stale on Project name; no main changes or branch integration performed.
