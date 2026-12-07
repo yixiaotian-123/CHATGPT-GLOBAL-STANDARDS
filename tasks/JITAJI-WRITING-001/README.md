@@ -24,6 +24,7 @@
 - Codex只读环境核查已执行且未修改本地文件；Antigravity应用运行，但本聊天无法直接派发Agent，当前工作区属于其他Task，需独立会话。
 - BENCH-01高难度改编任务已完成原作、发表信息、战争背景及版权期限初核，并形成GPT-6.2单次基线剧本（状态OBSERVED_ONCE，未通过正式比较验收）：[2026-12-07 BENCH-01基准与基线作品](notes/2026-12-07-BENCH-01-baseline-draft.md)。
 - BENCH-01跨模型尝试：[Codex gpt-6.1-terra/high执行状态](notes/2026-12-07-BENCH-01-cross-model-attempt.md)。因SessionStart hook失败及网络重连5/5，未产生作品输出，状态BLOCKED；不能作为有效对照。
+- GPT-6.2基线的首轮来源忠实度诊断（非盲态、非专家评审）：[BENCH-01来源核对](notes/2026-12-07-BENCH-01-source-fidelity-diagnostic.md)。已识别原作前史遗漏、信件细节弱化、人物区分不足、关键行动表达及片长未验证等缺口。
 - 本轮正式接管与论文原始来源复核记录：[2026-12-07正式接管与原始来源复核](notes/2026-12-07-takeover-and-primary-source-verification.md)；GitHub已写入并回读验证。
 - Codex CLI 0.167.0只读环境审计已由gpt-6.1-terra/high完成：[Codex只读审计结果](notes/2026-12-07-codex-readonly-audit-result.md)。确认本地Task档案仅为Markdown交接记录、无源码/benchmark harness/tests；HQ非Git仓库；识别到若干其他Task的相关Skill，但未执行或复制。审计无文件改动。
 - GitHub Task分支与main为DIVERGED；每次接管以GitHub实时比较为准，禁止未经审查merge/rebase/force-push。Antigravity Agent尚未派发，当前聊天没有对应消息接口；需在其独立会话中执行挑战任务单。
