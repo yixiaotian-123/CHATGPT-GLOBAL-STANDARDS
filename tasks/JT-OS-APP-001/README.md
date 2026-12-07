@@ -190,3 +190,15 @@
 - 发布审查确认阻断项：损坏数据库恢复可能覆盖有效 last-good 备份（512 字节隔离复现）；知识来源 SHA-1 只证明文件存在/指纹，不证明 Markdown 内容实际注入模型；可选 `STUDIO_ACCESS_TOKEN` 与浏览器请求不兼容；共用提示词仍含案例专属标识。
 - 当前本地分支仍为 `feat/product-c-master-kb-upgrade` / HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`，15 tracked modified + 4 untracked；未 commit/push。实际 GitHub main 为 `c26628649778e921c533b2986bbac85800a57306`，比本地分支基线 `f60534c` 前进 21 commits；本地 origin/main tracking ref 过期。
 - 当前结论：`LOCAL_P1_CANDIDATE_PASS / RELEASE_BLOCKED`。先修复数据库恢复、知识版本真实注入证据、Token 前后端兼容及案例标识隔离，再从最新 GitHub main 建立独立发布分支。软件源码仍 `NOT SYNCED`；Mac AUTO-MIRROR 本轮 `UNVERIFIED`。
+
+
+## 2026-12-07 P1 last-good 恢复保护修复（本地候选，未发布）
+
+- 最新增量记录：`tasks/JT-OS-APP-001/notes/2026-12-07_P1_last-good恢复保护修复与隔离回归测试.md`。
+- 本地分支仍为 `feat/product-c-master-kb-upgrade`，HEAD `a5fb2184380e7e5255ab952b2b3ff863555c434f`。
+- `server/storeDb.ts` 已增加 `skipLastGoodBackup`，从有效last-good恢复及空白fallback恢复时跳过对当前损坏store的滚动备份；普通保存仍保留原有备份行为。
+- 新增 `server/storeDb.test.ts` 两项临时目录合成数据回归测试；专项2/2、全项目69/69、TypeScript、build、diff check全部通过。
+- 当前仍有15个tracked修改和5个untracked文件；无staged文件。原有工作区成果均保留。
+- 修改前保护副本位于Downloads：`JT-OS-APP-001_P1_last-good_2026-12-07_before/storeDb.ts`，SHA-256 `ed449e11cfd8a27071d92e99d26387528db856e492e329e56cec36351d42fa28`。
+- 本轮未读写真实业务数据库、未重启服务、未启用任何自动同步、未commit/push/merge。软件仓库main尚未包含本轮修复。
+- 当前状态：`P1_LAST_GOOD_FIX_LOCAL_VERIFIED / RELEASE_BLOCKED`。
