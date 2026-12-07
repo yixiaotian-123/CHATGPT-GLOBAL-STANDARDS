@@ -1,3 +1,22 @@
+## 1.50.53 — 2026-12-07 (JITAJI-WRITING-001 live project-state correction)
+
+### Corrected
+- Corrected the Task Hub status for the existing ChatGPT Project context `吉他吉写作智能体 V0.1`; do not create a duplicate Project.
+- Verified Project Sources 01—04 are present as Project-backed files and readable in the current Project (4/4); do not re-upload duplicates.
+- Corrected stale bootstrap instructions that treated the Project and Sources as not yet created/deployed. Project settings-page persistence and cross-new-chat persistence remain UNVERIFIED.
+
+### Verified task progress
+- First-round global writing-system research and primary-source review are recorded in the JITAJI Task branch.
+- BENCH-01 `《四个名字》` has one GPT-6.2 single-generation draft without a project Skill or self-revision; status OBSERVED_ONCE / NOT FORMALLY ACCEPTED.
+- Codex read-only environment audit completed; a separate gpt-6.1-terra cross-model generation attempt was BLOCKED with no output.
+- No independent blind review, Skill gain experiment, formal Skill implementation or upstream integration is claimed.
+
+### Task Hub
+- Task README: `tasks/JITAJI-WRITING-001/README.md` on `feat/jitaji-writing-001-2026-12-06`.
+- Latest handoff: `tasks/JITAJI-WRITING-001/snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-07_R01.md`.
+- Main PROJECT_REGISTRY updated to version 1.4.85; its exact read-back was verified.
+- Task branch remains DIVERGED; no merge, rebase or force-push was performed.
+
 ## 1.50.52 — 2026-12-07 (JT-OS-APP-001 Remote restored; Antigravity auth/model blocker diagnosed)
 
 ### Verified
