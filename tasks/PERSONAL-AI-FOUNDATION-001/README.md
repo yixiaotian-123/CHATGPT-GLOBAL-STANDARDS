@@ -504,7 +504,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Task Hub branch before R48 writes: 258 ahead / 212 behind main, DIVERGED; no history rewrite.
 
 
-## Latest handoff R49 — 2026-12-08
+## Previous handoff R49 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R49.md.
 - Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-real-blender-still-life-validation-r49.md.
 - Local Blender real-task test: three CC0 source models (Chinese Tea Table, Antique Ceramic Vase, Wooden Bowl) plus CC0 Studio Small 09 HDRI assembled in Blender 4.3.2; V1/V2 Cycles renders 1280x960. V2 .blend reopened with camera, 4 meshes, 3 lights, 11 file images, zero missing paths.
@@ -512,3 +512,14 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - V2 is a working prototype, not commercial-quality acceptance. Browser UI, semantic retrieval, MCP/Agent access and Project Sources remain unverified.
 - Local outputs and stage report are under 个人AI基础系统/06_真实任务验证/R49_中国茶桌器物静物验证_20261208/ and 个人AI基础系统/05_来源与版本记录/2026-12-08_R49_中国茶桌器物静物真实任务验证.md.
 - Task Hub branch before R49 writes: 261 ahead / 212 behind main, DIVERGED; no history rewrite.
+
+
+## Latest handoff R50 — 2026-12-08
+- Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R50.md.
+- Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-personal-context-adapter-local-validation-r50.md.
+- Personal Context V0.2-R3 local source (437 lines) matched the expected policy fingerprint; 221 atomic records parsed from sections 1-11; section 12 excluded.
+- Six local CLI queries passed; max five results; “待核实” returned 3 PENDING_VERIFICATION records only; section-12 governance query returned zero. Longest parsed snippet 105 characters under the 1,200-character cap.
+- Local suite 39/39 PASS; compileall and git diff --check PASS. Three-character CJK matching threshold, body-level pending classification, policy scope checks and EXPIRED denial regression tests were strengthened.
+- Adapter remains local CLI only. Context policy remains PROPOSED; no MCP, remote Agent or cloud exposure.
+- Private implementation repo R50 code/docs/tests are local uncommitted changes and NOT SYNCED; preserve them. Private repo remote HEAD remains 4b36f0222aa337965f2abbe4a1c2444d17f60d88 at R50 start.
+- Next priority: metadata-only SkillManifest and lifecycle. Asset library continues incrementally and does not block core development.
