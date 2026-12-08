@@ -264,3 +264,7 @@
 - R08-A01浏览器上下文核验：Browser list_tabs可列出标签，但对ChatGPT项目标签调用get_tab_context被浏览器宿主安全策略阻止；工具明确禁止绕过，已停止。记录notes/2026-12-08-R08-A01-browser-context-access-blocked.md，Blob 075ddc91098fb7c906bae9785bb21765034d2678，已回读。
 - 最新接管快照R21：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R21.md，Blob 6f6c7fbc0b5726258085b4e149c634d9fecfe2a9；已创建并完整回读验证。
 - 当前阻塞需要核实TinyFish保存的Browser Profile是否对应用户平时可使用GPT-6.2的同一ChatGPT账号。未确认前不继续T2，不绕过Browser安全限制。
+
+
+- TinyFish Profile元数据核验：Default保存会话的signed_in_sites包含chatgpt.com，claimed_at为2026-11-28T14:52:02Z，但不提供账号身份字段；用户认为可能是同一账号（SOURCE_REPORTED），尚未验证。记录notes/2026-12-08-R08-A01-tinyfish-profile-metadata-check.md，Blob c32457d04f160361e3fcbdae164cabb7e8253eeb，已回读。
+- 如需确认，需用户明确同意后再打开Profile setup登录页，由用户自行完成登录/确认；不索取密码、验证码或Cookie，不绕过Browser安全策略。
