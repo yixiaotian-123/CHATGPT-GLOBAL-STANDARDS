@@ -1,30 +1,36 @@
-# Professional Edition 1.0｜GitHub镜像状态
+# Professional Edition 1.0｜GitHub与本机镜像状态
 
-## 本机原始文件范围
-Remote已授权读取本机项目目录，并实际读取.ai-video-editor目录。该目录当前共12个文件：
+## 原始Skill文件范围
+本机.ai-video-editor目录共12个文件：
 - 根目录4个：README.md、SKILL.md、SKILL_v0.1_ARCHIVE.md、SKILL_v0.2_DRAFT.md；
 - references 8个：专业剪辑与叙事、全片验收标准、成熟Skill与工具来源、研究来源与采用记录_2026-11-24、素材管理调色与交付、音乐声音后期、YouTube实战研究_5案例、YouTube自动剪辑实战研究_2026-11-24。
 
 ## GitHub镜像
-12/12文件已写入本工作分支并回读核验：
-- 除SKILL.md外，其余11个文件与本机当前读取文本逐字一致；
-- SKILL.md基于本机原文件仅增加一处口播专项Skill路由，其他内容逐字一致；
-- 归档版SKILL_v0.1_ARCHIVE.md与草案SKILL_v0.2_DRAFT.md均完整保留；
-- 关键文件Blob SHA已在GitHub回读结果中取得。
+12/12文件已写入本工作分支，并逐一回读。
+- 本机逐文件git blob SHA与GitHub Blob SHA完全一致。
+- 本机SKILL.md增加一条口播专项Skill路由；GitHub版本与该修改后的本机文件一致。
+- 归档版SKILL_v0.1_ARCHIVE.md与草案SKILL_v0.2_DRAFT.md完整保留。
+- 本机原有README、归档、草案及8份Reference未被修改。
+
+## 并行口播专项Skill
+本机已部署：
+- .agents/skills/ai-talking-head-editor/SKILL.md
+- SOURCE_INDEX.md
+- references/01至11
+- knowledge-base/口播剪辑知识库/README.md
+共14个文件；本机git blob SHA与GitHub对应Blob SHA逐一一致。
 
 ## 状态
-- 本机旧Skill读取：VERIFIED
-- GitHub镜像：VERIFIED WRITE + READBACK
-- 完整旧Skill目录：12/12 MIRRORED
-- 本机旧Skill文件：本轮未修改
-- 本机口播Skill安装：PENDING
-- Codex Skill发现/调用：UNVERIFIED
-- ChatCut端到端工程能力：UNVERIFIED
+- 原Professional Edition 1.0完整镜像：VERIFIED 12/12
+- 口播专项Skill本机部署：VERIFIED 14/14
+- 主Skill口播路由：VERIFIED
+- Codex CLI版本：0.167.0
+- Codex模型侧Skill发现/加载：BLOCKED / UNVERIFIED（本次API重连失败；SessionStart hook失败）
+- ChatCut真实工程执行：UNVERIFIED
 - ChatGPT Project Sources部署：PENDING
 
-## 分支关系
-- 当前镜像仅在feat/talking-head-editing-knowledge-base-2026-12-08。
+## 分支关系与保护
+- 镜像位于feat/talking-head-editing-knowledge-base-2026-12-08。
 - main没有被本任务修改；本分支没有合并或rebase其他任务提交。
-
-## 保护
-本机原始文件、归档、草案和未提交成果均保留。任何本地安装必须先检查目标路径，再新增文件；对原SKILL.md仅做唯一、可回读的路由增量，不覆盖原有专业规则。不要初始化提交、提交、清理或重置本机Git工作区。
+- 本机Git仍无首次Commit，原有项目目录保持未跟踪；本轮没有git add/commit/reset/clean。
+- 不覆盖原始素材、历史Skill归档或未提交成果。
