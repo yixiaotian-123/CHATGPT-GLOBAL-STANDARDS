@@ -49,3 +49,14 @@
 1. 网络恢复后重试Codex只读Skill调用，确认实际加载和Reference读取。
 2. 如需将知识库加入ChatGPT Project Sources，需通过Project设置/来源管理单独部署并回读。
 3. 之后选定一条真实口播素材，按A-roll、字幕、MG/B-roll、声音、QC顺序进行端到端验证；不以文档存在代替成片质量。
+
+
+## Codex Skill调用验证（VERIFIED）
+- Codex CLI 0.167.0通过一次性命令环境变量使用macOS已配置的HTTP代理127.0.0.1:21082；本次未修改全局代理设置。
+- 使用--ignore-user-config绕过用户级启动配置，使用--ephemeral和read-only sandbox。
+- 显式调用$ai-talking-head-editor，Codex实际读取SKILL.md及references/02、04、10。
+- Codex成功输出强制剪辑顺序、三类字幕/MG技术区别、真实词时间/A-roll/FPS执行约束，并引用来源路径和标题。
+- 进程退出码0；无文件写入。
+- 因本次同时采用ignore-user-config与代理环境变量，尚未分别隔离哪一项是单独必要条件；已验证的组合路径可复用。
+- Codex模型侧Skill发现与读取：VERIFIED。
+- ChatCut实际工程执行、工程重开、渲染和完整影片验收：仍未验证。
