@@ -167,3 +167,15 @@
 - 2026-12-08：新增R08-A01 C1/T1/C2三份原始作品的探索性文本诊断（非盲态、非专家评审、非正式C/T结论），并澄清按原预注册，六份生成样本均应进入主要匿名盲评，不能因长度不达标而事后剔除：[三份作品文本级探索诊断](notes/2026-12-08-R08-A01-three-output-textual-diagnostic-exploratory.md)。Commit 087384c2ce1547913d725324eb701cae5c5468fd；Blob ae9bc7d77b4d5d5ff5f2f1b7bf66bd6bbc24351f。
 
 - 2026-12-08：按用户要求执行R08-A01 T2独立重试T2-RETRY-01；GPT-6.2在已登录ChatGPT界面显示`Usage limit reached`，未提交提示词、未生成作品、未切换模型，状态BLOCKED_NO_OUTPUT。重试记录：[T2-RETRY-01额度阻塞](notes/2026-12-08-R08-A01-T2-retry-01-blocked-usage-limit.md)，Blob b328a5534b472ea9096ae09cc0dd7f614ea1ec47。原T2阻塞记录保留，未覆盖。
+
+
+## 最新进展（2026-12-08｜R08-A01盲评执行准备）
+
+- 已重新读取Project Sources 01—04全文（本地原始文件4/4可读取），并重读main治理文件AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json、PROJECT_REGISTRY.md、Task README、R12、R08-A01预注册、固定输入包、执行记录、三份作品诊断及T2重试阻塞记录。
+- R08-A01当前仍只有C1、T1、C2三份GPT-6.2 / High原始作品；T2重试仍因界面显示“Usage limit reached”而BLOCKED_NO_OUTPUT，T3/C3未执行。未切换模型、未修改实验条件。
+- 本轮新增盲评执行表与材料装配规范：[R08-A01匿名盲评执行表与评审材料装配规范 V0.1](notes/2026-12-08-R08-A01-blind-review-execution-forms-v0.1.md)，Commit 853d8c7616dd988c56684bf785730937e763d673；Blob 7c15ae6cc5842b7b96d2d54313216635c7785045。创建后完整回读一致。
+- 该文件将原预注册九项1—5分维度、独立硬性否决、专家资格/人数、双人事实与知识边界审计、六项读者理解问题和数据锁定流程转为可填写表单；未增加评分维度、未设权重、未改变主要终点。
+- 发现原预注册第1.2节“配对关系不向评审者披露”与第5.4节要求评审者对每一对C/T样本直接比较之间存在操作歧义。已在执行规范中标注PROPOSED解释，不擅自修改预注册；正式发放评审材料前必须冻结此操作口径。
+- 当前不具备正式盲评启动条件：六份作品未齐、评审人员未确认、配对盲态操作歧义尚未冻结。不得把评审表模板描述为已完成专家评审。
+- 本轮未修改C1/T1/C2原始作品、预注册、固定输入包、BENCH-01、HOLDOUT-01、main治理文件、其他Task或Project Sources；未创建Skill、未修改运行时、未接入上游。
+- 本轮最后一次GitHub实时比较（盲评规范文件创建后、README更新前）：Task HEAD=853d8c7616dd988c56684bf785730937e763d673；main HEAD=15b1aaa3e83a1dee11beea6af162dbba40f1074f；merge-base=c4eabf53cc17341fe5c62495170338ce8aac6613；DIVERGED，ahead 79 / behind 89。后续README与快照写入后需重新核验。未执行merge、rebase或force-push。
