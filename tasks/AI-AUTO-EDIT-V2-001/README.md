@@ -76,3 +76,37 @@
 - 初步文本表明目录包含多个独立话题，不是单一连续口播。旧“野马个人故事片”文案V1–V5曾停改且未批READY_FOR_EDIT，不得强行套用。
 - 当前尚未剪辑时间线。下一步先确认首条候选“如何更快赚到100万”（C0003–C0006）或改为多条分别剪辑；A-roll定稿前不制作最终字幕/Motion Graphics/B-roll/音乐。
 - 详细证据与文件路径见 `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-08-wild-horse-chatcut-project-setup.md`。
+
+
+## 2026-12-08 实际口播短片执行进展（最新现场状态）
+
+此前“ChatCut真实工程执行尚未验证、真实剪辑未开始”是历史状态，现由本节及对应执行记录更新；历史记录保留，不静默改写。
+
+- 第一条“1000×1000=100万”短口播已完成第二版MP4导出，主Take为C0003，C0004保留为备用。
+- 本次通过Remote直接调用ChatCut Desktop MCP完成真实工程操作：本机Whisper medium转录导入、Script A-roll剪辑、Prime动态字幕模板、音乐音效轨、音频淡出、视频导出、SRT导出及实际文件QC。
+- **本次不是Codex CLI作为中间执行器。** 这是为了避免此前长任务阻塞而采用的更短直接路径；因此GPT→ChatCut MCP直接执行为VERIFIED，Codex自主驱动ChatCut端到端仍为UNVERIFIED。
+- ChatCut工程已回读：项目名“匠心Talk_野马林镇周_个人宣传片_口播剪辑_V1”，项目目录位于Mac的ChatCut Application Support；当前时间线313帧、1080×1920、约29.97fps，8段视频+8段关联原声、3条音频轨、字幕存在。
+- 第二版成片：`实验区/野马账号预热视频_20261208/05_输出成片/C0003_1000x1000_第二版_20261208.mp4`；10.443771秒，H.264，1080×1920，29.97fps，AAC 48kHz双声道，20,164,075 bytes。
+- 第二版MP4 SHA-256：`ef4f60a33cd7ab0fd4ecf4a73d71896d889794a3944963eb02dee1c4d79534c1`。
+- 独立校对字幕：`C0003_1000x1000_第二版_20261208_校对字幕.srt`。ChatCut自动SRT保留为历史版本。
+- 技术QC：Integrated loudness -17.2 LUFS，LRA 3.7 LU，True Peak -1.5 dBFS；FFmpeg静音检测未发现超过0.1秒且低于-55dB的静音区间；实际导出帧抽样检查通过。
+- 主观完整听审尚未完成；ChatCut工程关闭后重开测试尚未完成；不得将技术QC等同于艺术验收或工程重开验收。
+- 原始素材保持只读；MP4、SRT及预览文件保留在本机实验区；没有把原始媒体或成片上传GitHub。
+- 详细执行证据：`tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-08-wild-horse-first-short-video-execution.md`。
+
+### 当前状态
+- 口播知识库：SYNCED / 本机部署VERIFIED
+- Codex Skill发现与读取：VERIFIED
+- ChatCut Desktop MCP直接执行：VERIFIED
+- Codex代理ChatCut执行：UNVERIFIED（本轮未使用）
+- 第一条短口播第二版导出：VERIFIED
+- 技术QC：VERIFIED
+- 用户主观审片：PENDING
+- ChatCut工程关闭后重开：PENDING
+- ChatGPT Project Sources：PENDING
+
+### 下一步
+1. 用户播放第二版MP4并集中反馈。
+2. 根据反馈定向修改，不重复研究已验证能力。
+3. 完成ChatCut工程重开检查及最终复审。
+4. 后续只有在确实需要时，再验证Codex代理ChatCut执行；不把它作为每次短片制作的强制中间层。
