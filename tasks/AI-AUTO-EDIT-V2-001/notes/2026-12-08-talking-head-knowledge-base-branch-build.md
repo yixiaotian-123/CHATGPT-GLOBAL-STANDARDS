@@ -71,3 +71,10 @@ Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
 - 进程exit code 0；read-only sandbox，没有修改、创建或删除项目文件。
 - 这次验证证明Skill实际可被Codex发现、加载和运用。代理环境与ignore-user-config同时使用，尚未分别隔离单项必要性。
 - 下一步不再继续测试Skill文件；转入ChatCut真实口播项目的实际编辑、工程保存和导出验收。
+
+## 执行路径补充（2026-12-08，VERIFIED）
+- macOS系统HTTP/HTTPS代理为127.0.0.1:21082，SOCKS为127.0.0.1:21083；shell未设置代理环境变量。
+- 直连OpenAI API与ChatGPT网页超时；经本地HTTP代理访问chatgpt.com返回200，经代理访问api.openai.com/v1/models返回401（未提供API凭据时的预期认证响应），证明端点可达。
+- 单次Codex命令注入代理环境变量后，配合--ignore-user-config、ephemeral和read-only sandbox，成功完成Skill实际调用。
+- codex mcp list显示chatcut_desktop状态enabled；此为配置级证据，尚未在真实项目执行ChatCut编辑动作。
+- 本次没有修改全局代理设置、Codex配置、项目媒体或本机Git状态。
