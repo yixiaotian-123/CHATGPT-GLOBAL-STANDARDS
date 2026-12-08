@@ -514,7 +514,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Task Hub branch before R49 writes: 261 ahead / 212 behind main, DIVERGED; no history rewrite.
 
 
-## Latest handoff R50 — 2026-12-08
+## Previous handoff R50 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R50.md.
 - Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-personal-context-adapter-local-validation-r50.md.
 - Personal Context V0.2-R3 local source (437 lines) matched the expected policy fingerprint; 221 atomic records parsed from sections 1-11; section 12 excluded.
@@ -523,3 +523,14 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Adapter remains local CLI only. Context policy remains PROPOSED; no MCP, remote Agent or cloud exposure.
 - Private implementation repo R50 code/docs/tests are local uncommitted changes and NOT SYNCED; preserve them. Private repo remote HEAD remains 4b36f0222aa337965f2abbe4a1c2444d17f60d88 at R50 start.
 - Next priority: metadata-only SkillManifest and lifecycle. Asset library continues incrementally and does not block core development.
+
+
+## Latest handoff R51 — 2026-12-08
+- Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R51.md.
+- Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-skill-manifest-lifecycle-contract-r51.md.
+- SkillManifest V0.1 metadata contract, lifecycle transition functions, default-deny eligibility and local CLI validate/eligibility implemented in the Mac worktree.
+- compileall PASS; unittest 63/63 PASS; git diff --check PASS. Blank template validates as DRAFT and is denied eligibility; no actual Skill registered.
+- Local Skill folder contains only README and blank template. No specialist Task Skill body copied, read, installed or executed. No SQLite persistence, MCP or Agent execution yet.
+- Private implementation repo R50/R51 changes remain local uncommitted and NOT SYNCED; preserve them. Remote HEAD at R51 start was 4b36f0222aa337965f2abbe4a1c2444d17f60d88.
+- Task Hub branch at R51 write start was DIVERGED, 267 ahead / 220 behind main. No history rewrite.
+- Next priority: SQLite metadata-only Skill Registry with append-only lifecycle events and draft register/list/show/transition CLI. Asset collection remains incremental.
