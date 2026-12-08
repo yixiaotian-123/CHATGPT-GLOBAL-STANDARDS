@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_SYNCED / 2D_3D_ASSET_SEARCH_INDEX_V0.2_SEARCH_TESTS_6_OF_6 / GRAB3D_ATTRIBUTION_FIX_8834_FALSE_LINKS_CLEARED / FORMAL_ASSET_INDEX_0 / PROJECT_SOURCES_NOT_DEPLOYED / NEW_CHAT_HANDOFF_R48_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_SYNCED / 2D_3D_ASSET_SEARCH_INDEX_V0.2_SEARCH_TESTS_6_OF_6 / GRAB3D_ATTRIBUTION_FIX_8834_FALSE_LINKS_CLEARED / FORMAL_ASSET_INDEX_0 / PROJECT_SOURCES_NOT_DEPLOYED / NEW_CHAT_HANDOFF_R49_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_R49_BLENDER_V1_V2_RENDERED_V2_REOPENED_NO_MISSING_TEXTURES_COMMERCIAL_QUALITY_NOT_ACCEPTED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -494,7 +494,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Task Hub branch before R47: 255 ahead / 205 behind main, DIVERGED; no history rewrite.
 
 
-## Latest handoff R48 — 2026-12-08
+## Previous handoff R48 — 2026-12-08
 - Cumulative handoff: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R48.md.
 - Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-asset-search-validation-and-grab3d-attribution-fix.md.
 - Local V0.2 search: six representative creative-task queries pass; 76/76 directory links and 76/76 preview links exist. Real browser UI remains UNVERIFIED.
@@ -502,3 +502,13 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Original V0.1 files preserved. Formal asset index 0; knowledge-source registry 5 unchanged; no original media modified.
 - Private code repository unchanged at 4b36f0222aa337965f2abbe4a1c2444d17f60d88. Project Sources/MCP/Agent retrieval not verified.
 - Task Hub branch before R48 writes: 258 ahead / 212 behind main, DIVERGED; no history rewrite.
+
+
+## Latest handoff R49 — 2026-12-08
+- Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R49.md.
+- Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-real-blender-still-life-validation-r49.md.
+- Local Blender real-task test: three CC0 source models (Chinese Tea Table, Antique Ceramic Vase, Wooden Bowl) plus CC0 Studio Small 09 HDRI assembled in Blender 4.3.2; V1/V2 Cycles renders 1280x960. V2 .blend reopened with camera, 4 meshes, 3 lights, 11 file images, zero missing paths.
+- Four source MD5 hashes match local asset metadata. Original assets not modified. Corrected task title to Oriental object arrangement on a Chinese tea table because the current index has no verified teapot/teacup; wooden bowl is not tea ware.
+- V2 is a working prototype, not commercial-quality acceptance. Browser UI, semantic retrieval, MCP/Agent access and Project Sources remain unverified.
+- Local outputs and stage report are under 个人AI基础系统/06_真实任务验证/R49_中国茶桌器物静物验证_20261208/ and 个人AI基础系统/05_来源与版本记录/2026-12-08_R49_中国茶桌器物静物真实任务验证.md.
+- Task Hub branch before R49 writes: 261 ahead / 212 behind main, DIVERGED; no history rewrite.
