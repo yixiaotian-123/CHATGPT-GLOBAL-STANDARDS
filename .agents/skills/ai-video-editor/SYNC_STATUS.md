@@ -34,3 +34,11 @@
 - main没有被本任务修改；本分支没有合并或rebase其他任务提交。
 - 本机Git仍无首次Commit，原有项目目录保持未跟踪；本轮没有git add/commit/reset/clean。
 - 不覆盖原始素材、历史Skill归档或未提交成果。
+
+
+## Codex调用验证更新（2026-12-08）
+- Codex CLI 0.167.0已在项目目录实际发现并加载ai-talking-head-editor Skill。
+- 本次read-only执行读取SKILL.md及references/02、04、10，并按文件依据回答执行顺序、字幕/MG技术区别、词级时间、A-roll和FPS约束。
+- 进程退出码0，无文件写入；Skill发现/加载/Reference读取状态更新为VERIFIED。
+- 成功执行采用单次命令代理环境变量（HTTP/HTTPS/ALL_PROXY=http://127.0.0.1:21082）及--ignore-user-config；未修改系统代理和Codex全局配置。
+- ChatCut真实工程端到端执行、工程重开、母版导出与审片仍未验证。
