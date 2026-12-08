@@ -321,3 +321,12 @@
 - 独立事实审计包A：https://docs.google.com/document/d/1VsjXxDD6LTBUs-6WJ5Bh4RfCjqGM5lPzjxb2GHm-gyo/edit；B：https://docs.google.com/document/d/1NRJC3MN_FYW5AJ2Sx3UKRsQW20DxknXgomC1ccjLM78/edit。两份均回读，均无C/T样本编号或模型信息泄漏，仅所有者权限。
 - 候选尚未联系、未确认、未招募；邀请草案未发出；审计材料未分享。署名、费用/预算、期限、数据使用方式未确认前不对外联系或承诺。
 - Task Hub招募记录：notes/2026-12-08-R08-A01-reviewer-recruitment-candidate-pool-v0.1.md，Blob 0c1665720d0abcc1cb4219855b7517ef38f0ec47。
+
+
+## R08-A01 招募执行补充：Gmail工具故障（2026-12-08）
+
+- 已尝试为许道军、项静（文学评审候选）及王长才（事实审计候选）的公开邮箱创建Gmail草稿；调用失败，返回GmailApiError: Failed to create draft。
+- Gmail草稿列表只读检查亦失败，返回GmailApiError: Failed to list drafts。
+- 不报告草稿已创建，不报告邮件已发送；当前草稿箱状态UNVERIFIED。未发送任何邮件。
+- 招募候选与邀请草案仍可在Google Doc中查看：https://docs.google.com/document/d/1nG3dbimlBGmLiotL4Pz5uqwCbZaO7DibAq7mpp-snVU/edit
+- 执行状态记录：notes/2026-12-08-R08-A01-execution-pilot-status.md，Blob a7f3a6479c63b5ca1f57d0c923e7fda3f184831a。
