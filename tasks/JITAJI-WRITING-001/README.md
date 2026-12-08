@@ -124,3 +124,15 @@
 - 下一步继续R08研究，但须把“研究候选方法”逐渐转为复杂真实任务实验，优先测试叙述者信息边界、证词差异的因果来源、观众推断公平性、镜头视角可辨识性和剪辑对观众理解的实际影响；继续寻找可合法取得的《罗生门》continuity script/原始稿本及不同传统的真实修订档案。R08-03不是R08结项，也不代表专业能力验收通过。
 
 - 新接管快照R09已写入并回读：[HANDOFF R09](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R09.md)（Blob 713c1650496da1cca879c9bddcf00a4bcb719984；创建Commit 3d94f4bad8413adbb1d29d0123135c46d3977498）。快照创建前最后核验Task HEAD=5d44c90397a1fa97c655f7032fc87379b70b6b3c，DIVERGED ahead 54 / behind 71；后续README指针更新会新增Task提交，最终状态须写后重新核验。
+
+
+## 最新进展（2026-12-08｜R08-A01实验预注册与运行器核查）
+- 已写入R08-A01实验预注册与DEV-01测试包：[R08-A01 preregistration](notes/2026-12-08-R08-A01-experiment-preregistration-and-development-prompt-v0.1.md)。Blob SHA：61f217db2419fe12d4236ecedb87b0c2dbb74a8f；已完整回读。固定开发题为虚构构造题《最后一盏灯》，包括作者层客观事实、三位人物知识边界、C组通用专业提示词、T组R08-03方法提示词、3对独立生成设计、专家盲评、事实/知识边界审计及读者理解测试。
+- C/T比较变量已锁定为同一模型、同一底稿、同一输出要求下的通用专业提示与R08-03专门方法提示；每组计划3次独立生成。ChatGPT界面无法暴露的temperature、seed、精确token预算等必须标UNVERIFIED，不声称精确可复现。
+- 已建立单独保留题：[HOLDOUT-01 sealed](notes/2026-12-08-R08-A01-holdout-01-sealed-adjudicator-only.md)。Blob SHA：9f78e7ddfa7d8fc841ef50e0ae2c72287ba84ddf；已回读。题材转向校史展、隐私、机构责任和历史记忆；状态SEALED / NOT USED / NOT GENERATED，DEV-01生成阶段不得读取或使用。
+- 运行器核查记录：[R08-A01 runner readiness](notes/2026-12-08-R08-A01-runner-readiness-check.md)。Blob SHA：9271d616529e48a2fea4af69b1421676575e9595；已回读。Mac Remote设备在线；Codex CLI 0.167.0；当前非密钥配置为gpt-6.1-terra / high。一次gpt-6.2模型可用性探测仅启动并提示metadata未找到，未返回有效文本输出；不能算专业生成样本。
+- Desktop Commander提示本月用量86%；为保护剩余额度，本轮停止继续Remote调用。Codex gpt-6.2有效响应、独立会话隔离和R08-A01实际C/T生成仍BLOCKED / NOT RUN。BENCH-01原始基线未修改。
+- 评审采用分层：匿名领域专家文学质量盲评、独立事实/知识边界审计、读者理解测试。首选7名相关专家，5名仅作探索性试评；不预设通用权重，不用AI自评代替专家。
+- 目前没有人类同题作品和成熟第三方方案的可比输出；即使C/T提示增益成立，也只能形成单题/单模型的局部证据，不是全球领先或完整专业验收。
+- 本轮写入前Task分支HEAD为0c7f7ad030fef866e767437a6af1b20ff9f592a（运行器核查记录创建后）；main HEAD上次核验为300834157fb46de3bd1c653a9958032c1dc7b64a。后续README和R10快照写入会继续新增Task提交；最终状态需重新核验。未执行merge、rebase或force-push。
+- 下一步：在不继续消耗Remote高用量额度的前提下，使用可确认隔离的GPT-6.2独立会话执行C/T；若当前聊天环境无法建立干净会话，则由用户在两个或多个新建临时会话中按固定提示词执行，并回传原始输出。先完成DEV-01 3对样本，再进行盲评；HOLDOUT-01继续封存。
