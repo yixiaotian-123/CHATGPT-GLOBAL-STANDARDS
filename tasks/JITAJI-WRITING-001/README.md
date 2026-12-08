@@ -311,3 +311,13 @@
 - 第二阶段匿名配对比较表已装配并回读：https://docs.google.com/document/d/1hooQfxxsATcH5A_Kcs2VHD49kpE4xJk04lDHl9hlE_s/edit
 - 三份Google Docs当前均仅所有者权限，未分享、未发放。专家、事实审计者及读者均尚未招募；盲评和读者测试尚未实施。
 - 最新交接R26：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R26.md，Blob 95d164fb9584d971487a2cbf658a963225f8add3，已创建。
+
+
+## R08-A01 独立评审者招募准备（2026-12-08）
+
+- 文学评审候选池8人：张怡微、许道军、项静、刘汀、於可训、郝敬波、何同彬、张清华；目标7人，至少5名合格专家。
+- 事实/知识边界审计候选2人：王长才、傅修延；与文学盲评严格分离。
+- 候选资历、公开来源、官方联系路径、回避事项与邀请草案：https://docs.google.com/document/d/1nG3dbimlBGmLiotL4Pz5uqwCbZaO7DibAq7mpp-snVU/edit
+- 独立事实审计包A：https://docs.google.com/document/d/1VsjXxDD6LTBUs-6WJ5Bh4RfCjqGM5lPzjxb2GHm-gyo/edit；B：https://docs.google.com/document/d/1NRJC3MN_FYW5AJ2Sx3UKRsQW20DxknXgomC1ccjLM78/edit。两份均回读，均无C/T样本编号或模型信息泄漏，仅所有者权限。
+- 候选尚未联系、未确认、未招募；邀请草案未发出；审计材料未分享。署名、费用/预算、期限、数据使用方式未确认前不对外联系或承诺。
+- Task Hub招募记录：notes/2026-12-08-R08-A01-reviewer-recruitment-candidate-pool-v0.1.md，Blob 0c1665720d0abcc1cb4219855b7517ef38f0ec47。
