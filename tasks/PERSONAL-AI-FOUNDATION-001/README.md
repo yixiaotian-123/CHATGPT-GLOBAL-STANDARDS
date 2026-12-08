@@ -589,3 +589,11 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - The R57 note and snapshot were initially created on main because the first create-file calls omitted the explicit branch argument. Both main copies are preserved and are not the canonical Task handoff location.
 - Exact content-equivalent copies are now present and read-back verified on feat/personal-ai-foundation-001-2026-12-05; this README and the R57 handoff pointers remain on that Task branch.
 - No main history was rewritten; no merge/rebase/force-push/reset/clean was performed.
+
+## R58 progress — Task-root discovery and local execution blocker (2026-12-08)
+- Note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r58-task-root-discovery-and-implementation-blocker.md.
+- The canonical Task-root candidate was distinguished from the HQ execution workspace: the workspace's 个人AI基础系统 symlink resolves to the external-volume Task directory whose own README confirms PERSONAL-AI-FOUNDATION-001 and Project 个人AI上下文与创作资产基础系统. The separate 知识来源与研究资料 symlink is not the Task root.
+- The canonical root is currently mounted, owner-controlled and mode 0700. Its private absolute path is intentionally not published here.
+- R58 proposes catalog schema 1.1 with root device/inode/owner/mode pinning, README identity evidence and two-phase inspect/enroll confirmation. Authority principal remains UNCONFIRMED; no catalog was created and no Task was enrolled.
+- Mac Remote calls stopped returning during a code-edit attempt. Post-timeout task_grants.py and worktree state are UNVERIFIED; inspect before retrying any patch. Pre-timeout baseline was branch feat/system-foundation-v0.1, HEAD/upstream 4b36f0222aa337965f2abbe4a1c2444d17f60d88, 6 tracked modified and 19 untracked files. Preserve all R50–R57 work.
+- No real grant, Skill installation, runtime or Agent access was enabled. Project Sources and Mac AUTO-MIRROR remain unverified.
