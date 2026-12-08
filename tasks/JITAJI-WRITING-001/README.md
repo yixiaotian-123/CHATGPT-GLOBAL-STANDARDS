@@ -201,3 +201,5 @@
 - 操作决定：采用处理条件盲态的匹配成对比较；先六篇独立评分并锁定，再展示匿名Pair-A/B/C；专家看不到C/T身份和映射。尚未随机化或发放。
 - 审计记录：notes/2026-12-08-R08-A01-review-kit-audit-and-operational-decision.md，Blob 2b39936b8bcf32d2a7fcebab67375a9ab9c5fef0。
 - 当前仍只有C1、T1、C2三份原始输出；T2、T3、C3未生成。GPT-6.2/High UI额度仍阻塞，正式盲评未启动，专家/审计者/读者未招募。原始输出、预注册、输入包、BENCH-01及HOLDOUT-01均未修改。
+
+- 最新接管快照R15：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R15.md，Blob 003970c2b635d4a84dcf9859f6ed935196541ede；已创建并完整回读验证。
