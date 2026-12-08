@@ -18,6 +18,8 @@
 
 
 ## 最新进展（2026-12-07）
+- 2026-12-08：用户决定在Antigravity积分耗尽期间采用方案D，由GPT与可用Codex继续推进，不购买额外积分；Antigravity独立挑战保留为BLOCKED。心理学如何转化为创作决策研究R04已新增：[R04心理学创作决策研究](notes/2026-12-08-psychology-to-creative-decisions-R04.md)。本轮读取Folkman & Lazarus（1988）、Trabasso & van den Broek（1985）、Bower（2008）、Mar & Oatley（2008）、Green & Brock（2000）、Markus & Kitayama（1991）相关正文，并对BENCH-01《四个名字》作非盲态心理学视角诊断；未改原基线、未开发Skill、未完成独立审查或正式能力验收。
+
 - 来源01—04已在新聊天中实际完整读取；main治理文件及PROJECT_REGISTRY已重新核验。
 - 首轮全球研究、开源方案/许可/安全审查、Mac/Codex只读环境核查已完成；具体证据见 [2026-12-07首轮研究与环境核验记录](notes/2026-12-07-initial-research-and-environment-audit.md)。
 - 当前状态：研究已启动；高难度构造基准BENCH-01仅为候选，尚未冻结、生成或正式验收；尚未完成模型对照、Skill实现、平台集成。
