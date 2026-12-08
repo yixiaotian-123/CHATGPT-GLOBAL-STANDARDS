@@ -4,11 +4,11 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / PRODUCT_C_R6_PR3_MERGED_MAIN_VERIFIED / MAIN_HEAD=ba5b78228caa65f5e36fe749dbe0a6b7f0250310 / NOT_DEPLOYED / NOT_RESTARTED / NO_GEMINI_CALL / REAL_GUEST_GENERATION_PENDING / STORE_UNCHANGED_SOURCE_REPORTED / GITHUB_CI_NOT_OBSERVED
+- **状态：** ACTIVE / PRODUCT_C_R6_PR3_MERGED_MAIN_VERIFIED / LOCAL_PRODUCTION_DEPLOYED / MAIN_HEAD=ba5b78228caa65f5e36fe749dbe0a6b7f0250310 / LOOPBACK_127.0.0.1_3000 / TESTS_109_OF_109_VERIFIED / LINT_BUILD_PASS / KNOWLEDGE_7_OF_7 / STORE_HASH_UNCHANGED / ARCHIVE_AUTO_SYNC_DISABLED / NOT_PUBLICLY_HOSTED / NO_GEMINI_CALL / REAL_GUEST_GENERATION_PENDING / GITHUB_CI_NOT_OBSERVED
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
-- **最后核验：** 2026-12-08 15:40:47 Asia/Shanghai（PR #3 合并后 GitHub Main 回读）
+- **最后核验：** 2026-12-08 15:55:01 CST（Mac 本地生产模式部署与 HTTP 冒烟验收）
 - **F01-G 最新记录：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；R2共享过滤器与真实Collector测试已由GPT独立复审通过，并于2026-12-07通过PR #1合并main（Merge Commit `57659a8de49fea06a2de9da207cf6acdf0993224`）；Watcher根目录`.env.example`事件误拦截列为后续功能分支修复项。
 - **最新安全复审：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；F01-G已修复并通过Collector独立复审；R2已通过PR #1合并main；源码自动上传Watcher仍有`.env.example`文件事件判断边界待修复，实际Watcher测试延期。
 
@@ -385,3 +385,13 @@
 - 合并后回读确认 PR `closed / merged=true`；比较 Merge Commit 与 `main` 为 `identical`，当前 Main 精确指向 `ba5b78228caa65f5e36fe749dbe0a6b7f0250310`。
 - PR 包含 8 commits、29 changed files；分支执行报告记录最终 109/109 全量测试、24/24补充定向测试、lint/build/diff-check通过（SOURCE_REPORTED）。GitHub Actions push / pull_request runs 与 commit status 本轮均未返回记录，不宣称 CI 通过。
 - 本轮完成代码合并与 GitHub 回读；未部署、未重启服务、未调用 Gemini、未启用自动同步。真实嘉宾生成与质量验收仍待后续独立授权。
+
+## 2026-12-08 Product C R6 本地生产部署与运行验收
+
+- 最新部署记录：`notes/2026-12-08_ProductC_R6本地生产部署与运行验收.md`。
+- Mac 本地工作区已快进到 GitHub `main`：`ba5b78228caa65f5e36fe749dbe0a6b7f0250310`；本地 `main` 与 `origin/main` 一致，工作区 clean；原 R6 功能分支及其他 worktree 保留。
+- 最新 Main 代码实测：全量自动化测试 **109/109 PASS**、`npm run lint` PASS、`npm run build` PASS、`git diff --check` PASS。Vite 有 `__dirname` 与 chunk size 非阻断警告。
+- 已停止旧开发模式服务，以 `NODE_ENV=production` 启动本地生产模式服务 `http://127.0.0.1:3000/`；首页、JS/CSS bundle、Store API、GitHub status API、知识状态 API 均 HTTP 200。
+- 运行时知识源 **7/7 present**，Product C 主控知识已加载为 `KB-PRODUCT-C-MASTER-R6`，版本绑定 V0.2-R1 确认基线。
+- `data/store.json` 与 `data/store.last-good.json` 部署前后 SHA-256 完全一致；未读取或输出嘉宾正文；档案自动同步保持 false；未调用 Gemini。
+- 当前服务仅监听 `127.0.0.1`，属于 Mac 本地可用，不是公网部署；未配置开机自启/launchd。真实 Gemini 生成与真实嘉宾质量验收仍待后续单独执行。
