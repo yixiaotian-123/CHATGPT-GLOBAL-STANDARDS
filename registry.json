@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-08",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -132,6 +132,17 @@
       "knowledge_repository_head": "b15969e4bdbc6942d8fee69cbb2378f3b914f0fe",
       "latest_stage": "tasks/IP-CONTENT-SYSTEM-001/notes/2026-12-03-new-chat-takeover-and-next-task.md",
       "latest_new_chat_package": "tasks/IP-CONTENT-SYSTEM-001/snapshots/NEW_CHAT_PACKAGE_IP-CONTENT-SYSTEM-001_2026-12-03_R57.md"
+    },
+    {
+      "task_id": "JT-OS-APP-001",
+      "project": "匠心Talk｜栏目制片操作系统（ChatGPT Project：全领域专家）",
+      "task_name": "栏目制片软件维护、Product C专业知识版本化加载与真实业务验收",
+      "status": "ACTIVE",
+      "evidence": "VERIFIED",
+      "repository": "yixiaotian-123/jiangxintalk-os-app",
+      "directory": "tasks/JT-OS-APP-001/",
+      "latest_stage": "tasks/JT-OS-APP-001/notes/2026-12-08_ProductC_R6本地生产部署与运行验收.md",
+      "notes": "Product C R6 PR #3 merged into software main (Merge Commit ba5b78228caa65f5e36fe749dbe0a6b7f0250310). Mac local production deployment verified at loopback 127.0.0.1:3000; 109/109 tests, TypeScript, build and HTTP smoke checks pass; 7/7 knowledge sources present; Store hashes unchanged; archive auto-sync disabled; not publicly hosted; no Gemini calls. Real guest generation/quality validation remains pending."
     }
   ]
 }
