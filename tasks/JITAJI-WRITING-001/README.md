@@ -229,3 +229,7 @@
 - 未提交T2提示词、未生成作品、未切换模型、未降档、未购买或升级。
 - 记录：notes/2026-12-08-R08-A01-T2-retry-03-blocked-usage-limit.md，Blob 88da088d5c0eac909124f7565b44c9e3ee9d8964；已完整回读。
 - 样本仍为C1、T1、C2三份；T2、T3、C3未生成。R08-A01无比较结论。
+
+
+- 最新接管快照R17：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R17.md，Blob 26a9a73ca97c1b73da678eb9ef2a46a2e2d64308；已创建并完整回读验证。
+- T2-RETRY-03：GPT-6.2仍显示Usage limit reached/Locked；本次High已可选并设为3/3。记录notes/2026-12-08-R08-A01-T2-retry-03-blocked-usage-limit.md，Blob 88da088d5c0eac909124f7565b44c9e3ee9d8964，已回读。
