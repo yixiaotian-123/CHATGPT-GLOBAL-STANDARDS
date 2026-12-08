@@ -213,3 +213,5 @@
 - 未merge、rebase或force-push；Task研发分支与main继续保持DIVERGED。
 
 - V0.2二次核验：专家共同任务说明已与预注册第3节逐字比对，458字符完全一致（exact=true）；最新盲评V0.2 Blob为f9e9e201358848fa4b4a3010c2cda7c41559badb。审计记录已追加二次核验结果，最新Blob 1654c00519a4e8255e4a6b21b275090f17231e14。
+
+- 最新接管快照R16：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R16.md，Blob f226d980a307dc48332339fea1193ffa0236266e；已创建并完整回读验证。R16补充V0.2共同任务说明与预注册第3节逐字一致性验证（458字符，exact=true）。
