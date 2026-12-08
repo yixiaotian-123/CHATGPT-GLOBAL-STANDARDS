@@ -4,11 +4,11 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_MERGED_MAIN_2026-12-07 / R2_CORE_FILTER_COLLECTOR_VERIFIED / WATCHER_ENV_EXAMPLE_EDGE_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING / P1_SCHEMA_COMPATIBILITY_VERIFIED / P1_ISOLATED_SERVICE_API_UI_E2E_PASS / RELEASE_BLOCKED
+- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_MERGED_MAIN_2026-12-07 / R2_CORE_FILTER_COLLECTOR_VERIFIED / WATCHER_ENV_EXAMPLE_EDGE_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING / P1_SCHEMA_COMPATIBILITY_VERIFIED / P1_ISOLATED_SERVICE_API_UI_E2E_PASS / P1_TECHNICAL_GATES_PASS / SDK_REQUEST_SHA256_VERIFIED / ISOLATED_API_E2E_PASS / BROWSER_PRODUCT_C_E2E_PASS / 91_OF_91 / PR_2_OPEN_MERGEABLE / REAL_GEMINI_AND_GUEST_QUALITY_PENDING / NOT_MERGED / NOT_DEPLOYED
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
-- **最后核验：** 2026-12-07
+- **最后核验：** 2026-12-08
 - **F01-G 最新记录：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；R2共享过滤器与真实Collector测试已由GPT独立复审通过，并于2026-12-07通过PR #1合并main（Merge Commit `57659a8de49fea06a2de9da207cf6acdf0993224`）；Watcher根目录`.env.example`事件误拦截列为后续功能分支修复项。
 - **最新安全复审：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；F01-G已修复并通过Collector独立复审；R2已通过PR #1合并main；源码自动上传Watcher仍有`.env.example`文件事件判断边界待修复，实际Watcher测试延期。
 
@@ -282,3 +282,15 @@
 - Codex CLI 任务请求超时（reconnect 2/5、3/5），未执行代码修改；为避免拖延，本轮由 GPT 在新 worktree 直接完成受控最小修改。
 - 未读取真实 Store / .env 内容，未调用 Gemini、GitHub 上传，未重启 PID 78631 / 127.0.0.1:3000。
 - 仍未通过：完整 request contents + systemInstruction SHA-256 指纹、新 worktree 隔离 API/浏览器 E2E、真实 Gemini/嘉宾质量验证；软件源码未提交/推送。状态仍 `P1_FINAL_RELEASE_GATE_BLOCKED`。
+
+## 2026-12-08 P1 完整请求指纹与 Product C 隔离 E2E 技术门禁验收
+
+- 最新阶段记录：[P1 完整请求指纹与 Product C 隔离 E2E 技术门禁验收](notes/2026-12-08_P1完整请求指纹与ProductC隔离E2E技术门禁验收.md)。
+- 当前软件分支 `feat/product-c-master-kb-upgrade` 已提交并推送至 `773319c39225515aea9e00b3449bdfab9cb08cd8`；本地工作区 clean，GitHub compare main...branch 为 ahead 3 / behind 0。
+- 新增最终 Gemini SDK 请求规范化 SHA-256：在模型 fallback 与 effective config 调整后，对完整最终 SDK 参数对象（model、contents、config 及其他字段）计算指纹，并将同一对象传给 `generateContent()`；回执分别保留完整请求 SHA-256 与 systemInstruction SHA-256。
+- 新增 request fingerprint 单元测试；全套测试 **91/91 PASS**，TypeScript、生产构建、`git diff --check` 均通过。
+- 当前发布分支隔离 API E2E 通过：已完成任务从合成 Store 恢复、RUNNING 重启后 FAILED、409/404、合成嘉宾创建、无逐字稿拒绝生成、7/7知识源存在、metadata-only cache、无 GitHub Token、档案自动同步关闭。
+- Chrome Headless Product C UI E2E 通过：实际导航到合成嘉宾 Product C 页面，旁白编辑框显示从 Store 恢复的合成标记；0 Browser Console Error / Runtime Exception。
+- 隔离测试使用临时目录、空 dotenv、无 Gemini/GitHub/STUDIO Token；未调用真实模型、未读取/修改真实 Store、未重启生产服务。隔离端口与临时目录测试后清理。
+- 已创建软件仓库 PR #2：[P1: Complete Product C R5 knowledge integration and request traceability](https://github.com/yixiaotian-123/jiangxintalk-os-app/pull/2)，OPEN、mergeable=true、未合并、未部署。
+- 当前结论：**P1 软件技术门禁通过；真实 Gemini 生成与真实嘉宾 Product C 质量仍待授权验收；PR 审查/合并与部署尚未执行。**
