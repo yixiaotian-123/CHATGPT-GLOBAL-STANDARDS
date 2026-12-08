@@ -90,3 +90,17 @@
 - 下一步继续R08的原始剧本、创作谈和修订证据研究，重点扩大不同戏剧传统与电影实践样本；继续保留适用条件、失败风险、来源许可和可复现实验要求。R08-01不是R08结项，也不代表专业能力验收通过。
 
 - 新接管快照R07已写入并回读：[HANDOFF R07](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R07.md)（最新Blob 42881fa6a89b79750f32b8cde5c5a6cc729c4d75；初始创建Commit 152bf26c04bd942ec264887d292543b1c611c8a9；本次修订Commit f7b653ee5661bd82c772febfc67038aa24be67aa）。快照修订前最后核验Task HEAD=46994f64febd410af0ffeb44c31072d148d236ba，DIVERGED ahead 45 / behind 71；后续写入后的状态以最新实时比较为准。
+
+
+## 最新进展（2026-12-08 R08-02｜对白权力与场景因果研究）
+- 继续R08研究主线，完成第二研究单元：[R08-02戏剧与影视剧作方法研究：潜台词与权力关系、场景行动与因果连续性](notes/2026-12-08-drama-film-screenwriting-master-methods-R08-02.md)。
+- 报告初始创建Commit：58947c9772943840da0d0699a29797da7fdf0578；写后回读Blob：3870d28bc51b81cb57ca3a6628f3abb1535af390。报告已从Task分支重新完整读取，内容回读一致。
+- Pinter研究：读取Grove Atlantic出版方刊载的1958年致Peter Wood信、1962年《Writing for the Theatre》节选；1966年The Paris Review访谈可访问部分；Uchman关于《Betrayal》停顿、沉默和对白节奏的学术研究；British Library《The Homecoming》及Indiana University《The Caretaker》馆藏目录。另读取Gautam（1987）、Mandala（2017）、Bowles（2009）论文摘要和Saber（2026）开放获取论文相关全文。
+- Pinter候选判断：潜台词不是机械的“表层A/隐藏B”；人物语言必须受身份、关系和压力约束。停顿、沉默、省略号具有不同功能，必须从前后事件、人物状态和表演节奏判断；不能将沉默自动解释为反抗，也不能用停顿装饰替代行动。对白权力需观察议程控制、提问/回应权、信息控制、话题转移、资源和场景结果，而非只看台词数量或社会身份。
+- Kurosawa/Hashimoto研究：读取Kurosawa 1991年与García Márquez对谈；National Film Archive of Japan 2022年《Akira Kurosawa, Screenwriter》展览页面、展品清单和官方新闻稿；Hashimoto《Compound Cinematics: Akira Kurosawa and I》经授权转载的《七人の侍》章节节选；Janus Films/Criterion制作资料；The Guardian对Hashimoto的报道及BFI天气分析。
+- Kurosawa/Hashimoto候选判断：影像可以成为创作起点，但最终仍需形成可验证的场景因果；《七人の侍》材料显示人物群像依赖具体社会生态、关系和行动条件。Hashimoto回忆的后段场景链展示侦察→新信息→夜袭→牺牲→敌方反应→最终战斗的连续状态变化。Kurosawa不同项目采用不同写作/协作方法，不能制造单一“黑泽公式”；《隠し砦の三悪人》的无总底稿并行写场景方式不能与《七人の侍》的treatment和协作过程混为一谈。
+- NFAJ目录确认《醉いどれ天使》《生きる》《悪い奴ほどよく眠る》《天国と地獄》《乱》等存在不同阶段剧本资料，但本轮未逐页校勘手稿，不能声称已知道具体修改内容。Kurosawa多机位拍摄说明由Janus Films资料转引其1981年回忆录，本轮未直接读取原书。
+- R08-02形成对白权力诊断、场景状态转移诊断及三个高难度实验候选（对白权力盲测、连续场景因果盲测、定向重写增益）；均为PROPOSED，尚未执行生成、专家盲评、受众测试或Skill验证。
+- 本轮没有完成Antigravity独立挑战、有效第二模型对照、专家匿名盲评、受众测试、定向修改增益、保留测试集、Skill开发、运行时集成或上游接口验收。BENCH-01原始基线未修改。
+- 本轮GitHub写入前比较：main HEAD=300834157fb46de3bd1c653a9958032c1dc7b64a；Task HEAD=f37069a8a92d0627ddf4f9b52a2a69c2861fb100；DIVERGED，ahead 47 / behind 71；merge-base=c4eabf53cc17341fe5c62495170338ce8aac6613。R08-02报告写入新增一个Task分支提交；README更新后需重新核验最新分支状态。未执行merge、rebase或force-push。
+- 下一步继续R08全球戏剧/影视剧作研究，重点扩大其他戏剧传统、叙事不可靠性、行动/空间/剪辑的场景因果和原始修订稿对照；保持每项方法的适用条件、失败风险、来源许可和实验可验证性。R08-02不是R08结项，也不代表专业能力验收通过。
