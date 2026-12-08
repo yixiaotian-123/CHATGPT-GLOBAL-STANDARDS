@@ -38,6 +38,7 @@
 | UNESCO Memory of the World页面 | 实际打开并读取 | VERIFIED | 对作品影响和手稿价值的机构说明；评价性文字不当作独立审美证明 |
 | University of Oslo：易卜生致Heinrich Laube的1880年2月18日信（NBO Brevs.39） | 官方数字版搜索结果显示馆藏编号、日期、原件说明及信件文本；当前浏览器未能打开完整页面 | SOURCE_REPORTED | 一手书信记录替代结尾的作者态度；本报告不声称已直接检查原件图像 |
 | Clemens Räthel, “Redecorating A Doll’s House in Contemporary German Theater—Multiple Authorship in Ibsen’s Nora” (2020) | 实际打开并读取开放获取论文全文 | VERIFIED | 复核德国替代结尾的多方参与、舞台改写及多作者生产链；不是Ibsen本人自述 |
+| Enza De Francisci, “Aleramo’s Una donna via Ibsen’s A Doll’s House” (2021) | 实际打开并读取开放获取论文相关全文 | VERIFIED | 补充挪威—德国作者权利互惠缺失及后续意大利接受史；属于二手研究，不替代Ibsen书信 |
 | Project Gutenberg：A Doll’s House，R. Farquharson Sharp英译本 | 实际打开全文页面，选读并分析第一、二、三幕关键段落 | VERIFIED（所读英译文本） | 不是挪威语原文；对白细节受译者影响，不据此评价原文语言 |
 | University of Oslo Virtual Ibsen Centre相关页面 | 搜索结果可见官方资料内容，页面正文未能由当前浏览器完整打开 | SOURCE_REPORTED | 提供创作日期、作品版本和数字版入口；本报告不声称已逐页读取其完整正文 |
 | Library of Congress：A Doll’s House馆藏记录 | 搜索结果显示馆藏描述及189幅数字图像入口，页面未能完整打开 | SOURCE_REPORTED | 可确认其记录的是挪威国家图书馆所藏1879年作者誊清稿；未实际检查189幅图像 |
@@ -51,6 +52,7 @@
 - University of Oslo致Heinrich Laube书信数字记录：https://ibsen.uio.no/BREV_1880-1889ht%7CB18800218HLa.html
 - University of Oslo《玩偶之家》文本批判说明：https://ibsen.uio.no/DRTEKSTRED_Du.html
 - Clemens Räthel（2020）论文：https://doi.org/10.1080/15021866.2020.1757302
+- Enza De Francisci（2021）论文：https://doi.org/10.1177/00145858211046538
 - Library of Congress：https://www.loc.gov/item/2021667730/
 - Project Gutenberg：https://www.gutenberg.org/files/2542/2542-h/2542-h.htm
 
