@@ -233,3 +233,12 @@
 
 - 最新接管快照R17：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R17.md，Blob 26a9a73ca97c1b73da678eb9ef2a46a2e2d64308；已创建并完整回读验证。
 - T2-RETRY-03：GPT-6.2仍显示Usage limit reached/Locked；本次High已可选并设为3/3。记录notes/2026-12-08-R08-A01-T2-retry-03-blocked-usage-limit.md，Blob 88da088d5c0eac909124f7565b44c9e3ee9d8964，已回读。
+
+
+## R08-A01 T2第四次额度/模型状态核验（2026-12-08）
+
+- T2-RETRY-04通过已保存ChatGPT网页会话检查独立空白聊天的模型选择器；TinyFish run ID：1f687c2d-8903-42e2-8296-3eeaf690e8be。
+- GPT-6.2选项在DOM中呈现aria_checked=true/data-model-selected=true，但顶栏仅显示High；点击GPT-6.2后无可确认变化。辅助状态文字仍含“Locked, opens access options”及“Usage limit reached”。
+- High思考档位已确认可用并设为3/3。GPT-6.2实际功能性可用未获确认，故未提交提示词。
+- T2-RETRY-04状态BLOCKED_NO_OUTPUT，不产生新样本。记录：notes/2026-12-08-R08-A01-T2-retry-04-blocked-model-selection.md，Blob 71d3586c1cf8dd4fab9953c41a2ddd3e5e6e3118；已完整回读。
+- 当前仍只有C1、T1、C2三份原始作品；T2、T3、C3未生成。下一次仅在出现新的额度状态变化时做低成本核验；必须确认GPT-6.2实际可用且High可设，方可执行T2。
