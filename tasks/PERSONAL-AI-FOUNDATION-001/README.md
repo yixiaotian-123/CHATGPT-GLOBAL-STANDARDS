@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_SYNCED / 2D_3D_ASSET_SEARCH_INDEX_V0.2_SEARCH_TESTS_6_OF_6 / GRAB3D_ATTRIBUTION_FIX_8834_FALSE_LINKS_CLEARED / FORMAL_ASSET_INDEX_0 / PROJECT_SOURCES_NOT_DEPLOYED / NEW_CHAT_HANDOFF_R49_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_R49_BLENDER_V1_V2_RENDERED_V2_REOPENED_NO_MISSING_TEXTURES_COMMERCIAL_QUALITY_NOT_ACCEPTED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_SYNCED / 2D_3D_ASSET_SEARCH_INDEX_V0.2_SEARCH_TESTS_6_OF_6 / GRAB3D_ATTRIBUTION_FIX_8834_FALSE_LINKS_CLEARED / FORMAL_ASSET_INDEX_0 / PROJECT_SOURCES_NOT_DEPLOYED / NEW_CHAT_HANDOFF_R49_CREATED / SKILL_REGISTRY_SQLITE_AND_CLI_V0.1_LOCAL_TESTED / NO_SKILL_REGISTERED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_R49_BLENDER_V1_V2_RENDERED_V2_REOPENED_NO_MISSING_TEXTURES_COMMERCIAL_QUALITY_NOT_ACCEPTED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -536,10 +536,21 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Next priority: SQLite metadata-only Skill Registry with append-only lifecycle events and draft register/list/show/transition CLI. Asset collection remains incremental.
 
 
-## Latest handoff R52 — 2026-12-08
+## Previous handoff R52 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R52.md.
 - Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-skill-registry-sqlite-persistence-r52.md.
 - Added local SQLite metadata-only Skill Registry store: stable Skill ID/version, canonical JSON SHA-256, draft-only registration, metadata read/list, lifecycle transitions with optimistic concurrency, append-only audit events enforced by SQLite triggers, ordered sequence IDs and private POSIX DB permissions.
 - Full local suite 72/72 PASS; new persistence tests 9/9 PASS; compileall and git diff --check PASS. Tests use temporary DBs and synthetic manifests; no real Skill registered or production DB initialized.
 - Private implementation repository R50/R51/R52 changes remain local uncommitted and NOT SYNCED; preserve all. Private remote HEAD remains 4b36f0222aa337965f2abbe4a1c2444d17f60d88 at R52 start.
 - Next: local CLI persistent draft register/list/show/transition commands with integration tests. Asset intake remains incremental.
+
+## Latest handoff R53 — 2026-12-08
+- Cumulative snapshot: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R53.md`.
+- Supporting note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-skill-registry-cli-integration-r53.md`.
+- Implemented local SQLite-backed `pai skill register/list/show/history/transition`; existing `validate` and `eligibility` remain.
+- Registration is metadata-only DRAFT; list/show/history are read-only; transition requires current SHA-256, actor and evidence reference and only records metadata state.
+- Full local suite 82/82 PASS; R53 CLI integration 8/8 PASS; compileall and git diff --check PASS. No production registry DB or real Skill manifest created.
+- Private code repo R50–R53 work remains local uncommitted and NOT SYNCED; preserve all. Private remote HEAD remains `4b36f0222aa337965f2abbe4a1c2444d17f60d88`.
+- Task Hub branch at R53 write start: 274 ahead / 231 behind main, DIVERGED; no merge/rebase/force-push/reset/clean/history rewrite.
+- Main PROJECT_REGISTRY.md still reports the previous Project association and standalone Project pending; current association discrepancy is recorded for separate reconciliation.
+- Next: review/reconcile the complete R50–R53 local dirty diff before any private-code sync; then verify source ownership and cross-Task share-grant evidence. Asset intake remains incremental.
