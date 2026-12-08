@@ -163,3 +163,5 @@
 - 当前GPT-6.2额度恢复时间未从界面确认。下一步待额度恢复后，继续T2（另行记录重试）、T3、C3各自独立新聊天；不修改预注册，不解封HOLDOUT-01。
 
 - 最新接管快照R12已写入并回读：[HANDOFF R12](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R12.md)，Blob c5c133eb495475a2647ca0f86c2eff2317c281e3；创建Commit 9f8aef047e4c1b4bf1b4f6783161609b6dd60efd。快照创建前最后核验main HEAD=c211fe1fc2358903b18d73d883089154f3c970d7，Task HEAD=548163f0c990579f607b5c5808d08f228eebc984，DIVERGED ahead 72 / behind 83；README指针更新后需重新核验最终状态。
+
+- 2026-12-08：新增R08-A01 C1/T1/C2三份原始作品的探索性文本诊断（非盲态、非专家评审、非正式C/T结论），并澄清按原预注册，六份生成样本均应进入主要匿名盲评，不能因长度不达标而事后剔除：[三份作品文本级探索诊断](notes/2026-12-08-R08-A01-three-output-textual-diagnostic-exploratory.md)。Commit 087384c2ce1547913d725324eb701cae5c5468fd；Blob ae9bc7d77b4d5d5ff5f2f1b7bf66bd6bbc24351f。
