@@ -43,11 +43,12 @@
       "task_id": "AI-AUTO-EDIT-V2-001",
       "project": "AI自动剪辑项目",
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
-      "status": "PROVISIONAL",
-      "evidence": "SOURCE_REPORTED",
+      "status": "PROVISIONAL_C0004_V5_EXPORTED_LOCAL_MEDIA_QC_VERIFIED_FORMULA_LABEL_FIX_REQUIRED_ART_REVIEW_PENDING_AUDIO_RIGHTS_UNVERIFIED_CHATCUT_ROUNDTRIP_SOURCE_REPORTED_CODEX_RUNTIME_NOT_TESTED",
+      "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "R01 / Stage01; awaiting user confirmation of the provisional Task ID."
+      "notes": "Task ID remains PROVISIONAL. Mac Remote independently verified C0004 V5 MP4 exists, SHA-256 c47c22716b7f39af4d91522cf85b984c034ceea8619c171c904daff7c7bc3611, ffprobe 1080x1920/29.97fps/H.264/BT.709/AAC 48kHz stereo/12.8128s, full decode 384 frames pass, EBU R128 -17.3 LUFS/LRA 3.9/TP -1.6dBFS. Local Skills, Reference 13, README V0.3.1, four visual components and merged execution map read back; allow_implicit_invocation=true in both agents/openai.yaml, Codex runtime auto-selection not tested. Static frame review OBSERVED_ONCE; formula card incorrectly says profit and must be changed to sales/revenue. Antigravity ChatCut reopen/readback, timeline and full audio listening remain SOURCE_REPORTED in this chat. V4 MP4 direct comparison unavailable; artistic review and music/SFX commercial rights pending. See latest_note.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-08-c0004-v5-antigravity-execution-and-independent-review.md"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
