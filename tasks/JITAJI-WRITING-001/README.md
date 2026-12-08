@@ -330,3 +330,10 @@
 - 不报告草稿已创建，不报告邮件已发送；当前草稿箱状态UNVERIFIED。未发送任何邮件。
 - 招募候选与邀请草案仍可在Google Doc中查看：https://docs.google.com/document/d/1nG3dbimlBGmLiotL4Pz5uqwCbZaO7DibAq7mpp-snVU/edit
 - 执行状态记录：notes/2026-12-08-R08-A01-execution-pilot-status.md，Blob a7f3a6479c63b5ca1f57d0c923e7fda3f184831a。
+
+
+## 最新交接指针（2026-12-08）
+
+- 最新快照：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R28.md
+- Blob：57ebb51ba45024a00a42182bef0aa6294081b7ec
+- R28记录：招募候选池已准备；Gmail草稿与草稿列表工具失败；未联系候选、未发送邀请、未发放材料。
