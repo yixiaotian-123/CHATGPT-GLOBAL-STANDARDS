@@ -181,3 +181,12 @@
 - 本轮最后一次GitHub实时比较（盲评规范文件创建后、README更新前）：Task HEAD=853d8c7616dd988c56684bf785730937e763d673；main HEAD=15b1aaa3e83a1dee11beea6af162dbba40f1074f；merge-base=c4eabf53cc17341fe5c62495170338ce8aac6613；DIVERGED，ahead 79 / behind 89。后续README与快照写入后需重新核验。未执行merge、rebase或force-push。
 
 - 最新接管快照R13已写入并回读：[HANDOFF R13](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R13.md)，Blob f1a9f940775d2c4034abdccb0d2ed51fa4c14e10；创建Commit f06d8fa2ed591b8aea6d621c7d484ca0c2c96326，后续更正README Blob引用Commit eaccc8b40e149fc474c3a2f9e605c73fbf1fa916。
+
+
+## 最新进展（2026-12-08｜R08-A01额度复核与盲评口径澄清）
+
+- GPT-6.2使用状态再次经独立浏览器会话核查：GPT-6.2显示“Locked, opens access options”及“Usage limit reached”；GPT-6、GPT-5.6也显示Locked；High不可用，界面为Medium（2 of 3）。没有提交T2提示词，没有生成作品，没有切换模型或购买升级。记录：[T2-RETRY-02额度阻塞](notes/2026-12-08-R08-A01-T2-retry-02-blocked-usage-limit.md)，Blob ad487e27d4590ce42786f25777b26fb175f4cdca。
+- 重新逐段读取R08-A01预注册第1.2、5.4节，确认“配对关系不披露”与“对每一对C/T样本比较”存在操作歧义。新增：[成对盲评操作口径澄清](notes/2026-12-08-R08-A01-paired-blinding-operational-clarification.md)，Blob def953cdb8868036e9ae58a53a0fda596362d361。
+- 建议采用“处理条件盲态的匹配成对比较”：先六篇匿名独立评分，锁定后再呈现三组匿名匹配对；专家看得到Pair-A/B/C及每对A/B，但不知道C/T身份、原始样本编号或配对映射。该口径保留预注册主要终点，不改评分维度；文件明确区分原文、推断与执行建议，未修改原预注册。正式发放材料前按该说明执行并留痕。
+- 当前原始作品仍为C1、T1、C2三篇；T2、T3、C3未生成。R08-A01仍为PARTIAL EXECUTION / BLOCKED / NO COMPARATIVE CONCLUSION。
+- 本轮未修改原始输出、预注册、输入包、盲评表、BENCH-01、HOLDOUT-01、main治理文件、其他Task或Project Sources；未开发Skill、未修改运行时、未接入上游。
