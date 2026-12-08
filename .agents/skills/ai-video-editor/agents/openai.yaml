@@ -1,0 +1,6 @@
+interface:
+  display_name: "专业视频剪辑"
+  short_description: "自动识别视频类型并完成剪辑、调色、包装与交付"
+  default_prompt: "请根据素材、参考和导演方案完成专业视频剪辑，交付可编辑工程与审片版。"
+policy:
+  allow_implicit_invocation: true

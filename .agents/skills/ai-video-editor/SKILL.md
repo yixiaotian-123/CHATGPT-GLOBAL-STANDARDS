@@ -1,6 +1,6 @@
 ---
 name: ai-video-editor
-description: Direct and execute professional video edits from supplied footage to an editable, reviewed master. Use for event films, brand films, documentaries, promotional films, short-form videos, interviews, multicamera work and screen recordings. Routes by genre, applies evidence-based editorial judgment, and coordinates media preparation, story, picture editing, music, sound, color, graphics, QC and delivery through verified local tools.
+description: "当用户自然语言要求帮我剪辑视频、剪一条片子、精剪、口播、访谈、宣传片、纪录片、活动片、短视频或交付成片时自动使用。负责从素材理解、叙事、镜头、声音、调色、字幕包装到可编辑工程和审片交付；按视频类型自动路由专业专项Skill。"
 ---
 
 # AI Video Editor — Professional Edition 1.0
@@ -31,7 +31,7 @@ There is no universal shot length, cut frequency, BPM, transition preset, loudne
 ## Route by film type
 
 - Event / brand / documentary montage: visual-event and action evidence first; establish coverage map, factual chronology, story proposition, emotional arc, music structure and location sound. Speech transcription is supplementary, never the primary index.
-- Interview / talking head / podcast: route to .agents/skills/ai-talking-head-editor/SKILL.md. Finalize A-roll speech timing first; only then build captions, custom caption templates, Motion Graphics, B-roll and music. Preserve complete meaning, performance, breath and intentional pauses. Load only references required by the requested treatments.
+- Interview / talking head / podcast: automatically read and follow .agents/skills/ai-talking-head-editor/SKILL.md before editing. The user does not need to mention or invoke a Skill. Finalize A-roll, lock picture coverage, complete the mandatory color pass, then build captions and Motion Graphics against the graded image. Preserve complete meaning, performance, breath and intentional pauses. Load only references required by the requested treatments.
 - Multicamera / conference / live performance: synchronize sources and identify master audio before angle selection; cut by speaker, action, reaction, continuity and dramatic emphasis.
 - Screen recording / tutorial / product demo: segment by meaningful interface state and task outcome; never cut away before an action's result is understood.
 - Short-form highlight / social: establish a truthful hook and payoff; optimize clarity and retention without fabricating claims or context.
@@ -67,6 +67,9 @@ Design three scales:
 
 Use variation and contrast. Fast cutting is not synonymous with pace. Slow shots are not automatically boring. Silence and stillness can be active editorial choices. Avoid fixed shot-duration recipes. Evaluate whether each shot adds information, emotion, perspective, rhythm or visual pleasure.
 
+### Mandatory color gate before finishing
+After the picture structure is locked, every visual Item in a full edit must receive a color assessment and, where needed, correction and shot matching before final graphics and export. For speech-led edits, read .agents/skills/ai-talking-head-editor/references/12_口播调色与镜头匹配.md. Use ChatCut native Color controls through the installed chatcut-create-pixel-processor Skill. If no change is required, record why. Never export a full edit with no color-pass status.
+
 ### 7. Music editing
 Select music by narrative function, emotional color, instrumentation, timbre, dynamics, cultural/brand fit and rights—not BPM alone. Analyze actual structure: intro, phrases, sections, build, peak/drop, breakdown, cadence and outro where present; do not assume every track follows a pop structure. Create a music map before final cut when music drives the film. Edit on musical phrases and accents when motivated, but let action, meaning and emotion override mechanical beat sync. Use musical entrances/exits, crossfades, stems, tempo changes and transitions only when they serve the film. Check loop seams, edits, clicks, phase, endings and rights. Do not use copyrighted reference-track audio as a replacement.
 
@@ -86,7 +89,7 @@ Choose only sounds motivated by visible action, space or story. Respect physical
 Preserve speaker intent, intelligibility, breath and performance. Repair clicks, hum, noise, room mismatch and edits carefully; do not over-denoise or flatten dynamics. Use clip gain, fades, EQ, compression, de-essing, noise reduction, reverb and automation only as needed. Duck music under important speech without pumping. Check phase, mono compatibility, channel mapping, sync drift, peaks, true peak and integrated/short-term loudness. Choose loudness target from actual platform/client/broadcast spec; do not apply broadcast or social targets universally. Listen on headphones and ordinary speakers at sensible levels. Verify beginning, joins, transitions and ending.
 
 ### 10. Color and image finishing
-First normalize color management and exposure/white balance; match shots for continuity, especially skin tones and mixed lighting. Then establish a restrained creative look appropriate to the story/brand. Understand camera log/raw, color spaces, transforms, LUT limitations, scopes, highlight roll-off, contrast, saturation and gamut. Avoid applying one LUT blindly across heterogeneous sources. Check skin, highlights, shadows, noise, banding, sharpening, stabilization artifacts, flicker and shot-to-shot consistency. Finishing must not disguise factual details or create misleading product/brand colors.
+This is a mandatory pass for every full edit, not an optional polish step. First identify source color metadata and the input transform; then correct exposure/white balance and match all used shots, especially skin tones and mixed lighting; only then establish the creative Look. For ChatCut, automatically read chatcut-create-pixel-processor and references/builtins.md: inspect_item reads colorGrade, browse_library supplies current Color field ranges and LUT IDs, and edit_item writes Color on each visual Item. Color Match may use a referenceItemId when the live schema supports it. sourceLut is for input transforms; lookLut is for creative looks. Do not invent field ranges or LUT IDs, blindly apply one LUT across different cameras/light, or create a Pixel Effect for ordinary grading. Check skin, highlights, shadows, noise, banding, sharpening, stabilization artifacts, flicker and shot-to-shot consistency. If no correction is needed, record the visual reason. Finishing must not disguise factual details or create misleading product/brand colors.
 
 ### 11. Titles, captions, graphics and transitions
 Follow approved brand assets, typography, color, safe areas and platform specifications. Captions must match approved speech, names and terminology; check timing, line breaks, reading speed, contrast and placement. Graphics must support the message and remain legible. Design motion with coherent hierarchy and easing. Transitions must be motivated by time, space, topic, energy or visual form; do not decorate every cut. Check all text, logo, animation, overlaps, clipping and synchronization at full resolution.
@@ -98,7 +101,7 @@ Deliver editable project/timeline, master, review copy, captions, source/asset m
 
 ## Tool and source integration
 
-Reuse verified local capabilities and mature external Skills/tools rather than rebuilding them. Potential references include OpenFilm, FireRed-OpenStoryline, Herk Edit Kit, ffmpeg-skill, media-analysis-skill, audio-production-skill, video-production-agent, ChatCut and DaVinci Resolve. These are candidates, not automatically installed or approved dependencies. Before reuse, inspect current repository/release, license, dependencies, security, platform, media type, actual functions, limitations and compatibility. Do not copy large code or copyrighted training material; reuse under license and attribute sources. Keep vendor claims separate from independently verified behavior.
+Reuse verified local capabilities and mature external Skills/tools rather than rebuilding them. Potential references include OpenFilm, FireRed-OpenStoryline, Herk Edit Kit, ffmpeg-skill, media-analysis-skill, audio-production-skill, video-production-agent and ChatCut. These are candidates, not automatically installed or approved dependencies. Before reuse, inspect current repository/release, license, dependencies, security, platform, media type, actual functions, limitations and compatibility. Do not copy large code or copyrighted training material; reuse under license and attribute sources. Keep vendor claims separate from independently verified behavior.
 
 Choose ChatCut/NLE/FFmpeg/Remotion or another editor only after verifying the exact required operations. Read tool schemas and project state before writes. After each batch, read back timeline/project state. A successful API response is not visual verification. FFmpeg is a deterministic media-processing engine, not a substitute for a professional NLE's full editing, color, sound and finishing environment.
 
@@ -122,3 +125,8 @@ Read the relevant guide before the corresponding work:
 - `references/素材管理调色与交付.md`
 - `references/成熟Skill与工具来源.md`
 - `references/全片验收标准.md`
+
+
+## GPT director handoff and Codex execution
+
+When a GPT Director Package is supplied, treat it as the creative execution brief: preserve its story, shot intent, caption design, visual events, color direction, sound plan and acceptance criteria. Codex translates it into actual editor operations and does not redesign the creative direction without a material conflict. The user should only need to describe the desired edit in natural language; never require them to name or manually invoke this Skill.

@@ -1,0 +1,6 @@
+interface:
+  display_name: "口播视频剪辑"
+  short_description: "自动完成口播精剪、字幕包装、调色与声音后期"
+  default_prompt: "请根据素材和参考要求完成口播视频剪辑，保留可编辑工程并交付审片版。"
+policy:
+  allow_implicit_invocation: true

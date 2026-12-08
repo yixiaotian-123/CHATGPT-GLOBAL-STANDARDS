@@ -2,7 +2,7 @@
 
 日期：2026-12-08
 Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
-版本：Talking Head Knowledge Base V0.1.0
+版本：Talking Head Knowledge Base V0.2.0
 
 ## A. 用户提供的Project Sources
 - 01_专业剪辑主Skill.md：Professional Edition 1.0主Skill基线；
@@ -56,3 +56,29 @@ Remote设备的全局Skill目录中，本轮直接读取并计算了以下文件
 
 ## E. 重要边界
 Remote当前允许读取全局安装的ChatCut Skills，但不允许直接访问本机项目工作区。因此本轮能核验ChatCut模块，不能核验项目工作区中的原Skill实时状态。原Skill镜像使用当前Project Sources完整副本；回写本地前必须先做差异对比。
+
+
+## F. 调色能力来源（本机实际读取）
+
+- /Users/jitaji/.agents/skills/chatcut-create-pixel-processor/SKILL.md
+- /Users/jitaji/.agents/skills/chatcut-create-pixel-processor/references/builtins.md
+- /Users/jitaji/Documents/ChatGPT/AI自动剪辑项目/.agents/skills/ai-video-editor/references/素材管理调色与交付.md
+
+本机ChatCut文档明确：Color是每个视觉Item的固定设置；inspect_item读取colorGrade；edit_item写入color；sourceLut用于输入变换、lookLut用于创意Look；可通过Color Match匹配参考Item；局部Color correction可带Mask。精确字段和范围以当前工具Schema及Library返回为准，不从旧版本文档猜测。
+
+## G. Codex部署现场（2026-12-08）
+
+- VERIFIED：Mac本机Codex CLI存在，版本0.167.0。
+- VERIFIED：Codex项目工作区包含标准发现路径 .agents/skills/ai-video-editor 和 .agents/skills/ai-talking-head-editor。
+- VERIFIED：codex mcp list显示chatcut_desktop已配置且enabled。
+- VERIFIED：本次已为两个项目Skill设置allow_implicit_invocation=true；自然语言描述触发，不要求用户输入Skill名称。
+- UNVERIFIED：本次尚未用Codex实际运行一条剪辑任务来验证Skill自动选择和ChatCut工具调用；配置启用不等于完整执行链路通过。
+
+## H. 当前存储与Git边界
+
+- 本机项目目录的Git工作区仍为未提交状态、无Remote；本次只新增/修改项目文件，不执行git init、commit、remote、reset、clean或删除操作。
+- GitHub知识库同步通过独立Connector分支执行，不代表本地Git工作区已同步。
+- ChatGPT Project Sources未在本轮修改；本地文件、GitHub分支和Project Sources是不同存储通道。
+
+- chatcut-create-pixel-processor/SKILL.md SHA-256：76dea486855354895be81f683689dbe0342ac19b16b3440a80c0ef4a43277c32
+- chatcut-create-pixel-processor/references/builtins.md SHA-256：1b9bdd87d58a637eb18eb1cec3caf22da014c928b4d5ca5c16a7a72415e06151
