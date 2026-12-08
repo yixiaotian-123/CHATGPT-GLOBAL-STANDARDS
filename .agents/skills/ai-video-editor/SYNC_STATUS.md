@@ -1,16 +1,29 @@
 # Professional Edition 1.0｜GitHub镜像状态
 
-来源：当前ChatGPT Project Sources中的01_专业剪辑主Skill.md及02–05四份核心Reference。本分支写入这五份完整来源副本，并在主Skill中增加口播专项路由。
+项目手册列出的旧Skill完整包为8个文件：主Skill、README、四份核心Reference、成熟Skill与工具来源、研究来源与采用记录。
 
-现场边界：Remote当前允许访问/Users/jitaji/.agents/skills，但不允许访问本机AI自动剪辑项目工作区。因此本轮未直接读取本机项目工作区中的ai-video-editor文件；GitHub镜像依据是Project Source完整副本。
+本分支已写入：
+- .agents/skills/ai-video-editor/SKILL.md
+- references/专业剪辑与叙事.md
+- references/音乐声音后期.md
+- references/素材管理调色与交付.md
+- references/全片验收标准.md
 
-项目手册历史记载：Professional Edition 1.0主Skill曾核验124行，历史SHA-256为9b9709c942a040b8f3d2bbde76f3ee2f9d365fc42a65406c4e1b5f5c1230c228。此历史哈希不是本轮对本机文件的重新计算。
+以上5份内容依据当前ChatGPT Project Sources完整副本写入，并在GitHub回读后与来源逐字比较一致；主Skill另增加了口播专项Skill路由。
+
+尚未镜像：
+- .agents/skills/ai-video-editor/README.md
+- references/成熟Skill与工具来源.md
+- references/研究来源与采用记录_2026-11-24.md
+
+这3份文件未包含在当前Project Sources。Remote当前允许读取全局Skill目录，但不允许读取本机项目工作区；本轮没有读取或改写本机项目文件，也没有伪造或用AI摘要替代这3份原始文件。
 
 状态：
-- Project Source完整副本：VERIFIED READ
-- GitHub核心文件镜像：VERIFIED WRITE + READBACK
-- 主Skill与四份Reference对Project Source：逐字一致
+- Project Source中的5份核心文件：VERIFIED READ
+- GitHub镜像5/8：VERIFIED WRITE + READBACK
+- 已镜像5份与Project Source：逐字一致
+- 旧Skill完整包：PARTIAL / BLOCKED
 - 本机工作区与Project Source逐字一致：UNVERIFIED
 - Codex发现/调用及真实工程端到端能力：UNVERIFIED
 
-保护：同步回本地前必须先对照本机当前文件做diff，保留本机更新和未提交成果，不得直接覆盖。
+保护：获得项目目录权限后，先读取本机当前文件并diff，再补齐缺失文件；不得直接覆盖本机更新、旧版本或未提交成果。
