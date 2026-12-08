@@ -63,3 +63,14 @@
 - 新接管快照R05已写入并回读：[HANDOFF R05](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R05.md)（Blob ff61c663b09ec05edee4dfd9bad938d85c1e1f42）。
 - R06对BENCH-01只作非盲态诊断，没有改写原始基线；未完成模型对照、专家盲评、受众测试、修改增益、Skill开发或上游集成。
 - 本轮最后一次GitHub实时比较：Task分支与main仍DIVERGED，ahead 34 / behind 62；main HEAD=d84b42a5676a3a9ff2216d9fb0cdb5ac001579c1。该数值仅代表本轮最后核验时点；每次接管重新比较，禁止未经审查merge/rebase/force-push。
+
+## 最新进展（2026-12-08 R07）
+- 2026-12-08：完成第二组中外大师方法研究：[R07老舍与海明威：长篇结构、人物弧光、对白与修订](notes/2026-12-08-master-methods-lao-she-hemingway-R07.md)。
+- 老舍原始创作谈：《我的创作经验》（1934）、《我怎样写〈骆驼祥子〉》（1945）、《我怎样学习语言》（1951）；并读取《骆驼祥子》1950年5月作者亲自校正本第一、二、二十四章。
+- Hemingway原始资料：1958年The Paris Review访谈、1959年《The Art of the Short Story》讲稿；另读取《Hills Like White Elephants》稿本修订研究、National Archives对《A Farewell to Arms》多结尾手稿的报告、James Phelan叙述声音研究及会话分析论文。
+- R07形成材料充分性、人物社会生态、核心物件结构连接、人物语言来源、对白行动、叙述者/作者声音分离、长篇人物弧光、结构容量与结尾空间预算、分阶段修订和反馈证据审查等候选方法；均未冻结为Skill规则。
+- 重要来源边界：老舍1945年自述对《骆驼祥子》连载起始时间与页面注释存在差异，保留未裁决；1950年作者校正本尚未与1937年连载本逐字校勘。Hemingway《Hills Like White Elephants》稿本变化依据John Beall档案研究，未直接检查档案原件。
+- R07研究报告Blob：91dd074e630bd9a83df0294c6052c952b2714f71；写后回读一致，616行。
+- 新接管快照：[HANDOFF R06](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R06.md)（Blob e04cce3504126867681496d27ed0018645b148be），写后回读一致，169行。
+- 本轮最后一次写入前的Git比较为DIVERGED，ahead 36 / behind 64，main HEAD=46ea138853448788e1e4b327289d9148f38dd7b5；R07报告、快照及本README更新会继续增加Task分支ahead计数。每次接管重新比较；禁止未经审查merge/rebase/force-push。
+- BENCH-01原始基线未修改；没有有效第二模型作品、专家盲评、受众测试、修改增益、保留集实验、Skill开发或上游集成。
