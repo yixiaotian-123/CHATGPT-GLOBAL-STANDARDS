@@ -219,3 +219,13 @@
 - PROJECT_REGISTRY.md权威索引已再次刷新至R16与最终盲评V0.2：main提交ca014323c00073e8684002725e11ec100679fc74，Blob 19a6cb4a958c3465a0478c59a36475557fb00bf6；仅更新JITAJI-WRITING-001单行，写后完整回读。未修改其他Task或shadow registry。
 
 - 最终权威索引状态：main/PROJECT_REGISTRY.md已指向R16、盲评V0.2最终Blob及本Task README；main索引提交ca014323c00073e8684002725e11ec100679fc74，Blob 19a6cb4a958c3465a0478c59a36475557fb00bf6。该提交已回读验证。
+
+
+## R08-A01 T2额度第三次复核（2026-12-08）
+
+- T2-RETRY-03再次通过ChatGPT网页独立新空白会话核对模型选择器，run ID：ad05d9ae-5328-4473-bb1b-1b454f55899a。
+- GPT-6.2仍显示“Locked, opens access options”及“Usage limit reached”；GPT-6同样Locked；GPT-5.6显示“Leaving on December 23”。
+- 与前次不同：High档位本次已可选并设为High（3 of 3）。因此本次可观察到的唯一明确阻塞仍是GPT-6.2模型额度。
+- 未提交T2提示词、未生成作品、未切换模型、未降档、未购买或升级。
+- 记录：notes/2026-12-08-R08-A01-T2-retry-03-blocked-usage-limit.md，Blob 88da088d5c0eac909124f7565b44c9e3ee9d8964；已完整回读。
+- 样本仍为C1、T1、C2三份；T2、T3、C3未生成。R08-A01无比较结论。
