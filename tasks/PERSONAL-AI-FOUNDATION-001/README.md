@@ -525,7 +525,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Next priority: metadata-only SkillManifest and lifecycle. Asset library continues incrementally and does not block core development.
 
 
-## Latest handoff R51 — 2026-12-08
+## Previous handoff R51 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R51.md.
 - Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-skill-manifest-lifecycle-contract-r51.md.
 - SkillManifest V0.1 metadata contract, lifecycle transition functions, default-deny eligibility and local CLI validate/eligibility implemented in the Mac worktree.
@@ -534,3 +534,12 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Private implementation repo R50/R51 changes remain local uncommitted and NOT SYNCED; preserve them. Remote HEAD at R51 start was 4b36f0222aa337965f2abbe4a1c2444d17f60d88.
 - Task Hub branch at R51 write start was DIVERGED, 267 ahead / 220 behind main. No history rewrite.
 - Next priority: SQLite metadata-only Skill Registry with append-only lifecycle events and draft register/list/show/transition CLI. Asset collection remains incremental.
+
+
+## Latest handoff R52 — 2026-12-08
+- Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R52.md.
+- Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-skill-registry-sqlite-persistence-r52.md.
+- Added local SQLite metadata-only Skill Registry store: stable Skill ID/version, canonical JSON SHA-256, draft-only registration, metadata read/list, lifecycle transitions with optimistic concurrency, append-only audit events enforced by SQLite triggers, ordered sequence IDs and private POSIX DB permissions.
+- Full local suite 72/72 PASS; new persistence tests 9/9 PASS; compileall and git diff --check PASS. Tests use temporary DBs and synthetic manifests; no real Skill registered or production DB initialized.
+- Private implementation repository R50/R51/R52 changes remain local uncommitted and NOT SYNCED; preserve all. Private remote HEAD remains 4b36f0222aa337965f2abbe4a1c2444d17f60d88 at R52 start.
+- Next: local CLI persistent draft register/list/show/transition commands with integration tests. Asset intake remains incremental.
