@@ -211,3 +211,5 @@
 - main提交：b7eb604c29743d6e0b0cb775edc9c80564f5e3dc；PROJECT_REGISTRY.md新Blob：9841e08e4db90ffa0f24709ed004bf00436dadfa；写后已完整回读验证。
 - 未修改AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json或其他Task条目。registry.json仍为shadow registry，未擅自迁移或补写。
 - 未merge、rebase或force-push；Task研发分支与main继续保持DIVERGED。
+
+- V0.2二次核验：专家共同任务说明已与预注册第3节逐字比对，458字符完全一致（exact=true）；最新盲评V0.2 Blob为f9e9e201358848fa4b4a3010c2cda7c41559badb。审计记录已追加二次核验结果，最新Blob 1654c00519a4e8255e4a6b21b275090f17231e14。
