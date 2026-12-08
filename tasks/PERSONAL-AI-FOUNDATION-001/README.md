@@ -569,9 +569,17 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Private code repo remains on feat/system-foundation-v0.1 at 4b36f0222aa337965f2abbe4a1c2444d17f60d88; 6 tracked modified files and 11 untracked files; all R50–R55 work preserved and NOT SYNCED.
 - No production DB, real Skill, installation, invocation, MCP or Agent execution. Cross-Task execution remains DENY until authoritative grant verification is implemented.
 
-## Latest handoff R56 — 2026-12-08
+## Previous handoff R56 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R56.md.
 - Supporting record: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r56-authoritative-cross-task-grant-verifier.md.
 - R56 local grant verifier and cross-Task policy integration: 118/118 full suite, 79/79 focused suite, compileall and diff-check PASS. Synthetic fixtures only; no real Task authority catalog/grant configured.
 - Private implementation remains on feat/system-foundation-v0.1 at 4b36f0222aa337965f2abbe4a1c2444d17f60d88; 6 tracked modified files and 16 untracked files; R50–R56 preserved and NOT SYNCED.
 - EXPLICITLY_SHARED installation remains blocked until an authorization-aware installer exists; no Skill/MCP/Agent execution.
+
+## Latest handoff R57 — 2026-12-08
+- Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R57.md.
+- Supporting record: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r57-authorization-aware-skill-installation-service.md.
+- R57 authorization-aware data-only Skill installer and pai skill install CLI: 134/134 full suite, 16/16 installation tests, compileall and diff-check PASS. Synthetic fixtures only; no real Task authority catalog, grant, Skill manifest or installation exists.
+- Generic metadata transitions can no longer mark owner or shared Skills INSTALLED. The service rechecks source fingerprint and cross-Task grant before publication, writes a receipt and append-only event; no Skill execution or dependency installation.
+- Private implementation remains on feat/system-foundation-v0.1 at 4b36f0222aa337965f2abbe4a1c2444d17f60d88; 6 tracked modified files and 19 untracked files; R50–R57 preserved and NOT SYNCED.
+- Main PROJECT_REGISTRY Project association remains historically stale; active Project instructions and Task README identify 个人AI上下文与创作资产基础系统. registry.json shadow has no matching Task entry. Reconcile separately; do not modify main registry here.
