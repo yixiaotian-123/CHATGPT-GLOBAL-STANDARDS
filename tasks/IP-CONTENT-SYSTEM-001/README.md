@@ -4,10 +4,23 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / FIRST_THREE_SCRIPTS_DRAFTED_V0.1 / USER_REVIEW_PENDING / NOT_FILMED_NOT_PUBLISHED / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_AUTO_INVOCATION_VERIFIED_FOR_REPRESENTATIVE_CASES / NEGATIVE_NON_TRIGGER_VERIFIED / CHATGPT_UI_UNVERIFIED / REAL_CONTENT_OUTCOME_NOT_TESTED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / FIRST_THREE_SCRIPTS_DRAFTED_V0.1 / SONG_FIVE_FAMOUS_KILNS_V0.4_DRAFTED / USER_REVIEW_PENDING / NOT_FILMED_NOT_PUBLISHED / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_AUTO_INVOCATION_VERIFIED_FOR_REPRESENTATIVE_CASES / NEGATIVE_NON_TRIGGER_VERIFIED / CHATGPT_UI_UNVERIFIED / REAL_CONTENT_OUTCOME_NOT_TESTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
-- **Last verified:** 2026-12-04
+- **Last verified:** 2026-12-08
+
+## Latest overall handoff — 2026-12-08 / R62
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-08_R62.md
+- Current selected content: 《宋代五大名窑，到底美在哪里？》, V0.4 full script and audiovisual plan saved in PRIVATE branch feat/first-real-ip-tea-account-2026-12-03.
+- Script path: 实战验证/首个真实IP_茶主题账号/内容生产/2026-12-08_宋代五大名窑到底美在哪里_完整脚本与视听方案_V0.4.md; Blob 4712abd14ca77d0731c856ae5dc41df05c229951.
+- Stage audit: 实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-08_五大名窑V0.4脚本事实核查与质量审核.md; Blob c5674ba28490037ad53287b52b007346fc287ed8.
+- V0.4 reframes the previous “clay—glaze—fire—crackle” explanation into five aesthetic languages: Ru restraint, Guan rich glaze, Ge texture, Jun transformation, Ding linework. It includes a complete narration and shot-by-shot audiovisual plan.
+- Museum object references checked against Palace Museum entries; historical caveats for the five-kiln grouping, transmitted Ge ware and Jun ware dating are recorded.
+- User review pending. Presenter voice test, visual asset generation, AI video, editing, publishing and audience feedback have not occurred.
+- Codex Skill V0.1 representative runtime tests remain 4/4 positive and 3/3 negative PASS; ChatGPT desktop UI remains UNVERIFIED.
+- R58 Wuyi rock tea topic choices and the three V0.1 scripts remain a separate content workstream and are not replaced by the Five Famous Kilns video.
+- R61, R60 and R58 remain preserved historical handoffs.
 
 ## Latest overall handoff — 2026-12-04 / R61
 
