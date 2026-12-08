@@ -44,3 +44,12 @@
 - 当前状态快照：`tasks/JITAJI-WRITING-001/snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-07_R01.md`（Blob `f5f4fd91f4e79508053ad9e52da6383c8bc398ae`）。该快照纠正此前把当前Project/四份Sources误判为未创建/未部署，以及遗漏2026-12-07首轮研究、BENCH-01单次基线、Codex只读审计等问题。
 - 来源04保留为2026-12-06历史快照，不覆盖；当前进度以本README最新进展及R03为准。
 - 新聊天不得重新创建Project、重新上传01—04或重做R01、R02、R03、BENCH-01单次基线及Codex只读审计；先核对最新交接，再继续Antigravity对R02/R03的独立挑战，推进十二学科如何影响创作决策、中外大师原始方法、优秀作品结构/思想/语言机制及八专项专业质量标准；随后恢复有效第二模型基线和正式盲评/修改增益准备。
+
+## 最新进展（2026-12-08 R05）
+- 2026-12-08：用户决定Antigravity积分耗尽期间采用方案D，不购买积分；由GPT与可用Codex继续，Antigravity独立挑战/反方审查保留为BLOCKED。
+- R04心理学创作决策研究已完成：[R04心理学创作决策研究](notes/2026-12-08-psychology-to-creative-decisions-R04.md)。研究涉及人物动机、情绪应对、叙事因果、情境模型、沉浸与文化差异；对BENCH-01只作非盲态应用诊断。
+- R05社会学、历史学、人类学创作决策研究已完成首轮：[R05三学科创作决策研究](notes/2026-12-08-sociology-history-anthropology-creative-decisions-R05.md)。实际核验Mills、Bourdieu、Goffman、Harvard History来源批判、Ginzburg、Malinowski、Geertz、Abu-Lughod及AAA伦理；重新读取莫泊桑《La Mère Sauvage》法文原文和法国陆军博物馆1870—1871年战争资料，并对BENCH-01作非盲态诊断。Bloch《The Historian's Craft》本轮仅核验书目/目录，未取得全文；不得称已精读。
+- 新接管快照R04已写入并回读：[HANDOFF R04](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R04.md)（Blob 1921af384113133c5991582bd794c82e8e4098d7）。
+- R05报告Commit：caa35fa7d4e7e9626248d109ec9374ea2429a567；Blob：6faf7477c95d1692b8b66257aba9f925a748473f。快照Commit：3b616c16724cdc0a619a4bd04527463fe82d8906。
+- R05未改写BENCH-01原始基线；没有完成专家盲评、模型对照、修改增益、Skill开发、运行时或上游集成。
+- Task分支与main仍DIVERGED；每次接管须重新实时比较。main的PROJECT_REGISTRY仍保留旧R01指针，本轮未修改main；Task README以R05为最新研发记录。禁止未经审查merge/rebase/force-push。
