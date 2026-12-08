@@ -190,3 +190,5 @@
 - 建议采用“处理条件盲态的匹配成对比较”：先六篇匿名独立评分，锁定后再呈现三组匿名匹配对；专家看得到Pair-A/B/C及每对A/B，但不知道C/T身份、原始样本编号或配对映射。该口径保留预注册主要终点，不改评分维度；文件明确区分原文、推断与执行建议，未修改原预注册。正式发放材料前按该说明执行并留痕。
 - 当前原始作品仍为C1、T1、C2三篇；T2、T3、C3未生成。R08-A01仍为PARTIAL EXECUTION / BLOCKED / NO COMPARATIVE CONCLUSION。
 - 本轮未修改原始输出、预注册、输入包、盲评表、BENCH-01、HOLDOUT-01、main治理文件、其他Task或Project Sources；未开发Skill、未修改运行时、未接入上游。
+
+- 最新接管快照R14：[HANDOFF_JITAJI-WRITING-001_2026-12-08_R14.md](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R14.md)，Blob bfdb4ba6180b6e430f125f246bf2ab7efe847cee；创建Commit 1996d4b42763047d29effb435bd6344a5f9e17f7，创建后已完整回读验证。
