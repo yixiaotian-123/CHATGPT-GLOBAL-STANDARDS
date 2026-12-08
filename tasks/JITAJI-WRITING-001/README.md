@@ -192,3 +192,12 @@
 - 本轮未修改原始输出、预注册、输入包、盲评表、BENCH-01、HOLDOUT-01、main治理文件、其他Task或Project Sources；未开发Skill、未修改运行时、未接入上游。
 
 - 最新接管快照R14：[HANDOFF_JITAJI-WRITING-001_2026-12-08_R14.md](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R14.md)，Blob bfdb4ba6180b6e430f125f246bf2ab7efe847cee；创建Commit 1996d4b42763047d29effb435bd6344a5f9e17f7，创建后已完整回读验证。
+
+
+## R08-A01盲评执行审计（2026-12-08）
+
+- 完成对盲评V0.1的操作审计，发现并修正三项关键缺陷：文学专家被要求裁定其不可见的作者底稿事实；缺少C/T共同任务说明；预注册要求逐对比较但没有独立成对比较表。另明确专家与事实审计者权限隔离、精确字数不向专家显示、评审分歧保留、不得把21条专家判断误作21个独立生成样本。
+- 新版执行表：notes/2026-12-08-R08-A01-blind-review-execution-forms-v0.2.md，当前Blob以回读为准。V0.1保留，不覆盖。V0.2保留原预注册主要终点、九项诊断维度、硬性否决类别和读者六问。
+- 操作决定：采用处理条件盲态的匹配成对比较；先六篇独立评分并锁定，再展示匿名Pair-A/B/C；专家看不到C/T身份和映射。尚未随机化或发放。
+- 审计记录：notes/2026-12-08-R08-A01-review-kit-audit-and-operational-decision.md，Blob 2b39936b8bcf32d2a7fcebab67375a9ab9c5fef0。
+- 当前仍只有C1、T1、C2三份原始输出；T2、T3、C3未生成。GPT-6.2/High UI额度仍阻塞，正式盲评未启动，专家/审计者/读者未招募。原始输出、预注册、输入包、BENCH-01及HOLDOUT-01均未修改。
