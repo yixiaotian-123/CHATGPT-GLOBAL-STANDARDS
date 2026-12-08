@@ -106,3 +106,19 @@
 - 下一步继续R08全球戏剧/影视剧作研究，重点扩大其他戏剧传统、叙事不可靠性、行动/空间/剪辑的场景因果和原始修订稿对照；保持每项方法的适用条件、失败风险、来源许可和实验可验证性。R08-02不是R08结项，也不代表专业能力验收通过。
 
 - 新接管快照R08已写入并回读：[HANDOFF R08](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R08.md)（Blob 61190c3283c6d58c5cbbab829a6ff0ce56d1b286；创建Commit 7fe1dfd177ec5e014efa1208a3c803b686b21e56）。快照创建前最后核验Task HEAD=8a3fa038e344c7a7363dbea1e6ec36ca0c174da3，DIVERGED ahead 49 / behind 71；后续README指针更新会新增Task提交，写后须重新核验当前状态。
+
+
+## 最新进展（2026-12-08 R08-03｜多视角叙事、不可靠叙述与电影剪辑）
+- 完成第三研究单元：[R08-03多视角叙事、叙事不可靠性与电影剪辑的信息控制](notes/2026-12-08-drama-film-screenwriting-master-methods-R08-03.md)。报告已写入并完整回读；最终Blob：5796869303891858d0e024cf7d46ce7c5f6d3ec3；修正Eisenstein蒙太奇分类的Commit：675b645ad158c30ddf8da42c63c24f97d200fdc1。
+- 原始/官方来源：青空文库《藪の中》日文原文与图书卡；Japanese Film Database《Rashomon》官方影片记录；BFI Jasper Sharp（2023）电影史专题；Hyangsoon Yi（2016）《Storytelling in the Rashomon Gate》开放获取全文；Nick Redfern（2013）《Film style and narration in Rashomon》公开post-print全文；Dan Shen《Unreliability》叙事学综述；University of Tübingen《Focalisation》；Eisenstein 1929年蒙太奇原始论文英译章节；Walter Murch《In the Blink of an Eye》指定节选与Rule of Six文本。
+- 《藪の中》原作采用七段陈述/独白；《罗生门》将《藪の中》的事件与芥川同名作品的破败罗生门框架结合，重新组织框架叙事、法庭院落与森林事件，改变了原作的信息层级与伦理收束。Yi（2016）的佛教/说话传统解释属于该论文作者的学术观点，不冒充黑泽明逐项自述。
+- 叙事学核心发现：叙述者不可靠不能只等于撒谎，需分别检查事实报告、知识/感知、解释和价值评价；“谁在说”与“谁在感知”必须区分。一个叙述者可能事实报告基本准确，却误解动机或作出有问题的评价。
+- Redfern（2013）对《罗生门》特定DVD版本的410个镜头进行统计和多重对应分析，发现不同叙述版本在镜头时长、POV、反打、轴线镜头和景别方面存在系统差异。报告保留了样本、镜头分类和跨版本未复现限制；数据不能被当成普遍镜头公式。
+- Yi（2016）指出，电影的摄影机并非始终服从角色叙述者的可见范围；画面有时提供角色不可能亲自看到的信息，形成独立的电影叙事力量。此处“第五证人”是理论描述，不是片中人物。
+- Eisenstein原始章节修正后明确保留四类基本方法（metric、rhythmic、tonal、overtonal）及后文追加的第五类intellectual montage；不可只读取前段而漏掉第五类。其方法是特定理论体系，不是万能剪辑模板。Walter Murch的Rule of Six依次考虑情绪、故事、节奏、eye-trace、二维画面平面、三维空间连续性；数字是作者带有戏谑性质的优先级表达，不是实证权重。
+- Murch节选还提供“少做但做足”的剪辑原则、避免过度切换，以及当场景功能已转移到其他场景后可以删去原本独特场景的修订案例。
+- 本轮提出四个高难度实验候选：三位叙述者同一复杂事件、同一事件的电影化多视角设计、固定素材的剪辑决策对照、事实性文本的多来源冲突处理。均为PROPOSED，尚未执行生成、模型对照、专家盲评、受众测试或重写增益验证。
+- 来源限制：Heider（1988）只读取摘要；Yi和Redfern论文虽读取全文，但其解释和统计方法均需保留作者/版本边界；芥川原文尚未与权威纸本校勘；《罗生门》完整continuity script的Rutgers出版物仅核实书目，未取得全文；官方Kurosawa Digital Archive本轮无法访问，未调阅原稿图像；Eisenstein和Murch均为指定英文版/节选，未读取全部原书。
+- 本轮没有完成Antigravity独立挑战、有效第二模型作品、专家匿名盲评、受众测试、保留集、定向重写增益或真实剪辑实验；BENCH-01原始基线未修改；没有Skill开发、运行时集成或上游接口验收。
+- 本轮写入前Git比较：main HEAD=300834157fb46de3bd1c653a9958032c1dc7b64a；Task HEAD=675b645ad158c30ddf8da42c63c24f97d200fdc1；DIVERGED，ahead 53 / behind 71；merge-base=c4eabf53cc17341fe5c62495170338ce8aac6613。未执行merge、rebase或force-push。
+- 下一步继续R08研究，但须把“研究候选方法”逐渐转为复杂真实任务实验，优先测试叙述者信息边界、证词差异的因果来源、观众推断公平性、镜头视角可辨识性和剪辑对观众理解的实际影响；继续寻找可合法取得的《罗生门》continuity script/原始稿本及不同传统的真实修订档案。R08-03不是R08结项，也不代表专业能力验收通过。
