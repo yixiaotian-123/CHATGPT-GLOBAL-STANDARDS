@@ -74,3 +74,17 @@
 - 新接管快照：[HANDOFF R06](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R06.md)（Blob e04cce3504126867681496d27ed0018645b148be），写后回读一致，169行。
 - 本轮最后一次写入前的Git比较为DIVERGED，ahead 36 / behind 64，main HEAD=46ea138853448788e1e4b327289d9148f38dd7b5；R07报告、快照及本README更新会继续增加Task分支ahead计数。每次接管重新比较；禁止未经审查merge/rebase/force-push。
 - BENCH-01原始基线未修改；没有有效第二模型作品、专家盲评、受众测试、修改增益、保留集实验、Skill开发或上游集成。
+
+
+## 最新进展（2026-12-08 R08-01｜新对话接管与戏剧/影视剧作研究启动）
+- 本轮重新读取Project Sources 01—04，4/4均可完整读取；重新读取main治理文件AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json、PROJECT_REGISTRY.md，以及Task README、R06交接快照和全部指定研究/基准资料。
+- 本轮R01—R07所有研究报告、BENCH-01原始基线、来源忠实度诊断、跨模型尝试和原始来源复核记录均已完整读取。没有重做已完成研究；BENCH-01原始基线未修改。
+- 本轮接管时GitHub比较：main HEAD=300834157fb46de3bd1c653a9958032c1dc7b64a；Task HEAD=7e63f2c0548ee5caf6f767236a6007401c6a68d4；DIVERGED，Task ahead 38 / behind 71。该数值为R08归档前接管时状态，后续写入后的状态须重新比较。未执行merge、rebase或force-push。
+- main的PROJECT_REGISTRY.md仍保留旧R01指针；registry.json未登记本Task。以Task分支实际文件为研发状态依据，不修改main治理文件。
+- R08第一研究单元已完成并归档：[R08-01戏剧与影视剧作大师方法研究：场景行动、冲突、视觉叙事与修订](notes/2026-12-08-drama-film-screenwriting-master-methods-R08-01.md)。报告Blob：d6f3ec649a9b06c0ebf269ffedf035449247bc5e；创建Commit：edc04c33167c2644323cde1494686d8af2b663a8。写后已重新读取完整正文，内容与提交一致。
+- R08-01实际研究易卜生《玩偶之家》手稿与三幕文本、萨蒂亚吉特·雷伊的电影剧作/视觉叙事方法、比利·怀尔德及其编剧合作与试映修订。来源包括挪威国家图书馆、UNESCO手稿登记、Project Gutenberg文本、BFI访谈、The Paris Review访谈及雷伊作者文字节选。
+- R08-01形成的候选判断：场景行动应同时检查人物目标、阻碍与策略、物理现场、信息/关系变化、视听表达和后续压力；这是研究推断，不是大师共同提出的固定模板，也未通过模型实验。
+- 重要边界：易卜生原始手稿目录和馆藏说明已读取，但手稿图像未逐页校勘；《玩偶之家》场景分析使用英译本，未完成挪威语原文逐句核对；雷伊只读取访谈和作者文字节选；怀尔德剧本修订稿尚未直接调阅。所有限制已写入R08-01。
+- 本轮没有完成Antigravity独立挑战、有效第二模型作品、专家匿名盲评、受众测试、定向重写增益、保留测试集、Skill开发、运行时集成或上游接口验收。Antigravity仍BLOCKED；Codex此前只读审计已完成，但本轮未开展工程修改。
+- Mac本地工作区、未提交成果和AUTO-MIRROR状态本轮未检查，仍为UNVERIFIED；不擅自清理或覆盖。
+- 下一步继续R08的原始剧本、创作谈和修订证据研究，重点扩大不同戏剧传统与电影实践样本；继续保留适用条件、失败风险、来源许可和可复现实验要求。R08-01不是R08结项，也不代表专业能力验收通过。
