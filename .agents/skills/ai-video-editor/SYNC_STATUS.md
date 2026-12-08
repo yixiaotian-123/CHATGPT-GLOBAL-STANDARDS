@@ -26,4 +26,8 @@
 - 本机工作区与Project Source逐字一致：UNVERIFIED
 - Codex发现/调用及真实工程端到端能力：UNVERIFIED
 
+分支关系：
+- 本分支创建时基于main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d。
+- 后续main独立前进到300834157fb46de3bd1c653a9958032c1dc7b64a；本任务未写入main、未合并或rebase。
+
 保护：获得项目目录权限后，先读取本机当前文件并diff，再补齐缺失文件；不得直接覆盖本机更新、旧版本或未提交成果。
