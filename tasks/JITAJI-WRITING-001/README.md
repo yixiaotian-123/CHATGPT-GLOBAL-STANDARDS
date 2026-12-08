@@ -259,3 +259,8 @@
 - 记录：notes/2026-12-08-R08-A01-T2-retry-05-profile-model-list-blocked.md，Blob 0240727b126827c475db97ccbeacee8a547b23ce；已完整回读。
 - 最新接管快照R20：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R20.md，Blob 30ded9c7dd80eea7b9ccd81168ff09ab26d8a39d；已创建并完整回读验证。
 - 当前仍只有C1、T1、C2三份原始作品；T2、T3、C3未生成。下一步先解决保存浏览器会话的模型列表与当前ChatGPT对话模型环境不一致的核验问题，不换模型、不降档、不付费、不启动盲评。
+
+
+- R08-A01浏览器上下文核验：Browser list_tabs可列出标签，但对ChatGPT项目标签调用get_tab_context被浏览器宿主安全策略阻止；工具明确禁止绕过，已停止。记录notes/2026-12-08-R08-A01-browser-context-access-blocked.md，Blob 075ddc91098fb7c906bae9785bb21765034d2678，已回读。
+- 最新接管快照R21：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R21.md，Blob 6f6c7fbc0b5726258085b4e149c634d9fecfe2a9；已创建并完整回读验证。
+- 当前阻塞需要核实TinyFish保存的Browser Profile是否对应用户平时可使用GPT-6.2的同一ChatGPT账号。未确认前不继续T2，不绕过Browser安全限制。
