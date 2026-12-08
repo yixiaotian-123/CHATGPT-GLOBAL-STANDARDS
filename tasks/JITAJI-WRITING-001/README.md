@@ -250,3 +250,12 @@
 
 - 最新接管快照R19：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R19.md，Blob 549e6aedf8cabefafd32b15f33ad9e2d6a420a89；已创建并完整回读验证。
 - R19记录本轮重新读取项目来源01—04、main治理文件、Task README、R17交接及R08-A01后续记录；T2-RETRY-04因GPT-6.2功能性可用未获确认而阻塞，High 3/3可用。未提交提示词、未生成作品。
+
+
+## R08-A01 T2第五次独立会话检查（2026-12-08）
+
+- T2-RETRY-05使用已保存的ChatGPT登录会话打开独立空白聊天；模型选择器未列出GPT-6.2，仅显示GPT-4o、GPT-4 Turbo、GPT-3.5 Turbo；High可见。未提交提示词，结果BLOCKED_NO_OUTPUT。
+- 本次保存会话没有返回账号身份、套餐或额度原因；不能推断账号不符或额度耗尽。当前聊天的GPT-6.2运行环境不能替代T2独立会话模型验证。
+- 记录：notes/2026-12-08-R08-A01-T2-retry-05-profile-model-list-blocked.md，Blob 0240727b126827c475db97ccbeacee8a547b23ce；已完整回读。
+- 最新接管快照R20：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R20.md，Blob 30ded9c7dd80eea7b9ccd81168ff09ab26d8a39d；已创建并完整回读验证。
+- 当前仍只有C1、T1、C2三份原始作品；T2、T3、C3未生成。下一步先解决保存浏览器会话的模型列表与当前ChatGPT对话模型环境不一致的核验问题，不换模型、不降档、不付费、不启动盲评。
