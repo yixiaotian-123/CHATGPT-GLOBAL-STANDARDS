@@ -4,9 +4,9 @@
 - Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
 - 当前工作分支：feat/talking-head-editing-knowledge-base-2026-12-08
 - 创建基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d
-- 当前main（独立前进）：300834157fb46de3bd1c653a9958032c1dc7b64a
+- 最近核验main：300834157fb46de3bd1c653a9958032c1dc7b64a
 - 当前阶段：口播剪辑知识库V0.1.0与Skill接入包首轮建设
-- 状态：KNOWLEDGE_BASE_V0.1.0_SYNCED / TALKING_HEAD_SKILL_SYNCED / LEGACY_SKILL_CORE_5_OF_8_MIRRORED / LOCAL_INSTALL_PENDING / RUNTIME_NOT_VALIDATED
+- 状态：KNOWLEDGE_BASE_V0.1.0_SYNCED / TALKING_HEAD_SKILL_SYNCED / LEGACY_SKILL_12_OF_12_MIRRORED / LOCAL_INSTALL_PENDING / RUNTIME_NOT_VALIDATED
 
 ## 任务目标
 复用成熟专业剪辑方法和现有工具，整合Codex可调用的专业剪辑Skill；最终以真实完整影片完成端到端制作、可编辑工程交付、GPT审片和集中修订。真实成片与工程是最终衡量标准，文档数量不是。
@@ -19,21 +19,16 @@
 
 ## 已完成（GitHub分支）
 - 新口播专项Skill、11份执行Reference、来源索引、知识库索引和Task记录已写入并读回。
-- 原Professional Edition 1.0主Skill及四份核心Reference已从Project Sources写入GitHub。
-- 原主Skill已增加口播专项路由。
-- 五份旧Skill文件与对应Project Source逐字比较一致。
-- 新增知识文件已从GitHub读回，文件路径和内容均可访问。
-- 本分支写入与回读均成功；main没有被本任务写入或修改。
-
-## 旧Skill剩余同步项
-项目手册列出的旧Skill完整包共8个文件：主Skill、README、四份核心Reference、成熟Skill与工具来源、研究来源与采用记录。
-当前已镜像5/8；还缺README.md、references/成熟Skill与工具来源.md、references/研究来源与采用记录_2026-11-24.md。
-这3个文件未包含在当前Project Sources；Remote当前不允许读取本机项目工作区。未伪造或用摘要替代原文件。完整旧Skill同步状态为BLOCKED/PARTIAL，待获得项目目录读取权限后补齐。
+- 原Professional Edition 1.0本机Skill目录共12个文件（4个根目录文件、8个references文件），已全部镜像至本分支。
+- 原主Skill增加口播专项Skill路由；其内容与本机当前SKILL.md仅有这一处预期差异。
+- 其余11个原Skill文件与本机读取内容逐字一致；主Skill在加入路由后也与分支文件逐字一致。
+- GitHub写入后已回读，文件内容、长度和Blob SHA已取得。
+- 本任务只写入本工作分支，没有写入main。
 
 ## 分支关系
 - 本分支创建时基于main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d。
-- 工作期间main独立前进到300834157fb46de3bd1c653a9958032c1dc7b64a，提交主题为JT-OS-APP-001 Product C R6 work order。
-- 本任务没有写入main；未将其他任务提交合并到本分支，也未执行rebase。
+- 最近核验main为300834157fb46de3bd1c653a9958032c1dc7b64a；main在本任务期间独立前进，本任务未合并或rebase其他任务提交。
+- 不修改main，不擅自合并。
 
 ## 重要决策
 - 不重建ChatCut已有A-roll、字幕、Motion Graphics和声音工作流；优先适配其现有Skill与工具。
@@ -44,14 +39,15 @@
 
 ## 文件保护与证据边界
 - 原始素材只读；本分支不上传五条MP4、MP3、联系表或完整SRT。
-- 本机项目工作区仍需现场核验；Remote当前未授权直接访问该工作区。
-- 本分支位于公共Task Hub仓库；只写通用专业知识、Skill镜像和非敏感任务说明，不写商业原始素材。
-- GitHub分支写入不等于本地Mac工程同步，不等于ChatGPT Project Sources部署。
-- 本地回写前先读取当前文件并diff，保护本地更新和未提交成果，不得直接覆盖。
+- 本机项目工作区Git仍无首次Commit，master分支下多个目录未跟踪；本次未做Git写操作。
+- 原有本机Skill文件本轮仅读取，未修改。
+- GitHub分支写入不等于本地新Skill安装，不等于ChatGPT Project Sources部署。
+- 本分支位于公共Task Hub仓库；只写通用专业知识、Skill镜像和非敏感任务说明，不写商业原始媒体。
 
 ## 下一步
-1. 用户授权Remote读取本机AI自动剪辑项目目录后，补齐旧Skill剩余3个文件并检查本机当前版本差异。
-2. Codex将分支内容与本机工作区逐项diff，确认无冲突后受控落盘。
-3. 验证Codex实际发现和调用新口播Skill。
-4. 用真实口播任务验证A-roll、字幕、Motion Graphics、B-roll、声音、工程保存重开和母版输出。
-5. GPT查看真实成片并形成集中修改单。
+1. 在本机项目新增口播专项Skill目录与知识库文件；先核对目标不存在，再新增，不覆盖旧Skill。
+2. 对原主Skill做最小路由修改，保留现有124行主体内容。
+3. 检查Codex对项目级Skill的发现/调用方式及skills-lock.json约束，验证新Skill可被实际加载。
+4. ChatGPT Project Sources需要另行添加知识库文件；当前尚未部署。
+5. 用真实口播任务验证A-roll、字幕、Motion Graphics、B-roll、声音、工程保存重开和母版输出。
+6. GPT查看真实成片并形成集中修改单。
