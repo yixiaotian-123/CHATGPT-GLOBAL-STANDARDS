@@ -10,30 +10,37 @@ Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
 - 建立专门GitHub分支。
 - 检查既有Professional Edition 1.0是否已经同步GitHub；未同步的核心Skill需一并归档。
 
-## Remote授权与本机现场核验
-
-VERIFIED：
-- 用户授权将/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目加入Remote允许访问目录。
-- 已写入allowedDirectories并get_config回读确认路径存在；原有允许目录全部保留，没有开放整个文件系统。
+## Remote授权与本机现场核验（VERIFIED）
+- 用户授权将/Users/jitaji/Documents/ChatGPT/AI自动剪辑项目加入Remote允许目录。
+- 已写入allowedDirectories并回读确认；原有允许目录全部保留，没有开放整个文件系统。
 - 已读取本机项目根目录、.agents/skills/ai-video-editor目录及12个原Skill文件。
-- 本机Git状态：分支master；尚无首次Commit；.agents、src、tests、实验区、输出成片、项目文档、项目设置与来源等目录未跟踪。本轮没有执行任何Git写操作。
+- 本机Git状态：分支master；尚无首次Commit；.agents、src、tests、实验区、输出成片、项目文档、项目设置与来源等目录未跟踪。本轮没有Git写操作。
 
-## 旧Skill同步（VERIFIED）
+## 旧Skill完整镜像（VERIFIED）
 本机.ai-video-editor目录共12个文件：
-- 根目录：README.md、SKILL.md、SKILL_v0.1_ARCHIVE.md、SKILL_v0.2_DRAFT.md；
-- references：专业剪辑与叙事、全片验收标准、成熟Skill与工具来源、研究来源与采用记录_2026-11-24、素材管理调色与交付、音乐声音后期、YouTube实战研究_5案例、YouTube自动剪辑实战研究_2026-11-24。
-12/12已写入GitHub本工作分支并读回核验。
-- 除SKILL.md外，其余11个文件与本机当前读取文本逐字一致。
-- SKILL.md在本机原版基础上增加一处口播专项Skill路由；除该预期修改外与本机当前文件逐字一致。
-- 原文件未修改；归档版与草案均保留。
-- 每个GitHub文件均取得Blob SHA；写后回读的内容和字符长度与来源解析结果一致。
+- 根目录4个：README.md、SKILL.md、SKILL_v0.1_ARCHIVE.md、SKILL_v0.2_DRAFT.md；
+- references 8个：专业剪辑与叙事、全片验收标准、成熟Skill与工具来源、研究来源与采用记录_2026-11-24、素材管理调色与交付、音乐声音后期、YouTube实战研究_5案例、YouTube自动剪辑实战研究_2026-11-24。
+12/12已写入本工作分支。
+- 逐文件计算本机Git blob SHA，并与GitHub Blob SHA比较，12/12完全一致。
+- 本机SKILL.md增加一条口播专项Skill路由后，GitHub镜像与本机内容一致。
+- 其余原文件没有修改；归档和草案完整保留。
 
-## 新口播知识库（VERIFIED GitHub）
-- 独立Skill：.agents/skills/ai-talking-head-editor/SKILL.md
-- 11份专业Reference、SOURCE_INDEX.md
+## 新口播知识库本机部署（VERIFIED）
+- .agents/skills/ai-talking-head-editor/SKILL.md
+- SOURCE_INDEX.md
+- references/01至11共11份执行知识文件
 - knowledge-base/口播剪辑知识库/README.md
-- Task README与本阶段记录
-- 所有文件均已从GitHub回读；真实ChatCut工程Runtime仍未验证。
+以上共14个文件已从GitHub分支复制到本机；逐文件git blob SHA与GitHub Blob SHA一致。
+- 原ai-video-editor/SKILL.md已最小修改，新增口播专项路由。
+- skills-lock.json未修改；它原本记录OpenFilm外部来源，本项目Skill继续按项目级.agents/skills目录管理。
+
+## Codex只读调用测试（BLOCKED）
+- Codex CLI版本0.167.0。
+- 已尝试在项目目录使用$ai-talking-head-editor显式调用，sandbox=read-only。
+- CLI会话启动，但SessionStart hook失败，随后API Reconnecting 2/5至5/5。
+- CLI同时报告n8n-io marketplace git ls-remote因GitHub HTTP/2 framing error超时。
+- 没有得到模型答复，故不能证明Skill已被模型成功加载；测试进程已终止，没有文件写入。
+- 结论：文件部署已验证，Codex模型侧发现/加载仍未验证，阻塞原因是本次会话/网络连接。
 
 ## GitHub分支
 - 仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
@@ -42,16 +49,13 @@ VERIFIED：
 - 最近核验main：300834157fb46de3bd1c653a9958032c1dc7b64a；该main提交属于其他JT-OS任务，本任务没有合并/rebase。
 - 本任务没有写入main。
 
-## 尚未完成 / 边界
-- 本机尚未新增ai-talking-head-editor目录及knowledge-base目录。
-- 本机原ai-video-editor/SKILL.md尚未修改；当前GitHub分支有路由版本。
-- 尚未验证Codex实际发现/调用新Skill。
-- ChatGPT Project Sources尚未添加口播知识库。
-- ChatCut真实工程、工程重开、导出和全片听审尚未通过。
-- 本轮没有触碰原始媒体，没有执行git add/commit/reset/clean。
+## 尚未完成
+- Codex模型侧Skill加载与实际调用。
+- ChatGPT Project Sources部署与回读。
+- ChatCut真实工程、工程重开、导出、完整听审和GPT审片。
+- 真实口播剪辑未开始。
 
 ## 下一阶段
-1. 检查本机目标目录不存在及skills-lock.json结构。
-2. 新增口播Skill和knowledge-base文件；对原Skill只做最小路由修改。
-3. 回读本机文件并检查Codex调用发现。
-4. 再用真实口播任务验证完整编辑链路；不把知识文件存在宣称为剪辑能力通过。
+1. 网络恢复后重新做只读Codex Skill调用。
+2. 单独部署Project Sources并核验。
+3. 再以真实口播素材进行完整链路验收；不把Skill文件存在宣称成剪辑能力通过。
