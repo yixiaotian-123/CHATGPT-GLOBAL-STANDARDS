@@ -1,33 +1,30 @@
 # Professional Edition 1.0｜GitHub镜像状态
 
-项目手册列出的旧Skill完整包为8个文件：主Skill、README、四份核心Reference、成熟Skill与工具来源、研究来源与采用记录。
+## 本机原始文件范围
+Remote已授权读取本机项目目录，并实际读取.ai-video-editor目录。该目录当前共12个文件：
+- 根目录4个：README.md、SKILL.md、SKILL_v0.1_ARCHIVE.md、SKILL_v0.2_DRAFT.md；
+- references 8个：专业剪辑与叙事、全片验收标准、成熟Skill与工具来源、研究来源与采用记录_2026-11-24、素材管理调色与交付、音乐声音后期、YouTube实战研究_5案例、YouTube自动剪辑实战研究_2026-11-24。
 
-本分支已写入：
-- .agents/skills/ai-video-editor/SKILL.md
-- references/专业剪辑与叙事.md
-- references/音乐声音后期.md
-- references/素材管理调色与交付.md
-- references/全片验收标准.md
+## GitHub镜像
+12/12文件已写入本工作分支并回读核验：
+- 除SKILL.md外，其余11个文件与本机当前读取文本逐字一致；
+- SKILL.md基于本机原文件仅增加一处口播专项Skill路由，其他内容逐字一致；
+- 归档版SKILL_v0.1_ARCHIVE.md与草案SKILL_v0.2_DRAFT.md均完整保留；
+- 关键文件Blob SHA已在GitHub回读结果中取得。
 
-以上5份内容依据当前ChatGPT Project Sources完整副本写入，并在GitHub回读后与来源逐字比较一致；主Skill另增加了口播专项Skill路由。
+## 状态
+- 本机旧Skill读取：VERIFIED
+- GitHub镜像：VERIFIED WRITE + READBACK
+- 完整旧Skill目录：12/12 MIRRORED
+- 本机旧Skill文件：本轮未修改
+- 本机口播Skill安装：PENDING
+- Codex Skill发现/调用：UNVERIFIED
+- ChatCut端到端工程能力：UNVERIFIED
+- ChatGPT Project Sources部署：PENDING
 
-尚未镜像：
-- .agents/skills/ai-video-editor/README.md
-- references/成熟Skill与工具来源.md
-- references/研究来源与采用记录_2026-11-24.md
+## 分支关系
+- 当前镜像仅在feat/talking-head-editing-knowledge-base-2026-12-08。
+- main没有被本任务修改；本分支没有合并或rebase其他任务提交。
 
-这3份文件未包含在当前Project Sources。Remote当前允许读取全局Skill目录，但不允许读取本机项目工作区；本轮没有读取或改写本机项目文件，也没有伪造或用AI摘要替代这3份原始文件。
-
-状态：
-- Project Source中的5份核心文件：VERIFIED READ
-- GitHub镜像5/8：VERIFIED WRITE + READBACK
-- 已镜像5份与Project Source：逐字一致
-- 旧Skill完整包：PARTIAL / BLOCKED
-- 本机工作区与Project Source逐字一致：UNVERIFIED
-- Codex发现/调用及真实工程端到端能力：UNVERIFIED
-
-分支关系：
-- 本分支创建时基于main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d。
-- 后续main独立前进到300834157fb46de3bd1c653a9958032c1dc7b64a；本任务未写入main、未合并或rebase。
-
-保护：获得项目目录权限后，先读取本机当前文件并diff，再补齐缺失文件；不得直接覆盖本机更新、旧版本或未提交成果。
+## 保护
+本机原始文件、归档、草案和未提交成果均保留。任何本地安装必须先检查目标路径，再新增文件；对原SKILL.md仅做唯一、可回读的路由增量，不覆盖原有专业规则。不要初始化提交、提交、清理或重置本机Git工作区。
