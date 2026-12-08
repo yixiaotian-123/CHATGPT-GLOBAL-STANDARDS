@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_8_OF_8 / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_9_OF_9 / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -420,7 +420,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Main registry remains historically stale on Project name; no main changes or branch integration performed.
 
 
-## Latest handoff R40 — 2026-12-08
+## Previous handoff R40 — 2026-12-08
 
 - Cumulative snapshot R40 records the private implementation repository, proposed architecture and locally tested R1 read-only metadata MVP.
 - Non-sensitive stage note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-private-implementation-repository-and-r1-mvp.md`.
@@ -428,3 +428,12 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - R1 baseline: 5 knowledge sources, 28 candidate asset directories, 0 formal assets; 8/8 standard-library tests pass.
 - Antigravity remains reserved for later deployment/integration review; its loading is not verified. Codex not yet connected.
 - Architecture remains PROPOSED; no real creative-task quality validation yet.
+
+
+## Latest handoff R41 — 2026-12-08
+
+- Cumulative snapshot R41 includes the R1 Chinese lexical search precision fix and 9/9 regression tests.
+- Non-sensitive stage note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r1-chinese-search-precision-regression.md`.
+- Implementation branch latest commit: `23e559f1149ef9800f0f73a06a64f7bf41a5db16`.
+- Live query 商业短片故事 now returns PAI-SRC-001/002/003 only; PAI-SRC-004 is excluded after the false-positive fix.
+- Architecture remains PROPOSED; broader retrieval evaluation, Context adapter, Skill Registry, MCP, Agent integration and real-task validation remain outstanding.
