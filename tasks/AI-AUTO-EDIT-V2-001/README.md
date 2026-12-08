@@ -9,7 +9,7 @@
 
 ## 当前状态（2026-12-08）
 
-**C0004 V5 已导出；本轮本地媒体技术检查通过；艺术审片待用户/GPT完整观看；BGM/SFX商业授权未核验。**
+**当前 Skill V0.3.1 未验收，架构复核发现与 Project GPT/Codex 职责冲突及多项机械硬规则；待重构。C0004 V5 已导出，媒体技术检查通过，但公式文案需修正、艺术审片与音频授权待完成。**
 
 - 主 Skill、口播专项 Skill、Reference 13 与知识库 README 已有本地更新。
 - 口播专项知识库 README 当前标记 V0.3.1。
@@ -20,7 +20,8 @@
 
 ## 最新记录
 
-- 最新增量记录：`notes/2026-12-08-c0004-v5-antigravity-execution-and-independent-review.md`
+- 最新增量记录：`notes/2026-12-08-skill-architecture-critical-review-after-user-feedback.md`
+- C0004 V5独立复核：`notes/2026-12-08-c0004-v5-antigravity-execution-and-independent-review.md`
 - 前序导演方案：`notes/2026-12-08-c0004-wild-horse-first-video-director-package.md`
 - 历史快照：R01（保留，不覆盖）；本 Task 尚未建立新的完整快照。
 
