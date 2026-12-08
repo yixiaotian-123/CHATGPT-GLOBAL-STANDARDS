@@ -12,7 +12,7 @@
 | COMMERCIAL-FILM-CONTENT-001 | 商业产品短剧创作方法研究与实战｜商业短片内容策略与故事创作 | REGISTERED / R27 Stage32; source SHA verified; user dialogue master provisional; A/B/C/D audio signal measurements completed; manual audio listening pending; strict P1 continuous viewing not passed; P3/P4/P6 pending; Mac Remote online; Qwen/Whisper and A/B/C/D derivatives copied to HQ Task artifacts with SHA verification; R26/Stage31 files copied with Git Blob SHA match; Mac AUTO-MIRROR HEAD=origin/main=00b9c2c6b9ad0f2ac5df841f2065be2dfdfa110d, main clean; HQ curated root indexes pending refresh; Runtime not validated; new-product/cross-category tests paused; Project Sources not updated |
 | CHATGPT-GLOBAL-001 | 账号级治理部署 | HISTORICAL_REVIEW_REQUIRED |
 | AIVP-AGENT-001 | AI电影导演与跨平台视觉制作总监；repo AIFILM-SKILL-001 | REGISTERED |
-| AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL |
+| AI-AUTO-EDIT-V2-001 | AI自动剪辑专业Skill | PROVISIONAL / C0004_V5_EXPORTED / LOCAL_MEDIA_QC_VERIFIED / FORMULA_LABEL_FIX_REQUIRED / ART_REVIEW_PENDING / AUDIO_RIGHTS_UNVERIFIED |
 | JT-METHOD-INTERVIEW-001 | 匠心Talk栏目采访方法体系升级 | PROPOSED / V0.2 full document synced to GitHub main and exact read-back verified; Task Hub and Library verified; Project Sources not deployed; cross-guest validation pending; latest R03/Stage03 |
 | JT-GUEST-ZCY-001 | 张超元嘉宾任务 | REGISTERED / STATUS_RECHECK |
 | JT-GUEST-LX-001 | 雷旭嘉宾任务 | REGISTERED |
