@@ -268,3 +268,6 @@
 
 - TinyFish Profile元数据核验：Default保存会话的signed_in_sites包含chatgpt.com，claimed_at为2026-11-28T14:52:02Z，但不提供账号身份字段；用户认为可能是同一账号（SOURCE_REPORTED），尚未验证。记录notes/2026-12-08-R08-A01-tinyfish-profile-metadata-check.md，Blob c32457d04f160361e3fcbdae164cabb7e8253eeb，已回读。
 - 如需确认，需用户明确同意后再打开Profile setup登录页，由用户自行完成登录/确认；不索取密码、验证码或Cookie，不绕过Browser安全策略。
+
+
+- 最新交接快照R22：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R22.md，Blob fa0a638234238f97716afbdaaf4784cfea11228c；已创建并完整回读验证。
