@@ -271,3 +271,12 @@
 
 
 - 最新交接快照R22：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R22.md，Blob fa0a638234238f97716afbdaaf4784cfea11228c；已创建并完整回读验证。
+
+
+## R08-A01 T2只读权限诊断（2026-12-08）
+
+- 同一TinyFish保存会话已确认ChatGPT页面登录；模型菜单可见GPT-6.2、GPT-6、GPT-5.6，GPT-6.2显示选中，High 3/3。
+- DOM辅助状态仍有“Locked, opens access options”及“Usage limit reached”；未发送消息，故实际生成能力未验证。T2继续阻塞，不重登、不点access options、不换模型、不降档、不付费。
+- 该结果修正T2-RETRY-05“GPT-6.2未列出”的单次观察；不能再据此推断账号不同或模型永久不可见。
+- 记录：notes/2026-12-08-R08-A01-T2-readonly-model-entitlement-diagnostic.md，Blob 39897d3d7e0485bcc3853bd28d07dfbc35213724，已回读。
+- 最新交接R23：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R23.md，Blob c4fa55746c6454b2f22b4d573ac240ba420dba44，已创建并完整回读。
