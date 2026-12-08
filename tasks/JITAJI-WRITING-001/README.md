@@ -203,3 +203,11 @@
 - 当前仍只有C1、T1、C2三份原始输出；T2、T3、C3未生成。GPT-6.2/High UI额度仍阻塞，正式盲评未启动，专家/审计者/读者未招募。原始输出、预注册、输入包、BENCH-01及HOLDOUT-01均未修改。
 
 - 最新接管快照R15：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R15.md，Blob 003970c2b635d4a84dcf9859f6ed935196541ede；已创建并完整回读验证。
+
+
+## Task Hub权威索引同步（2026-12-08）
+
+- 已在main分支仅更新PROJECT_REGISTRY.md中的JITAJI-WRITING-001单行，指向本Task最新README、R15快照、盲评V0.2及审计记录。
+- main提交：b7eb604c29743d6e0b0cb775edc9c80564f5e3dc；PROJECT_REGISTRY.md新Blob：9841e08e4db90ffa0f24709ed004bf00436dadfa；写后已完整回读验证。
+- 未修改AGENTS.md、CHATGPT_HANDOFF_POLICY.md、PROJECTS.md、registry.json或其他Task条目。registry.json仍为shadow registry，未擅自迁移或补写。
+- 未merge、rebase或force-push；Task研发分支与main继续保持DIVERGED。
