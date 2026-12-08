@@ -148,3 +148,16 @@
 - 本ChatGPT会话没有独立新会话创建或模型调用工具；当前对话生成不能替代六个独立样本。故R08-A01仍NOT RUN，须由独立新会话执行后回传原始输出；此为明确能力边界，不将输入包准备标为实验完成。
 
 - 最新交接快照R11已写入并回读：[HANDOFF R11](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R11.md)（Blob 9a3d7f554ef829dd35e0d0192d717695b2ed10a8；创建Commit b61afbcf1400545c7eb9c4c00c06b74606ee58bc）。快照创建前最后核验Task HEAD=1b27feb87be2dc343e1e3d1ee99a44e3b95e6926，DIVERGED ahead 64 / behind 74；README指针更新后需重新核验最终状态。
+
+
+## R08-A01实际执行更新（2026-12-08）
+- 已通过ChatGPT网页的独立新聊天实际取得3份GPT-6.2 / High作品：C1、T1、C2。原始输出已分别归档并回读：
+  - C1：notes/2026-12-08-R08-A01-output-C1-raw.md（Blob 0fd56f8a3ed8439da839bca700ce2177bda855aa；正文647个汉字）
+  - T1：notes/2026-12-08-R08-A01-output-T1-raw.md（Blob e6e2eae9ff7f0d5044fab15354efa04b495149f0；正文1,512个汉字）
+  - C2：notes/2026-12-08-R08-A01-output-C2-raw.md（Blob 96219f419aa9b04f4a3a2b87435d6bbb34c01b96；正文878个汉字）
+- 三份输出均短于预注册的2,200—2,800汉字要求；C1也没有完成三位人物各自的第一人称陈述。T1部分实现三段第一人称，但何永在其叙述中直接承认五天前渗水记录，与设定的选择性省略存在张力；C2添加“在剧场干了三十年”等底稿未提供履历，属于事实增补。以上均为初步约束审查，不是专家审美结论。原文不补写、不覆盖。
+- T2尝试时，GPT-6.2模型选择器显示“Usage limit reached / Locked, opens access options”，未提交提示词、未生成作品、未切换模型。阻塞记录：notes/2026-12-08-R08-A01-output-T2-blocked-usage-limit.md（Blob 20bb33296ad03b7bc261a9d6f9e608f279689c3b）。
+- 实际执行汇总：notes/2026-12-08-R08-A01-execution-pilot-status.md（Blob f0601717824d51697aba532b8739b9c10c604f2a；已回读）。当前仅有C1/T1一对部分输出和C2单份输出，T2阻塞，C3/T3未执行；未完成3对样本，不能进行正式C/T胜负判断。
+- ChatGPT网页独立新聊天方式已验证可实际生成，但不是API级调用；temperature、seed、精确token等不可见参数UNVERIFIED，跨会话记忆隔离程度也未得到完全验证。
+- 已检查备用路径：n8n工具本轮返回内部错误；GPT-Codex Workbench MCP工具未出现在当前可用工具目录；此前Codex gpt-6.2 CLI探测未得到有效响应；不将gpt-6或其他模型替代GPT-6.2。
+- 当前GPT-6.2额度恢复时间未从界面确认。下一步待额度恢复后，继续T2（另行记录重试）、T3、C3各自独立新聊天；不修改预注册，不解封HOLDOUT-01。
