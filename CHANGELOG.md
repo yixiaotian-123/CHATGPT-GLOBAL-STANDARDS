@@ -1,3 +1,24 @@
+## 1.50.56 — 2026-12-08 (AI-AUTO-EDIT autonomous director Skill direction)
+
+### User-confirmed direction
+- Build an autonomous director AI editing Skill with director thinking embedded in the Skill.
+- GPT is not a mandatory production hop and does not need to prepare a full director package for every video.
+- GPT may optionally audit the system, troubleshoot difficult issues or provide an independent review.
+- Execution should be assigned to whichever available agent/tool environment can produce the best final film, rather than a rigid GPT-director/Codex-executor handoff.
+- Preserve explicit capability, tool, safety, approval and acceptance boundaries; do not turn these into unnecessary model handoffs.
+- Long-form work should use the Skill's own hierarchical planning, persistent project state and whole-film continuity/QC, not repeated GPT chat relays.
+
+### Status
+- Existing Skill V0.3.1 remains unaccepted; no local Skill or Project Instructions were changed in this turn.
+- C0004 V5 remains exported with local media QC previously verified; formula label correction, full artistic review and audio-rights verification remain pending.
+- Autonomous long-form runtime capability remains unverified.
+
+### Task Hub
+- Added direction note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-08-autonomous-director-skill-direction-confirmed.md`.
+- Updated Task README, PROJECT_REGISTRY and registry.json. No business media or private assets uploaded.
+
+---
+
 ## 1.50.55 — 2026-12-08 (AI-AUTO-EDIT-V2-001 C0004 V5 execution and independent review)
 
 ### Verified
