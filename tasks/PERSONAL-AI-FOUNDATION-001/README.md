@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_SYNCED / 2D_3D_ASSET_SEARCH_INDEX_V0.1_LOCAL_25_PACKAGES_51_3D_ITEMS_41446_FILES / FORMAL_ASSET_INDEX_0 / PROJECT_SOURCES_NOT_DEPLOYED / NEW_CHAT_HANDOFF_R47_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_SYNCED / 2D_3D_ASSET_SEARCH_INDEX_V0.2_SEARCH_TESTS_6_OF_6 / GRAB3D_ATTRIBUTION_FIX_8834_FALSE_LINKS_CLEARED / FORMAL_ASSET_INDEX_0 / PROJECT_SOURCES_NOT_DEPLOYED / NEW_CHAT_HANDOFF_R48_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -483,7 +483,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - No original media, formal index, knowledge-source registry or code changed in R46.
 
 
-## Latest handoff R47 — 2026-12-08
+## Previous handoff R47 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R47.md.
 - Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-2d-3d-asset-search-index-v0.1.md.
 - Local 2D/3D topic index created: 25 package rows, 51 3D item rows, 41,446 file rows (26,985 visual/searchable asset files; 14,461 docs/code/dependencies/previews/support files).
@@ -492,3 +492,13 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Prae MG license remains UNVERIFIED; DLR AI upload scope unclear; no original media modified. Project Sources/Agent retrieval NOT DEPLOYED.
 - Private code repo unchanged and remains synchronized at 4b36f0222aa337965f2abbe4a1c2444d17f60d88.
 - Task Hub branch before R47: 255 ahead / 205 behind main, DIVERGED; no history rewrite.
+
+
+## Latest handoff R48 — 2026-12-08
+- Cumulative handoff: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R48.md.
+- Supporting note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-asset-search-validation-and-grab3d-attribution-fix.md.
+- Local V0.2 search: six representative creative-task queries pass; 76/76 directory links and 76/76 preview links exist. Real browser UI remains UNVERIFIED.
+- Local V0.2 3D item index corrects 3DI-017 Grab3D to stylized character, package-specific count 9. File manifest V0.2 clears 8,834 false Grab3D asset-ID links; all 9 Grab3D package files correctly linked.
+- Original V0.1 files preserved. Formal asset index 0; knowledge-source registry 5 unchanged; no original media modified.
+- Private code repository unchanged at 4b36f0222aa337965f2abbe4a1c2444d17f60d88. Project Sources/MCP/Agent retrieval not verified.
+- Task Hub branch before R48 writes: 258 ahead / 212 behind main, DIVERGED; no history rewrite.
