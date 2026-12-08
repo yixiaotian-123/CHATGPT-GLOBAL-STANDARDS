@@ -280,3 +280,13 @@
 - 该结果修正T2-RETRY-05“GPT-6.2未列出”的单次观察；不能再据此推断账号不同或模型永久不可见。
 - 记录：notes/2026-12-08-R08-A01-T2-readonly-model-entitlement-diagnostic.md，Blob 39897d3d7e0485bcc3853bd28d07dfbc35213724，已回读。
 - 最新交接R23：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R23.md，Blob c4fa55746c6454b2f22b4d573ac240ba420dba44，已创建并完整回读。
+
+
+## R08-A01 T2正式生成成功（2026-12-08）
+
+- 在独立新空白聊天中实际使用GPT-6.2 / High 3/3，提交固定T组输入3289字符，生成成功；完整、未截断、无错误。TinyFish run ID：b48f6efa-5234-4247-b616-b40ce3869075。
+- 作品：《最后一场的灯》，正文约2255汉字。原始输出文件：notes/2026-12-08-R08-A01-DEV01-T2-GPT62-High-raw-output.md，Blob e9acb06ddd30f29752dd3e3f7c5bea37d9f05e98；写后完整回读一致。
+- 执行元数据：notes/2026-12-08-R08-A01-T2-generation-metadata.md，Blob c09c7e497ed2b36f5f8e72be8c0f031edf8c616c；写后完整回读一致。
+- 先前把DOM隐藏sr-only辅助文字“Usage limit reached”作为实际生成阻断，是错误推断。本次真实生成成功推翻此前阻塞判断；历史记录保留，不删除、不覆盖。
+- R08-A01样本进度：C1、T1、C2、T2，共4/6；待生成T3、C3。正式盲评未启动。
+- 最新交接R24：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R24.md，Blob 94127c708aef5b6103b8261fc732a69f712cfd92；已创建并完整回读验证。
