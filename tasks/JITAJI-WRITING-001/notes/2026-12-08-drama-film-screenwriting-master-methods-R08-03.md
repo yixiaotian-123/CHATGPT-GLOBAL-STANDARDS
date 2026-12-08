@@ -63,7 +63,7 @@
 | 来源 | 实际读取范围 | 状态 | 限制 |
 |---|---|---|---|
 | Sergei Eisenstein, “The Fourth Dimension in Cinema”（1929），收录于The Eisenstein Reader, ed. Richard Taylor, BFI, 1998, pp.111–123 | 实际读取Oxford/Bodleian提供的该章原文相关段落 | VERIFIED（原始理论章节） | 英文版为翻译/编选本；理论产生于特定苏联先锋电影语境 |
-| Sergei Eisenstein, “Methods of Montage”，收录于Film Form: Essays in Film Theory（Jay Leyda编译/翻译，1949版及后续版） | 实际读取metric、rhythmic、tonal、overtonal四类及其关系的相关页面 | VERIFIED（相关章节） | 不将其当作所有电影剪辑的普遍标准 |
+| Sergei Eisenstein, “Methods of Montage”，收录于Film Form: Essays in Film Theory（Jay Leyda编译/翻译，1949版及后续版） | 实际读取metric、rhythmic、tonal、overtonal四类基本方法，以及文章后段追加的intellectual montage第五类 | VERIFIED（相关章节） | 不将其当作所有电影剪辑的普遍标准 |
 | Walter Murch, In the Blink of an Eye | 实际读取New School托管的第二版PDF中关于剪辑不连续性、最少原则、Rule of Six、场景删减的相关节选；另读取Berkeley课程页转录的1995版Rule of Six相关页 | VERIFIED（指定节选） | 未读取整本书；Berkeley页面注明转录自1995版pp.17–20，第二版PDF与其版本不同，不能混淆 |
 | Kurosawa Digital Archive英文导航指南 | 实际读取第三方指南关于档案规模及《罗生门》手稿、剧本、创作笔记目录的说明 | SOURCE_REPORTED | 官方Ryukoku数字档案入口本轮无法通过浏览工具访问；未实际查看原稿图像或手稿页 |
 
@@ -246,9 +246,9 @@ Heider（1988）将“罗生门效应”引入人类学方法讨论，研究不�
 
 他用“dominant”（主导因素）和overtones/undertones（泛音、潜在刺激）说明：一个镜头的光线、材质、构图、形状、运动、情绪和文化联想可以共同作用；两个镜头相邻时，意义不只是各自内容的相加，还可能产生新的解释关系。
 
-### 5.1 《Methods of Montage》中的四类蒙太奇
+### 5.1 《Methods of Montage》：四类基本方法与后文追加的第五类
 
-本轮实际读取的《Methods of Montage》章节明确列出四类：
+爱森斯坦在该章先以四类方法展开讨论，随后在文章后段又追加第五类Intellectual Montage。不能只读前段就把整篇文章概括成四类：
 
 | 类别 | 原文核心 | 可观察的剪辑决策 |
 |---|---|---|
@@ -256,8 +256,9 @@ Heider（1988）将“罗生门效应”引入人类学方法讨论，研究不�
 | Rhythmic Montage（节奏蒙太奇） | 镜头内容、画面内部运动参与时长组织 | 人物运动、方向、动作强度和剪辑点 |
 | Tonal Montage（调性蒙太奇） | 依据镜头整体情绪特征及其主导调性组织 | 光线、质感、构图、情绪气氛 |
 | Overtonal Montage（泛音蒙太奇） | 综合镜头中各类刺激及其相互关系 | 节奏、情绪、光线、运动和其他刺激共同作用 |
+| Intellectual Montage（理性/思想蒙太奇） | 通过不同镜头中思想性联想与概念的冲突并置，形成观众的思想判断 | 让不同对象、符号或场景形成可推断的观念关系；爱森斯坦以《十月》中“诸神”段落为例 |
 
-爱森斯坦认为这些类别不是互不相关的独立标签，而是在相互冲突、叠加和发展中形成更复杂的蒙太奇结构。
+爱森斯坦把前四类描述为彼此发展、冲突和叠加的基本方法；随后又把思想蒙太奇作为第五类扩展，强调镜头之间的思想性冲突并置。前四类与第五类并非一张可以机械套用的剪辑菜单，而是他在特定理论体系中的层级化论述。
 
 ### 5.2 失败案例同样重要
 
