@@ -60,3 +60,6 @@
 - 因本次同时采用ignore-user-config与代理环境变量，尚未分别隔离哪一项是单独必要条件；已验证的组合路径可复用。
 - Codex模型侧Skill发现与读取：VERIFIED。
 - ChatCut实际工程执行、工程重开、渲染和完整影片验收：仍未验证。
+
+- ChatCut Desktop MCP：codex mcp list显示chatcut_desktop为enabled；这仅证明配置启用，真实工程动作仍待在实际口播任务中验证。
+- 网络执行路径：macOS系统HTTP/HTTPS代理127.0.0.1:21082、SOCKS127.0.0.1:21083；Codex CLI shell未自动继承。通过单次HTTP_PROXY/HTTPS_PROXY/ALL_PROXY环境变量解决，不修改全局网络设置。
