@@ -19,7 +19,7 @@
 - 正文长度：自动化报告估算约2500汉字。
 - 输出：完整，未截断；无错误。
 - 原始作品文件：notes/2026-12-08-R08-A01-DEV01-T3-High-raw-output.md
-- 原始作品Blob：RAW_BLOB_PENDING
+- 原始作品Blob：29602e3065668881ce3bd4cb2e4feb429eaa9fe2
 
 ## 执行范围与限制
 - 只生成T3；未生成C3；未启动盲评。
