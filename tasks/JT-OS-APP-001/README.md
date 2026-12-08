@@ -365,3 +365,14 @@
 - 当前结论：`PR_REVIEW_P1_BLOCKER / NOT_READY_FOR_PR / NOT_MERGED / NOT_DEPLOYED`。修复P1并复审通过前，不建议创建PR或合并Main。
 - 本轮重新执行101/101测试、lint、build、diff-check均通过；Store/last-good哈希不变；工作区干净；未调用Gemini、未部署、未重启服务。
 - 此前用户授权仅覆盖功能分支Commit + Push；PR创建、合并Main、部署、服务重启和真实Gemini调用仍须分别授权。
+
+
+## 2026-12-08｜Product C R6 P1/P2 最终修正与 GPT 独立复审
+
+- 当前状态：`P1_P2_REMEDIATED / GPT_SOURCE_REVIEW_PASS / TESTS_SOURCE_REPORTED_109_OF_109 / PR_NOT_CREATED_PENDING_SEPARATE_AUTHORIZATION`。
+- 软件仓库：`yixiaotian-123/jiangxintalk-os-app`；功能分支：`feat/jt-product-c-r6-duration-alignment-2026-12-08`。
+- 远端 HEAD：`adb6a7c88e904d64e883459bc3366094c6579050`；P1/P2代码提交：`f89158880f081bc35551165565aad2d40ee66a6d`；复审补充代码提交：`7be4a09cb79fe45305d724df2f9d8a367f29db29`。
+- P1采访文本溯源与成片音轨隔离、P2旧规则正则数字边界，以及Timeline schema 1.2、VO旧字段兼容回退、UI部分溯源字段显示、多行Markdown原话转义均已完成；GPT源码独立复审结论PASS。
+- Antigravity执行报告：最终全量测试109/109、定向24/24、lint/build/diff-check通过；测试与Store哈希证据标记`SOURCE_REPORTED`。GPT已独立读取最终代码与报告，未将执行报告冒充本机复跑。
+- Store/last-good哈希前后相同；应用内Gemini API 0次；main未修改；未创建PR、未合并、未部署、未重启。
+- 详细增量记录：`tasks/JT-OS-APP-001/notes/2026-12-08_ProductC_R6_P1-P2修正与GPT独立复审完成.md`。
