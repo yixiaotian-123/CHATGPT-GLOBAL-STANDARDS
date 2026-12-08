@@ -151,7 +151,7 @@
 - 状态：DIVERGED
 - Task ahead：80
 - Task behind：89
-- README Blob：0fdb4cd9a452f571d5defaa6afce0fa15af22323
+- README Blob：0fdb4cd9a452f571d5defaa76ace0fa15af22323
 
 不执行merge、rebase、force-push。不得修改main治理文件、其他Task、上游Task、Project Sources、BENCH-01原始基线、HOLDOUT-01或既有研究报告。不得清理未验证的本地工作区或未提交成果。
 
