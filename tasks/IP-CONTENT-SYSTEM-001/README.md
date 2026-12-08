@@ -9,7 +9,7 @@
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-08
 
-## Latest overall handoff — 2026-12-08 / R62
+## Previous overall handoff — 2026-12-08 / R62
 
 - Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-08_R62.md
 - Current selected content: 《宋代五大名窑，到底美在哪里？》, V0.4 full script and audiovisual plan saved in PRIVATE branch feat/first-real-ip-tea-account-2026-12-03.
