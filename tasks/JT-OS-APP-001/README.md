@@ -4,11 +4,11 @@
 - **所属 ChatGPT Project：** 全领域专家
 - **任务名称：** 匠心Talk栏目制片操作系统维护与专业知识接入
 - **原始对话标题：** NOT PROVIDED
-- **状态：** ACTIVE / GPT_ANTIGRAVITY_HANDSHAKE_VERIFIED / FIX01_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R1_CONDITIONAL_FAIL_DO_NOT_MERGE / FIX01_R2_MERGED_MAIN_2026-12-07 / R2_CORE_FILTER_COLLECTOR_VERIFIED / WATCHER_ENV_EXAMPLE_EDGE_FOLLOWUP_REQUIRED / REMOTE_RESTORED / ANTIGRAVITY_EXECUTION_RESUMED_SOURCE_REPORTED_AUTH_STATE_UNVERIFIED / SOURCE_UPLOAD_E2E_VERIFIED / AUTO_SNAPSHOT_SYNC_E2E_VERIFIED / SOURCE_AUTO_WATCHER_IMPLEMENTED_E2E_VERIFIED_WATCHER_ENV_EXAMPLE_EDGE_PENDING / PRODUCTION_AUTO_SYNC_DISABLED / SOURCE_AUTO_SYNC_DISABLED / APP_GITHUB_SYNC_READ_API_UNVERIFIED / KNOWLEDGE_VERSIONED_LOADING_PENDING / KNOWLEDGE_DATA_SCOPE_APPROVAL_PENDING / P1_SCHEMA_COMPATIBILITY_VERIFIED / P1_ISOLATED_SERVICE_API_UI_E2E_PASS / P1_TECHNICAL_GATES_PASS / SDK_REQUEST_SHA256_VERIFIED / ISOLATED_API_E2E_PASS / BROWSER_PRODUCT_C_E2E_PASS / 93_OF_93 / PR2_MERGED_AND_VERIFIED / REAL_GEMINI_AND_GUEST_QUALITY_PENDING / P2_LOCAL_MAIN_RUNTIME_SWITCH_VERIFIED / P2_LIVE_LOCAL_ONLY / PRODUCT_C_KB_7_OF_7_PRESENT / STORE_UNCHANGED / REAL_GUEST_GENERATION_NOT_IN_SCOPE_SYSTEM_UPGRADE_PRIORITY / NO_GEMINI_CALL / NOT_PUBLIC_DEPLOYED / PRODUCT_C_R6_GPT_REVIEW_PASS / ALL_3_REVIEW_FIXES_VERIFIED / 101_OF_101_TESTS_PASS / COMMITTED / PUSHED / REMOTE_HEAD_VERIFIED / WORKTREE_CLEAN / NOT_MERGED / NOT_DEPLOYED / NO_GEMINI_CALL / STORE_UNCHANGED / PR_REVIEW_P1_BLOCKER / NOT_READY_FOR_PR
+- **状态：** ACTIVE / PRODUCT_C_R6_PR3_MERGED_MAIN_VERIFIED / MAIN_HEAD=ba5b78228caa65f5e36fe749dbe0a6b7f0250310 / NOT_DEPLOYED / NOT_RESTARTED / NO_GEMINI_CALL / REAL_GUEST_GENERATION_PENDING / STORE_UNCHANGED_SOURCE_REPORTED / GITHUB_CI_NOT_OBSERVED
 - **专属软件源码仓库：** [yixiaotian-123/jiangxintalk-os-app](https://github.com/yixiaotian-123/jiangxintalk-os-app)（PRIVATE）
 - **专业知识原件仓库：** [yixiaotian-123/jiangxintalk-grok-knowledge](https://github.com/yixiaotian-123/jiangxintalk-grok-knowledge)（PRIVATE；原件库，与本软件源码仓库分离）
 - **任务协作入口：** 软件仓库 `coordination/`
-- **最后核验：** 2026-12-08
+- **最后核验：** 2026-12-08 15:40:47 Asia/Shanghai（PR #3 合并后 GitHub Main 回读）
 - **F01-G 最新记录：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；R2共享过滤器与真实Collector测试已由GPT独立复审通过，并于2026-12-07通过PR #1合并main（Merge Commit `57659a8de49fea06a2de9da207cf6acdf0993224`）；Watcher根目录`.env.example`事件误拦截列为后续功能分支修复项。
 - **最新安全复审：** `tasks/JT-OS-APP-001/notes/2026-12-07_F01-G_GPT独立复审_Collector通过与Watcher边界发现.md`；F01-G已修复并通过Collector独立复审；R2已通过PR #1合并main；源码自动上传Watcher仍有`.env.example`文件事件判断边界待修复，实际Watcher测试延期。
 
@@ -376,3 +376,12 @@
 - Antigravity执行报告：最终全量测试109/109、定向24/24、lint/build/diff-check通过；测试与Store哈希证据标记`SOURCE_REPORTED`。GPT已独立读取最终代码与报告，未将执行报告冒充本机复跑。
 - Store/last-good哈希前后相同；应用内Gemini API 0次；main未修改；未创建PR、未合并、未部署、未重启。
 - 详细增量记录：`tasks/JT-OS-APP-001/notes/2026-12-08_ProductC_R6_P1-P2修正与GPT独立复审完成.md`。
+
+## 2026-12-08 Product C R6 PR #3 正式合并与 Main 回读核验
+
+- 最新增量记录：`notes/2026-12-08_ProductC_R6_PR3正式合并与Main回读核验.md`。
+- PR #3： [Product C R6: align duration and VO provenance](https://github.com/yixiaotian-123/jiangxintalk-os-app/pull/3)，已于 2026-12-08 15:40:47（Asia/Shanghai）以 Merge Commit 方式正式合并。
+- 功能分支最终 HEAD：`adb6a7c88e904d64e883459bc3366094c6579050`；Merge Commit：`ba5b78228caa65f5e36fe749dbe0a6b7f0250310`。
+- 合并后回读确认 PR `closed / merged=true`；比较 Merge Commit 与 `main` 为 `identical`，当前 Main 精确指向 `ba5b78228caa65f5e36fe749dbe0a6b7f0250310`。
+- PR 包含 8 commits、29 changed files；分支执行报告记录最终 109/109 全量测试、24/24补充定向测试、lint/build/diff-check通过（SOURCE_REPORTED）。GitHub Actions push / pull_request runs 与 commit status 本轮均未返回记录，不宣称 CI 通过。
+- 本轮完成代码合并与 GitHub 回读；未部署、未重启服务、未调用 Gemini、未启用自动同步。真实嘉宾生成与质量验收仍待后续独立授权。
