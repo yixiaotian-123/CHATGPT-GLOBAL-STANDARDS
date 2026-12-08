@@ -9,9 +9,20 @@
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
 - **Last verified:** 2026-12-08
 
+## Latest overall handoff — 2026-12-08 / R63
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-08_R63.md
+- R63 records a narrow factual wording correction to V0.4: the Palace Museum’s specific 官窑青釉圆洗 catalog entry is dated “宋” without a Northern/Southern Song subdivision. The script now identifies it as a Song-dynasty Guan ware washer and no longer assigns that specific object to the Southern Song.
+- Latest PRIVATE branch HEAD: b7393c7c7e226f5bad232a5dae05740e9bd6587e.
+- Latest script Blob: ba4bd39e9772cc87d6fcbea78e0c54af8e59c8a4.
+- Latest stage audit Blob: 8c44cf24c1c5c5c4b394d6ab2c9e7d1725fbaa4c.
+- V0.4 creative structure remains unchanged: Ru restraint, Guan rich glaze, Ge texture, Jun transformation, Ding linework.
+- User review remains pending; no visual generation, filming, editing or publication has occurred.
+- R62 remains preserved as the previous handoff; R61/R60/R58 remain historical records.
+
 ## Previous overall handoff — 2026-12-08 / R62
 
-- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-08_R62.md
+- Previous handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-08_R62.md
 - Current selected content: 《宋代五大名窑，到底美在哪里？》, V0.4 full script and audiovisual plan saved in PRIVATE branch feat/first-real-ip-tea-account-2026-12-03.
 - Script path: 实战验证/首个真实IP_茶主题账号/内容生产/2026-12-08_宋代五大名窑到底美在哪里_完整脚本与视听方案_V0.4.md; Blob 4712abd14ca77d0731c856ae5dc41df05c229951.
 - Stage audit: 实战验证/首个真实IP_茶主题账号/阶段记录/2026-12-08_五大名窑V0.4脚本事实核查与质量审核.md; Blob c5674ba28490037ad53287b52b007346fc287ed8.
