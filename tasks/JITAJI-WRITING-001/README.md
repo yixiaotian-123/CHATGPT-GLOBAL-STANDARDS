@@ -161,3 +161,5 @@
 - ChatGPT网页独立新聊天方式已验证可实际生成，但不是API级调用；temperature、seed、精确token等不可见参数UNVERIFIED，跨会话记忆隔离程度也未得到完全验证。
 - 已检查备用路径：n8n工具本轮返回内部错误；GPT-Codex Workbench MCP工具未出现在当前可用工具目录；此前Codex gpt-6.2 CLI探测未得到有效响应；不将gpt-6或其他模型替代GPT-6.2。
 - 当前GPT-6.2额度恢复时间未从界面确认。下一步待额度恢复后，继续T2（另行记录重试）、T3、C3各自独立新聊天；不修改预注册，不解封HOLDOUT-01。
+
+- 最新接管快照R12已写入并回读：[HANDOFF R12](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R12.md)，Blob c5c133eb495475a2647ca0f86c2eff2317c281e3；创建Commit 9f8aef047e4c1b4bf1b4f6783161609b6dd60efd。快照创建前最后核验main HEAD=c211fe1fc2358903b18d73d883089154f3c970d7，Task HEAD=548163f0c990579f607b5c5808d08f228eebc984，DIVERGED ahead 72 / behind 83；README指针更新后需重新核验最终状态。
