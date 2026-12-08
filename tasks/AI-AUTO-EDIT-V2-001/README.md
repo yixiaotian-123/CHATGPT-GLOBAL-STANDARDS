@@ -9,17 +9,19 @@
 
 ## 当前状态（2026-12-08）
 
-**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。当前 Skill V0.3.1 未验收；C0004 V5 已导出，媒体技术检查通过，但公式文案需修正、艺术审片与音频授权待完成。**
+**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 本地活动主 Skill 与口播模块已升级至 V1.0，并经 ChatGPT 独立回读；文档仍有三处小问题待修复，Codex CLI Runtime 自动发现、ChatCut 真实剪辑和长视频断点续做仍未验证。C0004 V5/V6/V7 为 Skill 升级前已存在的输出，不作为本轮 Skill 运行能力证据。**
 
-- 主 Skill、口播专项 Skill、Reference 13 与知识库 README 已有本地更新。
-- 口播专项知识库 README 当前标记 V0.3.1。
-- 两个 Skill 的 `agents/openai.yaml` 均配置 `allow_implicit_invocation: true`；Codex 本轮实际自然语言自动选择/调用仍未独立测试。
+- 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
+- 口播知识库 README 顶部版本标记为 V1.0，但仍残留少量 Codex 固定调用措辞与一条不准确的模板版本记录，待最小修正。
+- 两个 Skill 的 `agents/openai.yaml` 均配置 `allow_implicit_invocation: true`；Codex CLI Runtime 实际自然语言自动选择/调用仍未独立测试。
+- ChatGPT 独立复核发现 Reference 13 末尾仍隐含要求更新 EDP，Reference 03 的抖音 iOS 截图示例缺少可追溯截图路径；详见最新复核 Note。
 - C0004 V5 MP4 已存在并通过本轮 ffprobe、完整解码和 EBU R128 检查。
 - Antigravity 报告称 ChatCut 独立工程已保存、重开并回读；本聊天未能直接读取 ChatCut 私有工程包，故该项保留 SOURCE_REPORTED。
 - 公式包装存在一处事实用语需修正：“百万盈利公式”应改为“百万销售额/营收计算”；单价乘购买人数是销售额，不等于利润。
 
 ## 最新记录
 
+- 最新独立复核：`notes/2026-12-08-autonomous-director-skill-independent-review.md`
 - 最新增量记录：`notes/2026-12-08-antigravity-skill-upgrade-review.md`
 - 前一轮架构问题审查：`notes/2026-12-08-skill-architecture-critical-review-after-user-feedback.md`
 - C0004 V5独立复核：`notes/2026-12-08-c0004-v5-antigravity-execution-and-independent-review.md`
@@ -44,11 +46,11 @@
 - 需要明确的是专业能力、工具权限、安全边界和验收标准，而不是僵化的模型接力职责。
 - 最新方向记录：`notes/2026-12-08-autonomous-director-skill-direction-confirmed.md`。
 - 最新执行准备：`notes/2026-12-08-autonomous-director-skill-upgrade-task-prepared.md`。
-- 本地 Antigravity 任务单：`项目文档/Antigravity_自主导演型Skill升级任务单_20261208_V1.0.md`（76行，已写入并完整回读；尚未执行）。
+- 本地 Antigravity 任务单：`项目文档/Antigravity_自主导演型Skill升级任务单_20261208_V1.0.md`（76行，已写入并完整回读；Antigravity 已执行；ChatGPT 已独立回读活动文件并记录三处残余问题）。
 
 ## 下一步
 
-1. 依据新方向重新审查现有 Skill/Reference/ChatCut能力，设计最小自主导演结构；保留有效内容，不先重建全库。
-2. 修正 C0004 V5 公式图形的事实用语；艺术审片可由用户或 GPT 作为可选独立评估，不能成为系统每次制作的强制依赖。
-3. 如需公开发布，先核验或替换 BGM/SFX 授权。
-4. 用真实 Agent 任务验证自主导演、ChatCut编辑、工程重开、长视频分层执行与完整交付。
+1. 最小修复独立复核发现的三处文档问题：Reference 13 的 EDP 条件、知识库 README 的 Agent 中立口径/版本记录、Reference 03 截图证据声明。
+2. 在 Codex CLI Runtime 中用自然语言执行一次只读自动发现/路由测试，记录实际加载证据；配置存在不能替代运行验证。
+3. Runtime 通过后，再用真实任务验证 ChatCut 编辑、工程保存重开、长视频分块恢复与完整交付。
+4. C0004 V5 的公式事实用语与 BGM/SFX 授权仍按既有记录单独处理，不与 Skill Runtime 验证混为一项。
