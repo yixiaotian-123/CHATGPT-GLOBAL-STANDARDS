@@ -3,7 +3,8 @@
 - 所属ChatGPT Project：AI自动剪辑项目
 - Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
 - 当前工作分支：feat/talking-head-editing-knowledge-base-2026-12-08
-- 基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d
+- 创建基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d
+- 当前main（独立前进）：300834157fb46de3bd1c653a9958032c1dc7b64a
 - 当前阶段：口播剪辑知识库V0.1.0与Skill接入包首轮建设
 - 状态：KNOWLEDGE_BASE_V0.1.0_SYNCED / TALKING_HEAD_SKILL_SYNCED / LEGACY_SKILL_CORE_5_OF_8_MIRRORED / LOCAL_INSTALL_PENDING / RUNTIME_NOT_VALIDATED
 
@@ -22,13 +23,17 @@
 - 原主Skill已增加口播专项路由。
 - 五份旧Skill文件与对应Project Source逐字比较一致。
 - 新增知识文件已从GitHub读回，文件路径和内容均可访问。
-- 当前分支HEAD将在最后状态记录中核验。
-- main未修改、未合并。
+- 本分支写入与回读均成功；main没有被本任务写入或修改。
 
 ## 旧Skill剩余同步项
 项目手册列出的旧Skill完整包共8个文件：主Skill、README、四份核心Reference、成熟Skill与工具来源、研究来源与采用记录。
 当前已镜像5/8；还缺README.md、references/成熟Skill与工具来源.md、references/研究来源与采用记录_2026-11-24.md。
 这3个文件未包含在当前Project Sources；Remote当前不允许读取本机项目工作区。未伪造或用摘要替代原文件。完整旧Skill同步状态为BLOCKED/PARTIAL，待获得项目目录读取权限后补齐。
+
+## 分支关系
+- 本分支创建时基于main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d。
+- 工作期间main独立前进到300834157fb46de3bd1c653a9958032c1dc7b64a，提交主题为JT-OS-APP-001 Product C R6 work order。
+- 本任务没有写入main；未将其他任务提交合并到本分支，也未执行rebase。
 
 ## 重要决策
 - 不重建ChatCut已有A-roll、字幕、Motion Graphics和声音工作流；优先适配其现有Skill与工具。
