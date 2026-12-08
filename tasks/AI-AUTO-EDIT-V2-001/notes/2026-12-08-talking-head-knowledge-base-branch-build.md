@@ -14,14 +14,14 @@ Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
 
 VERIFIED：
 - GitHub权威仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS，default branch main。
-- main HEAD创建时为01e3e6c2300c1fae5363e396ec7927581d446a5d。
+- 分支创建基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d。
 - main及历史保留分支均未找到ai-video-editor主Skill正式文件；Task目录此前只有notes，没有README和正式知识库。
 - 电脑全局Skill目录存在ChatCut talking-head-guide、create-motion-graphics、caption-template-impl、transcription、visual-analysis等Skill。
 - 已实际读取相关Skill及核心Reference并计算SHA-256，详见SOURCE_INDEX.md。
 - 五条样片的初轮关键帧、联系表和转写分析已记录在此前样片拉片记录。
 - 本分支新口播Skill、11份Reference、来源索引、知识库索引、Task README和建设记录已写入并读回。
 - 旧主Skill和四份核心Reference与Project Source逐字比较一致。
-- main HEAD仍保持01e3e6c2300c1fae5363e396ec7927581d446a5d；未合并、未修改。
+- 本分支写入及回读成功；本任务没有写入main。
 
 SOURCE_REPORTED：
 - 当前Project Sources提供Professional Edition 1.0主Skill及四份核心Reference完整副本。
@@ -39,7 +39,8 @@ BLOCKED / UNVERIFIED：
 - 分支：feat/talking-head-editing-knowledge-base-2026-12-08
 - 创建基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d
 - 口播知识库、Skill路由、旧Skill核心镜像和Task记录均已写入分支。
-- 本次使用逐文件受控写入；没有修改main，没有合并。
+- 工作期间main独立前进到300834157fb46de3bd1c653a9958032c1dc7b64a（JT-OS-APP-001 Product C R6 work order）；此提交不是本任务创建或合并。
+- 本任务没有修改main，也没有把其他任务提交rebase/merge进本分支。
 - 原主Skill及四份核心Reference写后回读并逐字比较一致。
 - 不上传原始视频、SRT、联系表或商业媒体。
 
