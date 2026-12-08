@@ -5,7 +5,7 @@
 - 当前工作分支：feat/talking-head-editing-knowledge-base-2026-12-08
 - 基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d
 - 当前阶段：口播剪辑知识库V0.1.0与Skill接入包首轮建设
-- 状态：KNOWLEDGE_BASE_V0.1.0_SYNCED / LEGACY_SKILL_CORE_MIRRORED / LOCAL_INSTALL_PENDING / RUNTIME_NOT_VALIDATED
+- 状态：KNOWLEDGE_BASE_V0.1.0_SYNCED / TALKING_HEAD_SKILL_SYNCED / LEGACY_SKILL_CORE_5_OF_8_MIRRORED / LOCAL_INSTALL_PENDING / RUNTIME_NOT_VALIDATED
 
 ## 任务目标
 复用成熟专业剪辑方法和现有工具，整合Codex可调用的专业剪辑Skill；最终以真实完整影片完成端到端制作、可编辑工程交付、GPT审片和集中修订。真实成片与工程是最终衡量标准，文档数量不是。
@@ -17,12 +17,18 @@
 - Task增量记录：tasks/AI-AUTO-EDIT-V2-001/notes/
 
 ## 已完成（GitHub分支）
-- Professional Edition 1.0主Skill及四份核心Reference已从当前Project Sources写入GitHub。
-- 原有主Skill已增加口播专项路由，独立口播Skill和11份执行参考已写入。
-- 口播知识库索引、Task README和建设记录已写入。
-- 全部新增文件已从GitHub读回；旧主Skill及四份Reference与Project Source逐字比较一致。
-- 分支HEAD：e5b9e040fa3766823c60f2c3d6acae5df60ed80e。
-- main仍保持：01e3e6c2300c1fae5363e396ec7927581d446a5d；未合并、未修改。
+- 新口播专项Skill、11份执行Reference、来源索引、知识库索引和Task记录已写入并读回。
+- 原Professional Edition 1.0主Skill及四份核心Reference已从Project Sources写入GitHub。
+- 原主Skill已增加口播专项路由。
+- 五份旧Skill文件与对应Project Source逐字比较一致。
+- 新增知识文件已从GitHub读回，文件路径和内容均可访问。
+- 当前分支HEAD将在最后状态记录中核验。
+- main未修改、未合并。
+
+## 旧Skill剩余同步项
+项目手册列出的旧Skill完整包共8个文件：主Skill、README、四份核心Reference、成熟Skill与工具来源、研究来源与采用记录。
+当前已镜像5/8；还缺README.md、references/成熟Skill与工具来源.md、references/研究来源与采用记录_2026-11-24.md。
+这3个文件未包含在当前Project Sources；Remote当前不允许读取本机项目工作区。未伪造或用摘要替代原文件。完整旧Skill同步状态为BLOCKED/PARTIAL，待获得项目目录读取权限后补齐。
 
 ## 重要决策
 - 不重建ChatCut已有A-roll、字幕、Motion Graphics和声音工作流；优先适配其现有Skill与工具。
@@ -36,10 +42,11 @@
 - 本机项目工作区仍需现场核验；Remote当前未授权直接访问该工作区。
 - 本分支位于公共Task Hub仓库；只写通用专业知识、Skill镜像和非敏感任务说明，不写商业原始素材。
 - GitHub分支写入不等于本地Mac工程同步，不等于ChatGPT Project Sources部署。
-- 本地回写前先读取当前文件并diff，保护未提交成果；不得覆盖本地更新。
+- 本地回写前先读取当前文件并diff，保护本地更新和未提交成果，不得直接覆盖。
 
 ## 下一步
-1. Codex读取本分支文件，与本机项目工作区的ai-video-editor文件逐项diff。
-2. 确认无冲突后，将口播专项Skill受控落盘到本地项目，并验证Codex实际发现和调用。
-3. 用一条真实口播任务验证A-roll、字幕、Motion Graphics、B-roll、声音、工程保存重开和母版输出。
-4. GPT查看真实成片并形成集中修改单。
+1. 用户授权Remote读取本机AI自动剪辑项目目录后，补齐旧Skill剩余3个文件并检查本机当前版本差异。
+2. Codex将分支内容与本机工作区逐项diff，确认无冲突后受控落盘。
+3. 验证Codex实际发现和调用新口播Skill。
+4. 用真实口播任务验证A-roll、字幕、Motion Graphics、B-roll、声音、工程保存重开和母版输出。
+5. GPT查看真实成片并形成集中修改单。
