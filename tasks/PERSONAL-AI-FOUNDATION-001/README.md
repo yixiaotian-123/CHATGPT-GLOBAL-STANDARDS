@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_9_OF_9_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / NEW_CHAT_HANDOFF_R42_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / NEW_CHAT_HANDOFF_R43_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -439,10 +439,20 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Architecture remains PROPOSED; broader retrieval evaluation, Context adapter, Skill Registry, MCP, Agent integration and real-task validation remain outstanding.
 
 
-## Latest handoff R42 — 2026-12-08
+## Previous handoff R42 — 2026-12-08
 
 - Cumulative R42 handoff and fresh-chat takeover package: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R42.md` (Blob `5259e5c2b11164e5df685e8127fd1de66c00fc42`; commit `f40c8d768275e73faa8f917f8b663313041fb1d1`).
 - New-chat preparation and live repository audit note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-new-chat-handoff-preparation-and-live-repo-audit.md` (Blob `05ef0426984502a7d29347367dd53e2d88a72d85`).
 - Private implementation repository: `yixiaotian-123/personal-ai-foundation`, branch `feat/system-foundation-v0.1`, latest HEAD `203205973e6acf35c976410ba4a5099b14157c42`; Phase 1 status document corrected and remote readback verified.
 - Task branch remains DIVERGED from main (last comparison 241 ahead / 190 behind); do not merge/rebase/force-push.
 - New chat must read R42, all post-R41 notes, current main governance, authoritative PROJECT_REGISTRY, all implementation repo files and local workspace state where tools permit. GitHub does not contain the verbatim native chat transcript.
+
+
+## Latest handoff R43 — 2026-12-08
+- Cumulative R43 snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R43.md.
+- Supporting stage note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-asset-scope-audit-and-personal-context-adapter.md.
+- Private implementation HEAD: d2e97e703f22a918d3d62600abbe1f8ee8175ccb; branch ahead 5 / behind 0; 21/21 tests pass.
+- Asset scope audit: 28/28 policy rows; 21 metadata-only, 7 denied; content access denied for all; formal asset index remains 0.
+- Personal Context V0.2-R3 adapter: local-only, exact version/hash validation, 221 atomic records, minimum-necessary snippets; not MCP/Agent-integrated.
+- Task Hub branch remains DIVERGED; preserve history and do not merge/rebase.
+- Current Project identity differs between loaded Project Instructions and stale main registry; see R43 for evidence and limits.
