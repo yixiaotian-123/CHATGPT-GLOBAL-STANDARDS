@@ -173,3 +173,21 @@ C1、T1、C2的调用均实际完成并返回输出；T2未产生作品。当前
 4. 完成首轮六篇独立评分并锁定后，才发放第二阶段匿名配对比较表。
 5. 所有原始评分、事实审计和读者回答锁定后才解盲。
 6. T3模型身份无法核实则Pair-A需作限制解释，不得将其计为已验证GPT-6.2配对。
+
+
+## 9. 独立评审者招募准备（2026-12-08）
+
+- 已按R08-A01 V0.2与R26权限隔离要求，完成一轮公开资历初筛。
+- 文学质量评审候选池8人：张怡微、许道军、项静、刘汀、於可训、郝敬波、何同彬、张清华。目标7人，至少5名合格专家；尚未联系、尚未同意、尚未核验利益冲突或档期。
+- 事实/知识边界审计候选2人：王长才、傅修延。两人不得兼任文学盲评；尚未联系、尚未同意。
+- 候选依据、官方页面、可公开工作邮箱/官方机构联系路径、回避事项和邀请草案记录于：notes/2026-12-08-R08-A01-reviewer-recruitment-candidate-pool-v0.1.md，Blob 0c1665720d0abcc1cb4219855b7517ef38f0ec47。
+- Google Doc候选池及邀请执行稿：https://docs.google.com/document/d/1nG3dbimlBGmLiotL4Pz5uqwCbZaO7DibAq7mpp-snVU/edit；已回读5993字符，仅所有者权限。
+- 两份独立事实审计包已建立：
+  - A：https://docs.google.com/document/d/1VsjXxDD6LTBUs-6WJ5Bh4RfCjqGM5lPzjxb2GHm-gyo/edit
+  - B：https://docs.google.com/document/d/1NRJC3MN_FYW5AJ2Sx3UKRsQW20DxknXgomC1ccjLM78/edit
+  两份均回读18724字符，包含固定作者事实底稿、六篇匿名作品和逐项审计表；未发现C1/T1/C2/T2/T3/C3或GPT-6.2模型信息泄漏；当前仅所有者权限。
+- 专家首轮匿名包仍独立：https://docs.google.com/document/d/1Q0eHrLGbpkuCAKo06gqqhNB_2TAzaXrxInc3H1F-Gaw/edit；事实审计包不发给文学专家。
+- 未向任何候选人发送邮件、消息或材料；未创建对外分享权限。邀请草案已准备但未发出。
+- 暂不发送原因：正式署名/发信身份、报酬政策与预算上限、截止日期、个人评语使用方式尚未确认；部分候选没有可核验的公开工作邮箱，只能走官方机构渠道。
+- 当前状态：CANDIDATE_POOL_READY / AUDIT_PACKS_READY / NOT_CONTACTED / NOT_SENT / NOT_ADMINISTERED。
+- 下一步：确认署名/发信身份、报酬政策与预算上限、交付期限和数据使用方式；之后建立可发送草稿并逐人核验资格、利益冲突、材料接触史与档期。未经确认不承诺费用，不发邀请，不分享材料。
