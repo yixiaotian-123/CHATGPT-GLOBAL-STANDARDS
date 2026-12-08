@@ -59,3 +59,15 @@ Task ID：AI-AUTO-EDIT-V2-001（PROVISIONAL）
 1. 网络恢复后重新做只读Codex Skill调用。
 2. 单独部署Project Sources并核验。
 3. 再以真实口播素材进行完整链路验收；不把Skill文件存在宣称成剪辑能力通过。
+
+
+## 后续Codex调用验证（2026-12-08，VERIFIED）
+此前Codex CLI出现SessionStart hook失败、API重连。没有继续反复重试同一方式，而是检查本机网络：
+- macOS系统HTTP/HTTPS代理为127.0.0.1:21082，SOCKS为127.0.0.1:21083。
+- 当前shell未设置HTTP_PROXY/HTTPS_PROXY/ALL_PROXY；直连api.openai.com超时。
+- 通过127.0.0.1:21082代理访问https://api.openai.com/v1/models返回HTTP 401（未提供API认证时的预期响应，证明TLS/API端点可达）；通过代理访问chatgpt.com返回HTTP 200。
+- 成功执行时，临时为单次Codex进程传入HTTP_PROXY、HTTPS_PROXY、ALL_PROXY，并使用--ignore-user-config、--ephemeral、--sandbox read-only；未修改全局代理或Codex配置。
+- Codex CLI 0.167.0成功显式调用$ai-talking-head-editor，实际读取SKILL.md、references/02、04、10，并输出有来源路径/标题的具体回答。
+- 进程exit code 0；read-only sandbox，没有修改、创建或删除项目文件。
+- 这次验证证明Skill实际可被Codex发现、加载和运用。代理环境与ignore-user-config同时使用，尚未分别隔离单项必要性。
+- 下一步不再继续测试Skill文件；转入ChatCut真实口播项目的实际编辑、工程保存和导出验收。
