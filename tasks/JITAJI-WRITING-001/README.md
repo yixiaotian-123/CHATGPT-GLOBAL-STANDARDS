@@ -300,3 +300,14 @@
 - 元数据：notes/2026-12-08-R08-A01-T3-generation-metadata.md，Blob b75d32822a8caedb37820ee81c47af8849e31b59；已回读。
 - 当前已生成C1、T1、C2、T2、T3，共5/6；待C3。专家盲评尚未启动。
 - 最新交接R25：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R25.md，Blob bbcf81d7594d6c2b32c1f3a1087fa7ac1d6889a4；已创建并完整回读。
+
+
+## R08-A01 C3完成与盲评材料装配（2026-12-08）
+
+- C3《最后一场》已使用GPT-6.2 / High 3/3在独立新会话生成；生成前后可见模型选择器均确认GPT-6.2选中。原始作品Blob e65c5299261410875d040d929a7b0f222f5542f1；元数据Blob ac882c25f8bd0599634e5639b17a503124d5c3e7。
+- 六份原始作品齐备；正文汉字数（不含标题）：C1 640、T1 1505、C2 870、T2 2937、T3 2613、C3 2442。C1/T1/C2低于预注册下限，T2高于上限；T3模型身份UNVERIFIED。全部原样保留。
+- 匿名专家首轮包已装配并回读：https://docs.google.com/document/d/1Q0eHrLGbpkuCAKo06gqqhNB_2TAzaXrxInc3H1F-Gaw/edit
+- 管理员保密盲码/配对映射已装配并回读：https://docs.google.com/document/d/10tIQaFDJmnxqa4iswMbj38I3H9R0ic4RtgRfDCl9jYs/edit
+- 第二阶段匿名配对比较表已装配并回读：https://docs.google.com/document/d/1hooQfxxsATcH5A_Kcs2VHD49kpE4xJk04lDHl9hlE_s/edit
+- 三份Google Docs当前均仅所有者权限，未分享、未发放。专家、事实审计者及读者均尚未招募；盲评和读者测试尚未实施。
+- 最新交接R26：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R26.md，Blob 95d164fb9584d971487a2cbf658a963225f8add3，已创建。
