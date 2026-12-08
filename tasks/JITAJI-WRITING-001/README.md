@@ -217,3 +217,5 @@
 - 最新接管快照R16：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R16.md，Blob f226d980a307dc48332339fea1193ffa0236266e；已创建并完整回读验证。R16补充V0.2共同任务说明与预注册第3节逐字一致性验证（458字符，exact=true）。
 
 - PROJECT_REGISTRY.md权威索引已再次刷新至R16与最终盲评V0.2：main提交ca014323c00073e8684002725e11ec100679fc74，Blob 19a6cb4a958c3465a0478c59a36475557fb00bf6；仅更新JITAJI-WRITING-001单行，写后完整回读。未修改其他Task或shadow registry。
+
+- 最终权威索引状态：main/PROJECT_REGISTRY.md已指向R16、盲评V0.2最终Blob及本Task README；main索引提交ca014323c00073e8684002725e11ec100679fc74，Blob 19a6cb4a958c3465a0478c59a36475557fb00bf6。该提交已回读验证。
