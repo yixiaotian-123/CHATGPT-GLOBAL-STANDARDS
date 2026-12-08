@@ -562,9 +562,16 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Full suite 82/82 PASS; 21 Python modules; no internal import cycle. Five security/integrity defects reproduced; Skill eligibility is not safe as execution authorization.
 - Next: R55 minimal correction for manifest hash verification, registration evidence URI, REFERENCE_ONLY denial, authoritative cross-Task grant verification, and task/local query/fragment rejection. No MCP/Agent execution until fixed.
 
-## Latest handoff R55 — 2026-12-08
+## Previous handoff R55 — 2026-12-08
 - Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R55.md.
 - Supporting record: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r55-skill-registry-security-corrections.md.
 - R55 five security corrections implemented locally; full suite 86/86, focused Skill Manifest/policy + SQLite tests 39/39, compileall and diff-check pass.
 - Private code repo remains on feat/system-foundation-v0.1 at 4b36f0222aa337965f2abbe4a1c2444d17f60d88; 6 tracked modified files and 11 untracked files; all R50–R55 work preserved and NOT SYNCED.
 - No production DB, real Skill, installation, invocation, MCP or Agent execution. Cross-Task execution remains DENY until authoritative grant verification is implemented.
+
+## Latest handoff R56 — 2026-12-08
+- Cumulative snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R56.md.
+- Supporting record: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r56-authoritative-cross-task-grant-verifier.md.
+- R56 local grant verifier and cross-Task policy integration: 118/118 full suite, 79/79 focused suite, compileall and diff-check PASS. Synthetic fixtures only; no real Task authority catalog/grant configured.
+- Private implementation remains on feat/system-foundation-v0.1 at 4b36f0222aa337965f2abbe4a1c2444d17f60d88; 6 tracked modified files and 16 untracked files; R50–R56 preserved and NOT SYNCED.
+- EXPLICITLY_SHARED installation remains blocked until an authorization-aware installer exists; no Skill/MCP/Agent execution.
