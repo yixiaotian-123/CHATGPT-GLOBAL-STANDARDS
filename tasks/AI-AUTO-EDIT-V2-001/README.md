@@ -20,7 +20,8 @@
 
 ## 最新记录
 
-- 最新增量记录：`notes/2026-12-08-skill-architecture-critical-review-after-user-feedback.md`
+- 最新增量记录：`notes/2026-12-08-antigravity-skill-upgrade-review.md`
+- 前一轮架构问题审查：`notes/2026-12-08-skill-architecture-critical-review-after-user-feedback.md`
 - C0004 V5独立复核：`notes/2026-12-08-c0004-v5-antigravity-execution-and-independent-review.md`
 - 前序导演方案：`notes/2026-12-08-c0004-wild-horse-first-video-director-package.md`
 - 历史快照：R01（保留，不覆盖）；本 Task 尚未建立新的完整快照。
