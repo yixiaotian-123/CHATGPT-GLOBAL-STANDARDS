@@ -19,6 +19,9 @@ VERIFIED：
 - 电脑全局Skill目录存在ChatCut talking-head-guide、create-motion-graphics、caption-template-impl、transcription、visual-analysis等Skill。
 - 已实际读取相关Skill及核心Reference并计算SHA-256，详见SOURCE_INDEX.md。
 - 五条样片的初轮关键帧、联系表和转写分析已记录在2026-12-08-five-talking-head-reference-pull.md。
+- 本分支新增文件全部写入并读回；旧主Skill和四份核心Reference与Project Source逐字一致。
+- 分支HEAD：e5b9e040fa3766823c60f2c3d6acae5df60ed80e。
+- main HEAD未发生变化，仍为01e3e6c2300c1fae5363e396ec7927581d446a5d。
 
 SOURCE_REPORTED：
 - 当前Project Sources提供Professional Edition 1.0主Skill及四份核心Reference完整副本。
@@ -30,17 +33,14 @@ BLOCKED / UNVERIFIED：
 - 口播专项Skill和知识库尚未在ChatCut真实工程中完成Runtime验收。
 - Project Sources未更新。
 
-## 分支
+## 分支与写入结果
 - 分支：feat/talking-head-editing-knowledge-base-2026-12-08
 - 创建基线：main @ 01e3e6c2300c1fae5363e396ec7927581d446a5d
-- 本次只写分支，不修改main，不合并、不覆盖历史分支。
-
-## 本轮新增内容
-- 镜像Professional Edition 1.0主Skill和四份核心Reference；
-- 在原主Skill中增加口播专项Skill路由；
-- 新建ai-talking-head-editor独立Skill；
-- 新建口播语义剪辑、字幕、动态字幕/MG、B-roll、声音、摄影、样片映射、执行配方、来源索引和失败诊断知识文件；
+- 本分支新增22个文件；使用逐文件受控写入，未修改main。
+- 最终分支HEAD：e5b9e040fa3766823c60f2c3d6acae5df60ed80e。
+- 原主Skill及四份核心Reference写后回读并逐字比较一致。
+- 关键Blob SHA见各文件GitHub回读结果；本记录不覆盖逐文件SHA清单。
 - 不上传原始视频、SRT、联系表或商业媒体。
 
 ## 下一阶段
-完成写后回读与SHA核验，再做本地对照与受控同步；不以文档创建成功宣称Runtime或成片能力通过。
+由Codex对照本机项目工作区做diff，受控落盘并验证Skill发现/调用；随后通过真实口播工程验证制作链路。不以文档创建成功宣称Runtime或成片能力通过。
