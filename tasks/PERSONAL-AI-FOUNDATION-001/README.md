@@ -583,3 +583,9 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Generic metadata transitions can no longer mark owner or shared Skills INSTALLED. The service rechecks source fingerprint and cross-Task grant before publication, writes a receipt and append-only event; no Skill execution or dependency installation.
 - Private implementation remains on feat/system-foundation-v0.1 at 4b36f0222aa337965f2abbe4a1c2444d17f60d88; 6 tracked modified files and 19 untracked files; R50–R57 preserved and NOT SYNCED.
 - Main PROJECT_REGISTRY Project association remains historically stale; active Project instructions and Task README identify 个人AI上下文与创作资产基础系统. registry.json shadow has no matching Task entry. Reconcile separately; do not modify main registry here.
+
+## R57 Task Hub archive branch correction — 2026-12-08
+- Correction record: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-r57-task-hub-archive-branch-correction.md.
+- The R57 note and snapshot were initially created on main because the first create-file calls omitted the explicit branch argument. Both main copies are preserved and are not the canonical Task handoff location.
+- Exact content-equivalent copies are now present and read-back verified on feat/personal-ai-foundation-001-2026-12-05; this README and the R57 handoff pointers remain on that Task branch.
+- No main history was rewritten; no merge/rebase/force-push/reset/clean was performed.
