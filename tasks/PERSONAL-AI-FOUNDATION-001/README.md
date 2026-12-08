@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_COMMIT_LOCAL_NOT_SYNCED / NEW_CHAT_HANDOFF_R44_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_21_OF_21_AND_REMOTE_READBACK_VERIFIED / CHINESE_LEXICAL_PRECISION_REGRESSION_FIXED / ASSET_SCOPE_AUDIT_28_OF_28 / PERSONAL_CONTEXT_ADAPTER_V0.1_LOCAL_ONLY / ASSET_RECORD_DRAFT_WORKFLOW_V0.1_LOCAL_17_DRAFTS / PRIVATE_CODE_COMMIT_SYNCED_13_BLOBS_VERIFIED / FIRST_REAL_ASSET_EVIDENCE_REFERENCED_APPROVAL_BLOCKED / NEW_CHAT_HANDOFF_R45_CREATED / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -458,10 +458,18 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Current Project identity differs between loaded Project Instructions and stale main registry; see R43 for evidence and limits.
 
 
-## Latest handoff R44 — 2026-12-08
+## Previous handoff R44 — 2026-12-08
 - Cumulative R44 snapshot: tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R44.md.
 - Supporting stage note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-asset-record-draft-workflow-v0.1.md.
 - AssetRecord draft workflow V0.1 implemented locally; 17 draft records created, 11 excluded; all remain DRAFT / NOT_IMPORTED.
 - 35/35 standard-library tests pass; local SQLite integrity passes; canonical asset index remains 0 and unchanged.
 - Private code local commit: 4b36f0222aa337965f2abbe4a1c2444d17f60d88. GitHub/origin branch remains d2e97e703f22a918d3d62600abbe1f8ee8175ccb; push NOT SYNCED because github.com HTTPS timed out.
 - Task Hub branch before R44: 246 ahead / 193 behind main, DIVERGED. No merge/rebase/history rewrite.
+
+
+## Latest handoff R45 — 2026-12-08
+- R45 delta (read together with R44): tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-08_R45.md.
+- Execution note: tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-first-real-asset-evidence-and-code-sync.md.
+- Private implementation commit 4b36f0222aa337965f2abbe4a1c2444d17f60d88 now SYNCED / VERIFIED; 13/13 changed-file Blob SHAs match local; clean worktree.
+- First real single-file pilot has 3 evidence references and 8 unresolved approval gates; DRAFT / NOT_IMPORTED, rights UNVERIFIED. 17 drafts, 25 events; canonical index 0 and unchanged.
+- Next: obtain specific license evidence and user ownership/use decisions, or choose a demonstrably user-owned original. Review evidence/status consistency and file identity before actual approval. No automatic promotion; no code changes in R45.
