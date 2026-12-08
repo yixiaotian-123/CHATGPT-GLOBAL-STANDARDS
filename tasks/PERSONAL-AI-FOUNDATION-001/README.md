@@ -4,7 +4,7 @@
 - **Task ID:** `PERSONAL-AI-FOUNDATION-001`
 - **ChatGPT Project:** `个人AI上下文与创作资产基础系统`
 - **Task name:** 个人AI上下文与创作资产基础系统
-- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / SKILL_REGISTRY_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_WORKSPACE_CREATED_AGENTS_READBACK_VERIFIED_LOADING_PENDING / CODEX_NOT_VERIFIED / ROOT_DIRECTORY_REORGANIZED_2026-12-07 / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / BRANCH_DIVERGED`
+- **Status:** `SIX_MODULES_CONFIRMED / PERSONAL_CONTEXT_V0.2-R3_FROZEN / ASSET_INDEX_0 / CANDIDATE_CATALOG_28 / KNOWLEDGE_SOURCES_5 / PRIVATE_IMPLEMENTATION_REPO_CREATED / R0_ARCHITECTURE_PROPOSED / R1_READONLY_METADATA_MVP_LOCAL_TESTED_8_OF_8 / SKILL_REGISTRY_NOT_IMPLEMENTED / MCP_NOT_IMPLEMENTED / PROJECT_SOURCES_8_OF_8_READABLE / PROJECT_INSTRUCTIONS_UI_READBACK_PENDING / ANTIGRAVITY_LOADING_PENDING / CODEX_NOT_VERIFIED / REAL_TASK_VALIDATION_NOT_COMPLETED / CB04_PAUSED / BRUSH_BATCH_PAUSED / VFX011_SKIPPED / TASK_BRANCH_DIVERGED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（PUBLIC；仅存非敏感登记、决策摘要和交接）
 - **Private local source of truth:** 用户控制的本地目录；具体路径仅保存在本地README，不写入公开Task Hub。
 - **Current branch:** `feat/personal-ai-foundation-001-2026-12-05`
@@ -410,7 +410,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Main PROJECT_REGISTRY remains historically stale on the Project name. It is not updated in this stage; Task branch remains DIVERGED and no integration operation was performed.
 
 
-## Latest handoff R39 — 2026-12-07
+## Previous handoff R39 — 2026-12-07
 
 - Cumulative snapshot R39: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-07_R39.md` (Commit `01c192e8181d4f0a65d1ad40a95460bd7af2cf6b`).
 - Root reorganization and Antigravity workspace bootstrap note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-07-root-directory-reorganization-and-workspace-bootstrap.md`.
@@ -418,3 +418,13 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Antigravity workspace and root AGENTS.md prepared/read back; application rule loading pending user opening the workspace.
 - First implementation work package PAI-WP-001 is READY_FOR_ANTIGRAVITY / NOT_STARTED. Antigravity is sole writer; GPT reviewer; Codex not active.
 - Main registry remains historically stale on Project name; no main changes or branch integration performed.
+
+
+## Latest handoff R40 — 2026-12-08
+
+- Cumulative snapshot R40 records the private implementation repository, proposed architecture and locally tested R1 read-only metadata MVP.
+- Non-sensitive stage note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-08-private-implementation-repository-and-r1-mvp.md`.
+- Implementation repository is private and separate from this public Task Hub. Current development branch `feat/system-foundation-v0.1`; first commit `c023f99c08b2a73b6aa31f3b751737b939bac373`.
+- R1 baseline: 5 knowledge sources, 28 candidate asset directories, 0 formal assets; 8/8 standard-library tests pass.
+- Antigravity remains reserved for later deployment/integration review; its loading is not verified. Codex not yet connected.
+- Architecture remains PROPOSED; no real creative-task quality validation yet.
