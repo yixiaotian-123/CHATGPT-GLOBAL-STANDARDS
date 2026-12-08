@@ -109,9 +109,9 @@ CAT可作为同类作品领域专家整体创造性判断的研究基础，但�
 
 文件：
 - notes/2026-12-08-drama-film-screenwriting-master-methods-R08-01.md
-- Blob：d6f3ec649a9b06c0ebf269ffedf035449247bc5e
-- 创建Commit：edc04c33167c2644323cde1494686d8af2b663a8
-- 356行；创建后已重新读取完整正文，写后回读一致。
+- 最新Blob：8df0bd2399bd09abe8729cbba32c0b6efae013bf
+- 初始创建Commit：edc04c33167c2644323cde1494686d8af2b663a8；最近证据补充/修订Commit：46994f64febd410af0ffeb44c31072d148d236ba。
+- 378行；最新版本已重新读取完整正文，写后回读一致。
 
 研究案例：
 1. 易卜生《玩偶之家》：挪威国家图书馆手稿说明、UNESCO手稿登记、三幕文本。
@@ -127,6 +127,7 @@ CAT可作为同类作品领域专家整体创造性判断的研究基础，但�
 
 重要证据边界：
 - 易卜生手稿目录和馆藏说明已读取，但手稿图像没有逐页校勘；《玩偶之家》文本分析使用英译本，未完成挪威语原文逐句核对。
+- 易卜生德国替代结尾的研究已补充Clemens Räthel（2020）和Enza De Francisci（2021）全文；University of Oslo致Laube书信页仅有官方搜索结果可见，未直接打开原件图像。不能把“女演员单独迫使Ibsen改写”当作无争议事实，必须保留译者、导演、剧院和版权环境等多方因素。
 - 雷伊只读取访谈和作者文字节选，未获得《Satyajit Ray Miscellany》全书。
 - 怀尔德访谈是回顾性创作谈，尚未调阅《日落大道》《公寓春光》《热情如火》的不同剧本稿本。
 - 怀尔德讲述的帽子场景属于他对Lubitsch方法的回忆，不能误归为怀尔德本人原创。
@@ -167,19 +168,19 @@ CAT可作为同类作品领域专家整体创造性判断的研究基础，但�
 
 仓库：yixiaotian-123/CHATGPT-GLOBAL-STANDARDS
 
-本快照创建前最后一次核验：
+本次快照修订前最后一次核验：
 - main HEAD：300834157fb46de3bd1c653a9958032c1dc7b64a
-- Task分支HEAD：98ce0254731d58d68155ea73af62e543907941a6
+- Task分支HEAD：46994f64febd410af0ffeb44c31072d148d236ba
 - merge-base：c4eabf53cc17341fe5c62495170338ce8aac6613
 - 状态：DIVERGED
-- Task ahead：40
+- Task ahead：45
 - Task behind：71
 
-以上是本快照创建前状态。创建本快照会新增一个Task分支提交；写后必须重新比较main与Task分支并记录最新HEAD/ahead/behind。
+以上是本次快照修订前状态；本次快照和README后续更新会新增Task分支提交，写后必须重新比较main与Task分支并记录最新HEAD/ahead/behind。
 
 本轮新增：
-- R08-01研究报告：创建Commit edc04c33167c2644323cde1494686d8af2b663a8；Blob d6f3ec649a9b06c0ebf269ffedf035449247bc5e。
-- README进展更新：Commit 98ce0254731d58d68155ea73af62e543907941a6；Blob 78a8fa8c14ff2ab61f375e810c95613a01c004a5。
+- R08-01研究报告：初始创建Commit edc04c33167c2644323cde1494686d8af2b663a8；最近证据补充/修订Commit 46994f64febd410af0ffeb44c31072d148d236ba；最新Blob 8df0bd2399bd09abe8729cbba32c0b6efae013bf。
+- README进展更新及快照指针更新：最新已验证Commit e8db88b5c26716272e6eb459eddf511326a132ba；当时Blob 0a6ce8b2ca2d2bbd6be496e1eddc37c84b3909af。
 
 保护要求：
 - 不合并、不变基、不强推，不修改main治理文件。
