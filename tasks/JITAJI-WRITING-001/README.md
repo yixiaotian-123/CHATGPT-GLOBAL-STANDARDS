@@ -81,12 +81,12 @@
 - 本轮R01—R07所有研究报告、BENCH-01原始基线、来源忠实度诊断、跨模型尝试和原始来源复核记录均已完整读取。没有重做已完成研究；BENCH-01原始基线未修改。
 - 本轮接管时GitHub比较：main HEAD=300834157fb46de3bd1c653a9958032c1dc7b64a；Task HEAD=7e63f2c0548ee5caf6f767236a6007401c6a68d4；DIVERGED，Task ahead 38 / behind 71。该数值为R08归档前接管时状态，后续写入后的状态须重新比较。未执行merge、rebase或force-push。
 - main的PROJECT_REGISTRY.md仍保留旧R01指针；registry.json未登记本Task。以Task分支实际文件为研发状态依据，不修改main治理文件。
-- R08第一研究单元已完成并归档：[R08-01戏剧与影视剧作大师方法研究：场景行动、冲突、视觉叙事与修订](notes/2026-12-08-drama-film-screenwriting-master-methods-R08-01.md)。报告Blob：d6f3ec649a9b06c0ebf269ffedf035449247bc5e；创建Commit：edc04c33167c2644323cde1494686d8af2b663a8。写后已重新读取完整正文，内容与提交一致。
-- R08-01实际研究易卜生《玩偶之家》手稿与三幕文本、萨蒂亚吉特·雷伊的电影剧作/视觉叙事方法、比利·怀尔德及其编剧合作与试映修订。来源包括挪威国家图书馆、UNESCO手稿登记、Project Gutenberg文本、BFI访谈、The Paris Review访谈及雷伊作者文字节选。
+- R08第一研究单元已完成并归档：[R08-01戏剧与影视剧作大师方法研究：场景行动、冲突、视觉叙事与修订](notes/2026-12-08-drama-film-screenwriting-master-methods-R08-01.md)。最新Blob：8df0bd2399bd09abe8729cbba32c0b6efae013bf；初始创建Commit：edc04c33167c2644323cde1494686d8af2b663a8；最近证据补充/修订Commit：46994f64febd410af0ffeb44c31072d148d236ba。最新正文已重新完整读取并回读一致。
+- R08-01实际研究易卜生《玩偶之家》手稿与三幕文本、萨蒂亚吉特·雷伊的电影剧作/视觉叙事方法、比利·怀尔德及其编剧合作与试映修订。来源包括挪威国家图书馆、UNESCO手稿登记、Project Gutenberg文本、BFI访谈、The Paris Review访谈、雷伊作者文字节选，以及Clemens Räthel（2020）和Enza De Francisci（2021）关于《玩偶之家》版本史/接受史的研究。
 - R08-01形成的候选判断：场景行动应同时检查人物目标、阻碍与策略、物理现场、信息/关系变化、视听表达和后续压力；这是研究推断，不是大师共同提出的固定模板，也未通过模型实验。
-- 重要边界：易卜生原始手稿目录和馆藏说明已读取，但手稿图像未逐页校勘；《玩偶之家》场景分析使用英译本，未完成挪威语原文逐句核对；雷伊只读取访谈和作者文字节选；怀尔德剧本修订稿尚未直接调阅。所有限制已写入R08-01。
+- 重要边界：易卜生原始手稿目录和馆藏说明已读取，但手稿图像未逐页校勘；《玩偶之家》场景分析使用英译本，未完成挪威语原文逐句核对；University of Oslo致Laube书信页仅能读取官方搜索结果，未直接检查信件图像。德国替代结尾不能简单归因于女演员单独施压，Räthel（2020）研究指出译者、导演、剧院和观众语境均参与其中；雷伊只读取访谈和作者文字节选；怀尔德剧本修订稿尚未直接调阅。所有限制已写入R08-01。
 - 本轮没有完成Antigravity独立挑战、有效第二模型作品、专家匿名盲评、受众测试、定向重写增益、保留测试集、Skill开发、运行时集成或上游接口验收。Antigravity仍BLOCKED；Codex此前只读审计已完成，但本轮未开展工程修改。
 - Mac本地工作区、未提交成果和AUTO-MIRROR状态本轮未检查，仍为UNVERIFIED；不擅自清理或覆盖。
 - 下一步继续R08的原始剧本、创作谈和修订证据研究，重点扩大不同戏剧传统与电影实践样本；继续保留适用条件、失败风险、来源许可和可复现实验要求。R08-01不是R08结项，也不代表专业能力验收通过。
 
-- 新接管快照R07已写入并回读：[HANDOFF R07](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R07.md)（Blob 22291545d3bd9c4f3b65c684dd925a5e61ee19cc；创建Commit 152bf26c04bd942ec264887d292543b1c611c8a9）。快照创建前最后核验Task HEAD=98ce0254731d58d68155ea73af62e543907941a6，DIVERGED ahead 40 / behind 71；快照写入后已重新核验，当前状态以本轮最终比较为准。
+- 新接管快照R07已写入并回读：[HANDOFF R07](snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-08_R07.md)（最新Blob 42881fa6a89b79750f32b8cde5c5a6cc729c4d75；初始创建Commit 152bf26c04bd942ec264887d292543b1c611c8a9；本次修订Commit f7b653ee5661bd82c772febfc67038aa24be67aa）。快照修订前最后核验Task HEAD=46994f64febd410af0ffeb44c31072d148d236ba，DIVERGED ahead 45 / behind 71；后续写入后的状态以最新实时比较为准。
