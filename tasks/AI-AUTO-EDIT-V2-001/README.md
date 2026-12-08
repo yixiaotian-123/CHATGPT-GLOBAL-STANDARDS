@@ -43,6 +43,8 @@
 - GPT 可选承担系统审计、疑难支持和独立审片。
 - 需要明确的是专业能力、工具权限、安全边界和验收标准，而不是僵化的模型接力职责。
 - 最新方向记录：`notes/2026-12-08-autonomous-director-skill-direction-confirmed.md`。
+- 最新执行准备：`notes/2026-12-08-autonomous-director-skill-upgrade-task-prepared.md`。
+- 本地 Antigravity 任务单：`项目文档/Antigravity_自主导演型Skill升级任务单_20261208_V1.0.md`（76行，已写入并完整回读；尚未执行）。
 
 ## 下一步
 
