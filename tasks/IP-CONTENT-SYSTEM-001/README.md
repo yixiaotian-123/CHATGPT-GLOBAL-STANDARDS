@@ -4,10 +4,24 @@
 - **Task ID:** `IP-CONTENT-SYSTEM-001`
 - **当前所属 ChatGPT Project:** `个人IP与企业IP短视频内容中枢`（当前聊天实际读取Sources 7/7；Project UI元数据未通过独立接口核验）。
 - **当前Project状态:** 用户已在本Project内正式启动Task；当前Sources读取与GitHub同步已完成。
-- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / FIRST_THREE_SCRIPTS_DRAFTED_V0.1 / SONG_FIVE_FAMOUS_KILNS_V0.4_DRAFTED / USER_REVIEW_PENDING / NOT_FILMED_NOT_PUBLISHED / NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_AUTO_INVOCATION_VERIFIED_FOR_REPRESENTATIVE_CASES / NEGATIVE_NON_TRIGGER_VERIFIED / CHATGPT_UI_UNVERIFIED / REAL_CONTENT_OUTCOME_NOT_TESTED`
+- **Status:** `KNOWLEDGE_BASE_V1.0.2_CROSS_SOURCE_AUDIT_PASS_1_COMPLETE / TEA_MULTI_PRESENTER_ACCOUNT_ACTIVE / WILD_HORSE_PERSONAL_IP_PROFILE_V1.1_CREATED / WUYI_ROCK_TEA_STANDARD_FIVE_TOPICS_USER_CONFIRMED / FIRST_THREE_APPROVED_FOR_SCRIPT_DEVELOPMENT / FIRST_THREE_SCRIPTS_DRAFTED_V0.1 / SONG_FIVE_FAMOUS_KILNS_V0.4_DRAFTED / USER_REVIEW_PENDING / NEW_STANDARD_BATCH_FILMED_SOURCE_REPORTED / ORALITY_FEEDBACK_SOURCE_REPORTED / PUBLICATION_STATUS_UNKNOWN / SONG_FIVE_GREAT_KILNS_V0.4_NOT_FILMED_NOT_GENERATED_NOT_PUBLISHED / PROJECT_SOURCES_NOT_UPDATED / AUTO_SYNC_NOT_IMPLEMENTED / SKILL_V0.1_CREATED / LOCAL_USER_SCOPE_INSTALLED / CODEX_AUTO_INVOCATION_VERIFIED_FOR_REPRESENTATIVE_CASES / NEGATIVE_NON_TRIGGER_VERIFIED / CHATGPT_UI_UNVERIFIED / REAL_CONTENT_OUTCOME_NOT_TESTED`
 - **Task Hub:** `yixiaotian-123/CHATGPT-GLOBAL-STANDARDS`（仅存非敏感登记、交接和状态）
 - **Private knowledge repository:** [yixiaotian-123/ip-shortvideo-content-system](https://github.com/yixiaotian-123/ip-shortvideo-content-system)（PRIVATE，main；已创建并验证读写）。
-- **Last verified:** 2026-12-08
+- **Last verified:** 2026-12-09
+
+## Latest overall handoff — 2026-12-09 / R64
+
+- Latest handoff: tasks/IP-CONTENT-SYSTEM-001/snapshots/HANDOFF_IP-CONTENT-SYSTEM-001_2026-12-09_R64.md
+- New production feedback: user reports the previous Wuyi rock tea new-standard batch has been filmed; spoken copy was considered too professional and insufficiently conversational. Evidence is SOURCE_REPORTED; no original footage/audio or publication status was independently checked.
+- Durable PRIVATE record: records/2026-12-09-professional-script-oral-language-feedback.md.
+- PRIVATE knowledge branch: feat/first-real-ip-tea-account-2026-12-03; HEAD 7ac376ac17b778eec0f24d408b55881e68425e8a.
+- Knowledge modules updated and read back: 04 (Blob cfc6e9a8b4ba6f8e1189758b5aba819e04466828), 09 (Blob 0a8d3435d5853ba8f48cad78a03e1e03e33a95f7), 15 (Blob bebcd833d3e02b9dc6e1d7074dd3b318d0feae5d). Knowledge navigation and source map also updated.
+- PRIVATE Skill branch: feat/ip-content-skill-v0.1-2026-12-04; HEAD 288375daafddc931e6be3b0d7ef244179bf5fbc7. SKILL.md Blob 09066993b4efffd0b40130a7147be989d780b244; references/04 Blob bda7e7f75617f02566ba01d9e41846f5e890adc5.
+- Local Codex Skill installation updated; both local Git Blob SHAs match GitHub exactly. Prior auto-invocation tests remain 4/4 positive and 3/3 negative; no new runtime test was run after this document-only update.
+- New default: separate research layer, spoken layer and visual evidence layer; perform an aloud read-through without relying on subtitles; re-check facts and limitations after simplification.
+- Method status: SOURCE_REPORTED_ONCE / PROPOSED / NEEDS_FURTHER_REAL_SHOOT_VALIDATION. Do not claim broad validation or a named presenter's permanent style.
+- Project Sources not updated; automatic GitHub-to-Project-Sources sync not implemented.
+- R63 and earlier snapshots remain preserved.
 
 ## Latest overall handoff — 2026-12-08 / R63
 
