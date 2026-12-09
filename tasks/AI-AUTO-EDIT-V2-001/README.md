@@ -21,6 +21,7 @@
 
 ## 最新记录
 
+- 最新经济商业口播补充拉片与模板批次审查：`notes/2026-12-09-economic-commercial-reference-deep-review-and-template-batch.md`
 - 最新剪辑 Skill / Reference 独立审查：`notes/2026-12-09-latest-skill-reference-update-review.md`
 - 最新决策：C0004 从后续剪辑实战验证中排除：`notes/2026-12-09-c0004-excluded-from-future-editing-tests.md`
 - 最新 Codex Skill 自动发现测试报告：`notes/2026-12-09-codex-skill-discovery-success-reported.md`
@@ -56,10 +57,9 @@
 
 ## 下一步
 
-1. 不重复自然语言 Skill 自动发现测试；保留单次正向运行结果，并在原始日志可读前维持 OBSERVED_ONCE / SOURCE_REPORTED。
-2. 当前主 Skill 与口播专项 Skill 入口仍为 V1.0；2026-12-09 最新更新集中于 Reference 03/08/13 与 SOURCE_INDEX。ChatGPT 已独立读取并审查，详见最新 Review Note。
-3. 下一轮只做小范围一致性修正：SOURCE_INDEX 更新 2026-12-09 Runtime 证据；Reference 08 统一“五条+一条补充样片”命名、标明 ChatCut 技术映射为 INFERRED/PROPOSED、澄清 08/09 按需加载；将历史 C0004 V5 交接包标记为 SUPERSEDED / DO NOT EXECUTE。不得重写主 Skill。
-4. 选择一个与 C0004 完全独立、确实需要制作且授权明确的新实战样本；当前尚未选定，不得擅自用 C0004 替代。
-5. 新样本确定后，先由 Codex 只读识别原始媒体、目标工程、版本关系与权限边界；只有唯一匹配后才启动新版本剪辑。
-6. 对新样本验收实际时间线编辑、工程保存/关闭/重开、完整导出、播放/听审及技术QC。长视频章节分块和断点恢复另行验证。
-7. 复核报告所称 44,702 token 的统计口径及主要消耗来源，再决定是否优化加载量；不以省 Token 损害专业质量。
+1. 保留本轮新增五套商业模板及此前已有四套，不重做已完成内容；当前新增帧分析、音频听审、187切点统计和模板语法检查均为 Antigravity 报告，ChatGPT 尚未独立回读本地文件，按 SOURCE_REPORTED 处理。
+2. 只读检查五套模板源码，建立“模板—视觉技法—参数—渲染能力—验证状态”映射；当前报告中五套模板只有 KPI 竖卡直接对应本轮新发现的五种核心技法，其余四种尚未显示有专用组件。
+3. 如源码确认尚无实现，补四种最小组件：财富占比图、人物抠像/标签墙组合、六节点因果闭环、金融走势折线图+人物小窗。数据值必须外部参数化并由业务原始来源提供，不得复用参考片数字作为默认事实。
+4. 同步核对前次遗留项：SOURCE_INDEX 的运行状态和日期、Reference 08 样片数量命名、ChatCut 技术映射证据等级、08/09 按需加载、旧 C0004 任务包 SUPERSEDED / DO NOT EXECUTE 标记。
+5. 首次真实 ChatCut 渲染必须读取当前 Skill 和实时工具 Schema；语法检查不等于渲染兼容。记录输出帧、字体、透明边缘、时间线 Item 回读和参数变化。
+6. 选择与 C0004 完全独立、授权明确的新实战样本；C0004 已排除，不得重新剪辑、返工、包装、升级或修改。
