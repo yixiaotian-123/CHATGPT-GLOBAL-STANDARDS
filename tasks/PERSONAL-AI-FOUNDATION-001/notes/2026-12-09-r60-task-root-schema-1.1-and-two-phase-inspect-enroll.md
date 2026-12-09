@@ -9,7 +9,7 @@
 ## 1. Takeover and preservation
 
 - Read the account governance files, authoritative human-readable Project registry, shadow registry, Task README, R59 snapshot, R59 inventory/final-readback notes, R58 execution record, and complete R57 handoff/supporting record from Task Hub branch `feat/personal-ai-foundation-001-2026-12-05`.
-- Current Task Hub branch HEAD: `17d1f2ce25a88dcc38c6bfc220bf353cf3569bea`; comparison with main: 298 ahead / 269 behind, DIVERGED. No merge, rebase, force-push or history rewrite.
+- At takeover, Task Hub branch HEAD was `17d1f2ce25a88dcc38c6bfc220bf353cf3569bea`; the comparison at that time was 298 ahead / 269 behind, DIVERGED. No merge, rebase, force-push or history rewrite.
 - Mac Remote was restored and a read-only terminal session succeeded.
 - Private implementation repository remains on `feat/system-foundation-v0.1`, local/upstream HEAD `4b36f0222aa337965f2abbe4a1c2444d17f60d88`.
 - R50–R57 baseline was observed unchanged at takeover: six tracked modified files and nineteen untracked files, no staged changes. R58 timeout patch had not left any identifiable schema-1.1/root-inspection changes in `task_grants.py`; no old patch was replayed.
