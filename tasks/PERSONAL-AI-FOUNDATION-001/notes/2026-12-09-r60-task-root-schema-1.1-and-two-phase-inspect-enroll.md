@@ -3,7 +3,7 @@
 - Task ID: PERSONAL-AI-FOUNDATION-001
 - ChatGPT Project: 个人AI上下文与创作资产基础系统
 - Date: 2026-12-09
-- Status: R58_LOCAL_IMPLEMENTATION_COMPLETE / SCHEMA_1_1 / READ_ONLY_INSPECT_PASS / TWO_PHASE_ENROLL_IMPLEMENTED / SYNTHETIC_TESTS_PASS_155_OF_155 / REAL_ROOT_INSPECTED_READ_ONLY / AUTHORITY_PRINCIPAL_UNCONFIRMED / NO_REAL_CATALOG / PRIVATE_CODE_NOT_SYNCED
+- Status: R58_LOCAL_IMPLEMENTATION_COMPLETE / SCHEMA_1_1 / READ_ONLY_INSPECT_PASS / TWO_PHASE_ENROLL_IMPLEMENTED / SYNTHETIC_TESTS_PASS_155_OF_155 / REAL_ROOT_INSPECTED_READ_ONLY / AUTHORITY_PRINCIPAL_CONFIRMED / LIVE_PREVIEW_BLOCKED_REMOTE_MONTHLY_QUOTA / NO_REAL_CATALOG / PRIVATE_CODE_NOT_SYNCED
 - Evidence: VERIFIED for current-chat GitHub reads, Mac Remote session, local worktree inspection, local compile/tests and read-only Task-root inspection; no real enrollment performed.
 
 ## 1. Takeover and preservation
@@ -41,18 +41,20 @@ The following changes exist only in the private local implementation worktree an
 
 ## 4. Authority and approval boundary
 
-- Authority principal remains UNCONFIRMED. Do not infer it from UID, account name, Project name or Task ID.
-- The current real-root preview intentionally has no authority principal and is not enrollable.
-- Before any real enrollment, show the complete preview including the exact principal and actor, obtain user confirmation of the principal and explicit approval of that exact preview, then pass its preview SHA-256 to the enroll command.
+- User explicitly confirmed the stable authority principal `TASK_OWNER:PERSONAL-AI-FOUNDATION-001` on 2026-12-09. The same value is the proposed `enrolled_by` actor for this enrollment.
+- The exact local `_PRINCIPAL_ID` validator remains UNVERIFIED because the Mac Remote Desktop Commander monthly usage limit was reached; do not assume the colon is accepted.
+- The last live inspect used null principal/actor. An offline canonical-JSON reconstruction using the last observed root/README identity yields candidate preview SHA-256 `8d7e80e44666f6bc91b35c5783c1ccaf99f86b26f303556d3efa5024a6bb2507`; this is NOT a fresh CLI preview and is NOT approved for enrollment.
+- After Remote access is available again, rerun read-only inspect with the confirmed principal and actor, validate the principal format, and show the complete fresh preview. Obtain explicit approval of that exact preview before passing its SHA-256 to enroll.
 - A successful catalog enrollment would establish only a local Task trust entry. It would not create a source-Task grant, install a Skill, open MCP, or enable Agent execution.
 
 ## 5. Next actions
 
-1. Obtain the user's decision on a stable authority-principal ID.
-2. Regenerate and display the complete real enrollment preview with that exact principal and an explicit actor.
-3. Wait for approval of that exact preview; do not run real enroll before approval.
-4. If approved, enroll into a private catalog directory, then verify file/parent modes, catalog SHA-256, schema, root identity, README identity and enrollment evidence by read-back.
-5. Keep all R50–R60 private implementation changes uncommitted until a separate reviewed local diff audit and explicit sync decision.
+1. Restore/await Mac Remote Desktop Commander quota availability; do not retry or reconnect while its monthly quota is exhausted.
+2. Read the exact local `_PRINCIPAL_ID` validator and validate `TASK_OWNER:PERSONAL-AI-FOUNDATION-001`; if rejected, report the exact constraint and request a replacement ID rather than silently changing it.
+3. Rerun read-only inspect against the canonical Task root with the confirmed principal and actor; display the full fresh preview and SHA-256.
+4. Wait for explicit approval of that exact preview; do not enroll before approval.
+5. If approved, enroll into a private catalog directory, then verify file/parent modes, catalog SHA-256, schema, root identity, README identity and enrollment evidence by read-back.
+6. Keep all R50–R60 private implementation changes uncommitted until a separate reviewed local diff audit and explicit sync decision.
 
 ## 6. Channel state
 
