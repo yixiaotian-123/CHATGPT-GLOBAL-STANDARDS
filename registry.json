@@ -43,12 +43,13 @@
       "task_id": "AI-AUTO-EDIT-V2-001",
       "project": "AI自动剪辑项目",
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
-      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_REFERENCE_REVIEWED_ECONOMIC_SAMPLE_225_FRAMES_AND_5_TEMPLATES_SOURCE_REPORTED_FOUR_VISUAL_COMPONENTS_MAPPING_GAP_CHATCUT_RENDER_UNVERIFIED_C0004_EXCLUDED",
-      "evidence": "MIXED_VERIFIED_SOURCE_REPORTED_UNVERIFIED_BLOCKED",
+      "status": "COMMERCIAL_TEMPLATE_SOURCE_AUDIT_SOURCE_REPORTED_P0_KPI_FIX_AND_BIZ_TEMPLATE_RENDER_TEST_PENDING_FOUR_NEW_COMPONENTS_DEFERRED_C0004_EXCLUDED",
+      "evidence": "MIXED_SOURCE_REPORTED_VERIFIED_DECISION_UNVERIFIED_RENDER",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "2026-12-09: User/Antigravity report says 100 additional frames across 60-120s, 180-280s and 340-405s (225s total, despite prose saying 3.5 minutes), cumulative 225 frames across ~7m45s, climax audio listened, four audio segments reviewed, 187 cut points counted, and five parameterized HTML templates created with JS syntax checks. These remain SOURCE_REPORTED; ChatGPT did not independently read local files because Mac Remote monthly quota was exhausted. Structural review: of the five reported new visual techniques (wealth share chart, cutout/label wall/GDP circle, six-node causal loop, vintage market crash chart + presenter inset, KPI cards), only biz-kpi-cards.html directly maps to one. Preserve the five reported templates and prior four; inspect source and add four dedicated modules only if absent. 225 stills are time-distributed samples, not frame-by-frame continuous review; cut-point statistics do not replace manual editorial review. Data in reference video must not be hardcoded as factual defaults. ChatCut runtime rendering remains UNVERIFIED. Previous unresolved SOURCE_INDEX status, sample naming, API evidence, on-demand reference loading and superseded C0004 handoff items still need direct verification. C0004 remains excluded. See latest_note.",
-      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-economic-commercial-reference-deep-review-and-template-batch.md"
+      "notes": "2026-12-09 Antigravity report claims source audit of nine templates. Five target commercial techniques: wealth share chart, presenter/label wall/GDP chart, causal loop, vintage finance chart/PiP, KPI cards. Only KPI is partially implemented. Reported defects: KPI zero values skipped by !val; per-frame DOM recreation; no per-card exit/layout/font controls; sample/C0004-specific defaults remain in hero/formula/KPI templates; several templates hardcode 9:16 coordinates; all use local fonts without explicit font asset declaration. Decision: P0 first—repair KPI, remove stale sample defaults, inspect current ChatCut HTML/font/push_asset schema, batch-render five biz-* templates in an isolated new test project at 9:16 and 16:9 using synthetic data. Do not touch existing projects or C0004. Historical four ref-* C0004 V6/V7 renders remain SOURCE_REPORTED only and are not authorization to edit C0004. After P0 passes, implement four missing components (share chart, finance chart, tag wall, causal loop) in one subsequent batch, each with actual render verification. See latest_note.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-commercial-template-source-audit-and-p0-decision.md",
+      "updated_at": "2026-12-09"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
