@@ -606,3 +606,5 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Schema 1.1 root identity pinning and two-phase inspect/enroll remain PROPOSED. Authority principal is UNCONFIRMED; no real catalog, Task enrollment, grant or Skill installation exists.
 - Mac Remote became unresponsive during an attempted task_grants.py patch. Outcome and current private worktree are UNVERIFIED; inspect source and git status/diff before any retry. Preserve R50–R57 uncommitted batch; no commit/push/merge/rebase/reset/clean/stash.
 - R59 Task Hub snapshot/note are append-only and read-back verified. Branch remains DIVERGED; latest comparison must be rechecked at takeover.
+
+- **R59 finalization/read-back record:** `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-09-r59-final-readback-and-branch-status.md` (Task Hub Commit `2941f9a2c97ca7bb9e62e0a384313e4028d7d606`, Blob `4183080d59e86a0b0fe26ef68b3c00bb0b9db924`). Confirms R59 note/snapshot/README exact read-back and final branch state; supersedes intermediate HEAD/ahead-behind values recorded in the snapshot.
