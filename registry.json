@@ -43,12 +43,12 @@
       "task_id": "AI-AUTO-EDIT-V2-001",
       "project": "AI自动剪辑项目",
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
-      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_DOCS_VERIFIED_CODEX_SKILL_DISCOVERY_OBSERVED_ONCE_C0004_EXCLUDED_NEW_PILOT_PENDING_CHATCUT_E2E_UNVERIFIED",
-      "evidence": "MIXED_VERIFIED_SOURCE_REPORTED_USER_DECISION_VERIFIED",
+      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_REFERENCE_REVIEW_VERIFIED_SOURCE_INDEX_RUNTIME_STATUS_STALE_CHATCUT_MAPPING_UNVERIFIED_C0004_EXCLUDED_NEW_PILOT_PENDING",
+      "evidence": "MIXED_VERIFIED_SOURCE_REPORTED_BLOCKED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "2026-12-09: user explicitly decided C0004 must not be edited again or used as future editing test. Preserve all existing C0004 V5/V6/V7 outputs and projects unchanged; no re-edit, rework, packaging, upgrade or modification. Select a separate new authorized real-world sample; none selected yet. Prior Codex CLI natural-language Skill discovery remains OBSERVED_ONCE / SOURCE_REPORTED (Antigravity report; raw log not independently read). Actual ChatCut editing/project roundtrip, full render/playback/listening and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
-      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-c0004-excluded-from-future-editing-tests.md"
+      "notes": "2026-12-09 local read-only review: active main ai-video-editor SKILL.md and ai-talking-head-editor SKILL.md remain V1.0 and were not modified in the latest batch; Reference 03, 13, 08 and SOURCE_INDEX were modified on 2026-12-09. Reference 03 safe-area correction and Reference 13 lightweight EDP/long-video state are sound. Reference 08 now contains samples 5-10 (five visual samples plus one long-form supplement), with sample 10 based on scene-change detection, 125-frame sampling and three audio listens (OBSERVED_ONCE, not full manual shot-by-shot review). Issues: SOURCE_INDEX still carries 2026-12-08 date and stale UNVERIFIED statements for the 2026-12-09 reported Codex Skill discovery/ChatCut read-only calls; correct status is OBSERVED_ONCE/SOURCE_REPORTED because raw log was not independently read. Reference 08 ChatCut mask/ellipse implementation snippets are not independently schema-verified and should be marked INFERRED/PROPOSED; clarify optional loading of references 08/09 and five-plus-one sample naming. Historical Antigravity handoff package still directs C0004 V5 and must be marked SUPERSEDED/DO NOT EXECUTE without deleting it. Mac Remote monthly usage exhausted, so current ChatCut Skill/schema could not be independently checked. User has excluded C0004 from all future editing tests. See latest_note and Task README.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-latest-skill-reference-update-review.md"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
