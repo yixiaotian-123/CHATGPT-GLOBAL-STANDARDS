@@ -399,3 +399,13 @@
 - 创建Commit：a31cb545e93bcc3bd3f6b9c80e7e0650e743f876
 - R32确认DEV-02输入包V1.0已冻结、运行顺序和计数口径已固定；GPT-6.2当前可用性尚未核验，八份模型输出尚未生成。
 - 下一步只沿冻结运行包执行模型可用性核验和八样本筛选；不可用时保留BLOCKED，不换模型。HOLDOUT-01继续封存。
+
+
+## R08-A03｜GPT-6.2可用性核验阻塞（2026-12-09）
+
+- 已记录：notes/2026-12-09-R08-A03-GPT62-availability-check-blocked.md。
+- 创建Commit：bb52699750c0c19f48117b13d2af3ad9b6780d24。
+- Browser只读访问ChatGPT页面被宿主安全策略拒绝；这不是模型额度或可用性判断。
+- 遵守安全限制，不尝试通过TinyFish、其他浏览器表面、CDP或间接方式绕过。
+- GPT-6.2 / High 3/3当前可用性：UNVERIFIED；八次DEV-02模型生成：NOT RUN。
+- 下一步需要用户在自己的ChatGPT模型菜单确认GPT-6.2与High 3/3是否可选且未受usage limit限制；之后通过有授权且可验证的执行方式运行冻结的8个独立样本。
