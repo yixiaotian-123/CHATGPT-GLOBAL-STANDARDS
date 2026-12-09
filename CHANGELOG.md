@@ -1,3 +1,14 @@
+## 1.50.64 — 2026-12-09 (P0 reported complete; P1 four visual components next)
+
+- User-provided Antigravity report claims P0 completion: five biz-* templates fixed and rendered/exported in ChatCut at 9:16 and 16:9; KPI 0-value, card count and long-number cases tested; runtime duration fallback issue found and repaired; isolated project validated and reopened.
+- Two ref-* templates had stale C0004 defaults removed and syntax-checked only; no new ref-* rendering was performed. Historical C0004 renders remain historical evidence; C0004 stays excluded.
+- ChatGPT attempted independent local readback, but Mac Remote Desktop Commander reported the monthly usage limit exhausted. Local verification is BLOCKED; P0 execution details remain SOURCE_REPORTED.
+- P1 next: create four dedicated templates: biz-share-chart, biz-tag-wall, biz-causal-loop, biz-finance-chart. Reuse ChatCut native portrait mask and PiP tracks; use synthetic data; real 9:16/16:9 ChatCut import, preview, export, frame QC and project reopen required.
+- Existing P0 templates and production projects remain protected. No local or ChatCut files modified by ChatGPT in this review.
+- Added Task note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-commercial-template-p0-completion-and-p1-components-plan.md`.
+
+---
+
 ## 1.50.63 — 2026-12-09 (commercial template source audit and P0 decision)
 
 - Antigravity report claims source-level inspection of all nine HTML templates and cross-check of Skill/Reference files; this remains SOURCE_REPORTED until ChatGPT independently reads the local files.
