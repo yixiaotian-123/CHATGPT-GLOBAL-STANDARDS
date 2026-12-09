@@ -1,3 +1,18 @@
+## 1.50.63 — 2026-12-09 (commercial template source audit and P0 decision)
+
+- Antigravity report claims source-level inspection of all nine HTML templates and cross-check of Skill/Reference files; this remains SOURCE_REPORTED until ChatGPT independently reads the local files.
+- Reported that only KPI cards partially implement one of the five newly discovered commercial techniques; wealth share chart, tag wall/GDP composition, causal loop and vintage financial chart are missing.
+- Reported KPI issues: `!val` skips legal zero values; DOM is recreated every frame; missing per-card exit/layout/font controls; no verified 16:9 adaptation.
+- Reported stale sample/C0004-specific defaults in `ref-mg-behind-hero.html`, `ref-mg-cinematic-formula.html` and `biz-kpi-cards.html`; remove those from templates without reopening or modifying C0004.
+- Reported hardcoded 9:16 coordinates in some templates and local macOS font dependencies without explicit font asset declarations; actual font/push_asset behavior must be checked against current ChatCut Skill and live schema.
+- Decision: execute P0 only first. Repair KPI behavior and remove stale defaults; inspect ChatCut HTML/font/tool schema; batch-render all five biz-* templates in a newly isolated test project at 9:16 and 16:9 using synthetic data. Do not touch existing production projects or C0004.
+- Historical four ref-* C0004 V6/V7 render tests remain SOURCE_REPORTED historical evidence only and do not authorize further C0004 edits.
+- Defer four new components (share chart, finance chart, tag wall, causal loop) until P0 existing-component validation passes. Then implement as one focused batch, each with actual rendering validation.
+- Added review/decision note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-commercial-template-source-audit-and-p0-decision.md`.
+- No local files or ChatCut projects were modified by ChatGPT in this review.
+
+---
+
 ## 1.50.62 — 2026-12-09 (economic commercial talking-head reference and template batch review)
 
 - User/Antigravity report: 100 additional frames from 60–120s, 180–280s and 340–405s; these intervals total 225s (3m45s), not 3.5 minutes. Cumulative 225 frames reportedly distributed across the ~7m45s reference, climax audio listening plus four audio segments, and 187 cut-point statistics.
