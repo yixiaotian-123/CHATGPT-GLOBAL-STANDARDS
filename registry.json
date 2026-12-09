@@ -3,7 +3,7 @@
   "registry_name": "AI-Task-Hub",
   "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
   "default_branch": "main",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "source_of_truth_note": "Shadow registry only. PROJECT_REGISTRY.md remains authoritative until approved migration.",
   "tasks": [
     {
@@ -43,12 +43,12 @@
       "task_id": "AI-AUTO-EDIT-V2-001",
       "project": "AI自动剪辑项目",
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
-      "status": "USER_CONFIRMED_AUTONOMOUS_DIRECTOR_SKILL_DIRECTION_SKILL_V0_3_1_UNACCEPTED_C0004_V5_EXPORTED_LOCAL_MEDIA_QC_VERIFIED_FORMULA_FIX_REQUIRED_LONG_FORM_AUTONOMOUS_EXECUTION_UNVERIFIED",
+      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_DOCUMENT_FIXES_VERIFIED_CODEX_RUNTIME_UNVERIFIED_CHATCUT_E2E_UNVERIFIED_LONG_FORM_RUNTIME_UNVERIFIED",
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "User confirmed the new direction: build an autonomous director AI editing Skill with director thinking embedded; do not require GPT as a mandatory production hop or pre-production director-package provider. GPT is optional for system audit, troubleshooting and independent review. Choose execution based on which available agent/tool environment can produce the best result, not rigid GPT-vs-Codex role labels. Preserve explicit capability/tool/security/approval/acceptance boundaries without forcing model handoffs. Skill V0.3.1 remains unaccepted. C0004 V5 local media QC verified, formula label correction still required; ChatCut roundtrip remains SOURCE_REPORTED, Codex runtime and long-form autonomous workflow unverified. See latest_note and Task README.",
-      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-08-autonomous-director-skill-direction-confirmed.md"
+      "notes": "2026-12-09 Mac Remote reread and SHA-256 verified the three requested V1.0 documentation fixes: Reference 13 conditional EDP update, talking-head knowledge README Agent-neutral wording/component validation/templates history, and Reference 03 removal of unsupported Douyin safe-area screenshot claims. This is documentation verification only. Codex CLI runtime auto-discovery, ChatCut editing/project roundtrip, and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-three-document-fixes-verified.md"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
