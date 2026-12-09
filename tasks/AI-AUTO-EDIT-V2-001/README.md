@@ -9,20 +9,20 @@
 
 ## 当前状态（2026-12-09）
 
-**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 本地活动主 Skill 与口播模块已升级至 V1.0，并经 ChatGPT 独立回读；2026-12-09 再次回读确认 Reference 13、口播知识库 README、Reference 03 的三处文档问题仍未全部修复。Codex CLI Runtime 自动发现、ChatCut 真实剪辑和长视频断点续做仍未验证。C0004 V5/V6/V7 为 Skill 升级前已存在的输出，不作为本轮 Skill 运行能力证据。**
+**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 本地活动主 Skill 与口播模块已升级至 V1.0；2026-12-09 Reference 13、口播知识库 README、Reference 03 三处文档修正已由 ChatGPT 直接回读本机文件并计算 SHA-256，全部 VERIFIED。Codex CLI Runtime 自动发现、ChatCut 真实剪辑和长视频断点续做仍未验证。C0004 V5/V6/V7 为 Skill 升级前已存在的输出，不作为本轮 Skill 运行能力证据。**
 
 - 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
-- 口播知识库 README 顶部版本标记为 V1.0，但仍残留 Codex 唯一调用方措辞、组件验证规则口径不清和错误的 templates 新增历史记录；V0.3.1 修改前归档已列出 templates/ 及四个模板文件。
-- Reference 13 末尾仍无条件要求更新 EDP，与前文短任务不强制 EDP 的规则不一致。
-- Reference 03 的抖音 iOS 截图示例没有找到可追溯截图文件路径、设备/客户端版本或核验记录；具体比例及已实机核验措辞暂属 UNVERIFIED。
-- 2026-12-09 本机回读确认以上三处问题仍未全部修复；详见最新 Note。
+- 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
+- 2026-12-09 三处文档修正已由 ChatGPT 独立回读并核验 SHA-256：Reference 13 的 EDP 更新改为条件性要求；README 改为 Agent 无关调用、组件验证仅针对首次引入/升级，并纠正 templates 历史；Reference 03 删除无持久化证据支持的抖音安全区实机声明。详见最新 Note。
+- Codex CLI Runtime 自动发现、ChatCut 真实剪辑、工程保存/重开/导出和长视频断点续做仍为 UNVERIFIED。
 - C0004 V5 MP4 已存在并通过本轮 ffprobe、完整解码和 EBU R128 检查。
 - Antigravity 报告称 ChatCut 独立工程已保存、重开并回读；本聊天未能直接读取 ChatCut 私有工程包，故该项保留 SOURCE_REPORTED。
 - 公式包装存在一处事实用语需修正：“百万盈利公式”应改为“百万销售额/营收计算”；单价乘购买人数是销售额，不等于利润。
 
 ## 最新记录
 
-- 最新本机复核：`notes/2026-12-09-local-recheck-of-three-document-fixes.md`
+- 最新文档修正验收：`notes/2026-12-09-three-document-fixes-verified.md`
+- 前次本机复核：`notes/2026-12-09-local-recheck-of-three-document-fixes.md`
 - 前次独立复核：`notes/2026-12-08-autonomous-director-skill-independent-review.md`
 - 最新增量记录：`notes/2026-12-08-antigravity-skill-upgrade-review.md`
 - 前一轮架构问题审查：`notes/2026-12-08-skill-architecture-critical-review-after-user-feedback.md`
@@ -52,8 +52,7 @@
 
 ## 下一步
 
-1. 最小修复三处文档问题：Reference 13 的 EDP 条件、知识库 README 的 Agent 中立口径/组件验证规则/templates 历史、Reference 03 截图证据声明。
-2. 修复后逐文件回读；没有截图证据时撤回未经证实的具体比例与实机核验措辞。
-3. 在 Codex CLI Runtime 中用自然语言执行一次只读自动发现/路由测试，记录实际加载证据；配置存在不能替代运行验证。
-4. Runtime 通过后，再用真实任务验证 ChatCut 编辑、工程保存重开、长视频分块恢复与完整交付。
-5. C0004 V5 的公式事实用语与 BGM/SFX 授权仍按既有记录单独处理，不与 Skill Runtime 验证混为一项。
+1. 在 Codex CLI Runtime 中执行只读自然语言自动发现测试，记录实际加载的 Skill 路径或可复核运行证据；配置存在不能替代运行验证。
+2. Runtime 通过后，再用受控真实任务验证 ChatCut 编辑、工程保存/关闭/重开、导出及实际播放/听审。
+3. 长视频章节分块、持久化状态、断点恢复和局部返工单独做端到端验证。
+4. C0004 V5 的公式事实用语与 BGM/SFX 授权仍按既有记录单独处理，不与 Skill Runtime 验证混为一项。
