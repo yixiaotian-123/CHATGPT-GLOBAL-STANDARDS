@@ -597,3 +597,12 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - R58 proposes catalog schema 1.1 with root device/inode/owner/mode pinning, README identity evidence and two-phase inspect/enroll confirmation. Authority principal remains UNCONFIRMED; no catalog was created and no Task was enrolled.
 - Mac Remote calls stopped returning during a code-edit attempt. Post-timeout task_grants.py and worktree state are UNVERIFIED; inspect before retrying any patch. Pre-timeout baseline was branch feat/system-foundation-v0.1, HEAD/upstream 4b36f0222aa337965f2abbe4a1c2444d17f60d88, 6 tracked modified and 19 untracked files. Preserve all R50–R57 work.
 - No real grant, Skill installation, runtime or Agent access was enabled. Project Sources and Mac AUTO-MIRROR remain unverified.
+
+## Latest handoff R59 — 2026-12-09
+- Cumulative snapshot: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-09_R59.md`.
+- Supporting note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-09-r59-conversation-inventory-and-new-chat-handoff.md`.
+- This chat's eight project-backed files were inventoried/read; personal context content remains private and is not copied to public Task Hub. Current-chat source visibility does not prove full Project Sources deployment or Agent access.
+- R58 canonical Task-root candidate was identified via the HQ workspace symlink; separate 知识来源与研究资料 root must not be treated as the Task root. The canonical target's README identifies PERSONAL-AI-FOUNDATION-001 and current Project; observed owner-controlled mode 0700, real directory, not symlink. Private absolute path omitted from public record.
+- Schema 1.1 root identity pinning and two-phase inspect/enroll remain PROPOSED. Authority principal is UNCONFIRMED; no real catalog, Task enrollment, grant or Skill installation exists.
+- Mac Remote became unresponsive during an attempted task_grants.py patch. Outcome and current private worktree are UNVERIFIED; inspect source and git status/diff before any retry. Preserve R50–R57 uncommitted batch; no commit/push/merge/rebase/reset/clean/stash.
+- R59 Task Hub snapshot/note are append-only and read-back verified. Branch remains DIVERGED; latest comparison must be rechecked at takeover.
