@@ -47,8 +47,8 @@
       "evidence": "VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "2026-12-09 Mac Remote reread and SHA-256 verified the three requested V1.0 documentation fixes: Reference 13 conditional EDP update, talking-head knowledge README Agent-neutral wording/component validation/templates history, and Reference 03 removal of unsupported Douyin safe-area screenshot claims. This is documentation verification only. Codex CLI runtime auto-discovery, ChatCut editing/project roundtrip, and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
-      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-three-document-fixes-verified.md"
+      "notes": "2026-12-09: three V1.0 documentation fixes independently verified by Mac Remote reread and SHA-256. Codex CLI 0.167.0 and codex exec help verified available; natural-language Skill auto-discovery attempt returned no model response/loading evidence and was stopped after Remote Desktop Commander reported 99% monthly usage. Runtime auto-discovery remains BLOCKED/UNVERIFIED. ChatCut editing/project roundtrip and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-codex-cli-runtime-preflight.md"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
