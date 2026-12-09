@@ -1,3 +1,17 @@
+## 1.50.60 — 2026-12-09 (C0004 excluded from future editing tests by user decision)
+
+- User explicitly instructed that C0004 must not be edited again.
+- C0004 is no longer a candidate for autonomous-director Skill editing validation.
+- Do not re-edit, rework, repackage, upgrade, or otherwise modify C0004.
+- Preserve all existing C0004 V5/V6/V7 outputs, historical projects and prior work unchanged.
+- The next real-world editing validation must use a separate independent project/material sample with clear authorization; no new sample has been selected yet.
+- Existing historical C0004 review issues (formula wording, BGM/SFX rights) are not active work items unless the user explicitly reauthorizes them.
+- Added decision note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-c0004-excluded-from-future-editing-tests.md`.
+- Updated Task README, registry.json and PROJECT_REGISTRY.
+- No local media, project, code or ChatCut engineering file was modified.
+
+---
+
 ## 1.50.59 — 2026-12-09 (AI-AUTO-EDIT Codex Skill discovery reported success)
 
 - Antigravity reports one successful Codex CLI v0.167.0 natural-language, read-only, ephemeral session (model `gpt-6.1-terra`; session `01a258a1-2f14-7d50-913d-0842eee1131f`).
