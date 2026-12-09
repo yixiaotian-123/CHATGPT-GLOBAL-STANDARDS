@@ -7,9 +7,9 @@
 - **本地工作区：** 用户授权 Mac 上的 AI自动剪辑项目工作区；具体绝对路径留在本地，不在公共 Task Hub 扩散
 - **唯一主线：** 建设自主导演型 AI 剪辑 Skill，使具备可用工具的 Agent 能从商业目标、素材和制作要求出发，自主完成导演判断、剪辑、后期、质量检查、定向修复及完整交付；GPT 是可选的系统顾问/疑难支持/独立审片，不是每条视频的强制前置环节。
 
-## 当前状态（2026-12-09）
+## 当前状态（2026-12-09，P1四组件报告完成）
 
-**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 主 Skill 与口播模块升级至 V1.0；2026-12-09 三处文档修正经 ChatGPT 本机回读及 SHA-256 核验，均 VERIFIED。2026-12-09 Antigravity 报告称 Codex CLI v0.167.0 在一次自然语言只读会话中自动加载主 Skill、口播 Skill 和相关 References，并调用 ChatCut 两个只读接口；原始日志尚未由 ChatGPT 独立读取，故记为 OBSERVED_ONCE / SOURCE_REPORTED。实际剪辑、工程往返、完整成片及长视频断点续做仍未验证。用户已明确排除 C0004：不得再对 C0004 重剪、返工、包装、升级或修改；既有 V5/V6/V7 和工程保持原样。下一项实战样本尚未选定。**
+**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。GPT 是可选的系统顾问/疑难支持/独立审片，不是每条视频的强制前置环节。2026-12-08 主 Skill 与口播模块升级至 V1.0；2026-12-09 三处文档修正经 ChatGPT 本机回读及 SHA-256 核验，均 VERIFIED。Codex CLI 自然语言 Skill 自动发现与 ChatCut 只读调用为单次 OBSERVED_ONCE / SOURCE_REPORTED。2026-12-09 Antigravity 报告称 P0 五套 biz 模板修复、P1 四套新增商业视觉组件均完成 ChatCut 9:16/16:9 合成数据实机导入、导出、抽帧和隔离工程重开验证；本聊天未能独立回读本地源码/工程/MP4，P0/P1 执行细节均保持 SOURCE_REPORTED。四套新组件真实人物遮罩和 PiP 整合尚未验证；自主导演型 Skill 的完整真实影片制作、工程往返、完整播放/听审和长视频断点续做仍未验证。用户已明确排除 C0004：不得再对 C0004 重剪、返工、包装、升级或修改；既有 V5/V6/V7 和工程保持原样。下一实战基准按项目指令采用艺特实业 7.6 完整素材，现场目录与素材状态尚待只读预检。**
 
 - 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
 - 2026-12-09 三处文档修正已由 ChatGPT 独立回读并核验 SHA-256：Reference 13 的 EDP 更新改为条件性要求；README 改为 Agent 无关调用、组件验证仅针对首次引入/升级，并纠正 templates 历史；Reference 03 删除无持久化证据支持的抖音安全区实机声明。详见最新 Note。
@@ -21,6 +21,7 @@
 
 ## 最新记录
 
+- P1四套商业视觉组件完成报告与下一阶段端到端决策（Antigravity来源报告）：`tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-commercial-template-p1-four-components-completion-report.md`
 - P0商业模板修复与实机验证完成报告（Antigravity来源报告）及P1四组件开发决策：`tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-commercial-template-p0-completion-and-p1-components-plan.md`
 - 商业口播模板源码审计与 P0 执行决策：`notes/2026-12-09-commercial-template-source-audit-and-p0-decision.md`
 - 最新经济商业口播补充拉片与模板批次审查：`notes/2026-12-09-economic-commercial-reference-deep-review-and-template-batch.md`
@@ -59,8 +60,9 @@
 
 ## 下一步
 
-1. 进入 P1：新增 `biz-share-chart.html`、`biz-tag-wall.html`、`biz-causal-loop.html`、`biz-finance-chart.html` 四套商业视觉组件；P0报告称现有五套 biz-* 已完成修复与 9:16/16:9 ChatCut 实机渲染，ChatGPT本轮本地独立复核因Mac Remote月度额度耗尽而BLOCKED，详见最新note。
-2. 先读取当前 ChatCut Skill、runtime API 与实时 push_asset/export Schema；只新增四个组件，不重构现有模板。人物抠像与 PiP 复用 ChatCut 原生轨道能力。
-3. 使用合成数据，在新建隔离工程中完成四组件 9:16/16:9 真实导入、预览、导出、抽帧、工程重开验证；不使用 C0004 或客户素材。
-4. 四组件通过后，仅更新必要的 SOURCE_INDEX 与 Reference 08 实现状态，并记录参数、路径、导出与 SHA-256。
-5. C0004永久排除；不修改原始素材和生产工程，不执行Git初始化/提交/Remote配置/清理/reset/删除，不调用付费服务或外传素材。
+1. 不再扩充商业口播组件库。P0五套 + P1四套共九套模板的合成数据测试报告已提交；P0/P1仍为 SOURCE_REPORTED，ChatGPT 本地独立回读因 Mac Remote 月度额度耗尽而 BLOCKED。
+2. 进入艺特实业 7.6 完整素材端到端实战：先对完整素材目录做只读预检（文件清单、数量、格式、时长、帧率、音轨、完整性及素材授权边界），不移动、改名、覆盖或外传原始素材。
+3. 确认自主导演型主 Skill、口播模块和 ChatCut 实际工具 Schema 的当前状态；验证 Agent 能在真实素材上完成理解、叙事规划、剪辑、声音、字幕/包装、调色、工程保存、导出与 QC。常规流程不要求 GPT 预先制作导演任务包。
+4. 在完整 7.6 素材制作中验证 biz-tag-wall + 原生人物遮罩、biz-finance-chart + 原生 PiP；仅在内容需要时使用，不为测试而强行加入。
+5. 不以局部30秒拼接或合成小样替代完整影片验收。最终交付完整母版、可重开编辑工程、时间线/EDL或等价映射、字幕与第三方资产授权记录、技术QC、实际播放/听审记录、修改记录及版本哈希。
+6. C0004永久排除；7.6原始素材只读；所有新工程/输出另存。不主动引入DaVinci Resolve，不执行Git初始化/提交/Remote配置/清理/reset/删除，不调用付费服务或外传素材。
