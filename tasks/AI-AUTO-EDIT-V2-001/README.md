@@ -21,6 +21,7 @@
 
 ## 最新记录
 
+- 最新剪辑 Skill / Reference 独立审查：`notes/2026-12-09-latest-skill-reference-update-review.md`
 - 最新决策：C0004 从后续剪辑实战验证中排除：`notes/2026-12-09-c0004-excluded-from-future-editing-tests.md`
 - 最新 Codex Skill 自动发现测试报告：`notes/2026-12-09-codex-skill-discovery-success-reported.md`
 - 前次 Codex Runtime 前置检查：`notes/2026-12-09-codex-cli-runtime-preflight.md`
@@ -56,7 +57,9 @@
 ## 下一步
 
 1. 不重复自然语言 Skill 自动发现测试；保留单次正向运行结果，并在原始日志可读前维持 OBSERVED_ONCE / SOURCE_REPORTED。
-2. 选择一个与 C0004 完全独立、确实需要制作且授权明确的新实战样本；当前尚未选定，不得擅自用 C0004 替代。
-3. 新样本确定后，先由 Codex 只读识别原始媒体、目标工程、版本关系与权限边界；只有唯一匹配后才启动新版本剪辑。
-4. 对新样本验收实际时间线编辑、工程保存/关闭/重开、完整导出、播放/听审及技术QC。长视频章节分块和断点恢复另行验证。
-5. 复核报告所称 44,702 token 的统计口径及主要消耗来源，再决定是否优化加载量；不以省 Token 损害专业质量。
+2. 当前主 Skill 与口播专项 Skill 入口仍为 V1.0；2026-12-09 最新更新集中于 Reference 03/08/13 与 SOURCE_INDEX。ChatGPT 已独立读取并审查，详见最新 Review Note。
+3. 下一轮只做小范围一致性修正：SOURCE_INDEX 更新 2026-12-09 Runtime 证据；Reference 08 统一“五条+一条补充样片”命名、标明 ChatCut 技术映射为 INFERRED/PROPOSED、澄清 08/09 按需加载；将历史 C0004 V5 交接包标记为 SUPERSEDED / DO NOT EXECUTE。不得重写主 Skill。
+4. 选择一个与 C0004 完全独立、确实需要制作且授权明确的新实战样本；当前尚未选定，不得擅自用 C0004 替代。
+5. 新样本确定后，先由 Codex 只读识别原始媒体、目标工程、版本关系与权限边界；只有唯一匹配后才启动新版本剪辑。
+6. 对新样本验收实际时间线编辑、工程保存/关闭/重开、完整导出、播放/听审及技术QC。长视频章节分块和断点恢复另行验证。
+7. 复核报告所称 44,702 token 的统计口径及主要消耗来源，再决定是否优化加载量；不以省 Token 损害专业质量。
