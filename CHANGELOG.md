@@ -1,3 +1,15 @@
+## 1.50.58 — 2026-12-09 (AI-AUTO-EDIT Codex CLI runtime preflight)
+
+- Verified local Codex CLI binary at `/opt/homebrew/bin/codex`, version `codex-cli 0.167.0`.
+- Verified `codex exec --help` returns successfully and exposes read-only and ephemeral execution options.
+- Attempted a read-only ephemeral natural-language talking-head editing request in the project workspace to test implicit Skill discovery.
+- The process only reported `Reading additional input from stdin...`; no model response or actual Skill-loading evidence was obtained. After EOF attempt, no response was produced.
+- Desktop Commander then reported 99% of monthly usage; repeated retries were stopped.
+- Runtime auto-discovery status remains **BLOCKED / UNVERIFIED**. CLI installation/help are verified, but no conclusion is drawn about whether automatic Skill discovery succeeds or fails.
+- Added note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-codex-cli-runtime-preflight.md`.
+
+---
+
 ## 1.50.57 — 2026-12-09 (AI-AUTO-EDIT V1.0 documentation fixes independently verified)
 
 ### Verified local corrections
