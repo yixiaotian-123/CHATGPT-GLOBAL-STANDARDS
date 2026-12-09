@@ -1,3 +1,23 @@
+## 1.50.57 — 2026-12-09 (AI-AUTO-EDIT V1.0 documentation fixes independently verified)
+
+### Verified local corrections
+- Reference 13 now updates EDP conditionally: only when the current task has an EDP; simple short-form work without EDP records only necessary repair results.
+- Talking-head knowledge README now describes Agent-neutral invocation, limits representative component validation to first introduction/new template/new version, and corrects V1.0 history to retain/reuse the pre-existing `templates/` library.
+- Reference 03 removes unsupported Douyin iOS safe-area percentages and screenshot-verification claims; future device validation must record screenshot source/path, platform, device/client version, frame format, date and applicability.
+- ChatGPT independently reread all three local files via Mac Remote and computed SHA-256 values. All three document corrections are VERIFIED.
+
+### Remaining unverified
+- Codex CLI runtime natural-language Skill discovery.
+- ChatCut editing, project save/reopen/export and real playback/listening.
+- Long-form chapter state, checkpoint recovery and selective rework.
+
+### Task Hub
+- Added verification note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-three-document-fixes-verified.md`.
+- Updated Task README, PROJECT_REGISTRY and registry.json.
+- No local media, ChatCut project, code or Git worktree was modified.
+
+---
+
 ## 1.50.56 — 2026-12-08 (AI-AUTO-EDIT autonomous director Skill direction)
 
 ### User-confirmed direction
