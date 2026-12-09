@@ -14,13 +14,15 @@
 - 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
 - 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
 - 2026-12-09 三处文档修正已由 ChatGPT 独立回读并核验 SHA-256：Reference 13 的 EDP 更新改为条件性要求；README 改为 Agent 无关调用、组件验证仅针对首次引入/升级，并纠正 templates 历史；Reference 03 删除无持久化证据支持的抖音安全区实机声明。详见最新 Note。
-- Codex CLI Runtime 自动发现、ChatCut 真实剪辑、工程保存/重开/导出和长视频断点续做仍为 UNVERIFIED。
+- Mac 本机 Codex CLI `0.167.0` 与 `codex exec --help` 已验证可用；自然语言 Skill 自动发现测试未获得模型答复/加载记录，因 Remote 工具月度用量达到 99% 而停止重试，标记 BLOCKED / UNVERIFIED。
+- ChatCut 真实剪辑、工程保存/重开/导出和长视频断点续做仍为 UNVERIFIED。
 - C0004 V5 MP4 已存在并通过本轮 ffprobe、完整解码和 EBU R128 检查。
 - Antigravity 报告称 ChatCut 独立工程已保存、重开并回读；本聊天未能直接读取 ChatCut 私有工程包，故该项保留 SOURCE_REPORTED。
 - 公式包装存在一处事实用语需修正：“百万盈利公式”应改为“百万销售额/营收计算”；单价乘购买人数是销售额，不等于利润。
 
 ## 最新记录
 
+- 最新 Codex Runtime 前置检查：`notes/2026-12-09-codex-cli-runtime-preflight.md`
 - 最新文档修正验收：`notes/2026-12-09-three-document-fixes-verified.md`
 - 前次本机复核：`notes/2026-12-09-local-recheck-of-three-document-fixes.md`
 - 前次独立复核：`notes/2026-12-08-autonomous-director-skill-independent-review.md`
