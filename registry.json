@@ -43,12 +43,12 @@
       "task_id": "AI-AUTO-EDIT-V2-001",
       "project": "AI自动剪辑项目",
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
-      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_DOCUMENT_FIXES_VERIFIED_CODEX_RUNTIME_UNVERIFIED_CHATCUT_E2E_UNVERIFIED_LONG_FORM_RUNTIME_UNVERIFIED",
-      "evidence": "VERIFIED",
+      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_DOCS_VERIFIED_CODEX_SKILL_DISCOVERY_OBSERVED_ONCE_SOURCE_REPORTED_CHATCUT_EDIT_UNVERIFIED_LONG_FORM_UNVERIFIED",
+      "evidence": "MIXED_VERIFIED_SOURCE_REPORTED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "2026-12-09: three V1.0 documentation fixes independently verified by Mac Remote reread and SHA-256. Codex CLI 0.167.0 and codex exec help verified available; natural-language Skill auto-discovery attempt returned no model response/loading evidence and was stopped after Remote Desktop Commander reported 99% monthly usage. Runtime auto-discovery remains BLOCKED/UNVERIFIED. ChatCut editing/project roundtrip and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
-      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-codex-cli-runtime-preflight.md"
+      "notes": "2026-12-09: V1.0 documentation fixes independently VERIFIED by local reread and SHA-256. Antigravity reports one successful Codex CLI 0.167.0 natural-language read-only session that loaded ai-video-editor SKILL, ai-talking-head-editor SKILL, References 13/02/12, and called ChatCut list_projects/get_active_project. Mark runtime discovery OBSERVED_ONCE / SOURCE_REPORTED because raw log under ~/.gemini is outside current Remote path allowlist and has not been independently read. No transcription, timeline edit, save/reopen, render/export, playback or listening occurred. Reported token usage 44,702; counting basis unverified. ChatCut editing and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-codex-skill-discovery-success-reported.md"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
