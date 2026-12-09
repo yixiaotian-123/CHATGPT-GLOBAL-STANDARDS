@@ -21,6 +21,7 @@
 
 ## 最新记录
 
+- 商业口播模板源码审计与 P0 执行决策：`notes/2026-12-09-commercial-template-source-audit-and-p0-decision.md`
 - 最新经济商业口播补充拉片与模板批次审查：`notes/2026-12-09-economic-commercial-reference-deep-review-and-template-batch.md`
 - 最新剪辑 Skill / Reference 独立审查：`notes/2026-12-09-latest-skill-reference-update-review.md`
 - 最新决策：C0004 从后续剪辑实战验证中排除：`notes/2026-12-09-c0004-excluded-from-future-editing-tests.md`
@@ -57,9 +58,9 @@
 
 ## 下一步
 
-1. 保留本轮新增五套商业模板及此前已有四套，不重做已完成内容；当前新增帧分析、音频听审、187切点统计和模板语法检查均为 Antigravity 报告，ChatGPT 尚未独立回读本地文件，按 SOURCE_REPORTED 处理。
-2. 只读检查五套模板源码，建立“模板—视觉技法—参数—渲染能力—验证状态”映射；当前报告中五套模板只有 KPI 竖卡直接对应本轮新发现的五种核心技法，其余四种尚未显示有专用组件。
-3. 如源码确认尚无实现，补四种最小组件：财富占比图、人物抠像/标签墙组合、六节点因果闭环、金融走势折线图+人物小窗。数据值必须外部参数化并由业务原始来源提供，不得复用参考片数字作为默认事实。
-4. 同步核对前次遗留项：SOURCE_INDEX 的运行状态和日期、Reference 08 样片数量命名、ChatCut 技术映射证据等级、08/09 按需加载、旧 C0004 任务包 SUPERSEDED / DO NOT EXECUTE 标记。
-5. 首次真实 ChatCut 渲染必须读取当前 Skill 和实时工具 Schema；语法检查不等于渲染兼容。记录输出帧、字体、透明边缘、时间线 Item 回读和参数变化。
-6. 选择与 C0004 完全独立、授权明确的新实战样本；C0004 已排除，不得重新剪辑、返工、包装、升级或修改。
+1. 依据最新源码审计，先执行 P0，不一次性推进 P0–P4。保留九套现有模板，不重做四套历史 ref-*；其 C0004 V6/V7 渲染只作为历史 SOURCE_REPORTED 证据，C0004 已永久退出后续剪辑实战。
+2. P0 修复 `biz-kpi-cards.html` 的 0 值判断、DOM 更新效率、独立退场及布局/字号参数；清除 `ref-mg-behind-hero.html`、`ref-mg-cinematic-formula.html` 和 KPI 模板中的 C0004/样片专属默认数字与文案。
+3. 读取当前 ChatCut HTML Skill、字体资产规范、push_asset 和实时工具 Schema；不臆造字段。使用合成测试数据，在新建隔离的临时 ChatCut 测试工程中批量实测五套 biz-* 模板，不打开或修改任何既有生产工程。
+4. P0 实测 9:16 与 16:9，检查透明背景、中文字体、布局裁切、0 值、1–4 张卡、长数字、动画时序、导出播放、工程保存和重开。对未支持的画幅如实标注。
+5. P0 通过后，再按 biz-share-chart → biz-finance-chart → biz-tag-wall → biz-causal-loop 顺序开发四个缺失组件；四个组件可作为一个批次，但必须各自完成真实渲染验证。
+6. 保护原始素材、现有生产工程及未提交成果；不执行 Git 初始化/提交/Remote 配置、清理、reset 或删除，不调用付费服务，不外传素材。
