@@ -9,19 +9,21 @@
 
 ## 当前状态（2026-12-08）
 
-**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 本地活动主 Skill 与口播模块已升级至 V1.0，并经 ChatGPT 独立回读；文档仍有三处小问题待修复，Codex CLI Runtime 自动发现、ChatCut 真实剪辑和长视频断点续做仍未验证。C0004 V5/V6/V7 为 Skill 升级前已存在的输出，不作为本轮 Skill 运行能力证据。**
+**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 本地活动主 Skill 与口播模块已升级至 V1.0，并经 ChatGPT 独立回读；2026-12-09 再次回读确认 Reference 13、口播知识库 README、Reference 03 的三处文档问题仍未全部修复。Codex CLI Runtime 自动发现、ChatCut 真实剪辑和长视频断点续做仍未验证。C0004 V5/V6/V7 为 Skill 升级前已存在的输出，不作为本轮 Skill 运行能力证据。**
 
 - 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
-- 口播知识库 README 顶部版本标记为 V1.0，但仍残留少量 Codex 固定调用措辞与一条不准确的模板版本记录，待最小修正。
-- 两个 Skill 的 `agents/openai.yaml` 均配置 `allow_implicit_invocation: true`；Codex CLI Runtime 实际自然语言自动选择/调用仍未独立测试。
-- ChatGPT 独立复核发现 Reference 13 末尾仍隐含要求更新 EDP，Reference 03 的抖音 iOS 截图示例缺少可追溯截图路径；详见最新复核 Note。
+- 口播知识库 README 顶部版本标记为 V1.0，但仍残留 Codex 唯一调用方措辞、组件验证规则口径不清和错误的 templates 新增历史记录；V0.3.1 修改前归档已列出 templates/ 及四个模板文件。
+- Reference 13 末尾仍无条件要求更新 EDP，与前文短任务不强制 EDP 的规则不一致。
+- Reference 03 的抖音 iOS 截图示例没有找到可追溯截图文件路径、设备/客户端版本或核验记录；具体比例及已实机核验措辞暂属 UNVERIFIED。
+- 2026-12-09 本机回读确认以上三处问题仍未全部修复；详见最新 Note。
 - C0004 V5 MP4 已存在并通过本轮 ffprobe、完整解码和 EBU R128 检查。
 - Antigravity 报告称 ChatCut 独立工程已保存、重开并回读；本聊天未能直接读取 ChatCut 私有工程包，故该项保留 SOURCE_REPORTED。
 - 公式包装存在一处事实用语需修正：“百万盈利公式”应改为“百万销售额/营收计算”；单价乘购买人数是销售额，不等于利润。
 
 ## 最新记录
 
-- 最新独立复核：`notes/2026-12-08-autonomous-director-skill-independent-review.md`
+- 最新本机复核：`notes/2026-12-09-local-recheck-of-three-document-fixes.md`
+- 前次独立复核：`notes/2026-12-08-autonomous-director-skill-independent-review.md`
 - 最新增量记录：`notes/2026-12-08-antigravity-skill-upgrade-review.md`
 - 前一轮架构问题审查：`notes/2026-12-08-skill-architecture-critical-review-after-user-feedback.md`
 - C0004 V5独立复核：`notes/2026-12-08-c0004-v5-antigravity-execution-and-independent-review.md`
