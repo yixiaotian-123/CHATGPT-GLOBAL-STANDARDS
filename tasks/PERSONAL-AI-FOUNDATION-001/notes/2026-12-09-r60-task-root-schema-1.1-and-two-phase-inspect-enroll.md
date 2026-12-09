@@ -56,7 +56,7 @@ The following changes exist only in the private local implementation worktree an
 
 ## 6. Channel state
 
-- Task Hub note: intended for this Task feature branch; verify exact read-back after creation.
+- Task Hub note: exact content was read back from this Task feature branch and matched the submitted content.
 - Private implementation: R58 code is local-only and NOT SYNCED; no private code commit/push.
 - Project Sources: current-chat files read; no Project Sources mutation.
 - Mac AUTO-MIRROR: not tested.
