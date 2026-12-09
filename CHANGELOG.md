@@ -1,3 +1,16 @@
+## 1.50.59 — 2026-12-09 (AI-AUTO-EDIT Codex Skill discovery reported success)
+
+- Antigravity reports one successful Codex CLI v0.167.0 natural-language, read-only, ephemeral session (model `gpt-6.1-terra`; session `01a258a1-2f14-7d50-913d-0842eee1131f`).
+- The report says Codex implicitly loaded the main `ai-video-editor/SKILL.md`, `ai-talking-head-editor/SKILL.md`, Reference 13, Reference 02 and Reference 12 without naming Skills in the request.
+- The report also lists completed read-only ChatCut MCP calls: `list_projects` and `get_active_project`.
+- No target media/project was specified. No transcription, timeline edit, save/reopen, render/export, playback or listening occurred.
+- Evidence level: **OBSERVED_ONCE / SOURCE_REPORTED**. ChatGPT attempted to read the original log under `~/.gemini/antigravity/...`, but Remote path allowlist blocked access. The raw log has not been independently inspected. The pasted task trace also shows an earlier code-1 status followed by a final code-0 claim; original log is needed to reconcile whether these refer to separate attempts.
+- Reported token usage: 44,702; statistical basis unverified and flagged for efficiency review before repeating or scaling.
+- Added note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-codex-skill-discovery-success-reported.md`.
+- Updated Task README, registry.json and PROJECT_REGISTRY. No local code, Skill, ChatCut project or media was changed.
+
+---
+
 ## 1.50.58 — 2026-12-09 (AI-AUTO-EDIT Codex CLI runtime preflight)
 
 - Verified local Codex CLI binary at `/opt/homebrew/bin/codex`, version `codex-cli 0.167.0`.
