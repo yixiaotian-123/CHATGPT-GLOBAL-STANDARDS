@@ -21,6 +21,7 @@
 
 ## 最新记录
 
+- P0商业模板修复与实机验证完成报告（Antigravity来源报告）及P1四组件开发决策：`tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-commercial-template-p0-completion-and-p1-components-plan.md`
 - 商业口播模板源码审计与 P0 执行决策：`notes/2026-12-09-commercial-template-source-audit-and-p0-decision.md`
 - 最新经济商业口播补充拉片与模板批次审查：`notes/2026-12-09-economic-commercial-reference-deep-review-and-template-batch.md`
 - 最新剪辑 Skill / Reference 独立审查：`notes/2026-12-09-latest-skill-reference-update-review.md`
@@ -58,9 +59,8 @@
 
 ## 下一步
 
-1. 依据最新源码审计，先执行 P0，不一次性推进 P0–P4。保留九套现有模板，不重做四套历史 ref-*；其 C0004 V6/V7 渲染只作为历史 SOURCE_REPORTED 证据，C0004 已永久退出后续剪辑实战。
-2. P0 修复 `biz-kpi-cards.html` 的 0 值判断、DOM 更新效率、独立退场及布局/字号参数；清除 `ref-mg-behind-hero.html`、`ref-mg-cinematic-formula.html` 和 KPI 模板中的 C0004/样片专属默认数字与文案。
-3. 读取当前 ChatCut HTML Skill、字体资产规范、push_asset 和实时工具 Schema；不臆造字段。使用合成测试数据，在新建隔离的临时 ChatCut 测试工程中批量实测五套 biz-* 模板，不打开或修改任何既有生产工程。
-4. P0 实测 9:16 与 16:9，检查透明背景、中文字体、布局裁切、0 值、1–4 张卡、长数字、动画时序、导出播放、工程保存和重开。对未支持的画幅如实标注。
-5. P0 通过后，再按 biz-share-chart → biz-finance-chart → biz-tag-wall → biz-causal-loop 顺序开发四个缺失组件；四个组件可作为一个批次，但必须各自完成真实渲染验证。
-6. 保护原始素材、现有生产工程及未提交成果；不执行 Git 初始化/提交/Remote 配置、清理、reset 或删除，不调用付费服务，不外传素材。
+1. 进入 P1：新增 `biz-share-chart.html`、`biz-tag-wall.html`、`biz-causal-loop.html`、`biz-finance-chart.html` 四套商业视觉组件；P0报告称现有五套 biz-* 已完成修复与 9:16/16:9 ChatCut 实机渲染，ChatGPT本轮本地独立复核因Mac Remote月度额度耗尽而BLOCKED，详见最新note。
+2. 先读取当前 ChatCut Skill、runtime API 与实时 push_asset/export Schema；只新增四个组件，不重构现有模板。人物抠像与 PiP 复用 ChatCut 原生轨道能力。
+3. 使用合成数据，在新建隔离工程中完成四组件 9:16/16:9 真实导入、预览、导出、抽帧、工程重开验证；不使用 C0004 或客户素材。
+4. 四组件通过后，仅更新必要的 SOURCE_INDEX 与 Reference 08 实现状态，并记录参数、路径、导出与 SHA-256。
+5. C0004永久排除；不修改原始素材和生产工程，不执行Git初始化/提交/Remote配置/清理/reset/删除，不调用付费服务或外传素材。
