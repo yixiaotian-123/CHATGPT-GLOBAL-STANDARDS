@@ -1,3 +1,18 @@
+## 1.50.62 — 2026-12-09 (economic commercial talking-head reference and template batch review)
+
+- User/Antigravity report: 100 additional frames from 60–120s, 180–280s and 340–405s; these intervals total 225s (3m45s), not 3.5 minutes. Cumulative 225 frames reportedly distributed across the ~7m45s reference, climax audio listening plus four audio segments, and 187 cut-point statistics.
+- Reported five new commercial visual techniques: wealth-share wedge/droplet, presenter cutout + entity label wall + GDP circle, six-node causal loop, vintage market crash chart + presenter inset, and animated KPI cards.
+- Reported five parameterized HTML templates: biz-vertical-parallel, biz-policy-badge, biz-timeline-rewind, biz-quote-typewriter, biz-kpi-cards; JS syntax check reported passed. Together with four existing components, the Skill templates directory is reported to contain nine components.
+- Independent mapping review found that only biz-kpi-cards directly corresponds to one of the five newly discovered techniques. The other four templates are useful commercial modules but do not demonstrate implementations for the wealth-share, cutout/label-wall, causal-loop and vintage-chart techniques. Preserve existing templates and add missing modules only if source inspection confirms they are absent.
+- 225 stills are time-distributed samples, not continuous frame-by-frame coverage; 187 cut-point statistics do not substitute for manual editorial review. Audio listening details and the local files were not independently checked by ChatGPT; all new implementation claims remain SOURCE_REPORTED.
+- Require all reference-video numbers to remain examples, never hardcoded factual defaults. Actual business data must come from project-authoritative sources.
+- JS syntax validation does not prove target renderer or ChatCut timeline compatibility. Real ChatCut rendering remains UNVERIFIED until current Skill/schema is read and actual rendered output is inspected.
+- Previous pending review items (SOURCE_INDEX runtime status/date, sample naming, ChatCut API evidence levels, on-demand Reference 08/09 loading, and C0004 historical task-pack superseded label) remain to be directly verified.
+- No local files, Skill, templates, ChatCut project or media were modified in this review. C0004 remains excluded.
+- Added review note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-economic-commercial-reference-deep-review-and-template-batch.md`.
+
+---
+
 ## 1.50.61 — 2026-12-09 (AI-AUTO-EDIT latest Skill reference review)
 
 - Mac Remote directly read the active main `ai-video-editor/SKILL.md`, talking-head `SKILL.md`, References 03/08/13, SOURCE_INDEX, relevant archived baselines and reference guides.
