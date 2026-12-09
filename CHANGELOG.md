@@ -1,3 +1,19 @@
+## 1.50.61 — 2026-12-09 (AI-AUTO-EDIT latest Skill reference review)
+
+- Mac Remote directly read the active main `ai-video-editor/SKILL.md`, talking-head `SKILL.md`, References 03/08/13, SOURCE_INDEX, relevant archived baselines and reference guides.
+- Confirmed the two active Skill entry files remain V1.0 and were not modified in the latest 2026-12-09 update; changes are concentrated in Reference 03, 08, 13 and SOURCE_INDEX.
+- Accepted: Reference 03's removal of unsupported global safe-area coordinates; Reference 13's complexity-proportional decision records, optional external director brief, one minimal persistent long-video state; Reference 08's optional visual-language framing and OBSERVED_ONCE evidence limitation.
+- Review findings: SOURCE_INDEX is modified on 2026-12-09 but still dated 2026-12-08 and retains stale UNVERIFIED runtime statements despite the 2026-12-09 Antigravity-reported single successful Codex read-only session and ChatCut read-only calls. Correct evidence is OBSERVED_ONCE / SOURCE_REPORTED until the raw log is independently read.
+- Reference 08 now contains sample entries 5-10 (five visual samples plus one long-form supplement), while its filename/title still says “five samples”. It includes concrete ChatCut mask/ellipse/layer/easing mappings that have not been checked against the live schema in this review; label them INFERRED/PROPOSED and verify before use.
+- Clarify that References 08/09 are loaded on demand for complex visual tasks, not automatically for every simple talking-head edit.
+- The historical Antigravity handoff package still directs C0004 V5; it must be marked SUPERSEDED / DO NOT EXECUTE while preserving its contents. User has explicitly excluded C0004 from all future editing tests.
+- Mac Remote monthly quota was exhausted, so current global ChatCut Skill files and live schemas could not be independently inspected.
+- No local files, Skills, references, templates, code, ChatCut projects or media were modified.
+- Added review note: `tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-latest-skill-reference-update-review.md`.
+- Updated Task README, registry.json and PROJECT_REGISTRY.
+
+---
+
 ## 1.50.60 — 2026-12-09 (C0004 excluded from future editing tests by user decision)
 
 - User explicitly instructed that C0004 must not be edited again.
