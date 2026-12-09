@@ -43,12 +43,12 @@
       "task_id": "AI-AUTO-EDIT-V2-001",
       "project": "AI自动剪辑项目",
       "task_name": "AI自动剪辑专业 Skill 与真实商业影片实战验证",
-      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_DOCS_VERIFIED_CODEX_SKILL_DISCOVERY_OBSERVED_ONCE_SOURCE_REPORTED_CHATCUT_EDIT_UNVERIFIED_LONG_FORM_UNVERIFIED",
-      "evidence": "MIXED_VERIFIED_SOURCE_REPORTED",
+      "status": "AUTONOMOUS_DIRECTOR_SKILL_V1_0_DOCS_VERIFIED_CODEX_SKILL_DISCOVERY_OBSERVED_ONCE_C0004_EXCLUDED_NEW_PILOT_PENDING_CHATCUT_E2E_UNVERIFIED",
+      "evidence": "MIXED_VERIFIED_SOURCE_REPORTED_USER_DECISION_VERIFIED",
       "repository": "yixiaotian-123/CHATGPT-GLOBAL-STANDARDS",
       "directory": "tasks/AI-AUTO-EDIT-V2-001/",
-      "notes": "2026-12-09: V1.0 documentation fixes independently VERIFIED by local reread and SHA-256. Antigravity reports one successful Codex CLI 0.167.0 natural-language read-only session that loaded ai-video-editor SKILL, ai-talking-head-editor SKILL, References 13/02/12, and called ChatCut list_projects/get_active_project. Mark runtime discovery OBSERVED_ONCE / SOURCE_REPORTED because raw log under ~/.gemini is outside current Remote path allowlist and has not been independently read. No transcription, timeline edit, save/reopen, render/export, playback or listening occurred. Reported token usage 44,702; counting basis unverified. ChatCut editing and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
-      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-codex-skill-discovery-success-reported.md"
+      "notes": "2026-12-09: user explicitly decided C0004 must not be edited again or used as future editing test. Preserve all existing C0004 V5/V6/V7 outputs and projects unchanged; no re-edit, rework, packaging, upgrade or modification. Select a separate new authorized real-world sample; none selected yet. Prior Codex CLI natural-language Skill discovery remains OBSERVED_ONCE / SOURCE_REPORTED (Antigravity report; raw log not independently read). Actual ChatCut editing/project roundtrip, full render/playback/listening and long-form checkpoint execution remain UNVERIFIED. See latest_note and Task README.",
+      "latest_note": "tasks/AI-AUTO-EDIT-V2-001/notes/2026-12-09-c0004-excluded-from-future-editing-tests.md"
     },
     {
       "task_id": "JT-GUEST-ZCY-001",
