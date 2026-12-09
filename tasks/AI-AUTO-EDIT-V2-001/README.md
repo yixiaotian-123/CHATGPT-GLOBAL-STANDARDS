@@ -9,18 +9,19 @@
 
 ## 当前状态（2026-12-09）
 
-**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 主 Skill 与口播模块升级至 V1.0；2026-12-09 三处文档修正经 ChatGPT 本机回读及 SHA-256 核验，均 VERIFIED。2026-12-09 Antigravity 报告称 Codex CLI v0.167.0 已在一次自然语言只读会话中自动加载主 Skill、口播 Skill 和相关 References，并调用 ChatCut 两个只读接口；由于原始日志位于 Remote 访问白名单之外，当前记为 OBSERVED_ONCE / SOURCE_REPORTED，而非独立日志 VERIFIED。实际剪辑、工程往返、完整成片及长视频断点续做仍未验证。C0004 V5/V6/V7 为此前已存在的输出，不作为本轮 Skill 运行能力证据。**
+**用户已确认转向“自主导演型 AI 剪辑系统”：不再要求每条视频必须先经 GPT 形成导演任务包；导演思维内置 Skill，由具备工具能力的 Agent 自主完成端到端制作。2026-12-08 主 Skill 与口播模块升级至 V1.0；2026-12-09 三处文档修正经 ChatGPT 本机回读及 SHA-256 核验，均 VERIFIED。2026-12-09 Antigravity 报告称 Codex CLI v0.167.0 在一次自然语言只读会话中自动加载主 Skill、口播 Skill 和相关 References，并调用 ChatCut 两个只读接口；原始日志尚未由 ChatGPT 独立读取，故记为 OBSERVED_ONCE / SOURCE_REPORTED。实际剪辑、工程往返、完整成片及长视频断点续做仍未验证。用户已明确排除 C0004：不得再对 C0004 重剪、返工、包装、升级或修改；既有 V5/V6/V7 和工程保持原样。下一项实战样本尚未选定。**
 
 - 主 Skill 与口播专项 Skill 当前活动文件均为 V1.0；两份修改前归档已实际存在并回读。
 - 2026-12-09 三处文档修正已由 ChatGPT 独立回读并核验 SHA-256：Reference 13 的 EDP 更新改为条件性要求；README 改为 Agent 无关调用、组件验证仅针对首次引入/升级，并纠正 templates 历史；Reference 03 删除无持久化证据支持的抖音安全区实机声明。详见最新 Note。
 - Mac 本机 Codex CLI `0.167.0` 与 `codex exec --help` 已验证可用。Antigravity 随后报告一次自然语言只读会话成功读取主 Skill、口播 Skill、Reference 13/02/12，并调用 ChatCut `list_projects`、`get_active_project`；单次运行记为 OBSERVED_ONCE / SOURCE_REPORTED。ChatGPT 尝试读取原始日志时被 Remote 路径白名单阻止，尚未独立回读日志。报告给出的 token usage 为 44,702，统计口径未核验。
 - 本轮 Codex 没有目标素材或活动工程，明确未转录、未编辑时间线、未保存工程、未渲染导出、未播放听审。ChatCut 实际剪辑、工程往返、完整成片及长视频断点续做仍为 UNVERIFIED。
-- C0004 V5 MP4 已存在并通过本轮 ffprobe、完整解码和 EBU R128 检查。
+- C0004 V5 MP4 已存在并通过此前记录的 ffprobe、完整解码和 EBU R128 检查；用户已明确禁止后续再剪辑或修改 C0004。
 - Antigravity 报告称 ChatCut 独立工程已保存、重开并回读；本聊天未能直接读取 ChatCut 私有工程包，故该项保留 SOURCE_REPORTED。
-- 公式包装存在一处事实用语需修正：“百万盈利公式”应改为“百万销售额/营收计算”；单价乘购买人数是销售额，不等于利润。
+- C0004 历史审查中记录的公式事实用语及 BGM/SFX 授权问题不再列入当前执行计划；仅保留为历史记录，除非用户未来明确重新授权。
 
 ## 最新记录
 
+- 最新决策：C0004 从后续剪辑实战验证中排除：`notes/2026-12-09-c0004-excluded-from-future-editing-tests.md`
 - 最新 Codex Skill 自动发现测试报告：`notes/2026-12-09-codex-skill-discovery-success-reported.md`
 - 前次 Codex Runtime 前置检查：`notes/2026-12-09-codex-cli-runtime-preflight.md`
 - 最新文档修正验收：`notes/2026-12-09-three-document-fixes-verified.md`
@@ -54,9 +55,8 @@
 
 ## 下一步
 
-1. 不重复自然语言 Skill 自动发现测试；保留本次单次正向结果，并在原始日志可读前维持 OBSERVED_ONCE / SOURCE_REPORTED。
-2. 以 C0004 现有口播素材为下一项真实执行候选。先由 Codex 在只读状态下识别准确的原始媒体、对应 ChatCut 工程及版本关系；不得把 V5/V6/V7 输出误认为原始素材。
-3. 目标素材与工程唯一匹配后，再启动一个另存新版本的真实剪辑任务；原始素材、历史工程和旧输出保持只读保护。
-4. 实际剪辑任务验收包括时间线修改、保存、关闭重开、导出及实际播放/听审。长视频章节分块、断点恢复另行验证。
-5. 先确认本次报告所称 44,702 token 的统计口径和主要消耗，再决定是否需要优化 Skill/Reference 加载量；不要为节省 token 而牺牲剪辑质量。
-6. C0004 V5 的公式事实用语与 BGM/SFX 授权仍按既有记录单独处理，不与 Skill Runtime 自动发现验证混为一项。
+1. 不重复自然语言 Skill 自动发现测试；保留单次正向运行结果，并在原始日志可读前维持 OBSERVED_ONCE / SOURCE_REPORTED。
+2. 选择一个与 C0004 完全独立、确实需要制作且授权明确的新实战样本；当前尚未选定，不得擅自用 C0004 替代。
+3. 新样本确定后，先由 Codex 只读识别原始媒体、目标工程、版本关系与权限边界；只有唯一匹配后才启动新版本剪辑。
+4. 对新样本验收实际时间线编辑、工程保存/关闭/重开、完整导出、播放/听审及技术QC。长视频章节分块和断点恢复另行验证。
+5. 复核报告所称 44,702 token 的统计口径及主要消耗来源，再决定是否优化加载量；不以省 Token 损害专业质量。
