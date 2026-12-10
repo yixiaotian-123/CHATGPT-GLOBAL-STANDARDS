@@ -514,3 +514,10 @@
 - ER-R运行条件：GPT-6.2 / High 3/3 / 独立空白会话 / 单次提交；不追问、不自评、不重写、不联网、不调用额外工具。
 - 当前：ER-C文本审计完成；ER-R PROMPT PREPARED / MODEL RUN NOT EXECUTED。
 - 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-10_R40.md。
+
+
+### R40来源文件回读校验
+
+- ER-C执行来源确认记录Blob：9c33202950fcfc3163de50b86e4824f330b9bf3f。
+- ER-R固定提示词与运行规程Blob：2553e2584ae1a74a1c663c3613ae059cec5f3ae6。
+- R40交接快照Blob：待本次更新后回读确认。
