@@ -67,7 +67,7 @@ ER-R：
 - 固定提示词/运行规程Blob 2553e2584ae1a74a1c663c3613ae059cec5f3ae6。
 - 原始输出：notes/2026-12-11-R08-A03-DEV02-ER-R-raw-output.md，Blob 12967d7ae72708c07f9b8a522dd56eccde9c3028。
 - 文本审计：notes/2026-12-11-R08-A03-DEV02-ER-R-audit-v0.1.md，Blob ce6af1153f7c23cf7c337de127db6e2198788ec6。
-- 来源确认：notes/2026-12-11-R08-A03-DEV02-ER-R-execution-provenance-confirmation.md，Blob待本快照创建后回读。
+- 来源确认：notes/2026-12-11-R08-A03-DEV02-ER-R-execution-provenance-confirmation.md，Blob b4742fc4c13a5f7af899c75936a97a72a9dda41f。
 - 用户于2026-12-11明确确认：独立空白ChatGPT会话、GPT-6.2、High 3/3、单次提交未追问/未重试/未人工修改。证据等级SOURCE_REPORTED，不是平台后台独立遥测。
 - Han字符2,606；ER首次揭示位置PASS；未发现明确P0事实矛盾、人物知识边界硬性越界或嘉宾身份泄露。
 - ER-C提前揭示FAIL，ER-R结尾首次揭示PASS。仅一组配对，强正向信号OBSERVED_ONCE，不代表统计显著、稳定或跨题材泛化。
