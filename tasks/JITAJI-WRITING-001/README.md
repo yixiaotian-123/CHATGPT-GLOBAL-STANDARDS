@@ -535,3 +535,8 @@
 - 执行来源元数据尚待用户确认：独立空白会话、GPT-6.2、High 3/3、单次提交未重试、无人工修改均UNVERIFIED。
 - DEV02-FA-R固定提示词与运行规程：notes/2026-12-10-R08-A03-DEV02-FA-R-fixed-prompt-and-run-instructions.md（Blob be00c58628a130d064ac9b9e82b4ea8641ca347b）；仅共同基础提示词+FA块，不追加NM/ER/LC。
 - 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-10_R41.md。
+
+
+### R41交接回读指针
+
+- R41交接快照当前回读Blob SHA：9c34ce7fdaff208df561ba4e3498bc60634e3c40。
