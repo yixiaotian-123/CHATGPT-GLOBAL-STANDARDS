@@ -26,7 +26,7 @@
 - DEV-02 V1.0：Blob 8b36d55ca504c5d10a978a52a7feeb35b497852b。
 - ER-C原始输出：Blob d969fb95b6be551e735df214315408784c536107。
 - ER-C审计：Blob 61cd1d5c7c8c3070950e7dd189f0058388ec14af。
-- ER-C来源确认记录：本轮创建，回读SHA待本轮最终核验。
+- ER-C来源确认记录：Blob 9c33202950fcfc3163de50b86e4824f330b9bf3f。
 - ER-R固定提示词/运行规程：本轮创建，回读SHA待本轮最终核验。
 - R39：Blob 359ee6a0f1f14c4d0ddcb5c4b1be97fe56364601。
 
@@ -53,7 +53,7 @@
 
 ## 6. DEV02-ER-R文件
 
-- 固定提示词与运行规程：notes/2026-12-10-R08-A03-DEV02-ER-R-fixed-prompt-and-run-instructions.md（本轮创建，Blob SHA待回读）。
+- 固定提示词与运行规程：notes/2026-12-10-R08-A03-DEV02-ER-R-fixed-prompt-and-run-instructions.md（Blob 2553e2584ae1a74a1c663c3613ae059cec5f3ae6）。
 - ER-C执行来源确认：notes/2026-12-10-R08-A03-DEV02-ER-C-execution-provenance-confirmation.md（本轮创建，Blob SHA待回读）。
 
 ## 7. 样本进度
