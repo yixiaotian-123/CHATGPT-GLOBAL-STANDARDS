@@ -447,3 +447,8 @@
 - 执行来源元数据（实际生成时间、是否独立空白会话、该次模型/档位、是否单次提交）尚未与本篇绑定，均为UNVERIFIED；不以模型菜单可选或其他会话截图替代。
 - 该单样本不证明NM修复有效。下一步按冻结顺序执行DEV02-NM-C共同提示控制样本。
 - 最新接管快照：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-10_R35.md（创建Commit 1508cba0604713f31562176e304966720ee00721；Blob待回读核验）。
+
+
+### DEV02-NM-R执行来源确认补充（2026-12-10）
+
+用户明确确认该作品是在新建独立空白ChatGPT会话中，以GPT-6.2 / High 3/3单次生成。故执行元数据状态更新为：独立空白会话 SOURCE_REPORTED；模型 GPT-6.2 SOURCE_REPORTED；档位 High 3/3 SOURCE_REPORTED；单次提交、未重试 SOURCE_REPORTED。实际生成日期/时间仍为 UNVERIFIED。此用户确认足以将DEV02-NM-R纳入冻结规程下的配对实验记录，但不等于后台日志独立核验。对应审计补充已写入 notes/2026-12-10-R08-A03-DEV02-NM-R-audit-v0.1.md。
