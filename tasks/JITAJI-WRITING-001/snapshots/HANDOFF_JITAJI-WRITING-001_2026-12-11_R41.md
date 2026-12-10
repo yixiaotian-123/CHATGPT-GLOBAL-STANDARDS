@@ -25,7 +25,7 @@
 ## 3. DEV02-ER-R文件与Blob
 
 - 原始输出：notes/2026-12-11-R08-A03-DEV02-ER-R-raw-output.md（Blob 12967d7ae72708c07f9b8a522dd56eccde9c3028）。
-- 审计：notes/2026-12-11-R08-A03-DEV02-ER-R-audit-v0.1.md（Blob待本轮回读）。
+- 审计：notes/2026-12-11-R08-A03-DEV02-ER-R-audit-v0.1.md（Blob ce6af1153f7c23cf7c337de127db6e2198788ec6）。
 - 固定提示词/运行规程：notes/2026-12-10-R08-A03-DEV02-ER-R-fixed-prompt-and-run-instructions.md（Blob 2553e2584ae1a74a1c663c3613ae059cec5f3ae6）。
 - ER-C原始输出Blob d969fb95b6be551e735df214315408784c536107；审计Blob 61cd1d5c7c8c3070950e7dd189f0058388ec14af。
 - ER-C执行来源确认：独立空白会话/GPT-6.2/High 3/3/单次提交未追问重试，SOURCE_REPORTED。
