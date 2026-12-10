@@ -503,3 +503,14 @@
 - 最新交接快照R39：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-10_R39.md（回读Blob SHA 359ee6a0f1f14c4d0ddcb5c4b1be97fe56364601）。
 - DEV02-ER-C原始输出回读Blob SHA：d969fb95b6be551e735df214315408784c536107。
 - DEV02-ER-C审计回读Blob SHA：61cd1d5c7c8c3070950e7dd189f0058388ec14af。
+
+
+## R08-A03｜ER-C来源确认与DEV02-ER-R准备（2026-12-10）
+
+- 用户确认DEV02-ER-C执行条件：独立空白会话、GPT-6.2、High 3/3、单次提交未追问/重试；证据等级SOURCE_REPORTED，非平台侧独立日志验证。
+- 来源确认记录：notes/2026-12-10-R08-A03-DEV02-ER-C-execution-provenance-confirmation.md。
+- DEV02-ER-R固定提示词与运行规程：notes/2026-12-10-R08-A03-DEV02-ER-R-fixed-prompt-and-run-instructions.md。
+- ER-R提示词从DEV-02 V1.0第2节共同基础提示词与第3.3节ER块精确提取；仅追加ER块，不追加NM/FA/LC块。
+- ER-R运行条件：GPT-6.2 / High 3/3 / 独立空白会话 / 单次提交；不追问、不自评、不重写、不联网、不调用额外工具。
+- 当前：ER-C文本审计完成；ER-R PROMPT PREPARED / MODEL RUN NOT EXECUTED。
+- 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-10_R40.md。
