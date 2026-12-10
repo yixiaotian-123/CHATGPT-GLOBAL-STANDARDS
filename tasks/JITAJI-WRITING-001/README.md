@@ -586,3 +586,14 @@
 - 执行来源元数据（独立空白会话、GPT-6.2、High 3/3、单次提交且无追问/重试/人工修改）尚待用户确认，当前UNVERIFIED。
 - 下一样本：DEV02-FA-C，严格使用共同基础提示词，不追加任何修复块。
 - 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-11_R43.md（Blob 9b964ce288d00b289a2ee2e4e48c6e0b733e8781）。
+
+
+## R08-A03｜DEV02-FA-R来源确认与DEV02-FA-C控制组准备（2026-12-11）
+
+- 用户明确确认DEV02-FA-R在独立空白会话中使用GPT-6.2 / High 3/3单次提交生成，未追问、未重试、未人工修改/润色/删节；证据等级SOURCE_REPORTED，不代表平台后台独立遥测验证。
+- FA-R来源确认记录：notes/2026-12-11-R08-A03-DEV02-FA-R-execution-provenance-confirmation.md（Blob d28bc5d5822ea2254f6d2e700f20ffbc110670c0）。
+- DEV02-FA-C固定提示词/运行指令：notes/2026-12-11-R08-A03-DEV02-FA-C-fixed-prompt-and-run-instructions.md（Blob 2597ccac2c7c67593370a71c2a83cc2173cf6684）。
+- FA-C提示词从DEV-02 V1.0第2节精确提取共同基础提示词，Han字符以外的提示内容总长2,565个字符；已核验不追加FA/NM/ER/LC任何修复块。
+- FA-C运行条件：GPT-6.2 / High 3/3 / 独立空白会话 / 单次提交；不追问、不自评、不重写、不联网、不调用额外工具。
+- 当前FA-C状态：PROMPT PREPARED / MODEL RUN NOT EXECUTED。
+- 下一步：用户在独立空白会话运行DEV02-FA-C并完整原样回传；之后进行独立审计和FA-R/FA-C配对诊断。
