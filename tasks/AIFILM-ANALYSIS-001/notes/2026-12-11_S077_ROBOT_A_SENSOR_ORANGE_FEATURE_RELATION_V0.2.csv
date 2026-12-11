@@ -1,0 +1,5 @@
+frame,local_time_s,optic_cluster_center_x_px,optic_cluster_center_y_px,orange_panel_ring_center_x_px,orange_panel_ring_center_y_px,panel_minus_optic_dx_px,panel_minus_optic_dy_px,screen_distance_px,screen_angle_deg,optic_ncc,panel_ncc
+11346,4.417,710.0,165.0,887.5,290.0,177.5,125.0,217.1,35.15,1.0,1.0
+11347,4.458,725.0,154.0,903.5,276.0,178.5,122.0,216.2,34.35,0.767,0.923
+11348,4.5,733.0,132.0,903.5,258.0,170.5,126.0,212.0,36.46,0.776,0.796
+11349,4.542,746.5,94.0,897.5,228.0,151.0,134.0,201.9,41.59,0.671,0.654
