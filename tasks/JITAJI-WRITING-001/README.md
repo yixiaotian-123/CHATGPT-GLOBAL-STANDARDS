@@ -616,3 +616,14 @@
 - FA-C执行来源元数据仍待用户确认，当前UNVERIFIED；文本接收与原始存档为VERIFIED。
 - 下一样本：DEV02-LC-C（7/8），仅使用共同基础提示词，不追加任何修复块。
 - 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-11_R45.md（Blob 46dbeea83e0a097e3fdb1d3432c899e26e56fb42）。
+
+
+## R08-A03｜DEV02-LC-C控制组运行包准备（2026-12-11）
+
+- 固定提示词/运行规程：notes/2026-12-11-R08-A03-DEV02-LC-C-fixed-prompt-and-run-instructions.md（Blob ba23391d2fc967713148ad248c4bb82251fbb0e7）。
+- 准备与执行边界记录：notes/2026-12-11-R08-A03-DEV02-LC-C-preparation-and-execution-boundary.md（Blob 73d29d9a41ca45457e3dd6f5c3a0e023921b28cd）。
+- 共同基础提示词从DEV-02 V1.0第2节精确提取，2,565字符；不追加LC/FA/NM/ER任何修复块。
+- 状态：PROMPT_PREPARED / GENERATION_NOT_EXECUTED。当前对话非独立空白会话，不能冒充有效LC-C执行。
+- R45要求的DEV02-FA-C运行来源元数据仍待用户确认，当前UNVERIFIED；在确认前不登记SOURCE_REPORTED。
+- 下一步：先确认FA-C来源元数据；用户在独立空白会话选择GPT-6.2 / High 3/3，单次提交LC-C，原样回传完整输出。
+- HOLDOUT-01继续SEALED / NOT USED / NOT GENERATED。
