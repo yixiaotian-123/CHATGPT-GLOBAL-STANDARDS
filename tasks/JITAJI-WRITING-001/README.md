@@ -636,3 +636,13 @@
 - 当前状态：PROMPT_PREPARED / GENERATION_NOT_EXECUTED；必须在独立空白会话、GPT-6.2 / High 3/3、单次提交。
 - R45要求先确认DEV02-FA-C执行来源；用户尚未确认，仍UNVERIFIED。
 - 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-11_R46.md（Blob 071a5fed51447c7d219906aff8e7a3192b6f0a59）。
+
+
+### R47交接指针（2026-12-11）
+
+- 用户已明确确认DEV02-FA-C六项执行来源条件全部符合：GPT-6.2 / High 3/3 / 独立空白会话 / 单次提交 / 无追问或重试 / 无人工修改润色。
+- 来源状态：SOURCE_REPORTED（用户明确确认；无平台后台遥测，未提升为VERIFIED）。
+- 来源确认记录：notes/2026-12-11-R08-A03-DEV02-FA-C-execution-provenance-confirmation.md（Blob 2e4d8e1281091407609463da398cf25ef2d17094）。
+- DEV02-LC-C（7/8）固定提示词已准备并精确回读：notes/2026-12-11-R08-A03-DEV02-LC-C-fixed-prompt-and-run-instructions.md（Blob ba23391d2fc967713148ad248c4bb82251fbb0e7）；仅共同基础提示词2,565字符，不追加任何修复块。
+- LC-C尚未生成；需用户在独立空白会话选择GPT-6.2 / High 3/3并单次提交，完整原样回传。
+- 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-11_R47.md（待创建）。
