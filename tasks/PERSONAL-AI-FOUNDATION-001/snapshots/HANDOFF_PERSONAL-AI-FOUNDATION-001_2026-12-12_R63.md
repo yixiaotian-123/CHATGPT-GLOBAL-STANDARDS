@@ -196,7 +196,7 @@ Important limits:
 - R61 Commit/Blob: `b5bbbef4b5aa291077b529b49f93fb3406c3bb4a` / `4219d946ab1c1e3a58971cb08b4dd2de6d9db050`.
 - R62 Commit/Blob: `76b2b6d462e336a80163362f25cc69abdb2b3556` / `0851e7c3ec6bdb722af422194f6552de9f2627cb`.
 - R63 Grant review note final update Commit/Blob: `a2a8a618ad40dcad6ad08a0c54da0b4f96c21ebf` / `719ebb4621dfcfe42eebefa258dfd56e6e799ea1`.
-- Task README latest pointer update Commit/Blob: `5ec2c05f9ca6ecc97b60d45d57233b21360f02f7` / `f964108c3c74088117e87c5cc1b1dc93cfc9dbbf`.
+- The Task README is the authoritative live index for this snapshot. Its pointer is updated separately after each snapshot revision; read the current README rather than inferring its latest commit from this snapshot.
 - No private implementation code was committed or pushed.
 
 ## 9. Next actions in strict order
