@@ -634,4 +634,4 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Nine package files match the local installation by Git Blob SHA; canonical `pai-skill-package-v1` package fingerprint: `2688b87d88752986f099f9bf44f5b16d1633ff75c900b7a478a651e9a71f27fd`.
 - Source Task local root is not yet available in the inspected locations; the private repository README lacks the explicit Project line required by the PAI root verifier. Cross-Task internal-use rights remain UNVERIFIED; no source Grant/evidence was found or created.
 - No PAI Manifest registration, Grant pin, installation, Skill invocation, MCP or Agent runtime was performed. Source Task files and PAI code were not modified.
-- Stage record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-r65-ip-content-skill-source-preflight.md` (Commit `e946217e7383ca16d6d5b925f5a8fbc6b07fb10d`; Blob to be read back below).
+- Stage record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-r65-ip-content-skill-source-preflight.md` (Commit `e946217e7383ca16d6d5b925f5a8fbc6b07fb10d`; Blob `d98a31be9e8f276b07720b74c2afb1b89f6620ca`).
