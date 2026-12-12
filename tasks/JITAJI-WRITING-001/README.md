@@ -725,3 +725,19 @@
 ### R52交接快照
 
 - 最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-12_R52.md（本次README更新后创建并回读核验）。
+
+
+## 全球成熟写作系统研究与强模型基线准备（2026-12-12）
+
+- 本轮研究报告：notes/2026-12-12-global-writing-systems-research-and-evaluation-v0.1.md（Blob cedaf5ce5b7aa0874ec9bdb8b4641ed4db56da78，387行；已写入后回读核验）。
+- 本轮基线协议：notes/2026-12-12-BENCH-01-controlled-baseline-protocol-v0.1.md（Blob a62c980ac8c987bd08ea9b472a9af02f30202f8a，160行；已写入后回读核验）。
+- R53接管快照：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-12_R53.md（Blob 4ecbe25353cc74499e13ed7ff876e9818f4f1c47，139行；已写入后回读核验）。
+- 成熟方案扩展研究覆盖Sudowrite、Novelcrafter、WRITER Enterprise Brain、Jasper IQ、StoryDaemon、NovelAgent、novel-engine、Auto-Graph、DTSFO/novel-agent-workflow、Writing Agent及DOC/StoryWriter/LitBench/WritingPreferenceBench/POLARIS。
+- 独立判断：没有单一系统证明覆盖本Task完整范围；优先复用项目事实源、任务级上下文选择、规划/写作/审稿分离、候选与正史隔离、修订后复审和人工盲评方法；不复制整体架构，不把软件测试/长篇运行量/结构统计当成写作质量证明。
+- 强模型候选按2026-12-12官方目录更新为GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argon；Claude Fable 5.2为条件性挑战模型。ChatGPT产品标签不能自动等同API模型ID。
+- BENCH-01受控A/B基线协议已准备：A为原始固定测试输入；B为同一输入追加专业编剧方法块；A/B需独立空白会话，各至少3次独立生成。当前未执行模型生成，不能声称基线已完成。
+- 当前ChatGPT对话不能创建独立空白会话；未配置Anthropic/Google API调用。禁止在当前长对话中生成样本并冒充独立空白会话。
+- BENCH-01仍是高难度构造题，不是实际委托；当前没有已批准用于本Task的真实业务任务包。不得未经授权跨Task复制客户/品牌资料。
+- 本轮未运行任何外部写作产品或开源Agent，未进行人类盲评、Skill实现或上游集成。
+- HOLDOUT-01继续SEALED / NOT USED / NOT GENERATED。
+- 当前最新交接：snapshots/HANDOFF_JITAJI-WRITING-001_2026-12-12_R53.md（Blob 4ecbe25353cc74499e13ed7ff876e9818f4f1c47）。
