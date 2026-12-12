@@ -188,3 +188,11 @@
 - 未下载、未推理、未修改或删除缓存文件。Remote临时缓存目录授权已撤销，allowlist恢复原有9项并回读验证；No active sessions。
 - S080声音语义/人工听审继续PENDING/UNVERIFIED；按既定路径下一HIGH候选为S088（[11840,11893)，08:13.333–08:15.542，53帧）。不下载模型。
 - Shot Register V0.3仍PROVISIONAL_NOT_FROZEN；Method V0.2仍PROPOSED_NOT_FROZEN；S077仍UNKNOWN/UNRESOLVED。main未修改。
+
+
+## R58 下一候选S088原片访问门槛（2026-12-12）
+
+- **增量记录：** [S088原片访问门槛 V0.1](notes/2026-12-12_PASS15B_S088_SOURCE_ACCESS_GATE_V0.1.md)
+- R58记录Commit：`5b0686b5d4cbeb7f91d8c4b2f97a44b95372a2d1`；Blob：`6d0fc220ca33edc5f624e955fdb23a4c6f0f0a9e`。
+- 当前获Remote授权的Downloads项目路径`/Users/jitaji/Downloads/AIFILM-ANALYSIS-001/Pass15_Tears_of_Steel`返回NOT_FOUND；原片此前在R56已验证位于Trash项目目录，但Trash临时授权已撤销，本轮未重新访问。
+- S088尚未开始。继续前需用户明确批准临时只读开放精确目录`/Users/jitaji/.Trash/AIFILM-ANALYSIS-001/Pass15_Tears_of_Steel`；不访问整个Trash、不改动原片，完成后撤销并回读验证。
