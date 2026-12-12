@@ -171,7 +171,7 @@ Important limits:
 - Repository: `yixiaotian-123/personal-ai-foundation` (PRIVATE).
 - Branch: `feat/system-foundation-v0.1`.
 - HEAD and upstream HEAD at last direct verification: `4b36f0222aa337965f2abbe4a1c2444d17f60d88`.
-- Current observed worktree: 6 tracked modified files, 22 untracked entries, no staged changes.
+- Current observed worktree: 6 tracked modified files, 23 untracked entries, no staged changes.
 - R50–R57 code and all later local changes remain uncommitted and NOT SYNCED.
 - R63 added the Grant review service, test file and documentation; existing dirty files remain protected.
 - No reset, clean, stash, commit, push, merge, rebase or history rewrite occurred.
