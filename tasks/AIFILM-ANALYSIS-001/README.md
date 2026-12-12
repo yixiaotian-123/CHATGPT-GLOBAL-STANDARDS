@@ -169,7 +169,7 @@
 
 - **阶段记录：** [Pass15B S080后半段定向运动复核与音频模型访问门槛 V0.1](notes/2026-12-12_PASS15B_S080_POST_F11540_TARGETED_MOTION_REVIEW_AND_AUDIO_GATE_V0.1.md)
 - **最新交接：** [HANDOFF R56｜S080后半段定向运动复核与音频模型访问门槛](snapshots/HANDOFF_2026-12-12_R56_S080_POST_F11540_TARGETED_MOTION_REVIEW_AND_AUDIO_GATE.md)
-- R56阶段记录Commit：`24eab797c18c470d1ddb4e9117d3a0d6449b2f89`；Blob：`002840e89b605463ee56445ce66242c9383bc3a6`以R56 Note实际回读SHA为准。
+- R56阶段记录Commit：`24eab797c18c470d1ddb4e9117d3a0d6449b2f89`；Blob：`8a8f7789d0023e2ce9edfdd3247a3141c256d5cd`。
 - R56交接快照Commit：`04bb21c832dbd8765e9650e7a5883cf6d9073784`；Blob：`002840e89b605463ee56445ce66242c9383bc3a6`。
 - S080 F11541–F11570已完成定向原生分辨率复核；图像位移代理测量支持快速揭示后逐步减速、后段轻微垂直漂移；未发现新增隐藏硬切的正面证据，物理摄影机轴线仍INFERRED。
 - 原片SHA-256本轮重新核验与历史值一致；Remote Trash临时访问已撤销，allowlist恢复原有9项。
