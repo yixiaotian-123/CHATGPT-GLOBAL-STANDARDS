@@ -608,3 +608,19 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - R59 Task Hub snapshot/note are append-only and read-back verified. Branch remains DIVERGED; latest comparison must be rechecked at takeover.
 
 - **R59 finalization/read-back record:** `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-09-r59-final-readback-and-branch-status.md` (Task Hub Commit `2941f9a2c97ca7bb9e62e0a384313e4028d7d606`, Blob `4183080d59e86a0b0fe26ef68b3c00bb0b9db924`). Confirms R59 note/snapshot/README exact read-back and final branch state; supersedes intermediate HEAD/ahead-behind values recorded in the snapshot.
+
+
+## Latest handoff — 2026-12-12 Task-root enrollment and Grant review preview
+
+- Current continuation: `PERSONAL-AI-FOUNDATION-001` under Project `个人AI上下文与创作资产基础系统`.
+- R59 cumulative snapshot was recovered from Task Hub after this continuation began. It records the earlier 2026-12-09 state when R58 was still proposed and blocked; R61/R62 later supersede that state.
+- R59 snapshot Blob: `8b8a8247ea46109e41b01737dd3416a733805e00`; R59 inventory note Blob: `ddce5d8fb6a404c74a0a2b306aaf831bd246ae19`; R59 final readback Blob: `4183080d59e86a0b0fe26ef68b3c00bb0b9db924`.
+- R60 standalone note/snapshot was not found in the accessible Task README or targeted Task Hub searches; its details remain UNVERIFIED.
+- R61 real Task-root inspect note: Commit `b5bbbef4b5aa291077b529b49f93fb3406c3bb4a`; Blob `4219d946ab1c1e3a58971cb08b4dd2de6d9db050`.
+- R62 real Task enrollment note: Commit `76b2b6d462e336a80163362f25cc69abdb2b3556`; Blob `0851e7c3ec6bdb722af422194f6552de9f2627cb`.
+- Latest Grant review preview note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-task-grant-read-only-review-preview-v0.1.md`; final update Commit `a2a8a618ad40dcad6ad08a0c54da0b4f96c21ebf`; Blob `719ebb4621dfcfe42eebefa258dfd56e6e799ea1`.
+- Local Grant review preview implementation: `pai task-grant inspect`, read-only; no catalog write, Grant creation, Skill installation or execution.
+- Verification: focused 9/9 PASS; full local implementation suite 164/164 PASS; compileall and diff-check PASS.
+- Private implementation repo remains on `feat/system-foundation-v0.1` at HEAD/upstream `4b36f0222aa337965f2abbe4a1c2444d17f60d88`; current observed worktree has six tracked modified files and twenty-two untracked entries. Preserve all; no commit/push/reset/clean/stash/merge/rebase.
+- R62 source record reports one real target Task enrolled and an empty grant-fingerprint map. No external source Task is enrolled; no real Grant is pinned; no real Skill is registered or installed by this system; no MCP or Agent execution is authorized.
+- Next: implement a separate `task-grant pin` command using preview SHA-256 and expected catalog SHA-256 with lock/CAS/atomic write/readback; then select and separately approve one real source Task and Skill.
