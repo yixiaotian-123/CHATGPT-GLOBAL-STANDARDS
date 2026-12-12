@@ -610,7 +610,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - **R59 finalization/read-back record:** `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-09-r59-final-readback-and-branch-status.md` (Task Hub Commit `2941f9a2c97ca7bb9e62e0a384313e4028d7d606`, Blob `4183080d59e86a0b0fe26ef68b3c00bb0b9db924`). Confirms R59 note/snapshot/README exact read-back and final branch state; supersedes intermediate HEAD/ahead-behind values recorded in the snapshot.
 
 
-## Latest handoff — 2026-12-12 Task-root enrollment and Grant review preview
+## Latest handoff — 2026-12-12 R64 Grant pin CAS workflow
 
 - Current continuation: `PERSONAL-AI-FOUNDATION-001` under Project `个人AI上下文与创作资产基础系统`.
 - R59 cumulative snapshot was recovered from Task Hub after this continuation began. It records the earlier 2026-12-09 state when R58 was still proposed and blocked; R61/R62 later supersede that state.
@@ -619,9 +619,10 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - R61 real Task-root inspect note: Commit `b5bbbef4b5aa291077b529b49f93fb3406c3bb4a`; Blob `4219d946ab1c1e3a58971cb08b4dd2de6d9db050`.
 - R62 real Task enrollment note: Commit `76b2b6d462e336a80163362f25cc69abdb2b3556`; Blob `0851e7c3ec6bdb722af422194f6552de9f2627cb`.
 - Latest Grant review preview note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-task-grant-read-only-review-preview-v0.1.md`; final update Commit `a2a8a618ad40dcad6ad08a0c54da0b4f96c21ebf`; Blob `719ebb4621dfcfe42eebefa258dfd56e6e799ea1`.
-- Latest cumulative handoff snapshot: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-12_R63.md`; latest content update Commit `ac48af60e8b9f8a6c37a68756b5429192c019bae`; Blob `0c44096d22d171407dea932ad9307280d98a897a`.
+- R64 Grant pin CAS note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-task-grant-pin-cas-workflow-v0.1.md`; Commit `e1ec5bb8890a3b75793a028fd098691aa52429ed`; Blob `2281259d162e3c0555211377f7c190c17bb12ebd`.
+- Latest cumulative handoff snapshot: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-12_R64.md`; Commit `ea2bd46e36070213261174410b74a3d6812f9d7f`; Blob `2ae3d6230dc696c510b9b56254954e0917155da8`.
 - Local Grant review preview implementation: `pai task-grant inspect`, read-only; no catalog write, Grant creation, Skill installation or execution.
-- Verification: focused 9/9 PASS; full local implementation suite 164/164 PASS; compileall and diff-check PASS.
-- Private implementation repo remains on `feat/system-foundation-v0.1` at HEAD/upstream `4b36f0222aa337965f2abbe4a1c2444d17f60d88`; current observed worktree has six tracked modified files and twenty-two untracked entries. Preserve all; no commit/push/reset/clean/stash/merge/rebase.
+- Verification: Grant review/pin focused tests 18/18 PASS; full local implementation suite 173/173 PASS; compileall and diff-check PASS.
+- Private implementation repo remains on `feat/system-foundation-v0.1` at HEAD/upstream `4b36f0222aa337965f2abbe4a1c2444d17f60d88`; current observed worktree has six tracked modified files and twenty-three untracked entries. Preserve all; no commit/push/reset/clean/stash/merge/rebase.
 - R62 source record reports one real target Task enrolled and an empty grant-fingerprint map. No external source Task is enrolled; no real Grant is pinned; no real Skill is registered or installed by this system; no MCP or Agent execution is authorized.
-- Next: implement a separate `task-grant pin` command using preview SHA-256 and expected catalog SHA-256 with lock/CAS/atomic write/readback; then select and separately approve one real source Task and Skill.
+- Next: obtain explicit user approval for `IP-CONTENT-SYSTEM-001 / ip-shortvideo-content` as the first candidate (or choose another Skill); verify its canonical Task root, provenance and rights; obtain source-owner Grant approval; then use preview and separately confirmed pin. Installation and execution remain separate approvals.
