@@ -210,6 +210,24 @@ Important limits:
 7. Obtain separate approval before data-only Skill installation.
 8. Skill execution, MCP and Agent runtime access each require separate approval and real validation. Do not infer them from enrollment, pinning or installation.
 
+## 10. Project source files and CSV readback
+
+All eight Project-uploaded source files were inspected in the current conversation, including the two CSV files that were not exposed through the Files browser but were readable from their uploaded file paths.
+
+- `个人上下文库.md`: V0.2-R3 APPROVED / FROZEN (2026-12-05). It is a private context source; this does not prove deployment to any Agent or Project Sources channel.
+- `个人创作素材总库_README.md`: personal storage root and category structure created; old assets have not been migrated or scanned as personal property.
+- `个人素材资产库_README.md`: formal AssetRecord index remains empty; candidate directories and previews are not approved reusable assets; rights remain pending where not independently verified.
+- `资产索引.csv`: header only, zero asset rows.
+- `专业知识来源登记规则_V0.1.md`: five high-value source candidates are recorded; the 747-entry candidate manifest has not received full semantic review.
+- `专业知识来源登记表_V0.1.csv`: five records, with distinct ownership and transferability:
+  - PAI-SRC-001/002/003 are COMMERCIAL-FILM-CONTENT-001 Task research artifacts. Their bodies were recorded as fully read and hashes verified; their methods remain PROPOSED, cross-Task reference-only, and not independently authorized for reuse.
+  - PAI-SRC-004 is a JT-CAPABILITY-CASE-001 specialist source, only partially reviewed; reuse permission was not checked. Its Wild Horse sample is diagnostic/case-specific, not a universal template.
+  - PAI-SRC-005 is a collected third-party R6 Skill; original author, original source and license remain unverified; partial review only, personal internal review only, not installed or adopted.
+- `AGENT_COLLABORATION_PROTOCOL_V0.1.md`: PROPOSED / WORKSPACE_RULE_PREPARED / RUNTIME_NOT_VERIFIED; GPT, Antigravity, Codex and user responsibilities are described, but runtime access is not proven.
+- `PROJECT_CHARTER_ARCHITECTURE_V0.1.md`: goal confirmed, architecture proposed and NOT_FROZEN; database, interfaces, final storage and Agent integration remain open.
+
+Current-chat readability is not equivalent to deployment in Project Sources, local Agent workspaces or connected runtime access.
+
 ## 10. Fresh-chat takeover instruction
 
 You are continuing **PERSONAL-AI-FOUNDATION-001** in Project **个人AI上下文与创作资产基础系统**. Do not start a new Task or rebuild R58. Read the latest Task README, this R63 snapshot, the R63 note, R62/R61 notes and the current local worktree before any code change. R59 is historical and superseded by R61/R62; R60 remains UNVERIFIED. Preserve the private dirty worktree. The immediate engineering next step is the controlled `task-grant pin` CAS workflow, not creating a real Grant or installing/executing a Skill. Keep each authorization gate separate and request user approval for the exact real source Task/Skill before any real cross-Task trust change.
