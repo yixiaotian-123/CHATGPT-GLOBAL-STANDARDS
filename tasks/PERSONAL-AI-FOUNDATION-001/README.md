@@ -619,7 +619,7 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - R61 real Task-root inspect note: Commit `b5bbbef4b5aa291077b529b49f93fb3406c3bb4a`; Blob `4219d946ab1c1e3a58971cb08b4dd2de6d9db050`.
 - R62 real Task enrollment note: Commit `76b2b6d462e336a80163362f25cc69abdb2b3556`; Blob `0851e7c3ec6bdb722af422194f6552de9f2627cb`.
 - Latest Grant review preview note: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-task-grant-read-only-review-preview-v0.1.md`; final update Commit `a2a8a618ad40dcad6ad08a0c54da0b4f96c21ebf`; Blob `719ebb4621dfcfe42eebefa258dfd56e6e799ea1`.
-- Latest cumulative handoff snapshot: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-12_R63.md`; latest content update Commit `68ea0e86688b0dff8fc946ecc395434a58066376`; Blob `9514efaf854863f83c2d09692e44e8551d26a50f`.
+- Latest cumulative handoff snapshot: `tasks/PERSONAL-AI-FOUNDATION-001/snapshots/HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-12_R63.md`; latest content update Commit `ac48af60e8b9f8a6c37a68756b5429192c019bae`; Blob `0c44096d22d171407dea932ad9307280d98a897a`.
 - Local Grant review preview implementation: `pai task-grant inspect`, read-only; no catalog write, Grant creation, Skill installation or execution.
 - Verification: focused 9/9 PASS; full local implementation suite 164/164 PASS; compileall and diff-check PASS.
 - Private implementation repo remains on `feat/system-foundation-v0.1` at HEAD/upstream `4b36f0222aa337965f2abbe4a1c2444d17f60d88`; current observed worktree has six tracked modified files and twenty-two untracked entries. Preserve all; no commit/push/reset/clean/stash/merge/rebase.
