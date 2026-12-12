@@ -7,7 +7,7 @@
 - 确认日期：2026-12-12（Asia/Shanghai）
 - 证据状态：SOURCE_REPORTED
 - 关联原始输出：notes/2026-12-12-R08-A03-DEV02-LC-C-raw-output.md（Blob 02e69932c5cd61d25fa144f63bb4eb79c0d41577）
-- 关联文本审计：notes/2026-12-12-R08-A03-DEV02-DEV02-LC-C-audit-v0.1.md（Blob 5471c28c70a258bed2c31541d96a5b14f92677f0）
+- 关联文本审计：notes/2026-12-12-R08-A03-DEV02-LC-C-audit-v0.1.md（Blob 5471c28c70a258bed2c31541d96a5b14f92677f0）
 - 关联固定提示词：notes/2026-12-11-R08-A03-DEV02-LC-C-fixed-prompt-and-run-instructions.md（Blob ba23391d2fc967713148ad248c4bb82251fbb0e7）
 
 ## 1. 用户确认
