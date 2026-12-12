@@ -626,3 +626,12 @@ Cross-cutting controls include privacy, copyright, permissions, Task ownership, 
 - Private implementation repo remains on `feat/system-foundation-v0.1` at HEAD/upstream `4b36f0222aa337965f2abbe4a1c2444d17f60d88`; current observed worktree has six tracked modified files and twenty-three untracked entries. Preserve all; no commit/push/reset/clean/stash/merge/rebase.
 - R62 source record reports one real target Task enrolled and an empty grant-fingerprint map. No external source Task is enrolled; no real Grant is pinned; no real Skill is registered or installed by this system; no MCP or Agent execution is authorized.
 - Next: obtain explicit user approval for `IP-CONTENT-SYSTEM-001 / ip-shortvideo-content` as the first candidate (or choose another Skill); verify its canonical Task root, provenance and rights; obtain source-owner Grant approval; then use preview and separately confirmed pin. Installation and execution remain separate approvals.
+
+
+## R65 — 2026-12-12 real Skill source preflight
+- User confirmed `IP-CONTENT-SYSTEM-001 / ip-shortvideo-content` as the first cross-Task authorization candidate.
+- Source Skill branch: `feat/ip-content-skill-v0.1-2026-12-04`; R64-reported HEAD/verified commit: `288375daafddc931e6be3b0d7ef244179bf5fbc7`.
+- Nine package files match the local installation by Git Blob SHA; canonical `pai-skill-package-v1` package fingerprint: `2688b87d88752986f099f9bf44f5b16d1633ff75c900b7a478a651e9a71f27fd`.
+- Source Task local root is not yet available in the inspected locations; the private repository README lacks the explicit Project line required by the PAI root verifier. Cross-Task internal-use rights remain UNVERIFIED; no source Grant/evidence was found or created.
+- No PAI Manifest registration, Grant pin, installation, Skill invocation, MCP or Agent runtime was performed. Source Task files and PAI code were not modified.
+- Stage record: `tasks/PERSONAL-AI-FOUNDATION-001/notes/2026-12-12-r65-ip-content-skill-source-preflight.md` (Commit `e946217e7383ca16d6d5b925f5a8fbc6b07fb10d`; Blob to be read back below).
