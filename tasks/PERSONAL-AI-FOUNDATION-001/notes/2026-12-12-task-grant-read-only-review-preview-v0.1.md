@@ -73,7 +73,13 @@ Local private implementation repository:
 
 ## Recovery limitation
 
-R59–R60 complete transcripts or independent stage records were not recovered from the materials readable in this continuation. No details are inferred from their numbering. R61, R62 and this stage have separate readable evidence.
+R59 has now been recovered from the Task Hub branch:
+- Cumulative snapshot: `HANDOFF_PERSONAL-AI-FOUNDATION-001_2026-12-09_R59.md`, Blob `8b8a8247ea46109e41b01737dd3416a733805e00`.
+- Conversation inventory note: Blob `ddce5d8fb6a404c74a0a2b306aaf831bd246ae19`.
+- Final readback note: Blob `4183080d59e86a0b0fe26ef68b3c00bb0b9db924`.
+- R59 records the earlier 2026-12-09 state when R58 was still proposed and Mac Remote was blocked. This historical state is superseded by the later R61/R62 evidence.
+
+No R60 standalone note or snapshot was found in the accessible Task README or targeted Task Hub searches; R60 remains UNVERIFIED. No details are inferred from its numbering. R61, R62 and this stage have separate readable evidence.
 
 ## Next steps
 
